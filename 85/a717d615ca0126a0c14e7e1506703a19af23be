@@ -1,0 +1,19 @@
+packages/game-core/src/index.ts
+  s_12f9c1f5d36da8::t_93b3a33579ac5a 2077-2078
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "85a717d615ca0126a0c14e7e1506703a19af23be",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
