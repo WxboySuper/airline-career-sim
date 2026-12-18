@@ -85,6 +85,49 @@ describe("server", () => {
     await server.close();
   });
 
+  it("rejects a duplicate save ID without replacing the existing save", async () => {
+    const repository = createInMemorySaveRepository();
+    const server = createServer(repository);
+    const firstResponse = await server.inject({
+      method: "POST",
+      url: "/dev/saves",
+      payload: {
+        userId: "user:review",
+        airlineName: "Collision Air",
+        founderName: "First Founder",
+        airlineCode: "ONE",
+        starterAirportId: "airport:kalo"
+      }
+    });
+    const first = firstResponse.json() as {
+      save: { id: string; founderProfile: { name: string } };
+    };
+
+    const duplicateResponse = await server.inject({
+      method: "POST",
+      url: "/dev/saves",
+      payload: {
+        userId: "user:review",
+        airlineName: "Collision Air",
+        founderName: "Second Founder",
+        airlineCode: "TWO",
+        starterAirportId: "airport:kalo"
+      }
+    });
+    const saves = await repository.list();
+
+    await server.close();
+    expect(firstResponse.statusCode).toBe(201);
+    expect(duplicateResponse.statusCode).toBe(409);
+    expect(duplicateResponse.json()).toEqual({
+      ok: false,
+      error: "A save with this ID already exists."
+    });
+    expect(saves).toHaveLength(1);
+    expect(saves[0]?.id).toBe(first.save.id);
+    expect(saves[0]?.founderProfile.name).toBe(first.save.founderProfile.name);
+  });
+
   it("rejects invalid save create payloads", async () => {
     const server = createServer(createInMemorySaveRepository());
     const response = await server.inject({

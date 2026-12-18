@@ -12,7 +12,11 @@ import {
   type HealthResponse
 } from "@airline-career-sim/shared";
 
-import { createInMemorySaveRepository, type SaveRepository } from "./saveRepository";
+import {
+  createInMemorySaveRepository,
+  SaveAlreadyExistsError,
+  type SaveRepository
+} from "./saveRepository";
 
 const saveIdParamsSchema = z.object({ saveId: saveIdSchema });
 
@@ -86,6 +90,9 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
       const stored = await repository.create(save);
       return reply.code(201).send({ ok: true, save: stored });
     } catch (error) {
+      if (error instanceof SaveAlreadyExistsError) {
+        return reply.code(409).send({ ok: false, error: error.message });
+      }
       return reply.code(400).send(toSaveCreationErrorBody(error));
     }
   });
