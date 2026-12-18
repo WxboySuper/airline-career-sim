@@ -2585,6 +2585,8 @@ export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): Save
   const parsedSave = saveGameSchema.parse(saveCandidate);
   const relationshipIssues = validateSaveGameRelationships(parsedSave);
 
+  // Defensive guard for inconsistent starter bootstrap data.
+  /* v8 ignore next -- @preserve */
   if (relationshipIssues.length > 0) {
     throw new Error(
       `Starter save failed validation: ${relationshipIssues
@@ -2856,6 +2858,8 @@ export const runActOneOpeningCoreLoop = (
 
   const parsedFinalSave = saveGameSchema.parse(finalSaveResult.value);
   const relationshipIssues = validateSaveGameRelationships(parsedFinalSave);
+  // Defensive guard for an opening loop that produces inconsistent save relationships.
+  /* v8 ignore next -- @preserve */
   if (relationshipIssues.length > 0) {
     return fail({
       code: "opening-save-relationship-validation-failed",
