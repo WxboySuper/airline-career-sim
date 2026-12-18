@@ -4,6 +4,7 @@ import {
   acquisitionOptionSchema,
   acquisitionTypeSchema,
   aircraftInstanceSchema,
+  difficultySchema,
   productName,
   simulationPaceSchema
 } from "./index";
@@ -11,6 +12,11 @@ import {
 describe("shared package", () => {
   it("exports the product name", () => {
     expect(productName).toBe("Airline Career Simulator");
+  });
+
+  it("normalizes the legacy relaxed difficulty to easy and keeps other presets", () => {
+    expect(difficultySchema.parse("relaxed")).toBe("easy");
+    expect(difficultySchema.parse("hard")).toBe("hard");
   });
 
   it("validates fixed simulation pace settings", () => {

@@ -219,8 +219,7 @@ export type GameplayValidationError = {
 };
 
 export type GameplayResult<TValue> =
-  | { ok: true; value: TValue }
-  | { ok: false; errors: GameplayValidationError[] };
+  { ok: true; value: TValue } | { ok: false; errors: GameplayValidationError[] };
 
 /**
  * Wraps a value in a successful GameplayResult.
@@ -2064,6 +2063,8 @@ const chooseStarterAirport = (starterAirportId?: AirportId) => {
   }
 
   const issues = validateStarterAirportEligibility(airport);
+  // Defensive guard for corrupted static starter catalogs, which game-data tests validate.
+  /* v8 ignore next -- @preserve */
   if (issues.length > 0) {
     throw new Error(issues.map((issue) => issue.message).join("; "));
   }
@@ -2573,6 +2574,8 @@ export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): Save
   const parsedSave = saveGameSchema.parse(saveCandidate);
   const relationshipIssues = validateSaveGameRelationships(parsedSave);
 
+  // Defensive guard for inconsistent starter bootstrap data.
+  /* v8 ignore next -- @preserve */
   if (relationshipIssues.length > 0) {
     throw new Error(
       `Starter save failed validation: ${relationshipIssues
@@ -2844,6 +2847,8 @@ export const runActOneOpeningCoreLoop = (
 
   const parsedFinalSave = saveGameSchema.parse(finalSaveResult.value);
   const relationshipIssues = validateSaveGameRelationships(parsedFinalSave);
+  // Defensive guard for an opening loop that produces inconsistent save relationships.
+  /* v8 ignore next -- @preserve */
   if (relationshipIssues.length > 0) {
     return fail({
       code: "opening-save-relationship-validation-failed",
