@@ -880,7 +880,10 @@ export const validateScheduledFlight = (
     return fail(...errors);
   }
 
-  if (input.turnTimeMinutes < Math.max(DEFAULT_MINIMUM_TURN_TIME_MINUTES, aircraftType.turnTimeMinutes)) {
+  if (
+    input.turnTimeMinutes <
+    Math.max(DEFAULT_MINIMUM_TURN_TIME_MINUTES, aircraftType.turnTimeMinutes)
+  ) {
     return fail({
       code: "schedule-turn-time-too-short",
       message: "Turn time does not meet the minimum required for this aircraft."

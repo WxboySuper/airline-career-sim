@@ -989,7 +989,11 @@ describe("game-core package", () => {
     const withRoute = addRouteToSave(save, routePlan.value);
     if (!withRoute.ok) throw new Error("Route add failed");
 
-    for (const turnTimeMinutes of [Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY]) {
+    for (const turnTimeMinutes of [
+      Number.NaN,
+      Number.POSITIVE_INFINITY,
+      Number.NEGATIVE_INFINITY
+    ]) {
       expect(
         validateScheduledFlight(withRoute.value, {
           aircraftInstanceId: save.aircraft[0].id,

@@ -136,7 +136,9 @@ describe("simulateScheduledFlightOutcomesForDay", () => {
       seed: 1
     });
 
-    expect(result.readinessErrors).toContainEqual(expect.stringMatching(/grounded or in maintenance/));
+    expect(result.readinessErrors).toContainEqual(
+      expect.stringMatching(/grounded or in maintenance/)
+    );
     expect(result.outcomes[0]).toMatchObject({
       operated: false,
       cancellationReason: "aircraft-unavailable",
