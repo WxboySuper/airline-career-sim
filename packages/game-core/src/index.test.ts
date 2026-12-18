@@ -60,6 +60,28 @@ describe("game-core package", () => {
     expect(validateSaveGameRelationships(parsedSave)).toEqual([]);
   });
 
+  it("rejects a new save whose game clock predates airline founding", () => {
+    expect(() =>
+      createNewAirlineSave({
+        userId: "user:before-founding" as never,
+        airlineName: "Before Founding Air",
+        founderName: "Test Founder",
+        airlineCode: "BFA",
+        createdAt: "2026-05-04T08:00:00.000Z",
+        currentGameTime: "2020-01-01T00:00:00.000Z"
+      })
+    ).toThrow();
+  });
+
+  it("rejects parsed saves whose game clock predates airline founding", () => {
+    expect(() =>
+      saveGameSchema.parse({
+        ...sampleSaveGame,
+        currentGameTime: "2020-01-01T00:00:00.000Z"
+      })
+    ).toThrow();
+  });
+
   it("reports missing save references without mutating the save", () => {
     const parsedSave = saveGameSchema.parse(sampleSaveGame);
     const brokenSave = {
