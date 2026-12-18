@@ -852,3 +852,4 @@ export const saveGameSchema = z
 export type SaveGame = z.infer<typeof saveGameSchema>;
 
 export * from "./saveEnvelope.js";
+export * from "./saveRepository.js";
