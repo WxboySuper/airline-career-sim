@@ -1,0 +1,20 @@
+packages/game-core/src/index.test.ts
+  s_3a1e022f3d8ee0::t_b649200c7ffc9a 70-71,74,76,78-81
+  s_3a1e022f3d8ee0::t_858a71726512ae 63-69,72-73,75,77,82-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "21e743a4f5ab452a2caae8426b5395a5a2509b4d",
+  "prompts": {},
+  "sessions": {
+    "s_3a1e022f3d8ee0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a7f-c980-72b2-b257-5dea89e30ad6",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
