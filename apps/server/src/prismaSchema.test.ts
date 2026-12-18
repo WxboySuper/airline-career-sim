@@ -15,9 +15,9 @@ describe("Prisma save schema", () => {
       readFile(migrationUrl, "utf8")
     ]);
 
-    expect(schema).toContain('model User {');
+    expect(schema).toContain("model User {");
     expect(schema).toMatch(/externalAuthId\s+String\s+@id @map\("external_auth_id"\)/);
-    expect(schema).toContain('model Save {');
+    expect(schema).toContain("model Save {");
     expect(schema).toMatch(/id\s+String\s+@id/);
     expect(schema).toMatch(/ownerAuthId\s+String\s+@map\("owner_auth_id"\)/);
     expect(schema).toMatch(/name\s+String/);
@@ -35,7 +35,9 @@ describe("Prisma save schema", () => {
     expect(migration).toContain('"name" TEXT NOT NULL');
     expect(migration).toContain('"created_at" TIMESTAMPTZ(3) NOT NULL DEFAULT CURRENT_TIMESTAMP');
     expect(migration).toContain('"updated_at" TIMESTAMPTZ(3) NOT NULL');
-    expect(migration).toContain('FOREIGN KEY ("owner_auth_id") REFERENCES "users"("external_auth_id")');
-    expect(migration).toContain('ON DELETE CASCADE');
+    expect(migration).toContain(
+      'FOREIGN KEY ("owner_auth_id") REFERENCES "users"("external_auth_id")'
+    );
+    expect(migration).toContain("ON DELETE CASCADE");
   });
 });
