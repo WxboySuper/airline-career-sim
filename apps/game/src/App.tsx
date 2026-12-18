@@ -27,10 +27,6 @@ export function App() {
       <WorkspaceNav activeWorkspace={activeWorkspace} onSelect={setActiveWorkspace} />
       <Workspace workspace={selectedWorkspace} />
       <SimulationStrip />
-      <div className="shell-corner" aria-hidden="true">
-        <span>ACS</span>
-        <span>DESK 01</span>
-      </div>
     </main>
   );
 }

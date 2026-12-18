@@ -88,11 +88,6 @@ button {
 .workspace-nav,
 .workspace,
 .simulation-strip,
-.shell-corner {
-  position: relative;
-  z-index: 1;
-}
-
 .status-bar {
   grid-column: 2;
   grid-row: 1;
@@ -147,15 +142,9 @@ button {
 .track-state,
 .track-labels,
 .status-seal,
-.shell-corner {
-  font-family: var(--mono);
-  text-transform: uppercase;
-  letter-spacing: 0.09em;
-}
-
 .identity-kicker {
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 500;
 }
 
@@ -183,7 +172,7 @@ button {
 .strip-label,
 .control-label {
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
   font-weight: 500;
 }
 
@@ -224,7 +213,7 @@ button {
   border-radius: 11px;
   color: #ffcf88;
   background: rgba(96, 62, 23, 0.18);
-  font-size: 9px;
+  font-size: 11px;
   line-height: 1;
 }
 
@@ -249,7 +238,7 @@ button {
   justify-content: space-between;
   padding: 4px 6px 11px;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .nav-heading span:last-child {
@@ -299,7 +288,7 @@ button {
 
 .command-index {
   color: var(--dim);
-  font-size: 8px;
+  font-size: 11px;
 }
 
 .is-active .command-index {
@@ -341,7 +330,7 @@ button {
 
 .command-short {
   color: var(--muted);
-  font-size: 8px;
+  font-size: 11px;
 }
 
 .command-arrow {
@@ -363,7 +352,7 @@ button {
   border-top: 1px solid var(--line);
   color: #b9c8d3;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -388,7 +377,7 @@ button {
   justify-content: space-between;
   padding: 0 5px 10px;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .workspace-coordinate span:last-child {
@@ -515,7 +504,7 @@ button {
 .empty-eyebrow {
   margin: 0 0 8px;
   color: #84cafa;
-  font-size: 10px;
+  font-size: 11px;
 }
 
 .empty-state h1 {
@@ -544,7 +533,7 @@ button {
   color: #b5c3cd;
   background: rgba(8, 20, 29, 0.8);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.025em;
 }
 
@@ -563,7 +552,7 @@ button {
   display: flex;
   justify-content: space-between;
   color: #93a5b3;
-  font-size: 8px;
+  font-size: 11px;
 }
 
 .frame-corner {
@@ -708,7 +697,7 @@ button {
 
 .track-state {
   color: #c6a474;
-  font-size: 8px;
+  font-size: 11px;
 }
 
 .track-rail {
@@ -746,22 +735,7 @@ button {
 
 .track-labels {
   color: #adbbc6;
-  font-size: 8px;
-}
-
-.shell-corner {
-  position: absolute;
-  right: 28px;
-  bottom: 142px;
-  display: grid;
-  gap: 4px;
-  color: #a2b3c0;
-  font-size: 8px;
-  text-align: right;
-}
-
-.shell-corner span:last-child {
-  color: #7590a3;
+  font-size: 11px;
 }
 
 @media (max-width: 1120px) {
@@ -798,7 +772,7 @@ button {
   }
 
   .command-name {
-    font-size: 10px;
+    font-size: 11px;
   }
 }
 
@@ -862,7 +836,7 @@ button {
   }
 
   .command-name {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .workspace {
@@ -887,10 +861,6 @@ button {
     padding: 7px 4px 2px;
     border-top: 1px solid var(--line);
   }
-
-  .shell-corner {
-    display: none;
-  }
 }
 
 @media (max-width: 480px) {
@@ -909,7 +879,7 @@ button {
 
   .workspace-coordinate,
   .workspace-footer {
-    font-size: 7px;
+    font-size: 11px;
   }
 
   .workspace-footer {
