@@ -1,26 +1,36 @@
 import "./styles.css";
 
-import { productName } from "@airline-career-sim/shared";
+import { useState } from "react";
+
+import { SimulationStrip } from "./components/SimulationStrip";
+import { StatusBar } from "./components/StatusBar";
+import { Workspace } from "./components/Workspace";
+import { WorkspaceNav } from "./components/WorkspaceNav";
+import { workspaces, type WorkspaceId } from "./workspaces";
 
 /**
- * The main component for the game application.
+ * Renders the full-screen airline operations shell and its workspace placeholders.
  *
- * @returns The rendered game application.
+ * @returns The operations desk shell.
  */
 export function App() {
+  const [activeWorkspace, setActiveWorkspace] = useState<WorkspaceId>("ops-map");
+  const selectedWorkspace = workspaces.find((workspace) => workspace.id === activeWorkspace);
+
+  if (!selectedWorkspace) {
+    return null;
+  }
+
   return (
     <main className="game-shell">
-      <section className="ops-header">
-        <p>Founder Operations Desk</p>
-        <h1>{productName}</h1>
-      </section>
-      <section className="placeholder-panel">
-        <h2>Game client placeholder</h2>
-        <p>
-          Large-screen simulator UI will be added after the core trunk systems are designed and
-          tested.
-        </p>
-      </section>
+      <StatusBar />
+      <WorkspaceNav activeWorkspace={activeWorkspace} onSelect={setActiveWorkspace} />
+      <Workspace workspace={selectedWorkspace} />
+      <SimulationStrip />
+      <div className="shell-corner" aria-hidden="true">
+        <span>ACS</span>
+        <span>DESK 01</span>
+      </div>
     </main>
   );
 }
