@@ -726,6 +726,8 @@ export const createRoutePlan = (save: SaveGame, input: RoutePlanInput): Gameplay
 };
 
 export { simulateScheduledFlightOutcomesForDay } from "./simulation/flightOutcomes";
+export { applyFlightFinancialOutcomes } from "./simulation/revenue";
+export { applyAircraftUsageOutcomes } from "./simulation/wear";
 export type {
   FlightOutcomeSimulationInput,
   FlightOutcomeSimulationResult,
