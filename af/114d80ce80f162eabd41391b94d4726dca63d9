@@ -1,0 +1,19 @@
+apps/game/src/styles.css
+  s_12f9c1f5d36da8::t_3f3a9f23d0d409 147,175,216,241,291,333,355,380,507,536,555,700,738,775,839,882
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "af114d80ce80f162eabd41391b94d4726dca63d9",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
