@@ -848,6 +848,12 @@ export const validateScheduledFlight = (
       message: "Departure time must use a valid 24-hour HH:MM value."
     });
   }
+  if (!Number.isFinite(input.turnTimeMinutes)) {
+    errors.push({
+      code: "schedule-turn-time-invalid",
+      message: "Turn time must be a finite number of minutes."
+    });
+  }
   if (input.turnTimeMinutes < DEFAULT_MINIMUM_TURN_TIME_MINUTES) {
     errors.push({
       code: "schedule-turn-time-too-short",
