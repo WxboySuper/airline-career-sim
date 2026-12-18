@@ -658,6 +658,15 @@ export const createRoutePlan = (save: SaveGame, input: RoutePlanInput): Gameplay
       message: "Selected aircraft must exist and reference a known aircraft type.",
       entityId: input.aircraftInstanceId
     });
+  } else if (
+    save.airline.currentPhase === "founder-operator" &&
+    !isAircraftAllowedForAct1(aircraftType)
+  ) {
+    errors.push({
+      code: "act1-aircraft-not-allowed",
+      message: "Selected aircraft type is not allowed for Act 1 operations.",
+      entityId: aircraftType.id
+    });
   }
 
   if (errors.length > 0 || !origin || !destination || !aircraftType) {
