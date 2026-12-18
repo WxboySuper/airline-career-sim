@@ -930,6 +930,104 @@ describe("game-core package", () => {
     expect(checkBuildFirstScheduleRequirement(withSchedule.value).met).toBe(true);
   });
 
+  it("rejects duplicate route and schedule identifiers", () => {
+    const save = buildStarterSave();
+    const aircraftId = save.aircraft[0].id;
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: aircraftId
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+
+    const secondRouteSave = {
+      ...withRoute.value,
+      airline: {
+        ...withRoute.value.airline,
+        featureUnlocks: [
+          ...withRoute.value.airline.featureUnlocks,
+          "unlock:second-route-permission" as FeatureUnlockId
+        ]
+      }
+    };
+    expect(
+      createRoutePlan(secondRouteSave, {
+        originAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kmcw" as AirportId,
+        aircraftInstanceId: aircraftId
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: [expect.objectContaining({ code: "route-already-exists" })]
+    });
+
+    const roundTrip = createRoundTripSchedule(withRoute.value, {
+      aircraftInstanceId: aircraftId,
+      routeId: routePlan.value.id,
+      firstDepartureTimeLocal: "08:00",
+      turnTimeMinutes: 30
+    });
+    if (!roundTrip.ok) throw new Error("Round trip schedule failed");
+    const withSchedule = addScheduleToSave(withRoute.value, roundTrip.value);
+    if (!withSchedule.ok) throw new Error("Schedule add failed");
+
+    expect(
+      createRoundTripSchedule(withSchedule.value, {
+        aircraftInstanceId: aircraftId,
+        routeId: routePlan.value.id,
+        firstDepartureTimeLocal: "14:00",
+        turnTimeMinutes: 30
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: [expect.objectContaining({ code: "schedule-id-duplicate" })]
+    });
+    expect(addScheduleToSave(withSchedule.value, roundTrip.value)).toMatchObject({
+      ok: false,
+      errors: [expect.objectContaining({ code: "schedule-id-duplicate" })]
+    });
+  });
+
+  it("reports readiness errors when a scheduled flight exceeds aircraft range", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const roundTrip = createRoundTripSchedule(withRoute.value, {
+      aircraftInstanceId: save.aircraft[0].id,
+      routeId: routePlan.value.id,
+      firstDepartureTimeLocal: "08:00",
+      turnTimeMinutes: 30
+    });
+    if (!roundTrip.ok) throw new Error("Round trip schedule failed");
+    const withSchedule = addScheduleToSave(withRoute.value, roundTrip.value);
+    if (!withSchedule.ok) throw new Error("Schedule add failed");
+
+    const overRangeSave = {
+      ...withSchedule.value,
+      routes: withSchedule.value.routes.map((route) => ({
+        ...route,
+        distanceNm: route.distanceNm + 10000
+      }))
+    };
+    const readiness = checkOperationsReadiness(overRangeSave);
+    expect(readiness.ready).toBe(false);
+    expect(readiness.errors).toEqual(
+      expect.arrayContaining([
+        expect.stringMatching(
+          /^Flight .+: Aircraft range is shorter than the planned route distance\.$/
+        )
+      ])
+    );
+  });
+
   it("creates a placeholder operations readiness report", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
