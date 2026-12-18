@@ -946,8 +946,11 @@ export const validateScheduledFlight = (
   ];
 
   const overlapping = allExistingFlights.some((flight) => {
+    const sharesOperatingDay = candidate.daysOfOperation.some((day) =>
+      flight.daysOfOperation.includes(day)
+    );
     const flightWindow = getFlightWindow(flight);
-    if (!candidateWindow || !flightWindow) {
+    if (!sharesOperatingDay || !candidateWindow || !flightWindow) {
       return false;
     }
     return candidateWindow.start < flightWindow.end && candidateWindow.end > flightWindow.start;
