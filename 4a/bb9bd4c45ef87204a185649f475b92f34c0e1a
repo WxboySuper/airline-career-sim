@@ -1,0 +1,30 @@
+apps/server/src/app.ts
+  s_e5d7fbface9a0d::t_e05e39fa51dff1 15-19,93-95
+apps/server/src/saveRepository.ts
+  s_e5d7fbface9a0d::t_e05e39fa51dff1 43-54,71-73
+  s_50fd159534cedd::t_912fbf6cd537dd 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4abb9bd4c45ef87204a185649f475b92f34c0e1a",
+  "prompts": {},
+  "sessions": {
+    "s_50fd159534cedd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a7f-b2b3-7e93-b7d5-83f1a75e4c90",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_e5d7fbface9a0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a7f-e6ef-7071-b2dc-70fd59e1b17a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
