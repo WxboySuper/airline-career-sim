@@ -1,0 +1,19 @@
+package.json
+  s_b700482d3f3fb1::t_77a71e53a663e0 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2a118d3ba0a1de636f5fce80d4fd70473c29feb3",
+  "prompts": {},
+  "sessions": {
+    "s_b700482d3f3fb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28aaa-0ca7-7400-b2ed-55a46ac38a57",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
