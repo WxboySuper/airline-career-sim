@@ -11,6 +11,7 @@
     "test": "pnpm --filter @airline-career-sim/shared build && pnpm --filter @airline-career-sim/game-data build && pnpm --filter @airline-career-sim/game-core build && vitest run",
     "test:coverage": "pnpm build && vitest run --coverage",
     "typecheck": "pnpm -r typecheck",
+    "typecheck:clean": "node scripts/typecheck-clean.mjs",
     "format": "prettier --write ."
   },
   "devDependencies": {
