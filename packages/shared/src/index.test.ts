@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
+import { sampleSaveGame } from "../../game-data/src/index";
 
 import {
   acquisitionOptionSchema,
   acquisitionTypeSchema,
   aircraftInstanceSchema,
   difficultySchema,
+  saveGameSchema,
   productName,
+  ownershipControlSchema,
   simulationPaceSchema
 } from "./index";
 
@@ -32,6 +35,15 @@ describe("shared package", () => {
       id: "standard",
       catchUpEnabled: true
     });
+  });
+
+  it("rejects save data whose current game time predates airline founding", () => {
+    expect(
+      saveGameSchema.safeParse({
+        ...sampleSaveGame,
+        currentGameTime: "2020-01-01T00:00:00.000Z"
+      }).success
+    ).toBe(false);
   });
 
   it("validates aircraft ownership and partner control metadata", () => {
@@ -98,16 +110,50 @@ describe("shared package", () => {
     ).not.toThrow();
   });
 
+  it("requires a partner identity for partner-owned and partner-financed acquisitions", () => {
+    for (const acquisitionType of ["partner-owned", "partner-financed"] as const) {
+      expect(
+        acquisitionOptionSchema.safeParse({
+          acquisitionType,
+          upfrontCost: 0,
+          monthlyPayment: 0,
+          deliveryTimeDays: 0,
+          legalOwner: "partner-airline",
+          paymentResponsibleParty: "partner-airline",
+          operationalControl: "partner-airline",
+          canBeRetainedAfterSeparation: false,
+          mustReturnOnSeparation: true
+        }).success
+      ).toBe(false);
+    }
+
+    expect(
+      ownershipControlSchema.safeParse({
+        acquisitionType: "partner-owned",
+        legalOwner: "partner-airline",
+        paymentResponsibleParty: "partner-airline",
+        operationalControl: "partner-airline",
+        canBeRetainedAfterSeparation: false,
+        mustReturnOnSeparation: true
+      }).success
+    ).toBe(false);
+
+    expect(
+      acquisitionOptionSchema.safeParse({
+        acquisitionType: "new-purchase",
+        upfrontCost: 0,
+        monthlyPayment: 0,
+        deliveryTimeDays: 0,
+        legalOwner: "player-airline",
+        paymentResponsibleParty: "player-airline",
+        operationalControl: "player-airline",
+        canBeRetainedAfterSeparation: true,
+        mustReturnOnSeparation: false
+      }).success
+    ).toBe(true);
+  });
+
   it("enforces constraints on acquisition option fields", () => {
-    // 1. Verify partner-owned requires partnerId (this is currently handled by Zod optional but business rule mandate)
-    // Actually, schema says partnerId is optional. If the business rule is it's required for partner-owned,
-    // we should test that once we add the refinement. For now, checking basic schema constraints.
-
-    // 2. Retention flag consistency (logic check)
-    // Currently z.object doesn't enforce cross-field consistency.
-    // We can add a test for what should throw if we add a superRefine later.
-
-    // 3. Reject negative numeric values
     expect(() =>
       acquisitionOptionSchema.parse({
         acquisitionType: "new-purchase",

@@ -38,6 +38,7 @@ import type {
 import { z } from "zod";
 import {
   saveGameSchema,
+  acquisitionOptionSchema,
   aircraftManufacturerSchema,
   aircraftTypeSchema,
   difficultyPresetSchema,
@@ -658,6 +659,15 @@ export const createRoutePlan = (save: SaveGame, input: RoutePlanInput): Gameplay
       message: "Selected aircraft must exist and reference a known aircraft type.",
       entityId: input.aircraftInstanceId
     });
+  } else if (
+    save.airline.currentPhase === "founder-operator" &&
+    !isAircraftAllowedForAct1(aircraftType)
+  ) {
+    errors.push({
+      code: "act1-aircraft-not-allowed",
+      message: "Selected aircraft type is not allowed for Act 1 operations.",
+      entityId: aircraftType.id
+    });
   }
 
   if (errors.length > 0 || !origin || !destination || !aircraftType) {
@@ -1259,7 +1269,7 @@ export const createAircraftInstanceFromAcquisition = (
   aircraftType: AircraftType,
   option: AcquisitionOption,
   input: AircraftInstanceInput
-) => buildAircraftInstance(aircraftType, option, input);
+) => buildAircraftInstance(aircraftType, acquisitionOptionSchema.parse(option), input);
 
 /**
  * Creates a starting aircraft instance with Act 1 specific wear and tear.
@@ -2480,6 +2490,9 @@ const buildAirlineIdentity = (
 export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): SaveGame => {
   const createdAt = options.createdAt ?? new Date().toISOString();
   const currentGameTime = options.currentGameTime ?? createdAt;
+  if (Date.parse(currentGameTime) < Date.parse(createdAt)) {
+    throw new Error("Current game time cannot predate airline founding.");
+  }
   const difficulty = options.difficulty ?? DEFAULT_BOOTSTRAP_DIFFICULTY;
   const simulationPaceId = options.simulationPaceId ?? DEFAULT_BOOTSTRAP_PACE;
   const founderReputationModifier = options.founderReputationModifier ?? 0;

@@ -339,6 +339,9 @@ export const acquisitionTypeSchema = z.enum([
 ]);
 export type AcquisitionType = z.infer<typeof acquisitionTypeSchema>;
 
+const isPartnerAcquisitionType = (acquisitionType: AcquisitionType) =>
+  acquisitionType === "partner-owned" || acquisitionType === "partner-financed";
+
 /**
  * Schema for aircraft acquisition options.
  *
@@ -355,38 +358,55 @@ export type AcquisitionType = z.infer<typeof acquisitionTypeSchema>;
  *
  * Defines the {@link AcquisitionOption} type via `z.infer`.
  */
-export const acquisitionOptionSchema = z.object({
-  acquisitionType: acquisitionTypeSchema,
-  upfrontCost: positiveMoneySchema,
-  monthlyPayment: positiveMoneySchema,
-  deliveryTimeDays: z.number().int().nonnegative(),
-  condition: scoreSchema.optional(),
-  cabinCondition: scoreSchema.optional(),
-  reliabilityModifier: z.number().int().min(-50).max(50).optional(),
-  legalOwner: z.enum(["player-airline", "lessor", "partner-airline"]),
-  paymentResponsibleParty: z.enum(["player-airline", "partner-airline", "shared", "none"]),
-  operationalControl: z.enum(["player-airline", "partner-airline", "shared"]),
-  partnerId: z.string().min(1).optional(),
-  partnerContractId: contractIdSchema.optional(),
-  restrictedToContractIds: z.array(contractIdSchema).default([]),
-  canBeRetainedAfterSeparation: z.boolean(),
-  buyoutPrice: positiveMoneySchema.optional(),
-  mustReturnOnSeparation: z.boolean()
-});
+export const acquisitionOptionSchema = z
+  .object({
+    acquisitionType: acquisitionTypeSchema,
+    upfrontCost: positiveMoneySchema,
+    monthlyPayment: positiveMoneySchema,
+    deliveryTimeDays: z.number().int().nonnegative(),
+    condition: scoreSchema.optional(),
+    cabinCondition: scoreSchema.optional(),
+    reliabilityModifier: z.number().int().min(-50).max(50).optional(),
+    legalOwner: z.enum(["player-airline", "lessor", "partner-airline"]),
+    paymentResponsibleParty: z.enum(["player-airline", "partner-airline", "shared", "none"]),
+    operationalControl: z.enum(["player-airline", "partner-airline", "shared"]),
+    partnerId: z.string().min(1).optional(),
+    partnerContractId: contractIdSchema.optional(),
+    restrictedToContractIds: z.array(contractIdSchema).default([]),
+    canBeRetainedAfterSeparation: z.boolean(),
+    buyoutPrice: positiveMoneySchema.optional(),
+    mustReturnOnSeparation: z.boolean()
+  })
+  .refine(
+    (option) => !isPartnerAcquisitionType(option.acquisitionType) || Boolean(option.partnerId),
+    {
+      message: "Partner acquisitions require a partnerId.",
+      path: ["partnerId"]
+    }
+  );
 export type AcquisitionOption = z.infer<typeof acquisitionOptionSchema>;
 
-export const ownershipControlSchema = z.object({
-  acquisitionType: acquisitionTypeSchema,
-  legalOwner: z.enum(["player-airline", "lessor", "partner-airline"]),
-  paymentResponsibleParty: z.enum(["player-airline", "partner-airline", "shared", "none"]),
-  operationalControl: z.enum(["player-airline", "partner-airline", "shared"]),
-  partnerId: z.string().min(1).optional(),
-  partnerContractId: contractIdSchema.optional(),
-  restrictedToContractIds: z.array(contractIdSchema).default([]),
-  canBeRetainedAfterSeparation: z.boolean(),
-  buyoutPrice: positiveMoneySchema.optional(),
-  mustReturnOnSeparation: z.boolean()
-});
+export const ownershipControlSchema = z
+  .object({
+    acquisitionType: acquisitionTypeSchema,
+    legalOwner: z.enum(["player-airline", "lessor", "partner-airline"]),
+    paymentResponsibleParty: z.enum(["player-airline", "partner-airline", "shared", "none"]),
+    operationalControl: z.enum(["player-airline", "partner-airline", "shared"]),
+    partnerId: z.string().min(1).optional(),
+    partnerContractId: contractIdSchema.optional(),
+    restrictedToContractIds: z.array(contractIdSchema).default([]),
+    canBeRetainedAfterSeparation: z.boolean(),
+    buyoutPrice: positiveMoneySchema.optional(),
+    mustReturnOnSeparation: z.boolean()
+  })
+  .refine(
+    (ownership) =>
+      !isPartnerAcquisitionType(ownership.acquisitionType) || Boolean(ownership.partnerId),
+    {
+      message: "Partner ownership requires a partnerId.",
+      path: ["partnerId"]
+    }
+  );
 export type OwnershipControl = z.infer<typeof ownershipControlSchema>;
 
 export const aircraftInstanceSchema = z.object({
@@ -787,39 +807,44 @@ export const operationsReportSchema = z.object({
 });
 export type OperationsReport = z.infer<typeof operationsReportSchema>;
 
-export const saveGameSchema = z.object({
-  id: saveIdSchema,
-  userId: userIdSchema,
-  founderProfile: founderProfileSchema,
-  airline: airlineSchema,
-  simulationConfig: simulationConfigSchema,
-  currentGameTime: isoDateTimeSchema,
-  lastSimulatedAt: isoDateTimeSchema,
-  simulationPace: simulationPaceSchema,
-  financeState: financeStateSchema,
-  knownAirportIds: z.array(airportIdSchema),
-  unlockedAirportIds: z.array(airportIdSchema),
-  airports: z.array(curatedAirportSchema),
-  aircraftManufacturers: z.array(aircraftManufacturerSchema),
-  aircraftTypes: z.array(aircraftTypeSchema),
-  aircraft: z.array(aircraftInstanceSchema),
-  routes: z.array(routeSchema),
-  schedules: z.array(aircraftScheduleSchema),
-  contracts: z.array(contractSchema),
-  objectives: z.array(careerObjectiveSchema),
-  objectiveProgress: z.array(objectiveProgressSchema),
-  milestones: z.array(milestoneSchema).default([]),
-  inboxMessages: z.array(inboxMessageSchema),
-  inboxState: inboxStateSchema,
-  reports: z.array(operationsReportSchema),
-  featureUnlocks: z.array(featureUnlockSchema),
-  trackedObjectiveId: objectiveIdSchema.optional(),
-  objectiveState: objectiveStateSchema,
-  storyState: storyStateSchema,
-  settings: z.object({
-    difficulty: difficultySchema,
-    simulationPaceId: simulationPaceSchema.shape.id,
-    autosaveEnabled: z.boolean()
+export const saveGameSchema = z
+  .object({
+    id: saveIdSchema,
+    userId: userIdSchema,
+    founderProfile: founderProfileSchema,
+    airline: airlineSchema,
+    simulationConfig: simulationConfigSchema,
+    currentGameTime: isoDateTimeSchema,
+    lastSimulatedAt: isoDateTimeSchema,
+    simulationPace: simulationPaceSchema,
+    financeState: financeStateSchema,
+    knownAirportIds: z.array(airportIdSchema),
+    unlockedAirportIds: z.array(airportIdSchema),
+    airports: z.array(curatedAirportSchema),
+    aircraftManufacturers: z.array(aircraftManufacturerSchema),
+    aircraftTypes: z.array(aircraftTypeSchema),
+    aircraft: z.array(aircraftInstanceSchema),
+    routes: z.array(routeSchema),
+    schedules: z.array(aircraftScheduleSchema),
+    contracts: z.array(contractSchema),
+    objectives: z.array(careerObjectiveSchema),
+    objectiveProgress: z.array(objectiveProgressSchema),
+    milestones: z.array(milestoneSchema).default([]),
+    inboxMessages: z.array(inboxMessageSchema),
+    inboxState: inboxStateSchema,
+    reports: z.array(operationsReportSchema),
+    featureUnlocks: z.array(featureUnlockSchema),
+    trackedObjectiveId: objectiveIdSchema.optional(),
+    objectiveState: objectiveStateSchema,
+    storyState: storyStateSchema,
+    settings: z.object({
+      difficulty: difficultySchema,
+      simulationPaceId: simulationPaceSchema.shape.id,
+      autosaveEnabled: z.boolean()
+    })
   })
-});
+  .refine((save) => Date.parse(save.currentGameTime) >= Date.parse(save.airline.foundedAt), {
+    message: "Game time cannot predate airline founding.",
+    path: ["currentGameTime"]
+  });
 export type SaveGame = z.infer<typeof saveGameSchema>;

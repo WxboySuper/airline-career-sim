@@ -60,6 +60,28 @@ describe("game-core package", () => {
     expect(validateSaveGameRelationships(parsedSave)).toEqual([]);
   });
 
+  it("rejects a new save whose game clock predates airline founding", () => {
+    expect(() =>
+      createNewAirlineSave({
+        userId: "user:before-founding" as never,
+        airlineName: "Before Founding Air",
+        founderName: "Test Founder",
+        airlineCode: "BFA",
+        createdAt: "2026-05-04T08:00:00.000Z",
+        currentGameTime: "2020-01-01T00:00:00.000Z"
+      })
+    ).toThrow();
+  });
+
+  it("rejects parsed saves whose game clock predates airline founding", () => {
+    expect(() =>
+      saveGameSchema.parse({
+        ...sampleSaveGame,
+        currentGameTime: "2020-01-01T00:00:00.000Z"
+      })
+    ).toThrow();
+  });
+
   it("reports missing save references without mutating the save", () => {
     const parsedSave = saveGameSchema.parse(sampleSaveGame);
     const brokenSave = {
@@ -719,6 +741,33 @@ describe("game-core package", () => {
     expect(instance.contractRestrictions).toEqual(["contract:northstar-feed"]);
   });
 
+  it("rejects partner acquisition options without an identity when creating aircraft", () => {
+    const aircraftType = findAircraftById(
+      aircraftTypes,
+      "aircraft-type:hawthorne-hj72-bridge" as AircraftTypeId
+    );
+    if (!aircraftType) throw new Error("Hawthorne HJ-72 Bridge not found in catalog");
+    const option = {
+      acquisitionType: "partner-owned",
+      upfrontCost: 0,
+      monthlyPayment: 0,
+      deliveryTimeDays: 0,
+      legalOwner: "partner-airline",
+      paymentResponsibleParty: "partner-airline",
+      operationalControl: "partner-airline",
+      canBeRetainedAfterSeparation: false,
+      mustReturnOnSeparation: true
+    } as Parameters<typeof createAircraftInstanceFromAcquisition>[1];
+
+    expect(() =>
+      createAircraftInstanceFromAcquisition(aircraftType, option, {
+        id: "aircraft:missing-partner" as AircraftInstanceId,
+        registration: "N-MISS",
+        assignedBase: "airport:kalo" as AirportId
+      })
+    ).toThrow("partnerId");
+  });
+
   const buildStarterSave = () =>
     createNewAirlineSave({
       userId: "user:goal07" as never,
@@ -875,6 +924,33 @@ describe("game-core package", () => {
         aircraftInstanceId: save.aircraft[0].id
       })
     ).toMatchObject({ ok: false });
+  });
+
+  it("rejects Act 1 route planning for an aircraft type that is not allowed", () => {
+    const save = buildStarterSave();
+    const starterType = save.aircraftTypes.find(
+      (aircraftType) => aircraftType.id === save.aircraft[0].aircraftTypeId
+    );
+    if (!starterType) throw new Error("Starter aircraft type missing");
+    const ineligibleSave = {
+      ...save,
+      aircraftTypes: save.aircraftTypes.map((aircraftType) =>
+        aircraftType.id === starterType.id ? { ...aircraftType, act1Allowed: false } : aircraftType
+      )
+    };
+
+    expect(
+      createRoutePlan(ineligibleSave, {
+        originAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kmcw" as AirportId,
+        aircraftInstanceId: save.aircraft[0].id
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "act1-aircraft-not-allowed" })
+      ])
+    });
   });
 
   it("builds schedules, catches overlaps, and updates progression hooks", () => {
