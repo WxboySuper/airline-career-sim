@@ -811,6 +811,9 @@ const getFlightWindow = (flight: ScheduledFlight) => {
   };
 };
 
+const isAircraftBlockedByMaintenance = (maintenanceStatus: AircraftInstance["maintenanceStatus"]) =>
+  maintenanceStatus === "grounded" || maintenanceStatus === "in-maintenance";
+
 /**
  * Validates a one-way scheduled flight against Act 1 route and aircraft rules.
  *
@@ -837,6 +840,13 @@ export const validateScheduledFlight = (
       entityId: input.aircraftInstanceId
     });
   }
+  if (aircraftInstance && isAircraftBlockedByMaintenance(aircraftInstance.maintenanceStatus)) {
+    errors.push({
+      code: "schedule-aircraft-unavailable",
+      message: "Schedule aircraft is grounded or in maintenance.",
+      entityId: aircraftInstance.id
+    });
+  }
   if (!route) {
     errors.push({
       code: "schedule-route-missing",
@@ -850,10 +860,10 @@ export const validateScheduledFlight = (
       message: "Departure time must use a valid 24-hour HH:MM value."
     });
   }
-  if (input.turnTimeMinutes < DEFAULT_MINIMUM_TURN_TIME_MINUTES) {
+  if (!Number.isFinite(input.turnTimeMinutes)) {
     errors.push({
-      code: "schedule-turn-time-too-short",
-      message: "Turn time does not meet the Act 1 minimum threshold."
+      code: "schedule-turn-time-invalid",
+      message: "Turn time must be a finite number of minutes."
     });
   }
   if (input.turnTimeMinutes < 0) {
@@ -872,6 +882,16 @@ export const validateScheduledFlight = (
     return fail(...errors);
   }
 
+  if (
+    input.turnTimeMinutes <
+    Math.max(DEFAULT_MINIMUM_TURN_TIME_MINUTES, aircraftType.turnTimeMinutes)
+  ) {
+    return fail({
+      code: "schedule-turn-time-too-short",
+      message: "Turn time does not meet the minimum required for this aircraft."
+    });
+  }
+
   const originId = input.originAirportId ?? route.originAirportId;
   const destinationId = input.destinationAirportId ?? route.destinationAirportId;
   const origin = findAirport(save, originId);
@@ -881,6 +901,17 @@ export const validateScheduledFlight = (
     return fail({
       code: "schedule-route-airport-missing",
       message: "Route airports must exist before scheduling."
+    });
+  }
+
+  const matchesRouteForward =
+    originId === route.originAirportId && destinationId === route.destinationAirportId;
+  const matchesRouteReverse =
+    originId === route.destinationAirportId && destinationId === route.originAirportId;
+  if (!matchesRouteForward && !matchesRouteReverse) {
+    return fail({
+      code: "schedule-route-airports-mismatch",
+      message: "Flight airports must match the referenced route's endpoints."
     });
   }
 
@@ -931,8 +962,11 @@ export const validateScheduledFlight = (
   ];
 
   const overlapping = allExistingFlights.some((flight) => {
+    const sharesOperatingDay = candidate.daysOfOperation.some((day) =>
+      flight.daysOfOperation.includes(day)
+    );
     const flightWindow = getFlightWindow(flight);
-    if (!candidateWindow || !flightWindow) {
+    if (!sharesOperatingDay || !candidateWindow || !flightWindow) {
       return false;
     }
     return candidateWindow.start < flightWindow.end && candidateWindow.end > flightWindow.start;
@@ -2706,6 +2740,11 @@ export const checkOperationsReadiness = (save: SaveGame): OperationsReadinessChe
     const aircraft = save.aircraft.find((item) => item.id === currentSchedule.aircraftInstanceId);
     if (!aircraft) {
       errors.push(`Scheduled aircraft must exist for schedule ${currentSchedule.id}.`);
+      continue;
+    }
+
+    if (isAircraftBlockedByMaintenance(aircraft.maintenanceStatus)) {
+      errors.push(`Aircraft ${aircraft.id} is grounded or in maintenance.`);
       continue;
     }
 

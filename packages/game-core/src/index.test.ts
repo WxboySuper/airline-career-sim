@@ -930,6 +930,271 @@ describe("game-core package", () => {
     expect(checkBuildFirstScheduleRequirement(withSchedule.value).met).toBe(true);
   });
 
+  it("rejects flight endpoints outside the referenced route", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const extraAirport = {
+      ...save.airports[0],
+      id: "airport:extra" as AirportId,
+      icao: "KEXT",
+      name: "Extra Field"
+    };
+    const withExtraAirport = {
+      ...withRoute.value,
+      airports: [...withRoute.value.airports, extraAirport]
+    };
+
+    expect(
+      validateScheduledFlight(withExtraAirport, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        originAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:extra" as AirportId,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 30
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "schedule-route-airports-mismatch" })
+      ])
+    });
+    expect(
+      validateScheduledFlight(withRoute.value, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        originAirportId: "airport:kmcw" as AirportId,
+        destinationAirportId: "airport:kalo" as AirportId,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 30
+      }).ok
+    ).toBe(true);
+  });
+
+  it("rejects non-finite scheduled flight turn times", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+
+    for (const turnTimeMinutes of [
+      Number.NaN,
+      Number.POSITIVE_INFINITY,
+      Number.NEGATIVE_INFINITY
+    ]) {
+      expect(
+        validateScheduledFlight(withRoute.value, {
+          aircraftInstanceId: save.aircraft[0].id,
+          routeId: routePlan.value.id,
+          departureTimeLocal: "08:00",
+          turnTimeMinutes
+        })
+      ).toMatchObject({
+        ok: false,
+        errors: expect.arrayContaining([
+          expect.objectContaining({ code: "schedule-turn-time-invalid" })
+        ])
+      });
+    }
+  });
+
+  it("checks schedule overlaps only on shared operating days", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const mondayFlight = validateScheduledFlight(withRoute.value, {
+      aircraftInstanceId: save.aircraft[0].id,
+      routeId: routePlan.value.id,
+      departureTimeLocal: "08:00",
+      turnTimeMinutes: 30,
+      daysOfOperation: ["mon"]
+    });
+    if (!mondayFlight.ok) throw new Error("Monday flight validation failed");
+
+    const tuesdayFlight = validateScheduledFlight(
+      withRoute.value,
+      {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 30,
+        daysOfOperation: ["tue"]
+      },
+      [mondayFlight.value]
+    );
+    expect(tuesdayFlight.ok).toBe(true);
+
+    const overlappingMondayFlight = validateScheduledFlight(
+      withRoute.value,
+      {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 30,
+        daysOfOperation: ["mon", "tue"]
+      },
+      [mondayFlight.value]
+    );
+    expect(overlappingMondayFlight).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "schedule-overlap-detected" })
+      ])
+    });
+  });
+
+  it("blocks grounded or in-maintenance aircraft but allows low-condition available aircraft", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const roundTrip = createRoundTripSchedule(withRoute.value, {
+      aircraftInstanceId: save.aircraft[0].id,
+      routeId: routePlan.value.id,
+      firstDepartureTimeLocal: "08:00",
+      turnTimeMinutes: 30
+    });
+    if (!roundTrip.ok) throw new Error("Round trip schedule failed");
+    const withSchedule = addScheduleToSave(withRoute.value, roundTrip.value);
+    if (!withSchedule.ok) throw new Error("Schedule add failed");
+
+    for (const maintenanceStatus of ["grounded", "in-maintenance"] as const) {
+      const blockedSave = {
+        ...withRoute.value,
+        aircraft: withRoute.value.aircraft.map((aircraft) =>
+          aircraft.id === save.aircraft[0].id ? { ...aircraft, maintenanceStatus } : aircraft
+        )
+      };
+      expect(
+        validateScheduledFlight(blockedSave, {
+          aircraftInstanceId: save.aircraft[0].id,
+          routeId: routePlan.value.id,
+          departureTimeLocal: "08:00",
+          turnTimeMinutes: 30
+        })
+      ).toMatchObject({
+        ok: false,
+        errors: expect.arrayContaining([
+          expect.objectContaining({ code: "schedule-aircraft-unavailable" })
+        ])
+      });
+
+      const blockedScheduledSave = {
+        ...withSchedule.value,
+        aircraft: blockedSave.aircraft
+      };
+      expect(checkOperationsReadiness(blockedScheduledSave)).toMatchObject({
+        ready: false,
+        errors: expect.arrayContaining([
+          expect.stringMatching(/^Aircraft .* is grounded or in maintenance\.$/)
+        ])
+      });
+    }
+
+    const lowConditionSave = {
+      ...withSchedule.value,
+      aircraft: withSchedule.value.aircraft.map((aircraft) =>
+        aircraft.id === save.aircraft[0].id
+          ? { ...aircraft, condition: 1, maintenanceStatus: "available" as const }
+          : aircraft
+      )
+    };
+    expect(
+      validateScheduledFlight(lowConditionSave, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "18:00",
+        turnTimeMinutes: 30
+      }).ok
+    ).toBe(true);
+    expect(checkOperationsReadiness(lowConditionSave).ready).toBe(true);
+  });
+
+  it("enforces aircraft turn-time requirements while keeping the Act 1 minimum", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const starterType = save.aircraftTypes.find(
+      (aircraftType) => aircraftType.id === save.aircraft[0].aircraftTypeId
+    );
+    if (!starterType) throw new Error("Starter aircraft type missing");
+    expect(starterType.turnTimeMinutes).toBe(25);
+
+    expect(
+      validateScheduledFlight(withRoute.value, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 20
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "schedule-turn-time-too-short" })
+      ])
+    });
+    expect(
+      validateScheduledFlight(withRoute.value, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 25
+      }).ok
+    ).toBe(true);
+
+    const lowMinimumSave = {
+      ...withRoute.value,
+      aircraftTypes: withRoute.value.aircraftTypes.map((aircraftType) =>
+        aircraftType.id === starterType.id ? { ...aircraftType, turnTimeMinutes: 10 } : aircraftType
+      )
+    };
+    expect(
+      validateScheduledFlight(lowMinimumSave, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 19
+      }).ok
+    ).toBe(false);
+    expect(
+      validateScheduledFlight(lowMinimumSave, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 20
+      }).ok
+    ).toBe(true);
+  });
+
   it("rejects duplicate route and schedule identifiers", () => {
     const save = buildStarterSave();
     const aircraftId = save.aircraft[0].id;

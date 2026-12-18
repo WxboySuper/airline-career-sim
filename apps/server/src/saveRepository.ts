@@ -40,6 +40,19 @@ export interface SaveRepository {
 }
 
 /**
+ * Signals that a save with the requested identifier already exists.
+ */
+export class SaveAlreadyExistsError extends Error {
+  /**
+   * Creates the duplicate save error.
+   */
+  constructor() {
+    super("A save with this ID already exists.");
+    this.name = "SaveAlreadyExistsError";
+  }
+}
+
+/**
  * Returns a deep clone of a save so callers cannot mutate stored state.
  *
  * @param save - Save payload to clone.
@@ -55,6 +68,9 @@ export function createInMemorySaveRepository(): SaveRepository {
 
   return {
     create(save) {
+      if (saves.has(save.id)) {
+        throw new SaveAlreadyExistsError();
+      }
       const cloned = cloneSave(save);
       saves.set(cloned.id, cloned);
       return Promise.resolve(cloneSave(cloned));

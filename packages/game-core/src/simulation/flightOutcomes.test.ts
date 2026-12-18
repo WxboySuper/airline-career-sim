@@ -120,6 +120,32 @@ describe("simulateScheduledFlightOutcomesForDay", () => {
     expect(result.outcomes[0]?.cancellationReason).toBe("operations-not-ready");
   });
 
+  it("reports aircraft unavailability when a grounded aircraft makes readiness fail", () => {
+    const save = createScheduledSave();
+    const groundedSave = {
+      ...save,
+      aircraft: save.aircraft.map((aircraft) => ({
+        ...aircraft,
+        maintenanceStatus: "grounded" as const
+      }))
+    };
+
+    const result = simulateScheduledFlightOutcomesForDay({
+      save: groundedSave,
+      operatingDate: "2026-05-11",
+      seed: 1
+    });
+
+    expect(result.readinessErrors).toContainEqual(
+      expect.stringMatching(/grounded or in maintenance/)
+    );
+    expect(result.outcomes[0]).toMatchObject({
+      operated: false,
+      cancellationReason: "aircraft-unavailable",
+      blockTimeActuallyFlownMinutes: 0
+    });
+  });
+
   it("reports actual flown block time, delay, and zero block time for cancellations", () => {
     const save = createScheduledSave();
     const delayed = simulateScheduledFlightOutcomesForDay({
