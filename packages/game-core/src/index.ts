@@ -725,6 +725,17 @@ export const createRoutePlan = (save: SaveGame, input: RoutePlanInput): Gameplay
   });
 };
 
+export { simulateScheduledFlightOutcomesForDay } from "./simulation/flightOutcomes";
+export type {
+  FlightOutcomeSimulationInput,
+  FlightOutcomeSimulationResult,
+  ManualTimeAdvanceDayResult,
+  ManualTimeAdvanceInput,
+  ManualTimeAdvanceResult,
+  RandomSource,
+  ScheduledFlightOutcome
+} from "./simulation/types";
+
 /**
  * Adds a prevalidated route to a save without mutating the original object.
  *
