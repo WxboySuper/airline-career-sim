@@ -1,0 +1,21 @@
+scripts/typecheck-clean.mjs
+  s_b700482d3f3fb1::t_da2580ba15d88d 1-37
+package.json
+  s_b700482d3f3fb1::t_464078760dc1f3 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7deb4848976ad89e12094691d8dac0c3ecb36d21",
+  "prompts": {},
+  "sessions": {
+    "s_b700482d3f3fb1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28aaa-0ca7-7400-b2ed-55a46ac38a57",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
