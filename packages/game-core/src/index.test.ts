@@ -1057,6 +1057,78 @@ describe("game-core package", () => {
     });
   });
 
+  it("blocks grounded or in-maintenance aircraft but allows low-condition available aircraft", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const roundTrip = createRoundTripSchedule(withRoute.value, {
+      aircraftInstanceId: save.aircraft[0].id,
+      routeId: routePlan.value.id,
+      firstDepartureTimeLocal: "08:00",
+      turnTimeMinutes: 30
+    });
+    if (!roundTrip.ok) throw new Error("Round trip schedule failed");
+    const withSchedule = addScheduleToSave(withRoute.value, roundTrip.value);
+    if (!withSchedule.ok) throw new Error("Schedule add failed");
+
+    for (const maintenanceStatus of ["grounded", "in-maintenance"] as const) {
+      const blockedSave = {
+        ...withRoute.value,
+        aircraft: withRoute.value.aircraft.map((aircraft) =>
+          aircraft.id === save.aircraft[0].id ? { ...aircraft, maintenanceStatus } : aircraft
+        )
+      };
+      expect(
+        validateScheduledFlight(blockedSave, {
+          aircraftInstanceId: save.aircraft[0].id,
+          routeId: routePlan.value.id,
+          departureTimeLocal: "08:00",
+          turnTimeMinutes: 30
+        })
+      ).toMatchObject({
+        ok: false,
+        errors: expect.arrayContaining([
+          expect.objectContaining({ code: "schedule-aircraft-unavailable" })
+        ])
+      });
+
+      const blockedScheduledSave = {
+        ...withSchedule.value,
+        aircraft: blockedSave.aircraft
+      };
+      expect(checkOperationsReadiness(blockedScheduledSave)).toMatchObject({
+        ready: false,
+        errors: expect.arrayContaining([
+          expect.stringMatching(/^Aircraft .* is grounded or in maintenance\.$/)
+        ])
+      });
+    }
+
+    const lowConditionSave = {
+      ...withSchedule.value,
+      aircraft: withSchedule.value.aircraft.map((aircraft) =>
+        aircraft.id === save.aircraft[0].id
+          ? { ...aircraft, condition: 1, maintenanceStatus: "available" as const }
+          : aircraft
+      )
+    };
+    expect(
+      validateScheduledFlight(lowConditionSave, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "18:00",
+        turnTimeMinutes: 30
+      }).ok
+    ).toBe(true);
+    expect(checkOperationsReadiness(lowConditionSave).ready).toBe(true);
+  });
+
   it("rejects duplicate route and schedule identifiers", () => {
     const save = buildStarterSave();
     const aircraftId = save.aircraft[0].id;
