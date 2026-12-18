@@ -978,6 +978,34 @@ describe("game-core package", () => {
     ).toBe(true);
   });
 
+  it("rejects non-finite scheduled flight turn times", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+
+    for (const turnTimeMinutes of [Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY]) {
+      expect(
+        validateScheduledFlight(withRoute.value, {
+          aircraftInstanceId: save.aircraft[0].id,
+          routeId: routePlan.value.id,
+          departureTimeLocal: "08:00",
+          turnTimeMinutes
+        })
+      ).toMatchObject({
+        ok: false,
+        errors: expect.arrayContaining([
+          expect.objectContaining({ code: "schedule-turn-time-invalid" })
+        ])
+      });
+    }
+  });
+
   it("rejects duplicate route and schedule identifiers", () => {
     const save = buildStarterSave();
     const aircraftId = save.aircraft[0].id;
