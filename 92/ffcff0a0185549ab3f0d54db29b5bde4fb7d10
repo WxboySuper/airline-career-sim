@@ -1,0 +1,21 @@
+packages/shared/src/index.ts
+  s_3a1e022f3d8ee0::t_40ad969f9c675d 342-344,378-384,398-405
+packages/game-core/src/index.ts
+  s_3a1e022f3d8ee0::t_c4c12ff65025be 41,1236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "92ffcff0a0185549ab3f0d54db29b5bde4fb7d10",
+  "prompts": {},
+  "sessions": {
+    "s_3a1e022f3d8ee0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a7f-c980-72b2-b257-5dea89e30ad6",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
