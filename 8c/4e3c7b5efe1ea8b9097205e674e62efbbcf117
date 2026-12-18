@@ -1,0 +1,25 @@
+packages/game-core/src/simulation/revenueAndWear.test.ts
+  s_0bd684c113128d::t_9ee68e57f68b82 1-205
+packages/game-core/src/simulation/wear.ts
+  s_0bd684c113128d::t_bebea8b709620a 1-52
+packages/game-core/src/simulation/revenue.ts
+  s_0bd684c113128d::t_bebea8b709620a 1-100
+packages/game-core/src/index.ts
+  s_0bd684c113128d::t_bebea8b709620a 729-730
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8c4e3c7b5efe1ea8b9097205e674e62efbbcf117",
+  "prompts": {},
+  "sessions": {
+    "s_0bd684c113128d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a80-0aeb-78d1-82c2-ad57d71eeaa1",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
