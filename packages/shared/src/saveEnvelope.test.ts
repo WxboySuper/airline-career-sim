@@ -40,7 +40,7 @@ describe("save envelope", () => {
   });
 
   it("reports corrupt JSON separately from a malformed envelope", () => {
-    expect(() => openSaveEnvelope("{" )).toThrow(
+    expect(() => openSaveEnvelope("{")).toThrow(
       expect.objectContaining<Partial<SaveEnvelopeError>>({ code: "corrupt-data" })
     );
     expect(() => openSaveEnvelope({ formatVersion: 1 })).toThrow(

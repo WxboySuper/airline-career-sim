@@ -32,7 +32,11 @@ export type SaveEnvelopeErrorCode =
 /** Typed failure raised while decoding or migrating a save envelope. */
 export class SaveEnvelopeError extends Error {
   /** Creates a typed save-envelope error. */
-  constructor(readonly code: SaveEnvelopeErrorCode, message: string, options?: ErrorOptions) {
+  constructor(
+    readonly code: SaveEnvelopeErrorCode,
+    message: string,
+    options?: ErrorOptions
+  ) {
     super(message, options);
     this.name = "SaveEnvelopeError";
   }
@@ -50,7 +54,9 @@ export const SAVE_MIGRATIONS: readonly Migration[] = [
 ];
 
 /** Returns the original serialized or parsed payload for backup before a save write. */
-export function getRawSavePayload(input: string | Uint8Array | unknown): string | Uint8Array | unknown {
+export function getRawSavePayload(
+  input: string | Uint8Array | unknown
+): string | Uint8Array | unknown {
   return input;
 }
 
@@ -66,7 +72,9 @@ export function openSaveEnvelope(input: string | Uint8Array | unknown): OpenedSa
 
   const shape = saveEnvelopeSchema.safeParse(parsed);
   if (!shape.success) {
-    throw new SaveEnvelopeError("invalid-shape", "Save envelope has an invalid shape.", { cause: shape.error });
+    throw new SaveEnvelopeError("invalid-shape", "Save envelope has an invalid shape.", {
+      cause: shape.error
+    });
   }
   if (shape.data.formatVersion > CURRENT_FORMAT_VERSION) {
     throw new SaveEnvelopeError(
@@ -85,11 +93,17 @@ export function openSaveEnvelope(input: string | Uint8Array | unknown): OpenedSa
       );
     }
     if (migration.toVersion <= migration.fromVersion) {
-      throw new SaveEnvelopeError("missing-migration", "Save migration registry must move forward.");
+      throw new SaveEnvelopeError(
+        "missing-migration",
+        "Save migration registry must move forward."
+      );
     }
     const migrated = migration.migrate(envelope);
     if (migrated.formatVersion !== migration.toVersion) {
-      throw new SaveEnvelopeError("missing-migration", "Save migration returned an unexpected format version.");
+      throw new SaveEnvelopeError(
+        "missing-migration",
+        "Save migration returned an unexpected format version."
+      );
     }
     envelope = migrated;
   }
