@@ -1,0 +1,19 @@
+apps/server/src/app.test.ts
+  s_e5d7fbface9a0d::t_2c267580fcd857 102,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8b2fe5e2ce70a2e9e892923f93ee0c66b5be9be5",
+  "prompts": {},
+  "sessions": {
+    "s_e5d7fbface9a0d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a7f-e6ef-7071-b2dc-70fd59e1b17a",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
