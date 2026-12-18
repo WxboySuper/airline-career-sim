@@ -219,8 +219,7 @@ export type GameplayValidationError = {
 };
 
 export type GameplayResult<TValue> =
-  | { ok: true; value: TValue }
-  | { ok: false; errors: GameplayValidationError[] };
+  { ok: true; value: TValue } | { ok: false; errors: GameplayValidationError[] };
 
 /**
  * Wraps a value in a successful GameplayResult.
