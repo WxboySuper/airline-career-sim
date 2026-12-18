@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  externalAuthId String @id @map("external_auth_id")
+  saves          Save[]
+
+  @@map("users")
+}
+
+model Save {
+  id          String   @id
+  ownerAuthId String   @map("owner_auth_id")
+  name        String
+  version     Int      @default(1)
+  data        Json     @db.JsonB
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+  owner       User     @relation(fields: [ownerAuthId], references: [externalAuthId], onDelete: Cascade)
+
+  @@index([ownerAuthId])
+  @@map("saves")
+}
