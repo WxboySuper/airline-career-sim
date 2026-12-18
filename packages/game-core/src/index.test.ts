@@ -719,6 +719,33 @@ describe("game-core package", () => {
     expect(instance.contractRestrictions).toEqual(["contract:northstar-feed"]);
   });
 
+  it("rejects partner acquisition options without an identity when creating aircraft", () => {
+    const aircraftType = findAircraftById(
+      aircraftTypes,
+      "aircraft-type:hawthorne-hj72-bridge" as AircraftTypeId
+    );
+    if (!aircraftType) throw new Error("Hawthorne HJ-72 Bridge not found in catalog");
+    const option = {
+      acquisitionType: "partner-owned",
+      upfrontCost: 0,
+      monthlyPayment: 0,
+      deliveryTimeDays: 0,
+      legalOwner: "partner-airline",
+      paymentResponsibleParty: "partner-airline",
+      operationalControl: "partner-airline",
+      canBeRetainedAfterSeparation: false,
+      mustReturnOnSeparation: true
+    } as Parameters<typeof createAircraftInstanceFromAcquisition>[1];
+
+    expect(() =>
+      createAircraftInstanceFromAcquisition(aircraftType, option, {
+        id: "aircraft:missing-partner" as AircraftInstanceId,
+        registration: "N-MISS",
+        assignedBase: "airport:kalo" as AirportId
+      })
+    ).toThrow("partnerId");
+  });
+
   const buildStarterSave = () =>
     createNewAirlineSave({
       userId: "user:goal07" as never,

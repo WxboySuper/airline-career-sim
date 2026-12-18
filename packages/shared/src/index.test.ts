@@ -98,6 +98,38 @@ describe("shared package", () => {
     ).not.toThrow();
   });
 
+  it("requires a partner identity for partner-owned and partner-financed acquisitions", () => {
+    for (const acquisitionType of ["partner-owned", "partner-financed"] as const) {
+      expect(
+        acquisitionOptionSchema.safeParse({
+          acquisitionType,
+          upfrontCost: 0,
+          monthlyPayment: 0,
+          deliveryTimeDays: 0,
+          legalOwner: "partner-airline",
+          paymentResponsibleParty: "partner-airline",
+          operationalControl: "partner-airline",
+          canBeRetainedAfterSeparation: false,
+          mustReturnOnSeparation: true
+        }).success
+      ).toBe(false);
+    }
+
+    expect(
+      acquisitionOptionSchema.safeParse({
+        acquisitionType: "new-purchase",
+        upfrontCost: 0,
+        monthlyPayment: 0,
+        deliveryTimeDays: 0,
+        legalOwner: "player-airline",
+        paymentResponsibleParty: "player-airline",
+        operationalControl: "player-airline",
+        canBeRetainedAfterSeparation: true,
+        mustReturnOnSeparation: false
+      }).success
+    ).toBe(true);
+  });
+
   it("enforces constraints on acquisition option fields", () => {
     // 1. Verify partner-owned requires partnerId (this is currently handled by Zod optional but business rule mandate)
     // Actually, schema says partnerId is optional. If the business rule is it's required for partner-owned,
