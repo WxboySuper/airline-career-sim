@@ -175,6 +175,13 @@ describe("simulateScheduledFlightOutcomesForDay", () => {
     });
     expect(invalidDate.outcomes).toEqual([]);
     expect(invalidDate.dateError).toContain("valid YYYY-MM-DD");
+    expect(() =>
+      simulateScheduledFlightOutcomesForDay({
+        save,
+        operatingDate: "0000-00-00",
+        seed: 1
+      })
+    ).not.toThrow();
     expect(
       simulateScheduledFlightOutcomesForDay({
         save: noSundayFlights,
