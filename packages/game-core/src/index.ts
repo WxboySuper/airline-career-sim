@@ -882,6 +882,17 @@ export const validateScheduledFlight = (
     });
   }
 
+  const matchesRouteForward =
+    originId === route.originAirportId && destinationId === route.destinationAirportId;
+  const matchesRouteReverse =
+    originId === route.destinationAirportId && destinationId === route.originAirportId;
+  if (!matchesRouteForward && !matchesRouteReverse) {
+    return fail({
+      code: "schedule-route-airports-mismatch",
+      message: "Flight airports must match the referenced route's endpoints."
+    });
+  }
+
   const suitability = checkAircraftRouteSuitability(
     aircraftType,
     route.distanceNm,
