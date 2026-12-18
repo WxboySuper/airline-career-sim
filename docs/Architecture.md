@@ -2,9 +2,9 @@
 
 The project is a single public monorepo.
 
-The game is designed around a large-screen core client, a backend-backed save system, and a future mobile companion.
+The game is designed around a large-screen core client, local-first saves, and a future mobile companion.
 
-The first playable client is the large-screen game app. It may run as a web app first and may later be packaged as a desktop app.
+The first playable client is a Tauri desktop app. It works offline and stores JSON saves in the app data directory. A web build on Cloudflare Workers comes after the core career trunk.
 
 The marketing website is separate from the game client. It is used for the landing page, project information, screenshots, roadmap, devlogs, and other public-facing pages.
 
@@ -39,66 +39,55 @@ The game client should be large-screen focused and optimized for simulator gamep
 
 ## Backend
 
-The backend uses Node.js, TypeScript, and Fastify.
+The hosted web backend uses Cloudflare Workers with Hono. It is planned after the core career trunk.
 
 The backend is responsible for:
 
-- User identity mapping
-- Airline save storage
-- Loading and saving game state
-- Running operations catch-up
-- Persisting reports
-- Validating game actions
-- Protecting major game state changes
-- Serving data needed by the game client and future mobile companion
+- Verifying Firebase ID tokens with `jose` for hosted web saves
+- Storing and loading owner-scoped saves in Cloudflare D1
+- Serving data needed by the hosted web client
 
-The backend should stay focused. It should not contain duplicated simulation rules.
-
-When backend logic needs to simulate the game, it should call `packages/game-core`.
+The backend should stay focused. It should not contain duplicated simulation rules or run catch-up.
 
 ## Authentication
 
-Firebase Auth is used for authentication.
+Firebase Auth is used for hosted web identity and save ownership.
 
-The backend verifies Firebase ID tokens and maps Firebase users to internal database users.
-
-Firebase Auth is used because it is already familiar from other projects and helps avoid building custom authentication early.
+The Cloudflare Worker verifies Firebase ID tokens with `jose`. Local desktop and browser saves do not require authentication.
 
 ## Database
 
-Postgres is the preferred database.
+Cloudflare D1 is the planned database for the hosted web build.
 
-Postgres can run locally, on a VPS, or on a managed cloud provider later if storage or reliability needs grow.
+The project is moving away from VPS hosting. V1 desktop and browser builds use local saves.
 
 The project should avoid database choices that make migration difficult.
 
-The first implementation may use JSONB save snapshots for flexibility.
+The hosted web build will store save JSON in D1 after the core career trunk.
 
 The database design should avoid unnecessary storage growth and support future migration.
 
 ## ORM
 
-Prisma is the preferred ORM for the initial backend.
+The hosted web Worker will use typed SQL for D1.
 
-Prisma is used because it provides:
+Typed SQL keeps the initial D1 schema and queries direct:
 
-- A clear schema file
-- Type-safe generated client code
-- Migration tooling
-- Strong documentation and examples
-- Good compatibility with a TypeScript backend
+- D1-compatible SQL migrations
+- Parameterized queries
+- A small schema with few tables
 
-The ORM choice can be revisited later if needed, but the initial priority is developer speed and clarity.
+The Worker and D1 work comes after the core career trunk.
 
 ## Save Strategy
 
-The backend stores airline save data in Postgres.
+V1 stores saves locally on each client. The desktop app writes JSON files in Tauri's app data directory. The browser build uses IndexedDB.
 
-Early versions may store most game state as JSONB snapshots, with metadata stored in normal relational columns.
+The save repository interface lives behind a backend-neutral port in shared packages. Client code receives a platform-specific repository implementation.
 
-This allows fast iteration while the game model is still changing.
+The hosted web build will use D1 for save JSON and ownership metadata after the core career trunk.
 
-Over time, frequently queried or large pieces of state can be normalized into separate tables.
+Cloud save sync is a future branch listed in `docs/DevelopmentRoadmap.md` and is not part of V1.
 
 Possible saved data includes:
 
@@ -115,32 +104,31 @@ Possible saved data includes:
 
 ## Operations Catch-Up
 
-Operations catch-up should run through the backend using `packages/game-core`.
+Operations catch-up runs in `packages/game-core` on each client.
 
 Catch-up should be triggered when the player opens the game or explicitly requests catch-up.
 
-The server should:
+Each client should:
 
 1. Load the airline save.
 2. Calculate eligible catch-up time.
 3. Run catch-up through the shared simulation engine.
 4. Stop if blocking events occur.
-5. Save the updated game state.
-6. Return a catch-up report.
+5. Save the updated game state through its repository.
+6. Show a catch-up report.
 
 Catch-up should not trigger major story decisions automatically.
 
 ## Platform Direction
 
-Version 1.0 focuses on the large-screen game app.
+Version 1.0 focuses on the Tauri desktop app, with local JSON saves in the app data directory.
 
-The game may first run as a web app.
+V1 also supports browser-local saves in IndexedDB. The hosted web build on Cloudflare Workers comes after the core career trunk.
 
-Future platform options:
+Other platform options:
 
-- Desktop package through Tauri
+- Hosted web version using Cloudflare Workers, Hono, and D1
 - Mobile companion through PWA or mobile app
-- Hosted web version using the same backend
 
 The architecture should avoid assumptions that make these future options difficult.
 
@@ -171,7 +159,7 @@ The companion should not initially support:
 
 The first technical priority is a stable shared simulation core.
 
-The second priority is backend-backed saves.
+The second priority is local saves for the desktop and browser clients.
 
 The third priority is the large-screen game client.
 
@@ -181,12 +169,11 @@ The marketing site can be built early but should not distract from the core game
 
 The project should remain as close to no-cost as possible during early development.
 
-Preferred early deployment approach:
+Preferred deployment approach:
 
-- Static marketing and game client hosting where possible
-- Backend hosted on existing VPS if needed
-- Postgres hosted on the existing VPS at first
-- Firebase Auth for low-cost authentication
-- Managed cloud database only if storage, reliability, or scaling needs require it
+- Tauri desktop app as the preferred development and test target
+- Browser-local IndexedDB saves for V1 web builds
+- Cloudflare Workers with Hono and D1 for hosted web after the core career trunk
+- Firebase Auth token verification with `jose` for hosted web saves
 
 The project should avoid paid dependencies unless they are clearly necessary.
