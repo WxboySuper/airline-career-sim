@@ -848,3 +848,5 @@ export const saveGameSchema = z
     path: ["currentGameTime"]
   });
 export type SaveGame = z.infer<typeof saveGameSchema>;
+
+export * from "./saveEnvelope.js";
