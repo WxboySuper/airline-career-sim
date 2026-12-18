@@ -930,6 +930,54 @@ describe("game-core package", () => {
     expect(checkBuildFirstScheduleRequirement(withSchedule.value).met).toBe(true);
   });
 
+  it("rejects flight endpoints outside the referenced route", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const extraAirport = {
+      ...save.airports[0],
+      id: "airport:extra" as AirportId,
+      icao: "KEXT",
+      name: "Extra Field"
+    };
+    const withExtraAirport = {
+      ...withRoute.value,
+      airports: [...withRoute.value.airports, extraAirport]
+    };
+
+    expect(
+      validateScheduledFlight(withExtraAirport, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        originAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:extra" as AirportId,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 30
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "schedule-route-airports-mismatch" })
+      ])
+    });
+    expect(
+      validateScheduledFlight(withRoute.value, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        originAirportId: "airport:kmcw" as AirportId,
+        destinationAirportId: "airport:kalo" as AirportId,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 30
+      }).ok
+    ).toBe(true);
+  });
+
   it("rejects duplicate route and schedule identifiers", () => {
     const save = buildStarterSave();
     const aircraftId = save.aircraft[0].id;
