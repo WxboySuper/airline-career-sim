@@ -1,0 +1,25 @@
+.github/ISSUE_TEMPLATE/bug_report.md
+  s_12f9c1f5d36da8::t_fbf782e2e2d8ef 1-49
+.github/ISSUE_TEMPLATE/config.yml
+  s_12f9c1f5d36da8::t_f5fd11ce7c3191 1
+.github/ISSUE_TEMPLATE/future_idea.md
+  s_12f9c1f5d36da8::t_a7361c7d13995a 1-28
+.github/ISSUE_TEMPLATE/implementation_task.md
+  s_12f9c1f5d36da8::t_72f5a739fcddbb 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "764cff7b251ba181a14e53992c316d1b71ea601a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
