@@ -99,7 +99,9 @@ describe("server", () => {
         starterAirportId: "airport:kalo"
       }
     });
-    const first = firstResponse.json() as { save: { id: string; founderProfile: { name: string } } };
+    const first = firstResponse.json() as {
+      save: { id: string; founderProfile: { name: string } };
+    };
 
     const duplicateResponse = await server.inject({
       method: "POST",
@@ -117,7 +119,10 @@ describe("server", () => {
     await server.close();
     expect(firstResponse.statusCode).toBe(201);
     expect(duplicateResponse.statusCode).toBe(409);
-    expect(duplicateResponse.json()).toEqual({ ok: false, error: "A save with this ID already exists." });
+    expect(duplicateResponse.json()).toEqual({
+      ok: false,
+      error: "A save with this ID already exists."
+    });
     expect(saves).toHaveLength(1);
     expect(saves[0]?.id).toBe(first.save.id);
     expect(saves[0]?.founderProfile.name).toBe(first.save.founderProfile.name);
