@@ -94,15 +94,19 @@ const createFlightOutcome = (
     readinessErrors: operationsReady ? [] : [...readinessErrors]
   };
 
-  if (!operationsReady) {
-    return cancelledOutcome(base, "operations-not-ready");
-  }
-
   const aircraft = save.aircraft.find((item) => item.id === flight.aircraftInstanceId);
   const aircraftType = aircraft
     ? save.aircraftTypes.find((item) => item.id === aircraft.aircraftTypeId)
     : undefined;
-  if (!aircraft || !aircraftType || isAircraftUnavailable(aircraft)) {
+  if (aircraft && isAircraftUnavailable(aircraft)) {
+    return cancelledOutcome(base, "aircraft-unavailable");
+  }
+
+  if (!operationsReady) {
+    return cancelledOutcome(base, "operations-not-ready");
+  }
+
+  if (!aircraft || !aircraftType) {
     return cancelledOutcome(base, "aircraft-unavailable");
   }
 
