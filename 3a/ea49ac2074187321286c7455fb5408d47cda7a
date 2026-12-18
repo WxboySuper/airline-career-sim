@@ -1,0 +1,22 @@
+docs/Architecture.md
+  s_81210f8b653911::t_242cff5b0498b5 5,7,42,46-48,50,54,56,60,62,66,72,74,76-78,80,84,86,88,107,111,117-118,124,126,128,130,162,172,174-177
+  s_81210f8b653911::t_985ab8fbc32f3a 90
+README.md
+  s_81210f8b653911::t_242cff5b0498b5 42-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3aea49ac2074187321286c7455fb5408d47cda7a",
+  "prompts": {},
+  "sessions": {
+    "s_81210f8b653911": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28aa9-fd0d-7ba3-b34b-fae78933619b",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
