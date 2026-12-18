@@ -6,6 +6,7 @@ import {
   aircraftInstanceSchema,
   difficultySchema,
   productName,
+  ownershipControlSchema,
   simulationPaceSchema
 } from "./index";
 
@@ -114,6 +115,17 @@ describe("shared package", () => {
         }).success
       ).toBe(false);
     }
+
+    expect(
+      ownershipControlSchema.safeParse({
+        acquisitionType: "partner-owned",
+        legalOwner: "partner-airline",
+        paymentResponsibleParty: "partner-airline",
+        operationalControl: "partner-airline",
+        canBeRetainedAfterSeparation: false,
+        mustReturnOnSeparation: true
+      }).success
+    ).toBe(false);
 
     expect(
       acquisitionOptionSchema.safeParse({
