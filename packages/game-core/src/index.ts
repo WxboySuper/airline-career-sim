@@ -864,12 +864,6 @@ export const validateScheduledFlight = (
       message: "Turn time must be a finite number of minutes."
     });
   }
-  if (input.turnTimeMinutes < DEFAULT_MINIMUM_TURN_TIME_MINUTES) {
-    errors.push({
-      code: "schedule-turn-time-too-short",
-      message: "Turn time does not meet the Act 1 minimum threshold."
-    });
-  }
   if (input.turnTimeMinutes < 0) {
     errors.push({
       code: "schedule-turn-time-negative",
@@ -884,6 +878,13 @@ export const validateScheduledFlight = (
     departureMinutes === undefined
   ) {
     return fail(...errors);
+  }
+
+  if (input.turnTimeMinutes < Math.max(DEFAULT_MINIMUM_TURN_TIME_MINUTES, aircraftType.turnTimeMinutes)) {
+    return fail({
+      code: "schedule-turn-time-too-short",
+      message: "Turn time does not meet the minimum required for this aircraft."
+    });
   }
 
   const originId = input.originAirportId ?? route.originAirportId;
