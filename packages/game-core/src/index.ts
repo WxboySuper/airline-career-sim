@@ -809,6 +809,9 @@ const getFlightWindow = (flight: ScheduledFlight) => {
   };
 };
 
+const isAircraftBlockedByMaintenance = (maintenanceStatus: AircraftInstance["maintenanceStatus"]) =>
+  maintenanceStatus === "grounded" || maintenanceStatus === "in-maintenance";
+
 /**
  * Validates a one-way scheduled flight against Act 1 route and aircraft rules.
  *
@@ -833,6 +836,13 @@ export const validateScheduledFlight = (
       code: "schedule-aircraft-missing",
       message: "Schedule aircraft must exist.",
       entityId: input.aircraftInstanceId
+    });
+  }
+  if (aircraftInstance && isAircraftBlockedByMaintenance(aircraftInstance.maintenanceStatus)) {
+    errors.push({
+      code: "schedule-aircraft-unavailable",
+      message: "Schedule aircraft is grounded or in maintenance.",
+      entityId: aircraftInstance.id
     });
   }
   if (!route) {
@@ -2724,6 +2734,11 @@ export const checkOperationsReadiness = (save: SaveGame): OperationsReadinessChe
     const aircraft = save.aircraft.find((item) => item.id === currentSchedule.aircraftInstanceId);
     if (!aircraft) {
       errors.push(`Scheduled aircraft must exist for schedule ${currentSchedule.id}.`);
+      continue;
+    }
+
+    if (isAircraftBlockedByMaintenance(aircraft.maintenanceStatus)) {
+      errors.push(`Aircraft ${aircraft.id} is grounded or in maintenance.`);
       continue;
     }
 
