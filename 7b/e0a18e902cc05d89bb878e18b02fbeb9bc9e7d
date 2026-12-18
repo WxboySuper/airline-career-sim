@@ -1,0 +1,32 @@
+packages/game-core/src/simulation/flightOutcomes.ts
+  s_4c9e994d5ecd48::t_527b44cbc040a5 148
+  s_4c9e994d5ecd48::t_c1955af803e989 13-16,37-38,133-135,140-142
+  s_4c9e994d5ecd48::t_86ad0f5bc6feb2 1-12,17-36,39-77,80-96,98-104,106-132,136,138-139,143-147,149-165
+  s_4c9e994d5ecd48::t_e9e1089363a92d 78-79
+  s_4c9e994d5ecd48::t_719f8bbb2ab57d 97,105,137
+packages/game-core/src/simulation/flightOutcomes.test.ts
+  s_4c9e994d5ecd48::t_920d44199d4780 78-107,171-177
+  s_4c9e994d5ecd48::t_8f23f5e87c27cb 128,135,160-163,168-169,180
+  s_4c9e994d5ecd48::t_527b44cbc040a5 1-2,4-8,10-12,14-15,17-20,30-77,108-127,129-134,136-140,145-159,170,178-179,181-186
+  s_4c9e994d5ecd48::t_719f8bbb2ab57d 21-29
+  s_4c9e994d5ecd48::t_e9e1089363a92d 141-144,164-167
+  s_4c9e994d5ecd48::t_fea24b689ce2e7 3,9,13,16
+packages/game-core/src/index.ts
+  s_4c9e994d5ecd48::t_e9e1089363a92d 729-739
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7be0a18e902cc05d89bb878e18b02fbeb9bc9e7d",
+  "prompts": {},
+  "sessions": {
+    "s_4c9e994d5ecd48": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a4b-5772-7083-b825-b9a43cdd25d8",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
