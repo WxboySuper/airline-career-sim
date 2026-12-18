@@ -1006,6 +1006,57 @@ describe("game-core package", () => {
     }
   });
 
+  it("checks schedule overlaps only on shared operating days", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const mondayFlight = validateScheduledFlight(withRoute.value, {
+      aircraftInstanceId: save.aircraft[0].id,
+      routeId: routePlan.value.id,
+      departureTimeLocal: "08:00",
+      turnTimeMinutes: 30,
+      daysOfOperation: ["mon"]
+    });
+    if (!mondayFlight.ok) throw new Error("Monday flight validation failed");
+
+    const tuesdayFlight = validateScheduledFlight(
+      withRoute.value,
+      {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 30,
+        daysOfOperation: ["tue"]
+      },
+      [mondayFlight.value]
+    );
+    expect(tuesdayFlight.ok).toBe(true);
+
+    const overlappingMondayFlight = validateScheduledFlight(
+      withRoute.value,
+      {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 30,
+        daysOfOperation: ["mon", "tue"]
+      },
+      [mondayFlight.value]
+    );
+    expect(overlappingMondayFlight).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "schedule-overlap-detected" })
+      ])
+    });
+  });
+
   it("rejects duplicate route and schedule identifiers", () => {
     const save = buildStarterSave();
     const aircraftId = save.aircraft[0].id;
