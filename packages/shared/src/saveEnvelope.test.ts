@@ -3,7 +3,7 @@ import { createNewAirlineSave } from "../../game-core/dist/index.js";
 import {
   CURRENT_FORMAT_VERSION,
   SaveEnvelopeError,
-  getRawSavePayload,
+  createSaveEnvelope,
   openSaveEnvelope
 } from "./index.js";
 
@@ -64,8 +64,18 @@ describe("save envelope", () => {
     expect(openSaveEnvelope(openSaveEnvelope(current))).toEqual(openSaveEnvelope(current));
   });
 
-  it("returns the exact pre-migration input for backup", () => {
-    const raw = JSON.stringify(envelope(0));
-    expect(getRawSavePayload(raw)).toBe(raw);
+  it("creates a validated envelope at the current format version", () => {
+    expect(createSaveEnvelope(game, { savedAt: "2026-05-11T08:00:00.000Z", revision: 4 })).toEqual({
+      formatVersion: CURRENT_FORMAT_VERSION,
+      savedAt: "2026-05-11T08:00:00.000Z",
+      revision: 4,
+      game
+    });
+  });
+
+  it("rejects invalid envelope metadata", () => {
+    expect(() => createSaveEnvelope(game, { savedAt: "bad-time", revision: -1 })).toThrow(
+      expect.objectContaining<Partial<SaveEnvelopeError>>({ code: "invalid-shape" })
+    );
   });
 });

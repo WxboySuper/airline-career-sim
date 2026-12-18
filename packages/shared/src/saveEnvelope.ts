@@ -53,11 +53,12 @@ export const SAVE_MIGRATIONS: readonly Migration[] = [
   { fromVersion: 0, toVersion: 1, migrate: (envelope) => ({ ...envelope, formatVersion: 1 }) }
 ];
 
-/** Returns the original serialized or parsed payload for backup before a save write. */
-export function getRawSavePayload(
-  input: string | Uint8Array | unknown
-): string | Uint8Array | unknown {
-  return input;
+/** Creates and validates a current-version envelope for a game save. */
+export function createSaveEnvelope(
+  game: SaveGame,
+  options: { savedAt: string; revision: number }
+): OpenedSaveEnvelope {
+  return openSaveEnvelope({ formatVersion: CURRENT_FORMAT_VERSION, ...options, game });
 }
 
 /** Parses, migrates, and validates a save envelope and its game payload. */
