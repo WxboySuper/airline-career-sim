@@ -1,0 +1,20 @@
+packages/game-core/src/simulation/types.ts
+  s_4c9e994d5ecd48::t_86ad0f5bc6feb2 1-60,62-64
+  s_4c9e994d5ecd48::t_c1955af803e989 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e0bdb8b6945cb21a59360e283fae464bcf7faa43",
+  "prompts": {},
+  "sessions": {
+    "s_4c9e994d5ecd48": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a4b-5772-7083-b825-b9a43cdd25d8",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
