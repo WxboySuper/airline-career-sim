@@ -30,7 +30,7 @@ await removeBuildOutputs(root);
 const result = spawnSync("pnpm", ["typecheck"], {
   cwd: root,
   stdio: "inherit",
-  shell: process.platform === "win32",
+  shell: process.platform === "win32"
 });
 
 if (result.error) throw result.error;
