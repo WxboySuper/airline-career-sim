@@ -115,20 +115,6 @@ Catch-up should call the same simulation logic for multiple days while respectin
 
 The simulation should be deterministic where practical.
 
-## Scheduled flight outcomes
-
-The day-level flight simulation checks `checkOperationsReadiness` before operating flights. If readiness fails, scheduled flights for that day are cancelled with the readiness errors attached. Only active schedules and active flights assigned to that weekday are considered. Flights assigned to grounded or in-maintenance aircraft are cancelled.
-
-For available aircraft, effective reliability is the aircraft type's reliability rating plus the instance modifier, clamped to 0–100. Condition and effective reliability set the mechanical cancellation chance:
-
-`(100 - condition) × 0.002 + (100 - effective reliability) × 0.001`
-
-If the flight is not cancelled, those scores set its delay chance:
-
-`(100 - condition) × 0.004 + (100 - effective reliability) × 0.003`
-
-A delay lasts 15–60 minutes. The random source is supplied by the caller or derived from a seed so a run can be reproduced. Cancelled flights record zero flown block minutes; operated flights record the scheduled block time, with delay reported separately. These starting rates can be tuned through playtesting without changing the outcome types.
-
 ## Relationship to Time Pace
 
 Each save has a selected simulation pace.

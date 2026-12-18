@@ -2074,6 +2074,8 @@ const chooseStarterAirport = (starterAirportId?: AirportId) => {
   }
 
   const issues = validateStarterAirportEligibility(airport);
+  // Defensive guard for corrupted static starter catalogs, which game-data tests validate.
+  /* v8 ignore next -- @preserve */
   if (issues.length > 0) {
     throw new Error(issues.map((issue) => issue.message).join("; "));
   }
