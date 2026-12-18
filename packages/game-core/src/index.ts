@@ -38,6 +38,7 @@ import type {
 import { z } from "zod";
 import {
   saveGameSchema,
+  acquisitionOptionSchema,
   aircraftManufacturerSchema,
   aircraftTypeSchema,
   difficultyPresetSchema,
@@ -1232,7 +1233,7 @@ export const createAircraftInstanceFromAcquisition = (
   aircraftType: AircraftType,
   option: AcquisitionOption,
   input: AircraftInstanceInput
-) => buildAircraftInstance(aircraftType, option, input);
+) => buildAircraftInstance(aircraftType, acquisitionOptionSchema.parse(option), input);
 
 /**
  * Creates a starting aircraft instance with Act 1 specific wear and tear.

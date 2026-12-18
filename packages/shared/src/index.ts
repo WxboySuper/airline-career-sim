@@ -339,6 +339,9 @@ export const acquisitionTypeSchema = z.enum([
 ]);
 export type AcquisitionType = z.infer<typeof acquisitionTypeSchema>;
 
+const isPartnerAcquisitionType = (acquisitionType: AcquisitionType) =>
+  acquisitionType === "partner-owned" || acquisitionType === "partner-financed";
+
 /**
  * Schema for aircraft acquisition options.
  *
@@ -372,7 +375,13 @@ export const acquisitionOptionSchema = z.object({
   canBeRetainedAfterSeparation: z.boolean(),
   buyoutPrice: positiveMoneySchema.optional(),
   mustReturnOnSeparation: z.boolean()
-});
+}).refine(
+  (option) => !isPartnerAcquisitionType(option.acquisitionType) || Boolean(option.partnerId),
+  {
+    message: "Partner acquisitions require a partnerId.",
+    path: ["partnerId"]
+  }
+);
 export type AcquisitionOption = z.infer<typeof acquisitionOptionSchema>;
 
 export const ownershipControlSchema = z.object({
@@ -386,7 +395,14 @@ export const ownershipControlSchema = z.object({
   canBeRetainedAfterSeparation: z.boolean(),
   buyoutPrice: positiveMoneySchema.optional(),
   mustReturnOnSeparation: z.boolean()
-});
+}).refine(
+  (ownership) =>
+    !isPartnerAcquisitionType(ownership.acquisitionType) || Boolean(ownership.partnerId),
+  {
+    message: "Partner ownership requires a partnerId.",
+    path: ["partnerId"]
+  }
+);
 export type OwnershipControl = z.infer<typeof ownershipControlSchema>;
 
 export const aircraftInstanceSchema = z.object({
