@@ -877,6 +877,33 @@ describe("game-core package", () => {
     ).toMatchObject({ ok: false });
   });
 
+  it("rejects Act 1 route planning for an aircraft type that is not allowed", () => {
+    const save = buildStarterSave();
+    const starterType = save.aircraftTypes.find(
+      (aircraftType) => aircraftType.id === save.aircraft[0].aircraftTypeId
+    );
+    if (!starterType) throw new Error("Starter aircraft type missing");
+    const ineligibleSave = {
+      ...save,
+      aircraftTypes: save.aircraftTypes.map((aircraftType) =>
+        aircraftType.id === starterType.id ? { ...aircraftType, act1Allowed: false } : aircraftType
+      )
+    };
+
+    expect(
+      createRoutePlan(ineligibleSave, {
+        originAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kmcw" as AirportId,
+        aircraftInstanceId: save.aircraft[0].id
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "act1-aircraft-not-allowed" })
+      ])
+    });
+  });
+
   it("builds schedules, catches overlaps, and updates progression hooks", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
