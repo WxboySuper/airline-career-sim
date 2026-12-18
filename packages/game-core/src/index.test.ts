@@ -1129,6 +1129,68 @@ describe("game-core package", () => {
     expect(checkOperationsReadiness(lowConditionSave).ready).toBe(true);
   });
 
+  it("enforces aircraft turn-time requirements while keeping the Act 1 minimum", () => {
+    const save = buildStarterSave();
+    const routePlan = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!routePlan.ok) throw new Error("Route planning failed");
+    const withRoute = addRouteToSave(save, routePlan.value);
+    if (!withRoute.ok) throw new Error("Route add failed");
+    const starterType = save.aircraftTypes.find(
+      (aircraftType) => aircraftType.id === save.aircraft[0].aircraftTypeId
+    );
+    if (!starterType) throw new Error("Starter aircraft type missing");
+    expect(starterType.turnTimeMinutes).toBe(25);
+
+    expect(
+      validateScheduledFlight(withRoute.value, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 20
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "schedule-turn-time-too-short" })
+      ])
+    });
+    expect(
+      validateScheduledFlight(withRoute.value, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 25
+      }).ok
+    ).toBe(true);
+
+    const lowMinimumSave = {
+      ...withRoute.value,
+      aircraftTypes: withRoute.value.aircraftTypes.map((aircraftType) =>
+        aircraftType.id === starterType.id ? { ...aircraftType, turnTimeMinutes: 10 } : aircraftType
+      )
+    };
+    expect(
+      validateScheduledFlight(lowMinimumSave, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 19
+      }).ok
+    ).toBe(false);
+    expect(
+      validateScheduledFlight(lowMinimumSave, {
+        aircraftInstanceId: save.aircraft[0].id,
+        routeId: routePlan.value.id,
+        departureTimeLocal: "08:00",
+        turnTimeMinutes: 20
+      }).ok
+    ).toBe(true);
+  });
+
   it("rejects duplicate route and schedule identifiers", () => {
     const save = buildStarterSave();
     const aircraftId = save.aircraft[0].id;
