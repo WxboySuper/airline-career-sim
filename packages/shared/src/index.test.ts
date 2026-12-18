@@ -1,10 +1,12 @@
 import { describe, expect, it } from "vitest";
+import { sampleSaveGame } from "../../game-data/src/index";
 
 import {
   acquisitionOptionSchema,
   acquisitionTypeSchema,
   aircraftInstanceSchema,
   difficultySchema,
+  saveGameSchema,
   productName,
   ownershipControlSchema,
   simulationPaceSchema
@@ -33,6 +35,15 @@ describe("shared package", () => {
       id: "standard",
       catchUpEnabled: true
     });
+  });
+
+  it("rejects save data whose current game time predates airline founding", () => {
+    expect(
+      saveGameSchema.safeParse({
+        ...sampleSaveGame,
+        currentGameTime: "2020-01-01T00:00:00.000Z"
+      }).success
+    ).toBe(false);
   });
 
   it("validates aircraft ownership and partner control metadata", () => {
