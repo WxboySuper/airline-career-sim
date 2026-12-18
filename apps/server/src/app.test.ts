@@ -1,9 +1,9 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 import { createNewAirlineSave } from "@airline-career-sim/game-core";
+import { createInMemorySaveRepository, saveIdSchema } from "@airline-career-sim/shared";
 
 import { createServer } from "./app";
-import { createInMemorySaveRepository } from "./saveRepository";
 
 describe("server", () => {
   afterEach(() => {
@@ -114,7 +114,7 @@ describe("server", () => {
         starterAirportId: "airport:kalo"
       }
     });
-    const saves = await repository.list();
+    const saves = await repository.getById(saveIdSchema.parse(first.save.id));
 
     await server.close();
     expect(firstResponse.statusCode).toBe(201);
@@ -123,9 +123,9 @@ describe("server", () => {
       ok: false,
       error: "A save with this ID already exists."
     });
-    expect(saves).toHaveLength(1);
-    expect(saves[0]?.id).toBe(first.save.id);
-    expect(saves[0]?.founderProfile.name).toBe(first.save.founderProfile.name);
+    expect(saves.ok).toBe(true);
+    expect(saves.ok && saves.value.id).toBe(first.save.id);
+    expect(saves.ok && saves.value.founderProfile.name).toBe(first.save.founderProfile.name);
   });
 
   it("rejects invalid save create payloads", async () => {
