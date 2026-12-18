@@ -837,5 +837,11 @@ export const saveGameSchema = z.object({
     simulationPaceId: simulationPaceSchema.shape.id,
     autosaveEnabled: z.boolean()
   })
-});
+}).refine(
+  (save) => Date.parse(save.currentGameTime) >= Date.parse(save.airline.foundedAt),
+  {
+    message: "Game time cannot predate airline founding.",
+    path: ["currentGameTime"]
+  }
+);
 export type SaveGame = z.infer<typeof saveGameSchema>;

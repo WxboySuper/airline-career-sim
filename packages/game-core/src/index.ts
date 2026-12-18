@@ -2454,6 +2454,9 @@ const buildAirlineIdentity = (
 export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): SaveGame => {
   const createdAt = options.createdAt ?? new Date().toISOString();
   const currentGameTime = options.currentGameTime ?? createdAt;
+  if (Date.parse(currentGameTime) < Date.parse(createdAt)) {
+    throw new Error("Current game time cannot predate airline founding.");
+  }
   const difficulty = options.difficulty ?? DEFAULT_BOOTSTRAP_DIFFICULTY;
   const simulationPaceId = options.simulationPaceId ?? DEFAULT_BOOTSTRAP_PACE;
   const founderReputationModifier = options.founderReputationModifier ?? 0;
