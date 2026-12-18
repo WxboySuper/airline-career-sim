@@ -1,0 +1,19 @@
+packages/game-core/src/simulation/flightOutcomes.test.ts
+  s_4c9e994d5ecd48::t_af53693177a1a2 178-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "848aded90236ad19528ebb60d1e30673deb49962",
+  "prompts": {},
+  "sessions": {
+    "s_4c9e994d5ecd48": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a4b-5772-7083-b825-b9a43cdd25d8",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
