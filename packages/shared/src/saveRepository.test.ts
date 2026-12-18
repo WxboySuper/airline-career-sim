@@ -63,7 +63,10 @@ describe("in-memory save repository", () => {
     const replacement = structuredClone(sampleSaveGame);
     replacement.airline.name = "Revised Airline";
 
-    expect(await repository.replace(replacement, 2)).toEqual({ ok: false, error: "revision-conflict" });
+    expect(await repository.replace(replacement, 2)).toEqual({
+      ok: false,
+      error: "revision-conflict"
+    });
     expect((await repository.list())[0]?.revision).toBe(1);
     expect((await repository.replace(replacement, 1)).ok).toBe(true);
     expect((await repository.list())[0]?.revision).toBe(2);

@@ -97,7 +97,7 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
   server.get("/dev/saves", async () => {
     const metadata = await repository.list();
     const loaded = await Promise.all(metadata.map(({ id }) => repository.getById(id)));
-    return { ok: true, saves: loaded.flatMap((result) => result.ok ? [result.value] : []) };
+    return { ok: true, saves: loaded.flatMap((result) => (result.ok ? [result.value] : [])) };
   });
 
   server.get("/dev/saves/:saveId", async (request, reply) => {
