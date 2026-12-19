@@ -1,0 +1,28 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Airline Career Simulator",
+  "version": "0.0.0",
+  "identifier": "com.airlinecareersim.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm --filter @airline-career-sim/game dev",
+    "devUrl": "http://127.0.0.1:5174",
+    "beforeBuildCommand": "pnpm --filter @airline-career-sim/game build",
+    "frontendDist": "../../game/dist"
+  },
+  "app": {
+    "windows": [{
+      "title": "Airline Career Simulator",
+      "width": 1440,
+      "height": 900,
+      "minWidth": 1100,
+      "minHeight": 700,
+      "resizable": true
+    }],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": false,
+    "targets": "all",
+    "icon": ["icons/icon.png"]
+  }
+}
