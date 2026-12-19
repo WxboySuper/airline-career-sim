@@ -11,3 +11,4 @@ local/
 data/curated/work-in-progress/
 .gemini/*
 apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
