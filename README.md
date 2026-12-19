@@ -39,11 +39,11 @@ Pre-production. The design is being defined before implementation.
 
 - Monorepo with pnpm workspaces
 - React + Vite for the marketing site
-- React + Vite for the large-screen game client
-- Node.js + TypeScript + Fastify for the backend API
-- Firebase Auth for authentication
-- Postgres for game data and saves
-- Prisma for database access and migrations
+- Tauri desktop app with React + Vite as the preferred development and test target
+- Local JSON saves in the desktop app data directory and browser-local IndexedDB saves for V1
+- Save repository interface behind a backend-neutral port in shared packages
+- Cloudflare Workers with Hono and D1 for a hosted web build after the core career trunk
+- Firebase Auth token verification with `jose` for hosted web saves
 - Shared TypeScript simulation logic in `packages/game-core`
 
 ## License

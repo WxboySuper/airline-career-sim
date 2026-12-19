@@ -9,14 +9,11 @@ import {
   productName,
   saveGameSchema,
   saveIdSchema,
-  type HealthResponse
+  type HealthResponse,
+  type SaveRepository
 } from "@airline-career-sim/shared";
 
-import {
-  createInMemorySaveRepository,
-  SaveAlreadyExistsError,
-  type SaveRepository
-} from "./saveRepository";
+import { createInMemorySaveRepository } from "@airline-career-sim/shared";
 
 const saveIdParamsSchema = z.object({ saveId: saveIdSchema });
 
@@ -87,20 +84,21 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
     const saveOptions = parsed.data as CreateNewAirlineSaveOptions;
     try {
       const save = saveGameSchema.parse(createNewAirlineSave(saveOptions));
-      const stored = await repository.create(save);
-      return reply.code(201).send({ ok: true, save: stored });
-    } catch (error) {
-      if (error instanceof SaveAlreadyExistsError) {
-        return reply.code(409).send({ ok: false, error: error.message });
+      const result = await repository.create(save);
+      if (!result.ok) {
+        return reply.code(409).send({ ok: false, error: "A save with this ID already exists." });
       }
+      return reply.code(201).send({ ok: true, save: result.value });
+    } catch (error) {
       return reply.code(400).send(toSaveCreationErrorBody(error));
     }
   });
 
-  server.get("/dev/saves", async () => ({
-    ok: true,
-    saves: await repository.list()
-  }));
+  server.get("/dev/saves", async () => {
+    const metadata = await repository.list();
+    const loaded = await Promise.all(metadata.map(({ id }) => repository.getById(id)));
+    return { ok: true, saves: loaded.flatMap((result) => (result.ok ? [result.value] : [])) };
+  });
 
   server.get("/dev/saves/:saveId", async (request, reply) => {
     const params = saveIdParamsSchema.safeParse(request.params);
@@ -108,12 +106,12 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
       return reply.code(400).send({ ok: false, error: "Invalid save ID." });
     }
 
-    const save = await repository.getById(params.data.saveId);
-    if (!save) {
+    const result = await repository.getById(params.data.saveId);
+    if (!result.ok) {
       return reply.code(404).send({ ok: false, error: "Save not found." });
     }
 
-    return { ok: true, save };
+    return { ok: true, save: result.value };
   });
 
   server.put("/dev/saves/:saveId", async (request, reply) => {
@@ -137,12 +135,12 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
       });
     }
 
-    const stored = await repository.replace(parsedSave.data);
-    if (!stored) {
+    const result = await repository.replace(parsedSave.data);
+    if (!result.ok) {
       return reply.code(404).send({ ok: false, error: "Save not found." });
     }
 
-    return { ok: true, save: stored };
+    return { ok: true, save: result.value };
   });
 
   server.delete("/dev/saves/:saveId", async (request, reply) => {
@@ -151,8 +149,8 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
       return reply.code(400).send({ ok: false, error: "Invalid save ID." });
     }
 
-    const removed = await repository.delete(params.data.saveId);
-    if (!removed) {
+    const result = await repository.delete(params.data.saveId);
+    if (!result.ok) {
       return reply.code(404).send({ ok: false, error: "Save not found." });
     }
 
