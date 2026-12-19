@@ -85,9 +85,7 @@ describe("buildDailyOperationsReport", () => {
     expect(report.totals.revenue).toBe(sum("revenue"));
     expect(report.totals.operatingCost).toBe(sum("operatingCost"));
     expect(report.totals.maintenanceCost).toBe(sum("maintenanceCost"));
-    expect(report.totals.net).toBe(
-      sum("revenue") - sum("operatingCost") - sum("maintenanceCost")
-    );
+    expect(report.totals.net).toBe(sum("revenue") - sum("operatingCost") - sum("maintenanceCost"));
   });
 
   it("reports aircraft condition changes produced by wear", () => {

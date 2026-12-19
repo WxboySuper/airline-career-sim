@@ -64,8 +64,8 @@ export const buildDailyOperationsReport = (
       ? transactions.slice(transactionIndex, transactionIndex + 3)
       : [];
     if (outcome.operated) transactionIndex += 3;
-    const revenue = flightTransactions.find((item) => item.category === "passenger-revenue")
-      ?.amount ?? 0;
+    const revenue =
+      flightTransactions.find((item) => item.category === "passenger-revenue")?.amount ?? 0;
     const operatingCost = Math.abs(
       flightTransactions.find((item) => item.category === "fuel")?.amount ?? 0
     );
@@ -96,19 +96,24 @@ export const buildDailyOperationsReport = (
   const aircraftConditionChanges = input.wearResult.aircraft.flatMap((after) => {
     const before = input.saveBefore.aircraft.find((aircraft) => aircraft.id === after.id);
     if (!before || before.condition === after.condition) return [];
-    return [{
-      aircraftInstanceId: after.id,
-      conditionBefore: before.condition,
-      conditionAfter: after.condition,
-      change: after.condition - before.condition
-    }];
+    return [
+      {
+        aircraftInstanceId: after.id,
+        conditionBefore: before.condition,
+        conditionAfter: after.condition,
+        change: after.condition - before.condition
+      }
+    ];
   });
 
   const notableEvents = flights.flatMap((flight) => {
     if (flight.status === "cancelled") {
-      return [`Flight ${flight.flightId} was cancelled: ${flight.cancellationReason ?? "unknown reason"}.`];
+      return [
+        `Flight ${flight.flightId} was cancelled: ${flight.cancellationReason ?? "unknown reason"}.`
+      ];
     }
-    if (flight.status === "delayed") return [`Flight ${flight.flightId} was delayed ${flight.delayMinutes} minutes.`];
+    if (flight.status === "delayed")
+      return [`Flight ${flight.flightId} was delayed ${flight.delayMinutes} minutes.`];
     return [];
   });
 
