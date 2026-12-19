@@ -1,0 +1,31 @@
+.gitignore
+  s_12f9c1f5d36da8::t_78a79b8b2fa079 14
+apps/desktop/src-tauri/tauri.conf.json
+  s_7cddf657659847::t_04cbe56889de99 13-22,28-34
+eslint.config.js
+  s_12f9c1f5d36da8::t_d52fcd51cbbf5e 6-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "013686846e7509272ff68ff1a71bec32168413f9",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_7cddf657659847": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28bdb-634a-7120-a989-0ba6b1d5f544",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
