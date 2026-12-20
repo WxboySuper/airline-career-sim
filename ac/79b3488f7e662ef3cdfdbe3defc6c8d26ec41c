@@ -1,0 +1,24 @@
+packages/game-core/src/progression/objectives.ts
+  s_3d1ee890ce0fb1::t_74e3f5f8b1caed 28,186-197,207-247,464-465
+  s_3d1ee890ce0fb1::t_d55cac4043f2e7 336,344,353-383,415-463,468-471,516-523
+packages/game-core/src/progression/objectives.test.ts
+  s_3d1ee890ce0fb1::t_7e2281a70b765d 12-17,21,104-158,241,250-341,383,435,456-457,471-561,762-766
+packages/game-core/src/index.ts
+  s_3d1ee890ce0fb1::t_56a9b3b9a339b0 769
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ac79b3488f7e662ef3cdfdbe3defc6c8d26ec41c",
+  "prompts": {},
+  "sessions": {
+    "s_3d1ee890ce0fb1": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b752914ffeY1VkbpOObPBTPo",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
