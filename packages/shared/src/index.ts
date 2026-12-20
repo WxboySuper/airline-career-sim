@@ -710,6 +710,11 @@ export const contractSchema = z.object({
   relatedRouteId: routeIdSchema.optional(),
   relatedAirportIds: z.array(airportIdSchema).default([]),
   requirements: z.array(contractRequirementSchema),
+  /**
+   * Progress per requirement, aligned by index with `requirements`. Absent means every
+   * requirement is at zero. Its length must equal `requirements.length` when present.
+   */
+  requirementProgress: z.array(z.number().nonnegative()).optional(),
   rewards: objectiveRewardSchema,
   penalties: z.array(
     z.object({

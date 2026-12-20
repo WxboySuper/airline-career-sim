@@ -932,6 +932,12 @@ export type {
 export { acceptContract } from "./contracts/acceptance";
 export type { ContractAcceptanceError, ContractAcceptanceResult } from "./contracts/acceptance";
 export { findContract, isContractActive, listActiveContracts } from "./contracts/state";
+export { updateContractProgressFromOperations } from "./contracts/progress";
+export type { ContractProgressError, ContractProgressResult } from "./contracts/progress";
+export type {
+  ContractOperatingDay,
+  ContractOperationsInput
+} from "./contracts/requirementProgress";
 export { canOpenRoute, evaluateRouteAuthority } from "./routes/authority";
 export type {
   AuthorityInsufficientError,
