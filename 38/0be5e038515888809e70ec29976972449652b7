@@ -1,0 +1,27 @@
+packages/shared/src/index.ts
+  s_be940ab908abdf::t_c1934b787e8139 1,347-419,421-448,450-497,503-506,514-516,528-529,538-553,555-575,578-583,587-588,597-603,605-607
+  s_be940ab908abdf::t_4144fe247ea71a 420
+  s_be940ab908abdf::t_17b6b6a10ef543 449
+packages/shared/src/index.test.ts
+  s_be940ab908abdf::t_7f58133b332c33 83,95-131,143-199,201-284,288-289,294-295,297-300,303,305-332,366,378-422,441,455
+  s_be940ab908abdf::t_17b6b6a10ef543 200,285-287
+  s_be940ab908abdf::t_a1a83f79e22f03 290-293,296,301-302,304
+packages/game-data/src/index.test.ts
+  s_be940ab908abdf::t_a226abbdb8a5e4 4,46,222-306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "380be5e038515888809e70ec29976972449652b7",
+  "prompts": {},
+  "sessions": {
+    "s_be940ab908abdf": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b2eb742ffeg31KDgw2wSyZ4f",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
