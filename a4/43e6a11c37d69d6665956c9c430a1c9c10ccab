@@ -1,0 +1,20 @@
+packages/game-core/src/index.test.ts
+  s_6d3f1decb78b5d::t_230bb7b7b33c1b 1751-1802,1804-1805,1808-1840
+  s_6d3f1decb78b5d::t_1d9a2ec480a014 1803,1806-1807
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a443e6a11c37d69d6665956c9c430a1c9c10ccab",
+  "prompts": {},
+  "sessions": {
+    "s_6d3f1decb78b5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dac704c8-ec3b-4394-97b7-c2e54bbe49b7",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
