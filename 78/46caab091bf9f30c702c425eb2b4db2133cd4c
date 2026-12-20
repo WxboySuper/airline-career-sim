@@ -1,0 +1,29 @@
+packages/game-core/src/catchup/types.ts
+  s_9729552ac2f8ea::t_d6ea7b725e2991 1,3-29
+  s_9729552ac2f8ea::t_26d0134bef1f68 2
+packages/game-core/src/index.ts
+  s_9729552ac2f8ea::t_76fe3dd90c1901 753-763
+packages/game-core/src/catchup/eligibility.ts
+  s_9729552ac2f8ea::t_65da8517898faa 1-74
+packages/game-core/src/catchup/duration.ts
+  s_9729552ac2f8ea::t_3ea654f4c9cbaf 1-88
+packages/game-core/src/catchup/clock.ts
+  s_9729552ac2f8ea::t_df3350d1315ff1 3,12,16,18
+  s_9729552ac2f8ea::t_abd84b4d45cd34 1-2,4-11,13-15,17,19-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7846caab091bf9f30c702c425eb2b4db2133cd4c",
+  "prompts": {},
+  "sessions": {
+    "s_9729552ac2f8ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "53506f0c-c7bf-4ada-a915-930e2d8cca13",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
