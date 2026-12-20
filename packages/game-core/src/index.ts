@@ -36,7 +36,12 @@ import type {
 } from "@airline-career-sim/shared";
 
 import { z } from "zod";
-import { AUTHORITY_INSUFFICIENT, ROUTE_LIMIT_REACHED } from "./routes/authority";
+import {
+  AUTHORITY_INSUFFICIENT,
+  BASE_SCHEDULED_ROUTE_LIMIT,
+  EXPANDED_SCHEDULED_ROUTE_LIMIT,
+  ROUTE_LIMIT_REACHED
+} from "./routes/authority";
 import {
   AIRPORT_CLASS_NOT_ALLOWED,
   AIRPORT_LOCKED,
@@ -79,6 +84,7 @@ import {
   buildStarterAircraftInstance,
   createStarterAircraftInstance
 } from "./aircraft/starterAircraftInstance";
+import { isAircraftMaintenanceBlocked } from "./simulation/aircraftReadiness";
 
 export {
   applyObjectiveUnlocks,
@@ -301,8 +307,6 @@ const fail = <TValue = never>(...errors: GameplayValidationError[]): GameplayRes
   errors
 });
 
-const ACT_ONE_SCHEDULED_ROUTE_LIMIT = 1;
-const ACT_ONE_EXPANDED_ROUTE_LIMIT = 2;
 const DEFAULT_ROUTE_FARE = 95;
 const DAILY_OPERATION_DAYS: ScheduledFlight["daysOfOperation"] = [
   "mon",
@@ -483,8 +487,8 @@ const fromMinutes = (minutes: number) => {
  */
 const getExpandedRouteLimit = (save: SaveGame) =>
   save.airline.featureUnlocks.some((unlockId) => unlockId === "unlock:second-route-permission")
-    ? ACT_ONE_EXPANDED_ROUTE_LIMIT
-    : ACT_ONE_SCHEDULED_ROUTE_LIMIT;
+    ? EXPANDED_SCHEDULED_ROUTE_LIMIT
+    : BASE_SCHEDULED_ROUTE_LIMIT;
 
 /**
  * Reports whether the current Act 1 save can accept another scheduled route.
@@ -1047,9 +1051,6 @@ const getFlightWindow = (flight: ScheduledFlight) => {
   };
 };
 
-const isAircraftBlockedByMaintenance = (maintenanceStatus: AircraftInstance["maintenanceStatus"]) =>
-  maintenanceStatus === "grounded" || maintenanceStatus === "in-maintenance";
-
 /**
  * Validates a one-way scheduled flight against Act 1 route and aircraft rules.
  *
@@ -1076,7 +1077,7 @@ export const validateScheduledFlight = (
       entityId: input.aircraftInstanceId
     });
   }
-  if (aircraftInstance && isAircraftBlockedByMaintenance(aircraftInstance.maintenanceStatus)) {
+  if (aircraftInstance && isAircraftMaintenanceBlocked(aircraftInstance.maintenanceStatus)) {
     errors.push({
       code: "schedule-aircraft-unavailable",
       message: "Schedule aircraft is grounded or in maintenance.",
@@ -2960,7 +2961,7 @@ export const checkOperationsReadiness = (save: SaveGame): OperationsReadinessChe
       continue;
     }
 
-    if (isAircraftBlockedByMaintenance(aircraft.maintenanceStatus)) {
+    if (isAircraftMaintenanceBlocked(aircraft.maintenanceStatus)) {
       errors.push(`Aircraft ${aircraft.id} is grounded or in maintenance.`);
       continue;
     }

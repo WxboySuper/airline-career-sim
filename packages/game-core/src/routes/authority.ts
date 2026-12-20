@@ -48,10 +48,10 @@ export type RouteAuthorityResult =
   { ok: true; value: RouteAuthorityStatus } | { ok: false; error: RouteAuthorityError };
 
 /** Act 1 scheduled route slots before the second route permission. */
-const BASE_SCHEDULED_ROUTE_LIMIT = 1;
+export const BASE_SCHEDULED_ROUTE_LIMIT = 1;
 
 /** Act 1 scheduled route slots once the second route permission is granted. */
-const EXPANDED_SCHEDULED_ROUTE_LIMIT = 2;
+export const EXPANDED_SCHEDULED_ROUTE_LIMIT = 2;
 
 const SECOND_ROUTE_PERMISSION_UNLOCK = featureUnlockIdSchema.parse(
   "unlock:second-route-permission"

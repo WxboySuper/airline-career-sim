@@ -1,5 +1,6 @@
 import type { SaveGame } from "@airline-career-sim/shared";
 
+import { AIRCRAFT_LOW_CONDITION_THRESHOLD } from "../simulation/aircraftReadiness";
 import type { DailyOperationsReport } from "../simulation/dailyReport";
 
 /**
@@ -9,10 +10,10 @@ import type { DailyOperationsReport } from "../simulation/dailyReport";
 export const CATCH_UP_EMERGENCY_CASH_THRESHOLD = 0;
 
 /**
- * Aircraft condition at or below this value (0 to 100 scale) stops catch-up. Placeholder value
- * chosen until the aircraft design doc sets a critical condition figure.
+ * Aircraft condition at or below this value (0 to 100 scale) stops catch-up. Reuses the same
+ * critical condition line as aircraft readiness warnings.
  */
-export const CATCH_UP_CRITICAL_CONDITION = 20;
+export const CATCH_UP_CRITICAL_CONDITION = AIRCRAFT_LOW_CONDITION_THRESHOLD;
 
 /**
  * Structured reasons catch-up stops before using all of its converted time. A rule reason means a
