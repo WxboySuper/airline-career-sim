@@ -7,6 +7,7 @@ import type { RandomSource } from "../simulation/types";
 import { catchUpFailure, parseTimestampMs } from "./clock";
 import { calculateCatchUpDuration } from "./duration";
 import type { CatchUpClockInput } from "./eligibility";
+import { evaluateCatchUpStop, type CatchUpStopReason } from "./stop";
 import type { CatchUpResult } from "./types";
 
 const MS_PER_GAME_DAY = 24 * 60 * 60 * 1000;
@@ -18,18 +19,29 @@ const MS_PER_GAME_DAY = 24 * 60 * 60 * 1000;
 export type RunOperationsCatchUpInput = CatchUpClockInput &
   ({ seed: number; randomSource?: never } | { seed?: never; randomSource: RandomSource });
 
-/** Describes the save and operations output of a successful catch-up. */
+/**
+ * Describes the save and operations output of a successful catch-up. `daysSimulated` counts the
+ * days actually run, which is fewer than the converted days when a stop rule fires. When
+ * `stoppedEarly` is true, `stopReason` names why and `stoppedOnDate` is the last day that ran.
+ */
 export type OperationsCatchUpValue = {
   save: SaveGame;
   daysSimulated: number;
   reports: DailyOperationsReport[];
   nextLastSimulatedAt: string;
+  stoppedEarly: boolean;
+  stopReason: CatchUpStopReason | null;
+  stoppedOnDate: string | null;
 };
 
-/** Accumulates the save and reports while the catch-up days run in order. */
+/**
+ * Accumulates the save and reports while the catch-up days run in order. `blockingStop` is set
+ * when a day-level stop rule fired, so the run ended before the converted days were used up.
+ */
 type CatchUpDaysValue = {
   save: SaveGame;
   reports: DailyOperationsReport[];
+  blockingStop: Exclude<CatchUpStopReason, "catch-up-cap-reached"> | null;
 };
 
 /**
@@ -38,15 +50,17 @@ type CatchUpDaysValue = {
  * save passes from one day to the next, so day N sees the cash, wear, and condition left by day N-1.
  *
  * Catch-up runs operations only. It never accepts contracts, buys or leases aircraft, opens routes,
- * or completes objectives. It also runs no stop rules; those belong to a later catch-up step.
+ * or completes objectives. After each day, the blocking stop rules (see `evaluateCatchUpStop`) are
+ * checked; the first rule that fires ends the run, and the days before it stay applied.
  *
  * Assumptions: the first catch-up day operates on the UTC calendar date of `currentGameTime`, and
  * each simulated day advances `currentGameTime` by 24 game hours. The save's `lastSimulatedAt`
- * moves to `nextLastSimulatedAt` from the duration calculation.
+ * moves to `nextLastSimulatedAt` from the duration calculation, except after a blocking stop, when
+ * it moves to `now` so the blocked time is not replayed. A pace-cap stop behaves the same way.
  *
  * @param input - The save, the current real wall-clock time, and the randomness to use.
- * @returns The updated save, the number of days run, one report per day, and the next anchor,
- *   or a failure when catch-up is blocked, the clock is bad, or less than one game day has passed.
+ * @returns The updated save, the days run, one report per day, the next anchor, and the stop
+ *   details, or a failure when catch-up is blocked, the clock is bad, or less than one game day has passed.
  */
 export const runOperationsCatchUp = (
   input: RunOperationsCatchUpInput
@@ -69,16 +83,49 @@ export const runOperationsCatchUp = (
   const days = runCatchUpDays(input.save, startMs.value, daysToRun, random);
   if (!days.ok) return days;
 
-  const nextLastSimulatedAt = duration.value.nextLastSimulatedAt;
+  const { save, reports, blockingStop } = days.value;
+  const daysSimulated = reports.length;
+  const stopReason = resolveStopReason(blockingStop, duration.value.capped);
+  const nextLastSimulatedAt = blockingStop ? input.now : duration.value.nextLastSimulatedAt;
   return {
     ok: true,
     value: {
-      save: finalizeCatchUpSave(days.value.save, startMs.value, daysToRun, nextLastSimulatedAt),
-      daysSimulated: daysToRun,
-      reports: days.value.reports,
-      nextLastSimulatedAt
+      save: finalizeCatchUpSave(save, startMs.value, daysSimulated, nextLastSimulatedAt),
+      daysSimulated,
+      reports,
+      nextLastSimulatedAt,
+      stoppedEarly: stopReason !== null,
+      stopReason,
+      stoppedOnDate: stopReason === null ? null : lastReportDate(reports)
     }
   };
+};
+
+/**
+ * Picks the reported stop reason. A blocking rule outranks the pace cap, because the rule is the
+ * event the player needs to act on.
+ *
+ * @param blockingStop - The rule that fired during the run, or null.
+ * @param capped - Whether the pace cap cut the converted days short.
+ * @returns The stop reason to report, or null when the run used all of its time.
+ */
+const resolveStopReason = (
+  blockingStop: CatchUpDaysValue["blockingStop"],
+  capped: boolean
+): CatchUpStopReason | null => {
+  if (blockingStop) return blockingStop;
+  return capped ? "catch-up-cap-reached" : null;
+};
+
+/**
+ * Returns the operating date of the last simulated day.
+ *
+ * @param reports - The reports for the days that ran, in order.
+ * @returns The date of the final report, or null when no day ran.
+ */
+const lastReportDate = (reports: readonly DailyOperationsReport[]): string | null => {
+  const last = reports[reports.length - 1];
+  return last ? last.date : null;
 };
 
 /**
@@ -94,13 +141,16 @@ const createCatchUpRandomSource = (input: RunOperationsCatchUpInput): RandomSour
 };
 
 /**
- * Runs the given number of operating days in order, threading the save through each one.
+ * Runs the given number of operating days in order, threading the save through each one. After
+ * each day the blocking stop rules are checked; the first rule that fires ends the run, and that
+ * day's report is kept.
  *
  * @param save - The save before the first catch-up day.
  * @param startMs - Epoch milliseconds of the save's current game time, the first operating day.
- * @param dayCount - Number of whole game days to run.
+ * @param dayCount - Maximum number of whole game days to run.
  * @param random - The random source shared by every day.
- * @returns The save after the last day and one report per day, or a failure if a date is invalid.
+ * @returns The save after the last day run, one report per day run, and the rule that stopped the
+ *   run if any, or a failure if a date is invalid.
  */
 const runCatchUpDays = (
   save: SaveGame,
@@ -116,8 +166,10 @@ const runCatchUpDays = (
     if (!outcome.ok) return catchUpFailure("invalid-timestamp", outcome.message);
     current = outcome.save;
     reports.push(outcome.report);
+    const blockingStop = evaluateCatchUpStop(current, outcome.report);
+    if (blockingStop) return { ok: true, value: { save: current, reports, blockingStop } };
   }
-  return { ok: true, value: { save: current, reports } };
+  return { ok: true, value: { save: current, reports, blockingStop: null } };
 };
 
 /**

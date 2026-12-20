@@ -771,6 +771,12 @@ export { runOperatingDay } from "./simulation/operatingDay";
 export type { OperatingDayResult } from "./simulation/operatingDay";
 export { runOperationsCatchUp } from "./catchup/run";
 export type { OperationsCatchUpValue, RunOperationsCatchUpInput } from "./catchup/run";
+export {
+  CATCH_UP_CRITICAL_CONDITION,
+  CATCH_UP_EMERGENCY_CASH_THRESHOLD,
+  evaluateCatchUpStop
+} from "./catchup/stop";
+export type { CatchUpStopReason } from "./catchup/stop";
 export { resumeSimulation } from "./catchup/resume";
 export type {
   CatchUpBlockReason,
