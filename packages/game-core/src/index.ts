@@ -70,6 +70,11 @@ import {
   sampleSimulationPaces as starterSimulationPaces,
   starterAirports as starterAirportCatalog
 } from "@airline-career-sim/game-data";
+import {
+  DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES,
+  DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES,
+  calculateBlockTimeMinutes
+} from "./scheduling/timing";
 
 export {
   applyObjectiveUnlocks,
@@ -98,6 +103,21 @@ export type {
   CommuterCertificationReadiness,
   CommuterCertificationUnmetCheck
 } from "./progression/commuterCertification";
+export {
+  DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES,
+  DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES,
+  calculateBlockTimeMinutes,
+  calculateMinimumTurnTimeMinutes
+} from "./scheduling/timing";
+export type {
+  BlockTimeError,
+  BlockTimeErrorCode,
+  BlockTimeInput,
+  BlockTimeResult,
+  MinimumTurnTimeError,
+  MinimumTurnTimeResult,
+  TurnTimeAircraft
+} from "./scheduling/timing";
 
 const starterAircraftManufacturersCatalog = z
   .array(aircraftManufacturerSchema)
@@ -280,8 +300,6 @@ const fail = <TValue = never>(...errors: GameplayValidationError[]): GameplayRes
 const ACT_ONE_SCHEDULED_ROUTE_LIMIT = 1;
 const ACT_ONE_EXPANDED_ROUTE_LIMIT = 2;
 const DEFAULT_ROUTE_FARE = 95;
-const DEFAULT_MINIMUM_TURN_TIME_MINUTES = 20;
-const DEFAULT_TAXI_BUFFER_MINUTES = 12;
 const DAILY_OPERATION_DAYS: ScheduledFlight["daysOfOperation"] = [
   "mon",
   "tue",
@@ -347,8 +365,16 @@ export const calculateAirportDistanceNm = (
 export const estimateBlockTimeMinutes = (
   distanceNm: number,
   cruiseSpeedKtas: number,
-  taxiBufferMinutes = DEFAULT_TAXI_BUFFER_MINUTES
-) => Math.ceil((distanceNm / cruiseSpeedKtas) * 60) + Math.max(0, Math.trunc(taxiBufferMinutes));
+  taxiBufferMinutes = DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES
+) => {
+  const result = calculateBlockTimeMinutes({ distanceNm, cruiseSpeedKtas, taxiBufferMinutes });
+  if (result.ok) {
+    return result.value;
+  }
+  return (
+    Math.ceil((distanceNm / cruiseSpeedKtas) * 60) + Math.max(0, Math.trunc(taxiBufferMinutes))
+  );
+};
 
 /**
  * Finds an airport in the save state by its ID.
@@ -1076,7 +1102,7 @@ export const validateScheduledFlight = (
 
   if (
     input.turnTimeMinutes <
-    Math.max(DEFAULT_MINIMUM_TURN_TIME_MINUTES, aircraftType.turnTimeMinutes)
+    Math.max(DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES, aircraftType.turnTimeMinutes)
   ) {
     return fail({
       code: "schedule-turn-time-too-short",
