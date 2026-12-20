@@ -1,0 +1,19 @@
+packages/game-core/src/contracts/settlementFixtures.ts
+  s_8c995192361c70::t_fab4a31cdfe6a3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f8e94b5b798c27be9bc23b55aaddaceb4538b1dc",
+  "prompts": {},
+  "sessions": {
+    "s_8c995192361c70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4035a482-506b-4a96-b4ff-eece3a76abf0",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
