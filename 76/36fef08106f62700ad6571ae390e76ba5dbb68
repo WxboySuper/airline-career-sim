@@ -1,0 +1,25 @@
+packages/game-core/src/index.ts
+  s_6d3f1decb78b5d::t_602c7271ca554b 39-46
+  s_6d3f1decb78b5d::t_2c487a2acba3e6 691-695
+  s_6d3f1decb78b5d::t_90db5bcfa6e9e8 725-728
+  s_6d3f1decb78b5d::t_bd87e7ae3fc208 651-676,678-682,684-687,696,698-724
+  s_6d3f1decb78b5d::t_d1242c3cb4ba94 749
+  s_6d3f1decb78b5d::t_beccfc346fa100 729-734
+  s_6d3f1decb78b5d::t_4a1b5ca4a9dc63 677,683
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7636fef08106f62700ad6571ae390e76ba5dbb68",
+  "prompts": {},
+  "sessions": {
+    "s_6d3f1decb78b5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dac704c8-ec3b-4394-97b7-c2e54bbe49b7",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
