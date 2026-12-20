@@ -350,20 +350,33 @@ describe("objective progress from manual operations", () => {
     expect(getProgress(result.value, OBJECTIVE_REPEATABLE).status).toBe("active");
   });
 
+  it("ignores a report with no scheduled flights for reliability day progress", () => {
+    const save = withActiveObjectives(createSave(), [OBJECTIVE_REPEATABLE]);
+
+    const result = updateObjectiveProgressFromDailyReport(save, makeReport({ statuses: [] }));
+
+    if (!result.ok) {
+      throw new Error(result.error);
+    }
+    expect(getProgress(result.value, OBJECTIVE_REPEATABLE).requirementProgress).toEqual({
+      "operate-clean-repeatable-days": 0
+    });
+  });
+
   it("advances daily report progress for qualifying days only", () => {
     const save = withActiveObjectives(createSave(), [OBJECTIVE_RUN_PERIOD, OBJECTIVE_REPEATABLE]);
 
-    const cleanReport = updateObjectiveProgressFromDailyReport(
+    const qualifyingReport = updateObjectiveProgressFromDailyReport(
       save,
       makeReport({ statuses: ["completed", "delayed"], revenue: 400 })
     );
-    if (!cleanReport.ok) {
-      throw new Error(cleanReport.error);
+    if (!qualifyingReport.ok) {
+      throw new Error(qualifyingReport.error);
     }
-    expect(getProgress(cleanReport.value, OBJECTIVE_RUN_PERIOD).requirementProgress).toEqual({
+    expect(getProgress(qualifyingReport.value, OBJECTIVE_RUN_PERIOD).requirementProgress).toEqual({
       "complete-first-operating-period": 1
     });
-    expect(getProgress(cleanReport.value, OBJECTIVE_REPEATABLE).requirementProgress).toEqual({
+    expect(getProgress(qualifyingReport.value, OBJECTIVE_REPEATABLE).requirementProgress).toEqual({
       "operate-clean-repeatable-days": 1
     });
 

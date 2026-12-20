@@ -309,7 +309,7 @@ export const actOneObjectives = [
       placeholderRequirement(
         "operate-clean-repeatable-days",
         "maintain-reliability",
-        "Operate three scheduled days with no canceled flights.",
+        "Operate three scheduled days at or above the reliability target.",
         3
       )
     ],
