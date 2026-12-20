@@ -68,6 +68,28 @@ export {
   isContentVisible,
   isFeatureUnlocked
 } from "./progression/unlocks.js";
+export {
+  COMMUTER_CERTIFICATION_APPLIED_FLAG,
+  COMMUTER_CERTIFICATION_DECISION_ID,
+  COMMUTER_CERTIFICATION_DECISION_OBJECTIVE_ID,
+  COMMUTER_CERTIFICATION_PATH_UNLOCK_ID,
+  COMMUTER_CERTIFICATION_RELIABILITY_OBJECTIVE_ID,
+  COMMUTER_CERTIFICATION_RELIABILITY_TARGET,
+  COMMUTER_CERTIFICATION_WAITING_FLAG,
+  evaluateCommuterCertificationReadiness,
+  recordCommuterCertificationDecision
+} from "./progression/commuterCertification";
+export type {
+  CommuterCertificationCheck,
+  CommuterCertificationCheckId,
+  CommuterCertificationDecisionChoice,
+  CommuterCertificationDecisionError,
+  CommuterCertificationDecisionFailure,
+  CommuterCertificationDecisionResult,
+  CommuterCertificationDecisionSuccess,
+  CommuterCertificationReadiness,
+  CommuterCertificationUnmetCheck
+} from "./progression/commuterCertification";
 
 const starterAircraftManufacturersCatalog = z
   .array(aircraftManufacturerSchema)
