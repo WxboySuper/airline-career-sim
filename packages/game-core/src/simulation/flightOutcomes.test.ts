@@ -75,6 +75,33 @@ describe("simulateScheduledFlightOutcomesForDay", () => {
     expect(poorCancellations).toBeGreaterThan(reliableCancellations);
   });
 
+  it("keeps low-condition available aircraft schedulable but raises mechanical cancellation risk", () => {
+    const save = createScheduledSave();
+    const lowConditionSave = {
+      ...save,
+      aircraft: save.aircraft.map((aircraft) => ({ ...aircraft, condition: 0 }))
+    };
+    const randomSource = () => 0.15;
+
+    const healthy = simulateScheduledFlightOutcomesForDay({
+      save,
+      operatingDate: "2026-05-11",
+      randomSource
+    });
+    const lowCondition = simulateScheduledFlightOutcomesForDay({
+      save: lowConditionSave,
+      operatingDate: "2026-05-11",
+      randomSource
+    });
+
+    expect(healthy.outcomes[0]?.operated).toBe(true);
+    expect(lowCondition.readinessErrors).toEqual([]);
+    expect(lowCondition.outcomes[0]).toMatchObject({
+      operated: false,
+      cancellationReason: "mechanical-failure"
+    });
+  });
+
   it("delays poor-condition aircraft more often than reliable aircraft", () => {
     const save = createScheduledSave();
     const aircraft = save.aircraft[0];
