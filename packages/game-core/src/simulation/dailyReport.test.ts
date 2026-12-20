@@ -103,6 +103,50 @@ describe("buildDailyOperationsReport", () => {
     expect(report.aircraftConditionChanges[0]?.change).toBeLessThan(0);
   });
 
+  it("matches tagged finance transactions to flights when transaction order differs", () => {
+    const save = createSave();
+    const first = makeOutcome(save, { operated: true });
+    const second = { ...first, flightId: `${first.flightId}:second` as typeof first.flightId };
+    const financialResult = applyFlightFinancialOutcomes(save, [first]);
+    const generated = financialResult.financeState.transactionHistory.slice(
+      save.financeState.transactionHistory.length
+    );
+    const [firstRevenue, firstFuel, firstMaintenance] = generated;
+    if (!firstRevenue || !firstFuel || !firstMaintenance)
+      throw new Error("Flight transactions are missing.");
+    const secondTransactions = [
+      { ...firstRevenue, id: "passenger-revenue:second", amount: 900, flightId: second.flightId },
+      { ...firstFuel, id: "fuel:second", amount: -200, flightId: second.flightId },
+      { ...firstMaintenance, id: "maintenance:second", amount: -30, flightId: second.flightId }
+    ];
+    const report = buildDailyOperationsReport({
+      date: "2026-05-11",
+      flightOutcomes: [first, second],
+      saveBefore: save,
+      financialResult: {
+        ...financialResult,
+        financeState: {
+          ...financialResult.financeState,
+          transactionHistory: [
+            ...save.financeState.transactionHistory,
+            ...secondTransactions,
+            { ...firstRevenue, flightId: first.flightId },
+            { ...firstFuel, flightId: first.flightId },
+            { ...firstMaintenance, flightId: first.flightId }
+          ]
+        }
+      },
+      wearResult: financialResult
+    });
+
+    expect(report.flights[0]).toMatchObject({
+      revenue: firstRevenue.amount,
+      operatingCost: Math.abs(firstFuel.amount),
+      maintenanceCost: Math.abs(firstMaintenance.amount)
+    });
+    expect(report.flights[1]).toMatchObject({ revenue: 900, operatingCost: 200, maintenanceCost: 30 });
+  });
+
   it("returns zero totals and no events or condition changes for an empty day", () => {
     const save = createSave();
     const report = buildReport(save, []);
