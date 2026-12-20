@@ -1,0 +1,25 @@
+packages/game-core/src/scheduling/timing.test.ts
+  s_7d099614c82177::t_7ecfc0ba682d37 1-137,139-143
+  s_7d099614c82177::t_d209bf3eda39eb 138
+packages/game-core/src/index.ts
+  s_7d099614c82177::t_48a6e3a3cc6e42 93-107
+packages/game-core/src/scheduling/timing.ts
+  s_7d099614c82177::t_62a09344de4bb4 1-35,37-99,101-129
+  s_7d099614c82177::t_d209bf3eda39eb 36,100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8181cba25d0283c69eac74ebbfef610926f9725d",
+  "prompts": {},
+  "sessions": {
+    "s_7d099614c82177": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b484e46ffepPcChEdjhucmgZ",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
