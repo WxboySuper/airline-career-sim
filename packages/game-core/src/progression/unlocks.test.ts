@@ -18,7 +18,9 @@ describe("objective unlocks", () => {
     const updated = applyObjectiveUnlocks(save, objective);
     expect(updated.airline.featureUnlocks).toContain(objective.rewards.unlockIds[0]);
     expect(updated.featureUnlocks.find((item) => item.id === objective.rewards.unlockIds[0])?.unlockedAt).toBe(save.currentGameTime);
-    expect(applyObjectiveUnlocks(updated, objective).airline.featureUnlocks).toEqual(updated.airline.featureUnlocks);
+    const twice = applyObjectiveUnlocks({ ...updated, currentGameTime: "2026-05-05T08:00:00.000-05:00" }, objective);
+    expect(twice.airline.featureUnlocks).toEqual(updated.airline.featureUnlocks);
+    expect(twice.featureUnlocks).toEqual(updated.featureUnlocks);
   });
 
   it("shows content only when every required unlock is present", () => {
