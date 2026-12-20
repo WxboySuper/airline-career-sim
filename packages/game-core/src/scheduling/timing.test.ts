@@ -4,7 +4,8 @@ import {
   DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES,
   DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES,
   calculateBlockTimeMinutes,
-  calculateMinimumTurnTimeMinutes
+  calculateMinimumTurnTimeMinutes,
+  estimateBlockTimeMinutes
 } from "../index";
 
 describe("scheduled flight block time", () => {
@@ -100,6 +101,21 @@ describe("scheduled flight block time", () => {
         }
       });
     }
+  });
+});
+
+describe("legacy scheduled flight block time estimation", () => {
+  it("delegates normal, custom buffer, rounding, and negative buffer cases", () => {
+    expect(estimateBlockTimeMinutes(120, 120)).toBe(72);
+    expect(estimateBlockTimeMinutes(90, 120, 20)).toBe(65);
+    expect(estimateBlockTimeMinutes(100, 130, 0)).toBe(47);
+    expect(estimateBlockTimeMinutes(10, 120, -5)).toBe(5);
+  });
+
+  it("keeps the legacy fallback for inputs rejected by the structured helper", () => {
+    expect(estimateBlockTimeMinutes(0, 120)).toBe(12);
+    expect(estimateBlockTimeMinutes(120, 0)).toBe(Number.POSITIVE_INFINITY);
+    expect(estimateBlockTimeMinutes(120, 120, Number.NaN)).toBeNaN();
   });
 });
 
