@@ -258,14 +258,16 @@ const evaluateReliableDaysCheck = (save: SaveGame): EvaluatedCheck => {
 };
 
 /**
- * Evaluates the airline reliability score against the certification target.
+ * Evaluates the airline reliability score against the reliability requirement threshold,
+ * falling back to the certification target when the objective or threshold is missing.
  *
  * @param save - Save state to inspect.
  * @returns Evaluated reliability target check.
  */
 const evaluateReliabilityTargetCheck = (save: SaveGame): EvaluatedCheck => {
+  const requirement = findRequirementByType(findReliabilityObjective(save), "maintain-reliability");
   const currentValue = save.airline.reliability;
-  const targetValue = COMMUTER_CERTIFICATION_RELIABILITY_TARGET;
+  const targetValue = requirement?.thresholdPercent ?? COMMUTER_CERTIFICATION_RELIABILITY_TARGET;
   return buildCheck({
     id: "reliability-target",
     requirement: `Maintain airline reliability at or above ${targetValue}.`,

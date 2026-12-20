@@ -257,6 +257,36 @@ describe("commuter certification readiness", () => {
     ]);
   });
 
+  it("reads the reliability target threshold from the objective requirement when present", () => {
+    const readySave = createReadySave();
+    const raisedThreshold: SaveGame = {
+      ...readySave,
+      objectives: readySave.objectives.map((objective) =>
+        objective.id === RELIABILITY_OBJECTIVE_ID
+          ? {
+              ...objective,
+              requirements: objective.requirements.map((requirement) =>
+                requirement.type === "maintain-reliability"
+                  ? { ...requirement, thresholdPercent: 90 }
+                  : requirement
+              )
+            }
+          : objective
+      )
+    };
+
+    const readiness = evaluateCommuterCertificationReadiness(withReliability(raisedThreshold, 89));
+
+    expect(readiness.ready).toBe(false);
+    expect(readiness.unmetChecks).toContainEqual({
+      id: "reliability-target",
+      requirement: "Maintain airline reliability at or above 90.",
+      reason: "Raise airline reliability to at least 90 before applying (current: 89).",
+      currentValue: 89,
+      targetValue: 90
+    });
+  });
+
   it("blocks readiness when cash or recorded cash reserve progress is insufficient", () => {
     const readySave = createReadySave();
     const noCashReadiness = evaluateCommuterCertificationReadiness(withCash(readySave, 0));

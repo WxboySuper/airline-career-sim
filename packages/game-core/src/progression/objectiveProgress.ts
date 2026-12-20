@@ -9,7 +9,6 @@ import {
   type OperatingDayInput
 } from "../simulation/operatingDays";
 import type { ScheduledFlightOutcome } from "../simulation/types";
-import { COMMUTER_CERTIFICATION_RELIABILITY_TARGET } from "./commuterCertification";
 import {
   fail,
   findObjective,
@@ -23,17 +22,18 @@ import {
 /** Input describing the simulated operations used to update active objective progress. */
 export type ManualOperationsObjectiveProgressInput = OperatingDayInput;
 
+const DEFAULT_OBJECTIVE_RELIABILITY_THRESHOLD_PERCENT = 100;
+
 /** Aggregated operational facts applied to active objective requirements. */
 type OperationsProgressSummary = {
   completedOperatingPeriods: number;
-  reliableOperatingDays: number;
+  dailyReliabilityPercents: number[];
   currentCash: number;
 };
 
 /**
  * Aggregates operating day facts into the counts used by operational requirements.
- * An operating day is reliable when its shared daily reliability percentage meets or exceeds
- * the commuter certification reliability target.
+ * Keeps the shared daily reliability percentage for each day that had scheduled flights.
  *
  * @param days - Operating day facts from the simulated operations.
  * @param currentCash - Current cash balance after the simulated operations.
@@ -44,18 +44,39 @@ const buildOperationsProgressSummary = (
   currentCash: number
 ): OperationsProgressSummary => {
   let completedOperatingPeriods = 0;
-  let reliableOperatingDays = 0;
+  const dailyReliabilityPercents: number[] = [];
   for (const day of days) {
     if (day.operatedFlightIds.length > 0) {
       completedOperatingPeriods += 1;
     }
     const reliability = calculateDailyReliabilityPercent(day);
-    if (reliability !== undefined && reliability >= COMMUTER_CERTIFICATION_RELIABILITY_TARGET) {
-      reliableOperatingDays += 1;
+    if (reliability !== undefined) {
+      dailyReliabilityPercents.push(reliability);
     }
   }
-  return { completedOperatingPeriods, reliableOperatingDays, currentCash };
+  return { completedOperatingPeriods, dailyReliabilityPercents, currentCash };
 };
+
+/**
+ * Resolves the reliability percentage threshold for a maintain-reliability requirement.
+ * Requirements without an explicit threshold require a clean 100 percent day.
+ *
+ * @param requirement - Requirement being evaluated.
+ * @returns Whole percentage from 0 to 100.
+ */
+const resolveReliabilityThresholdPercent = (
+  requirement: CareerObjective["requirements"][number]
+): number => requirement.thresholdPercent ?? DEFAULT_OBJECTIVE_RELIABILITY_THRESHOLD_PERCENT;
+
+/**
+ * Counts days whose daily reliability percentage reaches the given threshold.
+ *
+ * @param summary - Aggregated operational progress summary.
+ * @param thresholdPercent - Whole percentage from 0 to 100.
+ * @returns Number of qualifying operating days.
+ */
+const countReliableDays = (summary: OperationsProgressSummary, thresholdPercent: number): number =>
+  summary.dailyReliabilityPercents.filter((reliability) => reliability >= thresholdPercent).length;
 
 /**
  * Calculates the next value for one requirement based on the day's operations.
@@ -75,7 +96,10 @@ const nextRequirementValue = (
     case "run-operating-period":
       return Math.min(targetValue, currentValue + summary.completedOperatingPeriods);
     case "maintain-reliability":
-      return Math.min(targetValue, currentValue + summary.reliableOperatingDays);
+      return Math.min(
+        targetValue,
+        currentValue + countReliableDays(summary, resolveReliabilityThresholdPercent(requirement))
+      );
     case "reach-cash-reserve":
       return summary.currentCash >= targetValue ? targetValue : 0;
     default:
@@ -107,8 +131,8 @@ const applyOperationsProgressToObjective = (
 /**
  * Updates requirement progress for active objectives from simulated operations. Operated
  * operating days advance run-operating-period requirements. Operating days whose shared daily
- * reliability percentage meets or exceeds the commuter certification reliability target advance
- * maintain-reliability requirements, and current cash at or above the requirement target
+ * reliability percentage meets or exceeds the requirement's thresholdPercent (default 100)
+ * advance maintain-reliability requirements, and current cash at or above the requirement target
  * fulfills reach-cash-reserve requirements. Progress is capped at each requirement target.
  *
  * The function is pure and never completes objectives, applies rewards or unlocks, or changes
