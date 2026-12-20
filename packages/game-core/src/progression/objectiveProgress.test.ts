@@ -382,6 +382,44 @@ describe("objective progress from manual operations", () => {
     });
   });
 
+  it("requires cash to meet or exceed the requirement target", () => {
+    const baseSave = withActiveObjectives(createSave(), [OBJECTIVE_RELIABILITY]);
+    const highTargetSave: SaveGame = {
+      ...baseSave,
+      objectives: baseSave.objectives.map((objective) =>
+        objective.id === OBJECTIVE_RELIABILITY
+          ? {
+              ...objective,
+              requirements: objective.requirements.map((requirement) =>
+                requirement.id === "retain-positive-cash"
+                  ? { ...requirement, targetValue: 50000 }
+                  : requirement
+              )
+            }
+          : objective
+      )
+    };
+
+    const belowTarget = updateObjectiveProgressFromFlightOutcomes(withCash(highTargetSave, 1), [
+      makeOutcome({ operated: true })
+    ]);
+    const atTarget = updateObjectiveProgressFromFlightOutcomes(withCash(highTargetSave, 50000), [
+      makeOutcome({ operated: true })
+    ]);
+
+    if (!belowTarget.ok || !atTarget.ok) {
+      throw new Error("Cash reserve target update failed unexpectedly.");
+    }
+    expect(getProgress(belowTarget.value, OBJECTIVE_RELIABILITY).requirementProgress).toEqual({
+      "operate-reliable-scheduled-service": 1,
+      "retain-positive-cash": 0
+    });
+    expect(getProgress(atTarget.value, OBJECTIVE_RELIABILITY).requirementProgress).toEqual({
+      "operate-reliable-scheduled-service": 1,
+      "retain-positive-cash": 50000
+    });
+  });
+
   it("defaults missing requirement targets to one and initializes missing progress keys", () => {
     const baseSave = withActiveObjectives(createSave(), [OBJECTIVE_RUN_PERIOD]);
     const objectiveWithMissingKeys = withRequirementProgress(baseSave, OBJECTIVE_RUN_PERIOD, {
