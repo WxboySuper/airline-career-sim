@@ -1,10 +1,4 @@
-import { aircraftTypes, starterAirports } from "@airline-career-sim/game-data";
-import {
-  aircraftTypeIdSchema,
-  contractIdSchema,
-  contractSchema,
-  userIdSchema
-} from "@airline-career-sim/shared";
+import { contractIdSchema, contractSchema, userIdSchema } from "@airline-career-sim/shared";
 import type { Contract, ContractId, SaveGame } from "@airline-career-sim/shared";
 import { createNewAirlineSave } from "../index.js";
 
@@ -50,16 +44,6 @@ export const makeContract = (overrides: Partial<Contract> = {}): Contract => ({
 });
 
 /**
- * Looks up the starter aircraft type ID in the game data.
- *
- * @returns The starter aircraft type ID, or undefined when the data has none.
- */
-const starterAircraftTypeId = () => {
-  const starter = aircraftTypes.find((item) => item.starterAircraft);
-  return starter ? aircraftTypeIdSchema.parse(starter.id) : undefined;
-};
-
-/**
  * Builds a fresh Act 1 save at the fixture time, holding the given contracts.
  *
  * @param contracts - Contracts to place on the save.
@@ -71,8 +55,6 @@ export const makeSave = (contracts: readonly Contract[]): SaveGame => {
     airlineName: "Cedar Valley Air",
     airlineCode: "CVA",
     founderName: "Local Founder",
-    starterAirportId: starterAirports[0]?.id,
-    starterAircraftTypeId: starterAircraftTypeId(),
     simulationPaceId: "standard",
     difficulty: "standard",
     createdAt: SAVE_TIME,
