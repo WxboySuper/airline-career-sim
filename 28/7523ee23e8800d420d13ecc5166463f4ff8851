@@ -1,0 +1,27 @@
+packages/game-core/src/progression/objectiveProgress.test.ts
+  s_80db40f9266d1d::t_1cf53493b3e3cc 483
+  s_80db40f9266d1d::t_4cdbc04899afbc 236
+  s_80db40f9266d1d::t_2fa1157c1cd319 282-320,333,335-339,342-363,383-420
+  s_80db40f9266d1d::t_d91beb02ac3990 453,470
+  s_80db40f9266d1d::t_67480f40ceea63 275-281,421-431
+packages/shared/src/index.test.ts
+  s_80db40f9266d1d::t_223a213182c742 10,424-449
+packages/game-data/src/actOneContent.test.ts
+  s_80db40f9266d1d::t_77f2698bc5bd86 123-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "287523ee23e8800d420d13ecc5166463f4ff8851",
+  "prompts": {},
+  "sessions": {
+    "s_80db40f9266d1d": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b0a835cffewqvP7o6EbK9c7P",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
