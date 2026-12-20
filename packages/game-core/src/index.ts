@@ -925,6 +925,9 @@ export type {
   RandomSource,
   ScheduledFlightOutcome
 } from "./simulation/types";
+export { acceptContract } from "./contracts/acceptance";
+export type { ContractAcceptanceError, ContractAcceptanceResult } from "./contracts/acceptance";
+export { findContract, isContractActive, listActiveContracts } from "./contracts/state";
 export { canOpenRoute, evaluateRouteAuthority } from "./routes/authority";
 export type {
   AuthorityInsufficientError,
