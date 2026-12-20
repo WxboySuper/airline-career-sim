@@ -1,0 +1,21 @@
+packages/game-core/src/routes/eligibility.ts
+  s_e85b3267c47721::t_55df26f261af47 80-81
+  s_e85b3267c47721::t_b8d97918560880 76-79,82
+  s_e85b3267c47721::t_2fa76646315034 84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b0170eb6bdfc769379934baea8b0b669db7a53f0",
+  "prompts": {},
+  "sessions": {
+    "s_e85b3267c47721": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "361ed9e8-e9d5-43b1-8fc0-9c45bf571c1e",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
