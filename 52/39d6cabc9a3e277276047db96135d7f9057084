@@ -1,0 +1,38 @@
+packages/game-core/src/simulation/operatingDays.ts
+  s_80db40f9266d1d::t_dd1a90c4bfed96 1-112
+packages/game-data/src/actOneContent.ts
+  s_80db40f9266d1d::t_4414a7f8c54df1 312
+packages/game-core/src/contracts/progress.test.ts
+  s_80db40f9266d1d::t_5224813a6c2cef 415-431
+  s_80db40f9266d1d::t_ccc68553f9d7ce 162,165-177
+packages/game-core/src/simulation/operatingDays.test.ts
+  s_80db40f9266d1d::t_ccaa782f8af903 3-7
+  s_80db40f9266d1d::t_25dbc19797850c 1-2,8-186
+packages/game-core/src/contracts/progress.ts
+  s_80db40f9266d1d::t_aedf6f725fd82b 101-102
+packages/game-core/src/contracts/requirementProgress.ts
+  s_80db40f9266d1d::t_85c85889352250 3-9,12,20,109,115-116
+  s_80db40f9266d1d::t_61d5e1c51a544d 84,132
+  s_80db40f9266d1d::t_df3c27788e17cb 76-77,85-93
+packages/game-core/src/progression/objectiveProgress.ts
+  s_80db40f9266d1d::t_91d275b2f3b9d8 4-10,12,24,29,34-36,38,43,47-49,51-54,57,73,78,108-112
+packages/game-core/src/progression/objectiveProgress.test.ts
+  s_80db40f9266d1d::t_794121e5281ea5 353-365
+  s_80db40f9266d1d::t_217c58b432f209 369,373-374,376,379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5239d6cabc9a3e277276047db96135d7f9057084",
+  "prompts": {},
+  "sessions": {
+    "s_80db40f9266d1d": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b0a835cffewqvP7o6EbK9c7P",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
