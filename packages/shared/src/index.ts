@@ -1,4 +1,4 @@
-import { z } from "zod";
+import { z, type RefinementCtx } from "zod";
 
 export * from "./saveRepository";
 
@@ -344,19 +344,175 @@ export type AcquisitionType = z.infer<typeof acquisitionTypeSchema>;
 const isPartnerAcquisitionType = (acquisitionType: AcquisitionType) =>
   acquisitionType === "partner-owned" || acquisitionType === "partner-financed";
 
+const legalOwnerSchema = z.enum(["player-airline", "lessor", "partner-airline"]);
+const paymentResponsiblePartySchema = z.enum([
+  "player-airline",
+  "partner-airline",
+  "shared",
+  "none"
+]);
+type LegalOwner = z.infer<typeof legalOwnerSchema>;
+type PaymentResponsibleParty = z.infer<typeof paymentResponsiblePartySchema>;
+
+type AcquisitionRule = {
+  allowedLegalOwners?: readonly LegalOwner[];
+  allowedPaymentResponsibleParties?: readonly PaymentResponsibleParty[];
+  requiresPositiveUpfrontCost?: boolean;
+  monthlyPayment?: "positive" | "zero";
+  separation?: {
+    canBeRetainedAfterSeparation: boolean;
+    mustReturnOnSeparation: boolean;
+  };
+};
+
+/** Per-acquisition-type consistency rules for costs, ownership, and separation flags. */
+const acquisitionRules: Record<AcquisitionType, AcquisitionRule> = {
+  "starting-aircraft": {
+    allowedLegalOwners: ["player-airline"],
+    allowedPaymentResponsibleParties: ["player-airline"],
+    requiresPositiveUpfrontCost: true,
+    monthlyPayment: "zero",
+    separation: { canBeRetainedAfterSeparation: true, mustReturnOnSeparation: false }
+  },
+  "new-purchase": {
+    allowedLegalOwners: ["player-airline"],
+    allowedPaymentResponsibleParties: ["player-airline"],
+    requiresPositiveUpfrontCost: true,
+    monthlyPayment: "zero",
+    separation: { canBeRetainedAfterSeparation: true, mustReturnOnSeparation: false }
+  },
+  "used-purchase": {
+    allowedLegalOwners: ["player-airline"],
+    allowedPaymentResponsibleParties: ["player-airline"],
+    requiresPositiveUpfrontCost: true,
+    monthlyPayment: "zero",
+    separation: { canBeRetainedAfterSeparation: true, mustReturnOnSeparation: false }
+  },
+  "operating-lease": {
+    allowedLegalOwners: ["lessor"],
+    allowedPaymentResponsibleParties: ["player-airline"],
+    monthlyPayment: "positive",
+    separation: { canBeRetainedAfterSeparation: false, mustReturnOnSeparation: true }
+  },
+  "wet-lease": {
+    allowedLegalOwners: ["lessor"],
+    allowedPaymentResponsibleParties: ["player-airline"],
+    monthlyPayment: "positive",
+    separation: { canBeRetainedAfterSeparation: false, mustReturnOnSeparation: true }
+  },
+  "finance-lease": {
+    allowedLegalOwners: ["player-airline"],
+    allowedPaymentResponsibleParties: ["player-airline"],
+    monthlyPayment: "positive",
+    separation: { canBeRetainedAfterSeparation: true, mustReturnOnSeparation: false }
+  },
+  "partner-owned": {
+    allowedLegalOwners: ["partner-airline"],
+    allowedPaymentResponsibleParties: ["partner-airline", "shared", "none"]
+  },
+  "partner-financed": {}
+};
+
+type OwnershipSemantics = {
+  acquisitionType: AcquisitionType;
+  legalOwner: LegalOwner;
+  paymentResponsibleParty: PaymentResponsibleParty;
+  monthlyPayment: number;
+  canBeRetainedAfterSeparation: boolean;
+  mustReturnOnSeparation: boolean;
+};
+
+/**
+ * Validates ownership, payment responsibility, and separation metadata for an acquisition type.
+ *
+ * @param value - Ownership metadata to validate.
+ * @param ctx - Zod refinement context used to report actionable issues.
+ */
+const validateOwnershipSemantics = (value: OwnershipSemantics, ctx: RefinementCtx) => {
+  const rule = acquisitionRules[value.acquisitionType];
+
+  if (
+    rule.allowedLegalOwners &&
+    !rule.allowedLegalOwners.some((owner) => owner === value.legalOwner)
+  ) {
+    ctx.addIssue({
+      code: "custom",
+      path: ["legalOwner"],
+      message:
+        `${value.acquisitionType} requires legalOwner to be one of: ` +
+        `${rule.allowedLegalOwners.join(", ")}.`
+    });
+  }
+
+  if (
+    rule.allowedPaymentResponsibleParties &&
+    !rule.allowedPaymentResponsibleParties.some((party) => party === value.paymentResponsibleParty)
+  ) {
+    ctx.addIssue({
+      code: "custom",
+      path: ["paymentResponsibleParty"],
+      message:
+        `${value.acquisitionType} requires paymentResponsibleParty to be one of: ` +
+        `${rule.allowedPaymentResponsibleParties.join(", ")}.`
+    });
+  }
+
+  if (rule.separation) {
+    if (value.canBeRetainedAfterSeparation !== rule.separation.canBeRetainedAfterSeparation) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["canBeRetainedAfterSeparation"],
+        message:
+          `${value.acquisitionType} requires canBeRetainedAfterSeparation to be ` +
+          `${rule.separation.canBeRetainedAfterSeparation}.`
+      });
+    }
+    if (value.mustReturnOnSeparation !== rule.separation.mustReturnOnSeparation) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["mustReturnOnSeparation"],
+        message:
+          `${value.acquisitionType} requires mustReturnOnSeparation to be ` +
+          `${rule.separation.mustReturnOnSeparation}.`
+      });
+    }
+  }
+
+  if (value.canBeRetainedAfterSeparation && value.mustReturnOnSeparation) {
+    ctx.addIssue({
+      code: "custom",
+      path: ["mustReturnOnSeparation"],
+      message: "Aircraft cannot be both retained and returned on separation."
+    });
+  }
+
+  if (value.paymentResponsibleParty === "none" && value.monthlyPayment > 0) {
+    ctx.addIssue({
+      code: "custom",
+      path: ["paymentResponsibleParty"],
+      message: "Monthly payments require a responsible party."
+    });
+  }
+};
+
 /**
  * Schema for aircraft acquisition options.
  *
  * Models the various ways an aircraft can be acquired (purchase, lease, partner-financed, etc.).
  * Describes key fields and their relationships:
- * - `legalOwner`: Who legally owns the aircraft (player, lessor, or partner).
- * - `paymentResponsibleParty`: Who is responsible for monthly payments.
+ * - `legalOwner`: Who legally owns the aircraft (player, lessor, or partner) and must match the
+ *   acquisition type.
+ * - `paymentResponsibleParty`: Who is responsible for monthly payments and must match the
+ *   acquisition type and payment amount.
  * - `operationalControl`: Who has control over scheduling and operations.
  * - `partnerId` / `partnerContractId`: References for partner-connected ownership.
  * - `restrictedToContractIds`: List of contract IDs the aircraft is restricted to (defaults to []).
  * - `canBeRetainedAfterSeparation`: Whether the player keeps the aircraft after partner separation.
  * - `mustReturnOnSeparation`: Whether the aircraft must be returned upon separation.
  * - `buyoutPrice`: Optional cost to buy out a lease or partner share.
+ *
+ * Purchases require a positive upfront cost and no monthly payment. Leases require a positive
+ * monthly payment. Separation flags must not contradict each other.
  *
  * Defines the {@link AcquisitionOption} type via `z.infer`.
  */
@@ -369,8 +525,8 @@ export const acquisitionOptionSchema = z
     condition: scoreSchema.optional(),
     cabinCondition: scoreSchema.optional(),
     reliabilityModifier: z.number().int().min(-50).max(50).optional(),
-    legalOwner: z.enum(["player-airline", "lessor", "partner-airline"]),
-    paymentResponsibleParty: z.enum(["player-airline", "partner-airline", "shared", "none"]),
+    legalOwner: legalOwnerSchema,
+    paymentResponsibleParty: paymentResponsiblePartySchema,
     operationalControl: z.enum(["player-airline", "partner-airline", "shared"]),
     partnerId: z.string().min(1).optional(),
     partnerContractId: contractIdSchema.optional(),
@@ -379,20 +535,57 @@ export const acquisitionOptionSchema = z
     buyoutPrice: positiveMoneySchema.optional(),
     mustReturnOnSeparation: z.boolean()
   })
-  .refine(
-    (option) => !isPartnerAcquisitionType(option.acquisitionType) || Boolean(option.partnerId),
-    {
-      message: "Partner acquisitions require a partnerId.",
-      path: ["partnerId"]
+  .superRefine((option, ctx) => {
+    if (isPartnerAcquisitionType(option.acquisitionType) && !option.partnerId) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["partnerId"],
+        message: "Partner acquisitions require a partnerId."
+      });
     }
-  );
+
+    const rule = acquisitionRules[option.acquisitionType];
+    if (rule.requiresPositiveUpfrontCost && option.upfrontCost <= 0) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["upfrontCost"],
+        message: `${option.acquisitionType} requires a positive upfrontCost.`
+      });
+    }
+
+    if (rule.monthlyPayment === "positive" && option.monthlyPayment <= 0) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["monthlyPayment"],
+        message: `${option.acquisitionType} requires a positive monthlyPayment.`
+      });
+    }
+
+    if (rule.monthlyPayment === "zero" && option.monthlyPayment !== 0) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["monthlyPayment"],
+        message:
+          `${option.acquisitionType} must not include a monthlyPayment; ` +
+          "use finance-lease for financed payments."
+      });
+    }
+
+    validateOwnershipSemantics(option, ctx);
+  });
 export type AcquisitionOption = z.infer<typeof acquisitionOptionSchema>;
 
+/**
+ * Schema for the ownership metadata stored on an aircraft instance.
+ *
+ * Applies the same acquisition-type ownership, payment responsibility, and separation rules as
+ * {@link acquisitionOptionSchema}.
+ */
 export const ownershipControlSchema = z
   .object({
     acquisitionType: acquisitionTypeSchema,
-    legalOwner: z.enum(["player-airline", "lessor", "partner-airline"]),
-    paymentResponsibleParty: z.enum(["player-airline", "partner-airline", "shared", "none"]),
+    legalOwner: legalOwnerSchema,
+    paymentResponsibleParty: paymentResponsiblePartySchema,
     operationalControl: z.enum(["player-airline", "partner-airline", "shared"]),
     partnerId: z.string().min(1).optional(),
     partnerContractId: contractIdSchema.optional(),
@@ -401,14 +594,17 @@ export const ownershipControlSchema = z
     buyoutPrice: positiveMoneySchema.optional(),
     mustReturnOnSeparation: z.boolean()
   })
-  .refine(
-    (ownership) =>
-      !isPartnerAcquisitionType(ownership.acquisitionType) || Boolean(ownership.partnerId),
-    {
-      message: "Partner ownership requires a partnerId.",
-      path: ["partnerId"]
+  .superRefine((ownership, ctx) => {
+    if (isPartnerAcquisitionType(ownership.acquisitionType) && !ownership.partnerId) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["partnerId"],
+        message: "Partner ownership requires a partnerId."
+      });
     }
-  );
+
+    validateOwnershipSemantics({ ...ownership, monthlyPayment: 0 }, ctx);
+  });
 export type OwnershipControl = z.infer<typeof ownershipControlSchema>;
 
 export const aircraftInstanceSchema = z.object({

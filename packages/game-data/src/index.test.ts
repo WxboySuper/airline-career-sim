@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  acquisitionOptionSchema,
   airlineIdentitySchema,
   difficultyPresetSchema,
   financeStateSchema,
@@ -42,6 +43,7 @@ import {
   sampleSaveAirports,
   starterAirports,
   starterAirportPipeline,
+  starterAircraftTypeIds,
   rawAirportSourceStub,
   mapStarterRunwayClass
 } from "./index";
@@ -216,5 +218,90 @@ describe("sample game data", () => {
     expect(storyMessage?.sender).toBe("Maya Reyes");
     expect(roundTripped.founderProfile.name).toBe("Local Founder");
     expect(roundTripped.simulationConfig.paused).toBe(true);
+  });
+
+  it("keeps shipped aircraft acquisition options valid and economically balanced", () => {
+    const playerPurchaseBase = {
+      deliveryTimeDays: 0,
+      legalOwner: "player-airline",
+      paymentResponsibleParty: "player-airline",
+      operationalControl: "player-airline",
+      canBeRetainedAfterSeparation: true,
+      mustReturnOnSeparation: false
+    };
+
+    for (const aircraftType of aircraftTypes) {
+      const leaseUpfront = Math.round(aircraftType.monthlyLeasePrice * 2);
+
+      expect(aircraftType.purchasePrice).toBeGreaterThan(0);
+      expect(aircraftType.monthlyLeasePrice).toBeGreaterThan(0);
+      expect(leaseUpfront).toBeLessThan(aircraftType.purchasePrice);
+      expect(aircraftType.monthlyLeasePrice * 12).toBeLessThan(aircraftType.purchasePrice);
+
+      const purchaseOption = acquisitionOptionSchema.safeParse({
+        ...playerPurchaseBase,
+        acquisitionType: "new-purchase",
+        upfrontCost: aircraftType.purchasePrice,
+        monthlyPayment: 0,
+        deliveryTimeDays: aircraftType.deliveryTimeDays
+      });
+      expect(purchaseOption.success).toBe(true);
+
+      const leaseOption = acquisitionOptionSchema.safeParse({
+        acquisitionType: "operating-lease",
+        upfrontCost: leaseUpfront,
+        monthlyPayment: aircraftType.monthlyLeasePrice,
+        deliveryTimeDays: Math.max(14, Math.ceil(aircraftType.deliveryTimeDays * 0.2)),
+        condition: 92,
+        cabinCondition: 88,
+        reliabilityModifier: 1,
+        legalOwner: "lessor",
+        paymentResponsibleParty: "player-airline",
+        operationalControl: "player-airline",
+        canBeRetainedAfterSeparation: false,
+        mustReturnOnSeparation: true
+      });
+      expect(leaseOption.success).toBe(true);
+
+      const financeLeaseOption = acquisitionOptionSchema.safeParse({
+        acquisitionType: "finance-lease",
+        upfrontCost: leaseUpfront,
+        monthlyPayment: aircraftType.monthlyLeasePrice,
+        deliveryTimeDays: Math.max(14, Math.ceil(aircraftType.deliveryTimeDays * 0.2)),
+        legalOwner: "player-airline",
+        paymentResponsibleParty: "player-airline",
+        operationalControl: "player-airline",
+        canBeRetainedAfterSeparation: true,
+        mustReturnOnSeparation: false
+      });
+      expect(financeLeaseOption.success).toBe(true);
+    }
+
+    const starterTypes = aircraftTypes.filter((aircraftType) =>
+      starterAircraftTypeIds.includes(aircraftType.id)
+    );
+    expect(starterTypes).toHaveLength(starterAircraftTypeIds.length);
+
+    for (const aircraftType of starterTypes) {
+      expect(aircraftType.starterAircraft).toBe(true);
+      expect(aircraftType.starterProfile).toBeDefined();
+
+      const starterUpfront = Math.round(aircraftType.purchasePrice * 0.58);
+      const leaseUpfront = Math.round(aircraftType.monthlyLeasePrice * 2);
+      expect(starterUpfront).toBeGreaterThan(0);
+      expect(starterUpfront).toBeLessThan(aircraftType.purchasePrice);
+      expect(leaseUpfront).toBeLessThan(starterUpfront);
+
+      const starterOption = acquisitionOptionSchema.safeParse({
+        ...playerPurchaseBase,
+        acquisitionType: "starting-aircraft",
+        upfrontCost: starterUpfront,
+        monthlyPayment: 0,
+        condition: aircraftType.starterProfile?.condition,
+        cabinCondition: aircraftType.starterProfile?.cabinCondition,
+        reliabilityModifier: aircraftType.starterProfile?.reliabilityModifier
+      });
+      expect(starterOption.success).toBe(true);
+    }
   });
 });

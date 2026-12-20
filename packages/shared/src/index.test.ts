@@ -80,7 +80,7 @@ describe("shared package", () => {
     expect(aircraft.ownership.canBeRetainedAfterSeparation).toBe(true);
   });
 
-  it("validates acquisition option metadata for every supported structure", () => {
+  it("accepts a valid acquisition option for every supported structure", () => {
     expect(acquisitionTypeSchema.options).toEqual([
       "starting-aircraft",
       "new-purchase",
@@ -92,12 +92,46 @@ describe("shared package", () => {
       "partner-financed"
     ]);
 
-    expect(() =>
-      acquisitionOptionSchema.parse({
+    const baseOption = {
+      acquisitionType: "new-purchase",
+      upfrontCost: 400000,
+      monthlyPayment: 0,
+      deliveryTimeDays: 0,
+      legalOwner: "player-airline",
+      paymentResponsibleParty: "player-airline",
+      operationalControl: "player-airline",
+      canBeRetainedAfterSeparation: true,
+      mustReturnOnSeparation: false
+    };
+    const validOptions = [
+      { acquisitionType: "starting-aircraft", upfrontCost: 232000 },
+      { acquisitionType: "new-purchase" },
+      { acquisitionType: "used-purchase", upfrontCost: 250000 },
+      {
+        acquisitionType: "operating-lease",
+        upfrontCost: 17000,
+        monthlyPayment: 8500,
+        legalOwner: "lessor",
+        canBeRetainedAfterSeparation: false,
+        mustReturnOnSeparation: true
+      },
+      {
+        acquisitionType: "wet-lease",
+        upfrontCost: 20000,
+        monthlyPayment: 15000,
+        legalOwner: "lessor",
+        canBeRetainedAfterSeparation: false,
+        mustReturnOnSeparation: true
+      },
+      {
+        acquisitionType: "finance-lease",
+        upfrontCost: 30000,
+        monthlyPayment: 12000
+      },
+      {
         acquisitionType: "partner-owned",
         upfrontCost: 0,
         monthlyPayment: 0,
-        deliveryTimeDays: 0,
         legalOwner: "partner-airline",
         paymentResponsibleParty: "partner-airline",
         operationalControl: "shared",
@@ -106,8 +140,196 @@ describe("shared package", () => {
         restrictedToContractIds: ["contract:northstar-feed"],
         canBeRetainedAfterSeparation: false,
         mustReturnOnSeparation: true
-      })
-    ).not.toThrow();
+      },
+      {
+        acquisitionType: "partner-financed",
+        upfrontCost: 250000,
+        monthlyPayment: 165000,
+        paymentResponsibleParty: "shared",
+        operationalControl: "shared",
+        partnerId: "partner:northstar",
+        partnerContractId: "contract:northstar-feed",
+        restrictedToContractIds: ["contract:northstar-feed"],
+        buyoutPrice: 3600000
+      }
+    ].map((override) => ({ ...baseOption, ...override }));
+
+    for (const option of validOptions) {
+      expect(acquisitionOptionSchema.safeParse(option).success).toBe(true);
+    }
+  });
+
+  it("rejects inconsistent purchase and starting-aircraft acquisition options", () => {
+    const purchaseBase = {
+      acquisitionType: "new-purchase",
+      upfrontCost: 400000,
+      monthlyPayment: 0,
+      deliveryTimeDays: 0,
+      legalOwner: "player-airline",
+      paymentResponsibleParty: "player-airline",
+      operationalControl: "player-airline",
+      canBeRetainedAfterSeparation: true,
+      mustReturnOnSeparation: false
+    };
+
+    for (const acquisitionType of ["starting-aircraft", "new-purchase", "used-purchase"] as const) {
+      const base = { ...purchaseBase, acquisitionType };
+      expect(acquisitionOptionSchema.safeParse(base).success).toBe(true);
+
+      const zeroUpfront = acquisitionOptionSchema.safeParse({ ...base, upfrontCost: 0 });
+      expect(zeroUpfront.success).toBe(false);
+      if (!zeroUpfront.success) {
+        expect(zeroUpfront.error.issues).toContainEqual(
+          expect.objectContaining({
+            path: ["upfrontCost"],
+            message: `${acquisitionType} requires a positive upfrontCost.`
+          })
+        );
+      }
+
+      expect(acquisitionOptionSchema.safeParse({ ...base, monthlyPayment: 500 }).success).toBe(
+        false
+      );
+      expect(acquisitionOptionSchema.safeParse({ ...base, legalOwner: "lessor" }).success).toBe(
+        false
+      );
+      expect(
+        acquisitionOptionSchema.safeParse({ ...base, paymentResponsibleParty: "shared" }).success
+      ).toBe(false);
+      expect(
+        acquisitionOptionSchema.safeParse({ ...base, canBeRetainedAfterSeparation: false }).success
+      ).toBe(false);
+      expect(
+        acquisitionOptionSchema.safeParse({ ...base, mustReturnOnSeparation: true }).success
+      ).toBe(false);
+    }
+  });
+
+  it("rejects lease acquisition options with contradictory costs or ownership", () => {
+    const leaseBase = {
+      acquisitionType: "operating-lease",
+      upfrontCost: 17000,
+      monthlyPayment: 8500,
+      deliveryTimeDays: 0,
+      legalOwner: "lessor",
+      paymentResponsibleParty: "player-airline",
+      operationalControl: "player-airline",
+      canBeRetainedAfterSeparation: false,
+      mustReturnOnSeparation: true
+    };
+
+    for (const acquisitionType of ["operating-lease", "wet-lease", "finance-lease"] as const) {
+      const expectedOwner = acquisitionType === "finance-lease" ? "player-airline" : "lessor";
+      const base = {
+        ...leaseBase,
+        acquisitionType,
+        legalOwner: expectedOwner,
+        canBeRetainedAfterSeparation: acquisitionType === "finance-lease",
+        mustReturnOnSeparation: acquisitionType !== "finance-lease"
+      };
+      expect(acquisitionOptionSchema.safeParse(base).success).toBe(true);
+
+      const noMonthlyPayment = acquisitionOptionSchema.safeParse({
+        ...base,
+        monthlyPayment: 0
+      });
+      expect(noMonthlyPayment.success).toBe(false);
+      if (!noMonthlyPayment.success) {
+        expect(noMonthlyPayment.error.issues).toContainEqual(
+          expect.objectContaining({
+            path: ["monthlyPayment"],
+            message: `${acquisitionType} requires a positive monthlyPayment.`
+          })
+        );
+      }
+
+      expect(
+        acquisitionOptionSchema.safeParse({
+          ...base,
+          legalOwner: expectedOwner === "lessor" ? "player-airline" : "lessor"
+        }).success
+      ).toBe(false);
+      expect(
+        acquisitionOptionSchema.safeParse({ ...base, paymentResponsibleParty: "partner-airline" })
+          .success
+      ).toBe(false);
+      expect(
+        acquisitionOptionSchema.safeParse({
+          ...base,
+          canBeRetainedAfterSeparation: !base.canBeRetainedAfterSeparation
+        }).success
+      ).toBe(false);
+      expect(
+        acquisitionOptionSchema.safeParse({
+          ...base,
+          mustReturnOnSeparation: !base.mustReturnOnSeparation
+        }).success
+      ).toBe(false);
+    }
+  });
+
+  it("requires a partner identity and consistent roles for partner acquisitions", () => {
+    const partnerBase = {
+      acquisitionType: "partner-owned",
+      upfrontCost: 0,
+      monthlyPayment: 0,
+      deliveryTimeDays: 0,
+      legalOwner: "partner-airline",
+      paymentResponsibleParty: "partner-airline",
+      operationalControl: "shared",
+      canBeRetainedAfterSeparation: false,
+      mustReturnOnSeparation: true
+    };
+
+    for (const acquisitionType of ["partner-owned", "partner-financed"] as const) {
+      expect(acquisitionOptionSchema.safeParse({ ...partnerBase, acquisitionType }).success).toBe(
+        false
+      );
+    }
+
+    const validPartnerOwned = {
+      ...partnerBase,
+      partnerId: "partner:northstar"
+    };
+    expect(
+      acquisitionOptionSchema.safeParse({
+        ...validPartnerOwned,
+        paymentResponsibleParty: "player-airline"
+      }).success
+    ).toBe(false);
+    expect(
+      acquisitionOptionSchema.safeParse({ ...validPartnerOwned, legalOwner: "player-airline" })
+        .success
+    ).toBe(false);
+    expect(acquisitionOptionSchema.safeParse(validPartnerOwned).success).toBe(true);
+
+    const partnerFinanced = acquisitionOptionSchema.safeParse({
+      ...partnerBase,
+      acquisitionType: "partner-financed",
+      monthlyPayment: 165000,
+      paymentResponsibleParty: "none",
+      partnerId: "partner:northstar",
+      canBeRetainedAfterSeparation: true,
+      mustReturnOnSeparation: false
+    });
+    expect(partnerFinanced.success).toBe(false);
+    if (!partnerFinanced.success) {
+      expect(partnerFinanced.error.issues).toContainEqual(
+        expect.objectContaining({
+          path: ["paymentResponsibleParty"],
+          message: "Monthly payments require a responsible party."
+        })
+      );
+    }
+
+    expect(
+      acquisitionOptionSchema.safeParse({
+        ...partnerBase,
+        partnerId: "partner:northstar",
+        canBeRetainedAfterSeparation: true,
+        mustReturnOnSeparation: true
+      }).success
+    ).toBe(false);
   });
 
   it("requires a partner identity for partner-owned and partner-financed acquisitions", () => {
@@ -141,7 +363,7 @@ describe("shared package", () => {
     expect(
       acquisitionOptionSchema.safeParse({
         acquisitionType: "new-purchase",
-        upfrontCost: 0,
+        upfrontCost: 420000,
         monthlyPayment: 0,
         deliveryTimeDays: 0,
         legalOwner: "player-airline",
@@ -149,6 +371,51 @@ describe("shared package", () => {
         operationalControl: "player-airline",
         canBeRetainedAfterSeparation: true,
         mustReturnOnSeparation: false
+      }).success
+    ).toBe(true);
+  });
+
+  it("enforces ownership consistency on aircraft ownership metadata", () => {
+    const ownershipBase = {
+      acquisitionType: "starting-aircraft",
+      legalOwner: "player-airline",
+      paymentResponsibleParty: "player-airline",
+      operationalControl: "player-airline",
+      canBeRetainedAfterSeparation: true,
+      mustReturnOnSeparation: false
+    };
+
+    expect(ownershipControlSchema.safeParse(ownershipBase).success).toBe(true);
+    expect(
+      ownershipControlSchema.safeParse({ ...ownershipBase, legalOwner: "lessor" }).success
+    ).toBe(false);
+    expect(
+      ownershipControlSchema.safeParse({
+        ...ownershipBase,
+        paymentResponsibleParty: "partner-airline"
+      }).success
+    ).toBe(false);
+    expect(
+      ownershipControlSchema.safeParse({
+        ...ownershipBase,
+        mustReturnOnSeparation: true
+      }).success
+    ).toBe(false);
+    expect(
+      ownershipControlSchema.safeParse({
+        ...ownershipBase,
+        acquisitionType: "operating-lease"
+      }).success
+    ).toBe(false);
+    expect(
+      ownershipControlSchema.safeParse({
+        acquisitionType: "partner-owned",
+        legalOwner: "partner-airline",
+        paymentResponsibleParty: "partner-airline",
+        operationalControl: "partner-airline",
+        partnerId: "partner:northstar",
+        canBeRetainedAfterSeparation: false,
+        mustReturnOnSeparation: true
       }).success
     ).toBe(true);
   });
@@ -171,7 +438,7 @@ describe("shared package", () => {
     expect(() =>
       acquisitionOptionSchema.parse({
         acquisitionType: "new-purchase",
-        upfrontCost: 0,
+        upfrontCost: 420000,
         monthlyPayment: -500,
         deliveryTimeDays: 0,
         legalOwner: "player-airline",
@@ -185,7 +452,7 @@ describe("shared package", () => {
     expect(() =>
       acquisitionOptionSchema.parse({
         acquisitionType: "new-purchase",
-        upfrontCost: 0,
+        upfrontCost: 420000,
         monthlyPayment: 0,
         deliveryTimeDays: -1,
         legalOwner: "player-airline",
