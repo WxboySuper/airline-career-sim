@@ -1,0 +1,26 @@
+packages/game-core/src/index.ts
+  s_b0929ca6b4b681::t_9279c61ce49b08 760
+packages/game-core/src/progression/objectiveProgress.test.ts
+  s_b0929ca6b4b681::t_9279c61ce49b08 16,594-618
+  s_b0929ca6b4b681::t_13c0b445f557e0 619-621
+packages/game-core/src/progression/objectiveProgress.ts
+  s_b0929ca6b4b681::t_bc90e7cb60137a 282
+  s_b0929ca6b4b681::t_4fc485595835ac 253-281,283-288
+  s_b0929ca6b4b681::t_907741512b3d86 289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "399d879a74f58cdfac3cd4cfffcf589c40dd4473",
+  "prompts": {},
+  "sessions": {
+    "s_b0929ca6b4b681": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2946f-1db8-7562-931b-6c1b15a7125c",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
