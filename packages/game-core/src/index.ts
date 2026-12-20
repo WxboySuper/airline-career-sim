@@ -766,6 +766,11 @@ export { getCatchUpBlockReason, getCatchUpEligibility } from "./catchup/eligibil
 export type { CatchUpClockInput, CatchUpEligibility } from "./catchup/eligibility";
 export { calculateCatchUpDuration } from "./catchup/duration";
 export type { CatchUpDuration } from "./catchup/duration";
+export { runOperatingDay } from "./simulation/operatingDay";
+export type { OperatingDayResult } from "./simulation/operatingDay";
+export { runOperationsCatchUp } from "./catchup/run";
+export type { OperationsCatchUpValue, RunOperationsCatchUpInput } from "./catchup/run";
+export { resumeSimulation } from "./catchup/resume";
 export type {
   CatchUpBlockReason,
   CatchUpError,
