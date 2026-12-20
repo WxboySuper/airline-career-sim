@@ -1,6 +1,13 @@
 import type { CareerObjective, ObjectiveProgress, SaveGame } from "@airline-career-sim/shared";
 
 import type { DailyOperationsReport } from "../simulation/dailyReport";
+import {
+  calculateDailyReliabilityPercent,
+  collectOperatingDays,
+  resolveRequirementTarget,
+  type OperatingDay,
+  type OperatingDayInput
+} from "../simulation/operatingDays";
 import type { ScheduledFlightOutcome } from "../simulation/types";
 import {
   fail,
@@ -13,126 +20,63 @@ import {
 } from "./objectives";
 
 /** Input describing the simulated operations used to update active objective progress. */
-export type ManualOperationsObjectiveProgressInput =
-  | {
-      /** Flight outcomes from one or more simulated operating days. */
-      flightOutcomes: readonly ScheduledFlightOutcome[];
-      /** Optional daily operations report for the simulated operations. */
-      dailyReport?: DailyOperationsReport;
-    }
-  | {
-      /** Optional flight outcomes from one or more simulated operating days. */
-      flightOutcomes?: readonly ScheduledFlightOutcome[];
-      /** Daily operations report generated for a simulated operating day. */
-      dailyReport: DailyOperationsReport;
-    };
+export type ManualOperationsObjectiveProgressInput = OperatingDayInput;
 
-/** Counts for one operating day used to evaluate operational objective requirements. */
-type OperatingDayCounts = {
-  scheduledFlights: number;
-  operatedFlights: number;
-  cancelledFlights: number;
-};
+const DEFAULT_OBJECTIVE_RELIABILITY_THRESHOLD_PERCENT = 100;
 
 /** Aggregated operational facts applied to active objective requirements. */
 type OperationsProgressSummary = {
   completedOperatingPeriods: number;
-  cleanOperatingDays: number;
+  dailyReliabilityPercents: number[];
   currentCash: number;
 };
 
 /**
- * Groups flight outcomes by operating date and counts scheduled, operated, and cancelled flights.
+ * Aggregates operating day facts into the counts used by operational requirements.
+ * Keeps the shared daily reliability percentage for each day that had scheduled flights.
  *
- * @param outcomes - Flight outcomes from one or more operating days.
- * @returns Per-date operating day counts keyed by operating date.
- */
-const summarizeFlightOutcomes = (
-  outcomes: readonly ScheduledFlightOutcome[]
-): Map<string, OperatingDayCounts> => {
-  const days = new Map<string, OperatingDayCounts>();
-  for (const outcome of outcomes) {
-    const counts = days.get(outcome.operatingDate) ?? {
-      scheduledFlights: 0,
-      operatedFlights: 0,
-      cancelledFlights: 0
-    };
-    counts.scheduledFlights += 1;
-    if (outcome.operated) {
-      counts.operatedFlights += 1;
-    } else {
-      counts.cancelledFlights += 1;
-    }
-    days.set(outcome.operatingDate, counts);
-  }
-  return days;
-};
-
-/**
- * Counts operated and cancelled flights from a daily operations report.
- *
- * @param report - Daily operations report to summarize.
- * @returns Operating day counts for the report date.
- */
-const summarizeDailyReport = (report: DailyOperationsReport): OperatingDayCounts => {
-  let operatedFlights = 0;
-  let cancelledFlights = 0;
-  for (const flight of report.flights) {
-    if (flight.status === "cancelled") {
-      cancelledFlights += 1;
-    } else {
-      operatedFlights += 1;
-    }
-  }
-  return {
-    scheduledFlights: report.flights.length,
-    operatedFlights,
-    cancelledFlights
-  };
-};
-
-/**
- * Collects operating day counts from flight outcomes and an optional daily report. Flight
- * outcomes take precedence when both sources describe the same operating date.
- *
- * @param input - Simulated operations supplied for the progress update.
- * @returns Per-date operating day counts.
- */
-const collectOperatingDays = (
-  input: ManualOperationsObjectiveProgressInput
-): Map<string, OperatingDayCounts> => {
-  const days = input.flightOutcomes
-    ? summarizeFlightOutcomes(input.flightOutcomes)
-    : new Map<string, OperatingDayCounts>();
-  if (input.dailyReport && !days.has(input.dailyReport.date)) {
-    days.set(input.dailyReport.date, summarizeDailyReport(input.dailyReport));
-  }
-  return days;
-};
-
-/**
- * Aggregates operating day counts into the facts used by operational requirements.
- *
- * @param days - Per-date operating day counts.
+ * @param days - Operating day facts from the simulated operations.
  * @param currentCash - Current cash balance after the simulated operations.
  * @returns Aggregated operational progress summary.
  */
 const buildOperationsProgressSummary = (
-  days: Map<string, OperatingDayCounts>,
+  days: readonly OperatingDay[],
   currentCash: number
 ): OperationsProgressSummary => {
   let completedOperatingPeriods = 0;
-  let cleanOperatingDays = 0;
-  for (const day of days.values()) {
-    if (day.operatedFlights > 0) {
+  const dailyReliabilityPercents: number[] = [];
+  for (const day of days) {
+    if (day.operatedFlightIds.length > 0) {
       completedOperatingPeriods += 1;
-      if (day.cancelledFlights === 0) {
-        cleanOperatingDays += 1;
-      }
+    }
+    const reliability = calculateDailyReliabilityPercent(day);
+    if (reliability !== undefined) {
+      dailyReliabilityPercents.push(reliability);
     }
   }
-  return { completedOperatingPeriods, cleanOperatingDays, currentCash };
+  return { completedOperatingPeriods, dailyReliabilityPercents, currentCash };
 };
+
+/**
+ * Resolves the reliability percentage threshold for a maintain-reliability requirement.
+ * Requirements without an explicit threshold require a clean 100 percent day.
+ *
+ * @param requirement - Requirement being evaluated.
+ * @returns Whole percentage from 0 to 100.
+ */
+const resolveReliabilityThresholdPercent = (
+  requirement: CareerObjective["requirements"][number]
+): number => requirement.thresholdPercent ?? DEFAULT_OBJECTIVE_RELIABILITY_THRESHOLD_PERCENT;
+
+/**
+ * Counts days whose daily reliability percentage reaches the given threshold.
+ *
+ * @param summary - Aggregated operational progress summary.
+ * @param thresholdPercent - Whole percentage from 0 to 100.
+ * @returns Number of qualifying operating days.
+ */
+const countReliableDays = (summary: OperationsProgressSummary, thresholdPercent: number): number =>
+  summary.dailyReliabilityPercents.filter((reliability) => reliability >= thresholdPercent).length;
 
 /**
  * Calculates the next value for one requirement based on the day's operations.
@@ -147,12 +91,15 @@ const nextRequirementValue = (
   currentValue: number,
   summary: OperationsProgressSummary
 ): number => {
-  const targetValue = requirement.targetValue ?? 1;
+  const targetValue = resolveRequirementTarget(requirement.targetValue);
   switch (requirement.type) {
     case "run-operating-period":
       return Math.min(targetValue, currentValue + summary.completedOperatingPeriods);
     case "maintain-reliability":
-      return Math.min(targetValue, currentValue + summary.cleanOperatingDays);
+      return Math.min(
+        targetValue,
+        currentValue + countReliableDays(summary, resolveReliabilityThresholdPercent(requirement))
+      );
     case "reach-cash-reserve":
       return summary.currentCash >= targetValue ? targetValue : 0;
     default:
@@ -182,11 +129,11 @@ const applyOperationsProgressToObjective = (
 };
 
 /**
- * Updates requirement progress for active objectives from one day's simulated operations.
- * Operated operating days advance run-operating-period requirements, clean operating days with
- * no cancellations advance maintain-reliability requirements, and current cash at or above the
- * requirement target fulfills reach-cash-reserve requirements. Progress is capped at each
- * requirement target.
+ * Updates requirement progress for active objectives from simulated operations. Operated
+ * operating days advance run-operating-period requirements. Operating days whose shared daily
+ * reliability percentage meets or exceeds the requirement's thresholdPercent (default 100)
+ * advance maintain-reliability requirements, and current cash at or above the requirement target
+ * fulfills reach-cash-reserve requirements. Progress is capped at each requirement target.
  *
  * The function is pure and never completes objectives, applies rewards or unlocks, or changes
  * non-active objectives. Call it once per simulated day; when both flight outcomes and a daily

@@ -120,6 +120,36 @@ describe("Act 1 content foundation", () => {
     expect(unique(actOnePrivateContractTemplates.map((contract) => contract.id))).toBe(true);
   });
 
+  it("sets explicit reliability thresholds and clean-day text on the reliability objectives", () => {
+    const repeatable = actOneObjectives.find(
+      (objective) => objective.id === "objective:make-it-repeatable"
+    );
+    const scheduledReliability = actOneObjectives.find(
+      (objective) => objective.id === "objective:prove-scheduled-reliability"
+    );
+    if (!repeatable || !scheduledReliability) {
+      throw new Error("Missing Act 1 reliability objectives.");
+    }
+
+    expect(
+      repeatable.requirements.find(
+        (requirement) => requirement.id === "operate-clean-repeatable-days"
+      )
+    ).toMatchObject({
+      type: "maintain-reliability",
+      description: "Operate three scheduled days with no canceled flights.",
+      thresholdPercent: 100
+    });
+    expect(
+      scheduledReliability.requirements.find(
+        (requirement) => requirement.id === "operate-reliable-scheduled-service"
+      )
+    ).toMatchObject({
+      type: "maintain-reliability",
+      thresholdPercent: 85
+    });
+  });
+
   it("passes Act 1 cross-reference validation", () => {
     expect(validateActOneContent()).toEqual([]);
   });

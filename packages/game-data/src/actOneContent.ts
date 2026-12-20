@@ -182,18 +182,21 @@ const objectiveIds = [
  * @param type - The category of requirement (e.g., 'choose-route').
  * @param description - Human-readable requirement text.
  * @param targetValue - Optional target numeric value for the requirement.
+ * @param thresholdPercent - Optional reliability percentage threshold for objective days.
  * @returns A requirement data object.
  */
 const placeholderRequirement = (
   id: string,
   type: CareerObjective["requirements"][number]["type"],
   description: string,
-  targetValue?: number
+  targetValue?: number,
+  thresholdPercent?: number
 ) => ({
   id,
   type,
   description,
-  targetValue
+  targetValue,
+  ...(thresholdPercent === undefined ? {} : { thresholdPercent })
 });
 
 export const actOneObjectives = [
@@ -310,7 +313,8 @@ export const actOneObjectives = [
         "operate-clean-repeatable-days",
         "maintain-reliability",
         "Operate three scheduled days with no canceled flights.",
-        3
+        3,
+        100
       )
     ],
     rewards: { unlockIds: ["unlock:operations-catch-up"], nextObjectiveIds: [objectiveIds[5]] },
@@ -446,7 +450,8 @@ export const actOneObjectives = [
         "operate-reliable-scheduled-service",
         "maintain-reliability",
         "Operate five scheduled days at or above the reliability target.",
-        5
+        5,
+        85
       ),
       placeholderRequirement(
         "retain-positive-cash",

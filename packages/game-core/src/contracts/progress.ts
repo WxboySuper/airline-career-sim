@@ -98,7 +98,8 @@ const advanceAllContracts = (
  * Advances requirement progress on active contracts from one day's simulated operations.
  *
  * Operated flights on a contract's route advance `operate-route` requirements, and the lowest
- * daily operated share sets `maintain-reliability` requirements. Each target caps progress.
+ * daily reliability percentage sets `maintain-reliability` requirements. Reliability is the
+ * shared operated share rounded down, and each target caps progress.
  * Requirement types the operations cannot measure yet are left alone.
  *
  * Operated flights add to progress, so call this once per simulated day. Pass both flight outcomes

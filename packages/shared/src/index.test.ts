@@ -7,6 +7,7 @@ import {
   aircraftInstanceSchema,
   difficultySchema,
   saveGameSchema,
+  objectiveRequirementSchema,
   productName,
   ownershipControlSchema,
   simulationPaceSchema
@@ -418,6 +419,32 @@ describe("shared package", () => {
         mustReturnOnSeparation: true
       }).success
     ).toBe(true);
+  });
+
+  it("accepts optional objective reliability threshold percentages", () => {
+    const base = {
+      id: "operate-reliable-scheduled-service",
+      type: "maintain-reliability",
+      targetValue: 5,
+      description: "Operate five scheduled days at or above the reliability target."
+    };
+
+    expect(objectiveRequirementSchema.parse({ ...base, thresholdPercent: 85 })).toMatchObject({
+      thresholdPercent: 85
+    });
+    expect(objectiveRequirementSchema.parse(base)).not.toHaveProperty("thresholdPercent");
+    expect(objectiveRequirementSchema.safeParse({ ...base, thresholdPercent: 100 }).success).toBe(
+      true
+    );
+    expect(objectiveRequirementSchema.safeParse({ ...base, thresholdPercent: 101 }).success).toBe(
+      false
+    );
+    expect(objectiveRequirementSchema.safeParse({ ...base, thresholdPercent: -1 }).success).toBe(
+      false
+    );
+    expect(objectiveRequirementSchema.safeParse({ ...base, thresholdPercent: 85.5 }).success).toBe(
+      false
+    );
   });
 
   it("enforces constraints on acquisition option fields", () => {

@@ -159,19 +159,22 @@ const outcome = (
  */
 const reportFor = (
   date: string,
-  statuses: ReadonlyArray<[FlightId, boolean]>
+  statuses: ReadonlyArray<[FlightId, boolean | "delayed"]>
 ): DailyOperationsReport => ({
   date,
-  flights: statuses.map(([flightId, cancelled]) => ({
-    flightId,
-    aircraftInstanceId: aircraftInstanceIdSchema.parse("aircraft:test"),
-    status: cancelled ? "cancelled" : "completed",
-    delayMinutes: 0,
-    ...(cancelled ? { cancellationReason: "mechanical-failure" as const } : {}),
-    revenue: 0,
-    operatingCost: 0,
-    maintenanceCost: 0
-  })),
+  flights: statuses.map(([flightId, state]) => {
+    const status = state === "delayed" ? "delayed" : state ? "cancelled" : "completed";
+    return {
+      flightId,
+      aircraftInstanceId: aircraftInstanceIdSchema.parse("aircraft:test"),
+      status,
+      delayMinutes: status === "delayed" ? 20 : 0,
+      ...(status === "cancelled" ? { cancellationReason: "mechanical-failure" as const } : {}),
+      revenue: 0,
+      operatingCost: 0,
+      maintenanceCost: 0
+    };
+  }),
   totals: { revenue: 0, operatingCost: 0, maintenanceCost: 0, net: 0 },
   aircraftConditionChanges: [],
   notableEvents: []
@@ -408,6 +411,23 @@ describe("updateContractProgressFromOperations", () => {
       );
 
       expect(progressOf(next, RELIABILITY_CONTRACT)).toEqual([5]);
+    });
+
+    it("counts delayed report flights as operated and cancelled flights as not operated", () => {
+      const save = withContracts([
+        buildContract(SHUTTLE_CONTRACT, "active", [operateShuttle, reliabilityEighty])
+      ]);
+      const next = updatedSave(
+        updateContractProgressFromOperations(save, {
+          dailyReport: reportFor(DAY_ONE, [
+            [flightIdSchema.parse("flight:s1"), "delayed"],
+            [flightIdSchema.parse("flight:s2"), "delayed"],
+            [flightIdSchema.parse("flight:o1"), true]
+          ])
+        })
+      );
+
+      expect(progressOf(next, SHUTTLE_CONTRACT)).toEqual([2, 66]);
     });
   });
 

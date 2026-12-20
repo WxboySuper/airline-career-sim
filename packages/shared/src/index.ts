@@ -808,6 +808,7 @@ export const objectiveRequirementSchema = z.object({
     "apply-for-certification"
   ]),
   targetValue: z.number().nonnegative().optional(),
+  thresholdPercent: z.number().int().min(0).max(100).optional(),
   relatedContractId: contractIdSchema.optional(),
   relatedReportId: reportIdSchema.optional(),
   description: z.string().min(1)
