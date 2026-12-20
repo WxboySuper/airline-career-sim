@@ -1,0 +1,35 @@
+packages/game-core/src/routes/authority.ts
+  s_7eabb1cf6f44d6::t_74b6756fc87336 51,54
+packages/game-core/src/index.ts
+  s_7eabb1cf6f44d6::t_13bec85d161699 87,2959
+  s_7eabb1cf6f44d6::t_8733a170ca7687 40-44,490-491
+  s_7eabb1cf6f44d6::t_4628ae11af9f6c 1075
+  s_8c995192361c70::t_a6721492a280a0 39
+packages/game-core/src/catchup/stop.ts
+  s_7eabb1cf6f44d6::t_c1d109e87c054f 13-14,16
+  s_7eabb1cf6f44d6::t_205fc85ff60738 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c7d499f782b6c1f40430e12fa4e5603bb4a39ce4",
+  "prompts": {},
+  "sessions": {
+    "s_7eabb1cf6f44d6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b1e3812ffeRPW4Y2QSEH1N95",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_8c995192361c70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4035a482-506b-4a96-b4ff-eece3a76abf0",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
