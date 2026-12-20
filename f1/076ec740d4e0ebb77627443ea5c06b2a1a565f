@@ -1,0 +1,34 @@
+packages/game-core/src/progression/unlocks.test.ts
+  s_456be35bbd37ab::t_d9893df68272cb 81,84-85
+  s_456be35bbd37ab::t_fa5c012b774be8 4,25-28,37-41,45,47-51,58,62-67,72,80,82-83
+  s_456be35bbd37ab::t_ee639bd3c9b8a2 8-16,30-36,42-44,52-57,59-61,68-71
+  s_261ab9d8bf5182::t_66ff51fc414cce 46
+packages/game-core/src/progression/unlocks.ts
+  s_456be35bbd37ab::t_0532e00051f5cb 13
+  s_456be35bbd37ab::t_c021c4f6b167a8 3-4,6,14-15
+  s_456be35bbd37ab::t_ee639bd3c9b8a2 5,8-11,18-27,36-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f1076ec740d4e0ebb77627443ea5c06b2a1a565f",
+  "prompts": {},
+  "sessions": {
+    "s_261ab9d8bf5182": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6ba7af98ffehDnwlsgF76hDqH",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_456be35bbd37ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29455-7d3d-7480-8a81-643caf20f544",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
