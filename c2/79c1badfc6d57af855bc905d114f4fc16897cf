@@ -1,0 +1,20 @@
+packages/game-core/src/routes/authority.test.ts
+  s_eca929d10325a8::t_83dac35b2aacd8 101-103
+  s_eca929d10325a8::t_4f15877685902d 1-100,104-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c279c1badfc6d57af855bc905d114f4fc16897cf",
+  "prompts": {},
+  "sessions": {
+    "s_eca929d10325a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c3197f9-c674-47eb-bafa-fe4442454b36",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
