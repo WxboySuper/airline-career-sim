@@ -746,6 +746,12 @@ export type {
   ObjectiveTransitionError,
   ObjectiveTransitionResult
 } from "./progression/objectives";
+export {
+  updateObjectiveProgressFromManualOperations,
+  updateObjectiveProgressFromFlightOutcomes,
+  updateObjectiveProgressFromDailyReport
+} from "./progression/objectiveProgress";
+export type { ManualOperationsObjectiveProgressInput } from "./progression/objectiveProgress";
 export { simulateScheduledFlightOutcomesForDay } from "./simulation/flightOutcomes";
 export { applyFlightFinancialOutcomes } from "./simulation/revenue";
 export { applyAircraftUsageOutcomes } from "./simulation/wear";
