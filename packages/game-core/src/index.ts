@@ -90,6 +90,21 @@ export type {
   CommuterCertificationReadiness,
   CommuterCertificationUnmetCheck
 } from "./progression/commuterCertification";
+export {
+  DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES,
+  DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES,
+  calculateBlockTimeMinutes,
+  calculateMinimumTurnTimeMinutes
+} from "./scheduling/timing";
+export type {
+  BlockTimeError,
+  BlockTimeErrorCode,
+  BlockTimeInput,
+  BlockTimeResult,
+  MinimumTurnTimeError,
+  MinimumTurnTimeResult,
+  TurnTimeAircraft
+} from "./scheduling/timing";
 
 const starterAircraftManufacturersCatalog = z
   .array(aircraftManufacturerSchema)
