@@ -651,7 +651,7 @@ export type CareerObjective = z.infer<typeof careerObjectiveSchema>;
 export const objectiveProgressSchema = z.object({
   id: objectiveProgressIdSchema,
   objectiveId: objectiveIdSchema,
-  status: z.enum(["locked", "active", "complete", "failed"]),
+  status: z.enum(["locked", "available", "active", "complete", "failed"]),
   requirementProgress: z.record(z.string(), z.number().nonnegative()),
   startedAt: isoDateTimeSchema.optional(),
   completedAt: isoDateTimeSchema.optional()
