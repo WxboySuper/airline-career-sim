@@ -25,7 +25,8 @@ export type ObjectiveTransitionError =
   | "objective-prerequisites-unmet"
   | "objective-not-available"
   | "objective-not-active"
-  | "objective-requirements-unmet";
+  | "objective-requirements-unmet"
+  | "report-empty";
 
 /** Failed result of an Act 1 objective transition. */
 export interface ObjectiveTransitionFailure {

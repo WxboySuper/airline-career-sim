@@ -619,4 +619,12 @@ describe("objective progress from manual operations", () => {
     const result = markDailyOperationsReportReviewed(save, makeReport({ statuses: ["completed"] }));
     expect(result).toEqual({ ok: true, value: save });
   });
+
+  it("rejects a report with no flights and no date", () => {
+    const emptyReport = makeReport({ date: "", statuses: [] });
+    expect(markDailyOperationsReportReviewed(createSave(), emptyReport)).toEqual({
+      ok: false,
+      error: "report-empty"
+    });
+  });
 });

@@ -253,7 +253,7 @@ export const updateObjectiveProgressFromDailyReport = (
 
 /**
  * Marks a daily operations report as reviewed on active objectives that ask for a report review.
- * Call once for each report review. The function does not complete objectives or apply rewards.
+ * Call once for each distinct report. The function does not complete objectives or apply rewards.
  *
  * @param save - Current save state.
  * @param dailyReport - Report the player reviewed.
@@ -263,6 +263,9 @@ export const markDailyOperationsReportReviewed = (
   save: SaveGame,
   dailyReport: DailyOperationsReport
 ): ObjectiveTransitionResult<SaveGame> => {
+  if (dailyReport.flights.length === 0 && dailyReport.date.length === 0) {
+    return fail("report-empty");
+  }
   let currentSave = save;
   for (const objectiveId of new Set(save.objectiveState.activeObjectiveIds)) {
     const objective = findObjective(currentSave, objectiveId);
@@ -279,8 +282,7 @@ export const markDailyOperationsReportReviewed = (
       const targetValue = requirement.targetValue ?? 1;
       requirementProgress[requirement.id] = Math.min(
         targetValue,
-        requirementProgress[requirement.id] +
-          (targetValue > 0 && dailyReport.date.length > 0 ? 1 : 0)
+        requirementProgress[requirement.id] + 1
       );
     }
     currentSave = replaceProgress(currentSave, { ...progress, requirementProgress });
