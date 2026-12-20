@@ -766,6 +766,7 @@ export const createRoutePlan = (save: SaveGame, input: RoutePlanInput): Gameplay
 export {
   makeObjectiveAvailable,
   activateObjective,
+  trackObjective,
   completeObjective
 } from "./progression/objectives";
 export type {

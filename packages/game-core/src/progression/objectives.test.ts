@@ -9,10 +9,16 @@ import {
 } from "@airline-career-sim/shared";
 
 import { createNewAirlineSave, validateSaveGameRelationships } from "../index";
-import { activateObjective, completeObjective, makeObjectiveAvailable } from "./objectives";
+import {
+  activateObjective,
+  completeObjective,
+  makeObjectiveAvailable,
+  trackObjective
+} from "./objectives";
 
 const OBJECTIVE_ONE = "objective:choose-first-route" as ObjectiveId;
 const OBJECTIVE_TWO = "objective:build-first-schedule" as ObjectiveId;
+const OBJECTIVE_THREE = "objective:run-first-operating-period" as ObjectiveId;
 
 const baseOptions = {
   userId: "user:local-founder" as const,
@@ -92,6 +98,61 @@ const updateProgress = (
   ...save,
   objectiveProgress: save.objectiveProgress.map((progress) =>
     progress.objectiveId === objectiveId ? { ...progress, ...update } : progress
+  )
+});
+
+/**
+ * Stores a tracked objective ID in all three mirrored save fields.
+ *
+ * @param save - Save state to update.
+ * @param trackedObjectiveId - Objective ID to store, or undefined to clear.
+ * @returns A new save with all tracked mirrors set.
+ */
+const withTrackedMirrors = (
+  save: SaveGame,
+  trackedObjectiveId: ObjectiveId | undefined
+): SaveGame => ({
+  ...save,
+  trackedObjectiveId,
+  objectiveState: { ...save.objectiveState, trackedObjectiveId },
+  airline: { ...save.airline, activeTrackedObjectiveId: trackedObjectiveId }
+});
+
+/**
+ * Creates a fresh save with additional objectives marked active.
+ *
+ * @param extraObjectiveIds - Objective IDs to mark active in addition to the first objective.
+ * @returns Save fixture with the extra objectives active and listed.
+ */
+const createSaveWithActiveObjectives = (extraObjectiveIds: readonly ObjectiveId[]): SaveGame => {
+  const save = createSave();
+  return {
+    ...save,
+    objectiveProgress: save.objectiveProgress.map((progress) => {
+      if (!extraObjectiveIds.includes(progress.objectiveId)) {
+        return progress;
+      }
+      const activated: ObjectiveProgress = { ...progress, status: "active" };
+      return activated;
+    }),
+    objectiveState: {
+      ...save.objectiveState,
+      activeObjectiveIds: [...save.objectiveState.activeObjectiveIds, ...extraObjectiveIds]
+    }
+  };
+};
+
+/**
+ * Marks an objective definition as not trackable.
+ *
+ * @param save - Save state to update.
+ * @param objectiveId - Objective whose trackable flag is cleared.
+ * @returns A new save with the objective marked not trackable.
+ */
+const withObjectiveNotTrackable = (save: SaveGame, objectiveId: ObjectiveId): SaveGame => ({
+  ...save,
+  objectives: save.objectives.map((objective) =>
+    objective.id === objectiveId ? { ...objective, trackable: false } : objective
   )
 });
 
@@ -177,7 +238,7 @@ describe("Act 1 objective state transitions", () => {
     expect(updated.airline.reputation).toBe(save.airline.reputation);
   });
 
-  it("does not hand off the tracked objective when the tracked objective completes", () => {
+  it("clears all tracked objective mirrors when the tracked objective completes with no active replacement", () => {
     const save = meetRequirements(createSave(), OBJECTIVE_ONE);
     const result = completeObjective(save, OBJECTIVE_ONE);
 
@@ -186,9 +247,98 @@ describe("Act 1 objective state transitions", () => {
       return;
     }
 
-    expect(result.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_ONE);
-    expect(result.value.trackedObjectiveId).toBe(OBJECTIVE_ONE);
-    expect(result.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_ONE);
+    expect(result.value.objectiveState.trackedObjectiveId).toBeUndefined();
+    expect(result.value.trackedObjectiveId).toBeUndefined();
+    expect(result.value.airline.activeTrackedObjectiveId).toBeUndefined();
+    expect(validateSaveGameRelationships(saveGameSchema.parse(result.value))).toEqual([]);
+  });
+
+  it("hands tracking off to an active successor before other active objectives", () => {
+    const save = meetRequirements(
+      createSaveWithActiveObjectives([OBJECTIVE_THREE, OBJECTIVE_TWO]),
+      OBJECTIVE_ONE
+    );
+    const result = completeObjective(save, OBJECTIVE_ONE);
+
+    expect(result.ok).toBe(true);
+    if (!result.ok) {
+      return;
+    }
+
+    expect(result.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_TWO);
+    expect(result.value.trackedObjectiveId).toBe(OBJECTIVE_TWO);
+    expect(result.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_TWO);
+    expect(getProgress(result.value, OBJECTIVE_TWO).status).toBe("active");
+    expect(getProgress(result.value, OBJECTIVE_THREE).status).toBe("active");
+    expect(validateSaveGameRelationships(saveGameSchema.parse(result.value))).toEqual([]);
+  });
+
+  it("falls back to another active trackable objective when the successor is not active or not trackable", () => {
+    const activeWithoutSuccessor = meetRequirements(
+      createSaveWithActiveObjectives([OBJECTIVE_THREE]),
+      OBJECTIVE_ONE
+    );
+    const fallback = completeObjective(activeWithoutSuccessor, OBJECTIVE_ONE);
+
+    expect(fallback.ok).toBe(true);
+    if (!fallback.ok) {
+      return;
+    }
+    expect(fallback.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_THREE);
+    expect(fallback.value.trackedObjectiveId).toBe(OBJECTIVE_THREE);
+    expect(fallback.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_THREE);
+
+    const untrackableSuccessor = withObjectiveNotTrackable(
+      meetRequirements(
+        createSaveWithActiveObjectives([OBJECTIVE_THREE, OBJECTIVE_TWO]),
+        OBJECTIVE_ONE
+      ),
+      OBJECTIVE_TWO
+    );
+    const skipped = completeObjective(untrackableSuccessor, OBJECTIVE_ONE);
+    expect(skipped.ok).toBe(true);
+    if (!skipped.ok) {
+      return;
+    }
+    expect(skipped.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_THREE);
+    expect(skipped.value.trackedObjectiveId).toBe(OBJECTIVE_THREE);
+    expect(skipped.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_THREE);
+  });
+
+  it("preserves the tracked objective when a different objective completes", () => {
+    const save = withTrackedMirrors(
+      meetRequirements(createSaveWithActiveObjectives([OBJECTIVE_THREE]), OBJECTIVE_ONE),
+      OBJECTIVE_THREE
+    );
+    const result = completeObjective(save, OBJECTIVE_ONE);
+
+    expect(result.ok).toBe(true);
+    if (!result.ok) {
+      return;
+    }
+
+    expect(result.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_THREE);
+    expect(result.value.trackedObjectiveId).toBe(OBJECTIVE_THREE);
+    expect(result.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_THREE);
+  });
+
+  it("resolves inconsistent tracked mirrors on handoff and rewrites all three mirrors", () => {
+    const base = meetRequirements(createSaveWithActiveObjectives([OBJECTIVE_THREE]), OBJECTIVE_ONE);
+    const inconsistent: SaveGame = {
+      ...base,
+      trackedObjectiveId: OBJECTIVE_THREE,
+      airline: { ...base.airline, activeTrackedObjectiveId: OBJECTIVE_THREE },
+      objectiveState: { ...base.objectiveState, trackedObjectiveId: OBJECTIVE_ONE }
+    };
+    const result = completeObjective(inconsistent, OBJECTIVE_ONE);
+
+    expect(result.ok).toBe(true);
+    if (!result.ok) {
+      return;
+    }
+    expect(result.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_THREE);
+    expect(result.value.trackedObjectiveId).toBe(OBJECTIVE_THREE);
+    expect(result.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_THREE);
   });
 
   it("activates an available objective and records when work started", () => {
@@ -230,7 +380,7 @@ describe("Act 1 objective state transitions", () => {
   });
 
   it("preserves an existing tracked objective when another objective activates", () => {
-    const save = createSaveWithSecondObjectiveAvailable();
+    const save = withTrackedMirrors(createSaveWithSecondObjectiveAvailable(), OBJECTIVE_ONE);
     const result = activateObjective(save, OBJECTIVE_TWO);
 
     expect(result.ok).toBe(true);
@@ -282,6 +432,7 @@ describe("Act 1 objective state transitions", () => {
     const save = createSaveWithSecondObjectiveAvailable();
     const partiallyTracked: SaveGame = {
       ...save,
+      trackedObjectiveId: OBJECTIVE_ONE,
       airline: { ...save.airline, activeTrackedObjectiveId: undefined },
       objectiveState: { ...save.objectiveState, trackedObjectiveId: undefined }
     };
@@ -302,7 +453,8 @@ describe("Act 1 objective state transitions", () => {
     const airlineTracked: SaveGame = {
       ...save,
       trackedObjectiveId: undefined,
-      objectiveState: { ...save.objectiveState, trackedObjectiveId: undefined }
+      objectiveState: { ...save.objectiveState, trackedObjectiveId: undefined },
+      airline: { ...save.airline, activeTrackedObjectiveId: OBJECTIVE_ONE }
     };
 
     const result = activateObjective(airlineTracked, OBJECTIVE_TWO);
@@ -314,6 +466,97 @@ describe("Act 1 objective state transitions", () => {
     expect(result.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_ONE);
     expect(result.value.trackedObjectiveId).toBe(OBJECTIVE_ONE);
     expect(result.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_ONE);
+  });
+
+  it("tracks an active trackable objective and updates all three mirrors without changing progress", () => {
+    const save = createSaveWithActiveObjectives([OBJECTIVE_TWO]);
+    const result = trackObjective(save, OBJECTIVE_TWO);
+
+    expect(result.ok).toBe(true);
+    if (!result.ok) {
+      return;
+    }
+
+    expect(result.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_TWO);
+    expect(result.value.trackedObjectiveId).toBe(OBJECTIVE_TWO);
+    expect(result.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_TWO);
+    expect(result.value.objectiveState.activeObjectiveIds).toEqual([OBJECTIVE_ONE, OBJECTIVE_TWO]);
+    expect(result.value.objectiveProgress).toEqual(save.objectiveProgress);
+    expect(validateSaveGameRelationships(saveGameSchema.parse(result.value))).toEqual([]);
+  });
+
+  it("allows re-tracking the current objective and repairs inconsistent mirrors", () => {
+    const save = createSaveWithActiveObjectives([OBJECTIVE_TWO]);
+    const inconsistent: SaveGame = {
+      ...save,
+      trackedObjectiveId: OBJECTIVE_TWO,
+      airline: { ...save.airline, activeTrackedObjectiveId: undefined },
+      objectiveState: { ...save.objectiveState, trackedObjectiveId: OBJECTIVE_ONE }
+    };
+    const result = trackObjective(inconsistent, OBJECTIVE_TWO);
+
+    expect(result.ok).toBe(true);
+    if (!result.ok) {
+      return;
+    }
+    expect(result.value.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_TWO);
+    expect(result.value.trackedObjectiveId).toBe(OBJECTIVE_TWO);
+    expect(result.value.airline.activeTrackedObjectiveId).toBe(OBJECTIVE_TWO);
+  });
+
+  it("rejects untrackable objectives and non-active objectives when tracking", () => {
+    const activeUntrackable = withObjectiveNotTrackable(
+      createSaveWithActiveObjectives([OBJECTIVE_TWO]),
+      OBJECTIVE_TWO
+    );
+    expect(trackObjective(activeUntrackable, OBJECTIVE_TWO)).toEqual({
+      ok: false,
+      error: "objective-not-trackable"
+    });
+
+    expect(trackObjective(createSave(), OBJECTIVE_TWO)).toEqual({
+      ok: false,
+      error: "objective-not-active"
+    });
+    expect(trackObjective(createSaveWithSecondObjectiveAvailable(), OBJECTIVE_TWO)).toEqual({
+      ok: false,
+      error: "objective-not-active"
+    });
+    expect(trackObjective(createSaveWithFirstObjectiveComplete(), OBJECTIVE_ONE)).toEqual({
+      ok: false,
+      error: "objective-not-active"
+    });
+  });
+
+  it("returns explicit errors for missing, non-Act-1, and progress-missing tracking targets", () => {
+    const save = createSave();
+
+    expect(trackObjective(save, "objective:missing" as ObjectiveId)).toEqual({
+      ok: false,
+      error: "objective-not-found"
+    });
+
+    const nonActOne: SaveGame = {
+      ...save,
+      objectives: save.objectives.map((objective) =>
+        objective.id === OBJECTIVE_TWO ? { ...objective, actId: "act2" } : objective
+      )
+    };
+    expect(trackObjective(nonActOne, OBJECTIVE_TWO)).toEqual({
+      ok: false,
+      error: "objective-not-in-act-one"
+    });
+
+    const missingProgress: SaveGame = {
+      ...save,
+      objectiveProgress: save.objectiveProgress.filter(
+        (progress) => progress.objectiveId !== OBJECTIVE_TWO
+      )
+    };
+    expect(trackObjective(missingProgress, OBJECTIVE_TWO)).toEqual({
+      ok: false,
+      error: "objective-progress-missing"
+    });
   });
 
   it("completes an active objective only after its requirements are met", () => {
@@ -516,5 +759,10 @@ describe("Act 1 objective state transitions", () => {
     completeObjective(save, OBJECTIVE_ONE);
 
     expect(save).toEqual(snapshot);
+
+    const trackingSave = createSaveWithActiveObjectives([OBJECTIVE_TWO]);
+    const trackingSnapshot = structuredClone(trackingSave);
+    trackObjective(trackingSave, OBJECTIVE_TWO);
+    expect(trackingSave).toEqual(trackingSnapshot);
   });
 });

@@ -25,6 +25,7 @@ export type ObjectiveTransitionError =
   | "objective-prerequisites-unmet"
   | "objective-not-available"
   | "objective-not-active"
+  | "objective-not-trackable"
   | "objective-requirements-unmet"
   | "report-empty";
 
@@ -183,6 +184,18 @@ export const withRequirementDefaults = (
 };
 
 /**
+ * Reads the currently tracked objective ID from the three mirrored save fields.
+ * Mirrors take precedence in objective state, save root, then airline order.
+ *
+ * @param save - Save state containing tracked objective mirrors.
+ * @returns Tracked objective ID when any mirror is set.
+ */
+const getTrackedObjectiveId = (save: SaveGame): ObjectiveId | undefined =>
+  save.objectiveState.trackedObjectiveId ??
+  save.trackedObjectiveId ??
+  save.airline.activeTrackedObjectiveId;
+
+/**
  * Returns the tracked objective ID, preserving any existing selection and
  * falling back to the objective being activated when none is tracked.
  *
@@ -191,10 +204,47 @@ export const withRequirementDefaults = (
  * @returns Tracked objective ID to store in all mirrors.
  */
 const resolveTrackedObjectiveId = (save: SaveGame, fallbackObjectiveId: ObjectiveId) =>
-  save.objectiveState.trackedObjectiveId ??
-  save.trackedObjectiveId ??
-  save.airline.activeTrackedObjectiveId ??
-  fallbackObjectiveId;
+  getTrackedObjectiveId(save) ?? fallbackObjectiveId;
+
+/**
+ * Returns a new save with the tracked objective ID stored consistently in all
+ * three mirrors, or cleared from every mirror when undefined.
+ *
+ * @param save - Save state to update.
+ * @param trackedObjectiveId - Objective ID to track, or undefined to clear tracking.
+ * @returns A new save with all tracked objective mirrors updated.
+ */
+const withTrackedObjective = (
+  save: SaveGame,
+  trackedObjectiveId: ObjectiveId | undefined
+): SaveGame => ({
+  ...save,
+  trackedObjectiveId,
+  objectiveState: {
+    ...save.objectiveState,
+    trackedObjectiveId
+  },
+  airline: {
+    ...save.airline,
+    activeTrackedObjectiveId: trackedObjectiveId
+  }
+});
+
+/**
+ * Checks whether an objective exists, is marked trackable, and is active.
+ *
+ * @param save - Save state to inspect.
+ * @param objectiveId - Objective ID to check.
+ * @returns True when the objective is active and trackable.
+ */
+const isActiveTrackableObjective = (save: SaveGame, objectiveId: ObjectiveId): boolean => {
+  const objective = findObjective(save, objectiveId);
+  if (!objective || !objective.trackable) {
+    return false;
+  }
+  const progress = findProgress(save, objectiveId);
+  return progress?.status === "active";
+};
 
 /**
  * Adds a progress record ID to a list while keeping IDs unique.
@@ -283,28 +333,54 @@ export const activateObjective = (
     ...new Set([...save.objectiveState.activeObjectiveIds, objective.id])
   ];
   const trackedObjectiveId = resolveTrackedObjectiveId(save, objective.id);
-
-  return succeed({
+  const withObjectiveLinks: SaveGame = {
     ...withProgress,
-    trackedObjectiveId,
     objectiveState: {
       ...withProgress.objectiveState,
       activeObjectiveIds,
       objectiveProgressIds: includeProgressId(
         withProgress.objectiveState.objectiveProgressIds,
         progress.id
-      ),
-      trackedObjectiveId
+      )
     },
     airline: {
       ...withProgress.airline,
-      activeTrackedObjectiveId: trackedObjectiveId,
       objectiveProgressIds: includeProgressId(
         withProgress.airline.objectiveProgressIds,
         progress.id
       )
     }
-  });
+  };
+
+  return succeed(withTrackedObjective(withObjectiveLinks, trackedObjectiveId));
+};
+
+/**
+ * Selects an active trackable Act 1 objective as the tracked objective and
+ * stores its ID consistently in all three tracked objective mirrors. Tracking
+ * a different objective replaces the previous selection; tracking the current
+ * objective again is allowed and repairs inconsistent mirrors.
+ *
+ * @param save - Current save state.
+ * @param objectiveId - Active trackable Act 1 objective to track.
+ * @returns Structured success with an updated save or a stable failure code.
+ */
+export const trackObjective = (
+  save: SaveGame,
+  objectiveId: ObjectiveId
+): ObjectiveTransitionResult<SaveGame> => {
+  const resolved = resolveActOneObjective(save, objectiveId);
+  if (!resolved.ok) {
+    return resolved;
+  }
+  const { objective, progress } = resolved.value;
+  if (!objective.trackable) {
+    return fail("objective-not-trackable");
+  }
+  if (progress.status !== "active") {
+    return fail("objective-not-active");
+  }
+  return succeed(withTrackedObjective(save, objective.id));
 };
 
 /**
@@ -337,9 +413,62 @@ const makeSuccessorsAvailable = (
 };
 
 /**
+ * Finds the first candidate objective ID that refers to an active trackable
+ * objective.
+ *
+ * @param save - Save state to inspect.
+ * @param candidateIds - Ordered objective IDs to check.
+ * @returns The first active trackable objective ID, or undefined when none match.
+ */
+const findActiveTrackableObjectiveId = (
+  save: SaveGame,
+  candidateIds: readonly ObjectiveId[]
+): ObjectiveId | undefined =>
+  candidateIds.find((candidateId) => isActiveTrackableObjective(save, candidateId));
+
+/**
+ * Resolves the objective to track after the tracked objective completes.
+ * Prefers the completed objective's active trackable successors before falling
+ * back to the remaining active trackable objectives.
+ *
+ * @param save - Save state after the completed objective left the active list.
+ * @param completedObjective - Objective that just completed.
+ * @returns Objective ID to track next, or undefined when no candidate remains.
+ */
+const resolveHandoffTrackedObjectiveId = (
+  save: SaveGame,
+  completedObjective: CareerObjective
+): ObjectiveId | undefined =>
+  findActiveTrackableObjectiveId(save, [
+    ...getNextObjectiveIds(completedObjective),
+    ...save.objectiveState.activeObjectiveIds
+  ]);
+
+/**
+ * Hands off tracking when the completed objective was the tracked objective.
+ * Selects the next active trackable objective, preferring the completed
+ * objective's successor, and clears all tracked mirrors when none remains.
+ *
+ * @param save - Save state after the completion transition and successor updates.
+ * @param completedObjective - Objective that just completed.
+ * @returns Save state with tracked objective mirrors handed off or cleared.
+ */
+const handOffTrackedObjectiveAfterCompletion = (
+  save: SaveGame,
+  completedObjective: CareerObjective
+): SaveGame => {
+  if (getTrackedObjectiveId(save) !== completedObjective.id) {
+    return save;
+  }
+  return withTrackedObjective(save, resolveHandoffTrackedObjectiveId(save, completedObjective));
+};
+
+/**
  * Transitions an active Act 1 objective to complete when its requirements are
- * met and makes its locked successor objectives available. Does not apply
- * feature unlocks, rewards, or tracked objective handoff.
+ * met and makes its locked successor objectives available. When the completed
+ * objective was tracked, hands tracking off to the next active trackable
+ * objective, preferring a successor, or clears tracking when none remains.
+ * Does not apply feature unlocks or rewards.
  *
  * @param save - Current save state.
  * @param objectiveId - Active Act 1 objective to complete.
@@ -384,5 +513,12 @@ export const completeObjective = (
     }
   };
 
-  return makeSuccessorsAvailable(withCompletedState, getNextObjectiveIds(objective));
+  const withSuccessors = makeSuccessorsAvailable(
+    withCompletedState,
+    getNextObjectiveIds(objective)
+  );
+  if (!withSuccessors.ok) {
+    return withSuccessors;
+  }
+  return succeed(handOffTrackedObjectiveAfterCompletion(withSuccessors.value, objective));
 };
