@@ -777,6 +777,15 @@ export {
   evaluateCatchUpStop
 } from "./catchup/stop";
 export type { CatchUpStopReason } from "./catchup/stop";
+export { buildCatchUpReport, MAX_CATCH_UP_NOTABLE_EVENTS } from "./catchup/report";
+export type {
+  CatchUpFlightCounts,
+  CatchUpPeriod,
+  CatchUpReport,
+  CatchUpReportInput,
+  CatchUpStopExplanation,
+  CatchUpTotals
+} from "./catchup/report";
 export { resumeSimulation } from "./catchup/resume";
 export type {
   CatchUpBlockReason,
