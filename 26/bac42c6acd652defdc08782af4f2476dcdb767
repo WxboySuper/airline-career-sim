@@ -1,0 +1,28 @@
+packages/shared/src/saveRepository.ts
+  s_7eabb1cf6f44d6::t_d5c56c8c591a0b 101
+  s_7498df2f32b488::t_02dae96ff09d6f 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "26bac42c6acd652defdc08782af4f2476dcdb767",
+  "prompts": {},
+  "sessions": {
+    "s_7498df2f32b488": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b3084eeffea0AjXnZh9d3Owk",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_7eabb1cf6f44d6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b1e3812ffeRPW4Y2QSEH1N95",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
