@@ -757,6 +757,7 @@ export {
   updateObjectiveProgressFromFlightOutcomes,
   updateObjectiveProgressFromDailyReport
 } from "./progression/objectiveProgress";
+export { markDailyOperationsReportReviewed } from "./progression/objectiveProgress";
 export type { ManualOperationsObjectiveProgressInput } from "./progression/objectiveProgress";
 export { simulateScheduledFlightOutcomesForDay } from "./simulation/flightOutcomes";
 export { applyFlightFinancialOutcomes } from "./simulation/revenue";
