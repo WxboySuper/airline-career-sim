@@ -63,6 +63,8 @@ import {
   starterAirports as starterAirportCatalog
 } from "@airline-career-sim/game-data";
 
+export { applyObjectiveUnlocks, isContentVisible, isFeatureUnlocked } from "./progression/unlocks.js";
+
 const starterAircraftManufacturersCatalog = z
   .array(aircraftManufacturerSchema)
   .parse(starterAircraftManufacturers);
