@@ -73,7 +73,8 @@ const createFlightTransactions = (
       category: "passenger-revenue",
       memo: `Passenger revenue for ${outcome.flightId}`,
       relatedAircraftId: aircraft.id,
-      relatedRouteId: route.id
+      relatedRouteId: route.id,
+      flightId: outcome.flightId
     },
     {
       id: `fuel:${transactionKey}`,
@@ -82,7 +83,8 @@ const createFlightTransactions = (
       category: "fuel",
       memo: `Operating cost for ${outcome.flightId}`,
       relatedAircraftId: aircraft.id,
-      relatedRouteId: route.id
+      relatedRouteId: route.id,
+      flightId: outcome.flightId
     },
     {
       id: `maintenance:${transactionKey}`,
@@ -91,7 +93,8 @@ const createFlightTransactions = (
       category: "maintenance",
       memo: `Maintenance cost for ${outcome.flightId}`,
       relatedAircraftId: aircraft.id,
-      relatedRouteId: route.id
+      relatedRouteId: route.id,
+      flightId: outcome.flightId
     }
   ];
 };

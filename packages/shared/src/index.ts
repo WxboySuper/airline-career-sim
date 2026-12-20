@@ -561,7 +561,8 @@ export const cashTransactionSchema = z.object({
   memo: z.string().min(1),
   relatedAircraftId: aircraftInstanceIdSchema.optional(),
   relatedContractId: contractIdSchema.optional(),
-  relatedRouteId: routeIdSchema.optional()
+  relatedRouteId: routeIdSchema.optional(),
+  flightId: flightIdSchema.optional()
 });
 export type CashTransaction = z.infer<typeof cashTransactionSchema>;
 
