@@ -1,0 +1,21 @@
+packages/game-core/src/progression/objectiveProgress.test.ts
+  s_e3c9c433613ea7::t_1248a8cb2aa136 439-441
+  s_e3c9c433613ea7::t_11f000063ccd39 170-172,193-195,352-355,468,487
+  s_e3c9c433613ea7::t_c6675cf53cfd75 1-169,173-192,196-351,356-438,442-467,469-486,488-555
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "48de478893756f6db02b518747e2dbd92b4cffac",
+  "prompts": {},
+  "sessions": {
+    "s_e3c9c433613ea7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6baaf5e1ffenXYfgKJtp16yXp",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
