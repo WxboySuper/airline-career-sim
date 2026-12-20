@@ -58,12 +58,10 @@ export const buildDailyOperationsReport = (
   const transactions = input.financialResult.financeState.transactionHistory.slice(
     input.saveBefore.financeState.transactionHistory.length
   );
-  let transactionIndex = 0;
   const flights = input.flightOutcomes.map((outcome): DailyFlightReportLine => {
     const flightTransactions = outcome.operated
-      ? transactions.slice(transactionIndex, transactionIndex + 3)
+      ? transactions.filter((transaction) => transaction.flightId === outcome.flightId)
       : [];
-    if (outcome.operated) transactionIndex += 3;
     const revenue =
       flightTransactions.find((item) => item.category === "passenger-revenue")?.amount ?? 0;
     const operatingCost = Math.abs(
