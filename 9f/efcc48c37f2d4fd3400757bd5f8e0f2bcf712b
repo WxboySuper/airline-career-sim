@@ -1,0 +1,27 @@
+packages/game-core/src/aircraft/starterAircraftInstance.ts
+  s_09f72a4980eb38::t_d265b48518a26d 24,50,59,153,213-214,260
+  s_09f72a4980eb38::t_dc109c4446c120 81
+  s_09f72a4980eb38::t_758b302b5ac0bf 1-23,25-49,51-58,60-80,82-152,154-212,215-259,261-269
+packages/game-core/src/index.ts
+  s_09f72a4980eb38::t_737ed2d572c4cb 78-81,1496
+  s_09f72a4980eb38::t_1250fdbf045dc8 3182-3189
+  s_09f72a4980eb38::t_c0d9138d86ea1b 2700-2703,2706-2709
+packages/game-core/src/aircraft/starterAircraftInstance.test.ts
+  s_09f72a4980eb38::t_281988692b716e 1-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9fefcc48c37f2d4fd3400757bd5f8e0f2bcf712b",
+  "prompts": {},
+  "sessions": {
+    "s_09f72a4980eb38": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b3c3418ffents5YzlmwUbdTI",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
