@@ -75,6 +75,10 @@ import {
   DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES,
   calculateBlockTimeMinutes
 } from "./scheduling/timing";
+import {
+  buildStarterAircraftInstance,
+  createStarterAircraftInstance
+} from "./aircraft/starterAircraftInstance";
 
 export {
   applyObjectiveUnlocks,
@@ -1492,32 +1496,7 @@ export const createAircraftInstanceFromAcquisition = (
 export const createStartingAircraftInstance = (
   aircraftType: AircraftType,
   input: AircraftInstanceInput
-) =>
-  buildAircraftInstance(
-    aircraftType,
-    {
-      acquisitionType: "starting-aircraft",
-      upfrontCost: Math.round(aircraftType.purchasePrice * 0.58),
-      monthlyPayment: 0,
-      deliveryTimeDays: 0,
-      condition: aircraftType.starterProfile?.condition ?? 80,
-      cabinCondition: aircraftType.starterProfile?.cabinCondition ?? 70,
-      reliabilityModifier: aircraftType.starterProfile?.reliabilityModifier ?? 0,
-      legalOwner: "player-airline",
-      paymentResponsibleParty: "player-airline",
-      operationalControl: "player-airline",
-      restrictedToContractIds: [],
-      canBeRetainedAfterSeparation: true,
-      mustReturnOnSeparation: false
-    },
-    input,
-    {
-      ageYears: aircraftType.starterProfile?.ageYears ?? 0,
-      flightHours: aircraftType.starterProfile?.flightHours ?? 0,
-      cycles: aircraftType.starterProfile?.cycles ?? 0,
-      residualValue: Math.round(aircraftType.purchasePrice * 0.55)
-    }
-  );
+) => buildStarterAircraftInstance(aircraftType, input);
 
 /**
  * Creates a used aircraft instance with physical state derived from its history.
@@ -2721,13 +2700,16 @@ export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): Save
     options
   );
   const saveId = options.saveId ?? buildSaveId(options.airlineName, starterAirport.id);
-  const starterAircraft = createStartingAircraftInstance(starterAircraftType, {
-    id: `aircraft:${slugify(saveId.replace(/^save:/, ""))}` as AircraftInstanceId,
-    registration:
-      options.aircraftRegistration ??
-      `${starterAirlineIdentity.code}-${starterAircraftType.modelCode}`,
+  const starterAircraftResult = createStarterAircraftInstance(starterAircraftType, {
+    saveId,
+    airlineCode: starterAirlineIdentity.code,
+    registration: options.aircraftRegistration,
     assignedBase: starterAirport.id
   });
+  if (!starterAircraftResult.ok) {
+    throw new Error(starterAircraftResult.error.message);
+  }
+  const starterAircraft = starterAircraftResult.value;
   const adjustedStarterAircraft: AircraftInstance = {
     ...starterAircraft,
     reliabilityModifier:
@@ -3200,3 +3182,11 @@ export type {
   AircraftReadinessResult,
   AircraftReadinessStatus
 } from "./simulation/aircraftReadiness";
+export { createStarterAircraftInstance } from "./aircraft/starterAircraftInstance";
+export type {
+  StarterAircraftInstanceError,
+  StarterAircraftInstanceErrorCode,
+  StarterAircraftInstanceErrorField,
+  StarterAircraftInstanceInput,
+  StarterAircraftInstanceResult
+} from "./aircraft/starterAircraftInstance";
