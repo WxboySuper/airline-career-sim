@@ -45,7 +45,7 @@ export type ObjectiveTransitionResult<TValue> =
  * @param value - Value produced by the transition.
  * @returns Successful transition result.
  */
-const succeed = <TValue>(value: TValue): ObjectiveTransitionResult<TValue> => ({
+export const succeed = <TValue>(value: TValue): ObjectiveTransitionResult<TValue> => ({
   ok: true,
   value
 });
@@ -56,7 +56,7 @@ const succeed = <TValue>(value: TValue): ObjectiveTransitionResult<TValue> => ({
  * @param error - Machine-readable failure code.
  * @returns Failed transition result.
  */
-const fail = (error: ObjectiveTransitionError): ObjectiveTransitionFailure => ({
+export const fail = (error: ObjectiveTransitionError): ObjectiveTransitionFailure => ({
   ok: false,
   error
 });
@@ -68,7 +68,7 @@ const fail = (error: ObjectiveTransitionError): ObjectiveTransitionFailure => ({
  * @param objectiveId - Objective ID to find.
  * @returns The objective definition when present.
  */
-const findObjective = (save: SaveGame, objectiveId: ObjectiveId) =>
+export const findObjective = (save: SaveGame, objectiveId: ObjectiveId) =>
   save.objectives.find((objective) => objective.id === objectiveId);
 
 /**
@@ -78,7 +78,7 @@ const findObjective = (save: SaveGame, objectiveId: ObjectiveId) =>
  * @param objectiveId - Objective ID to find progress for.
  * @returns The progress record when present.
  */
-const findProgress = (save: SaveGame, objectiveId: ObjectiveId) =>
+export const findProgress = (save: SaveGame, objectiveId: ObjectiveId) =>
   save.objectiveProgress.find((progress) => progress.objectiveId === objectiveId);
 
 /**
@@ -168,7 +168,7 @@ const areRequirementsMet = (objective: CareerObjective, progress: ObjectiveProgr
  * @param existing - Existing progress values to preserve.
  * @returns Requirement progress with missing keys defaulted to zero.
  */
-const withRequirementDefaults = (
+export const withRequirementDefaults = (
   objective: CareerObjective,
   existing: Readonly<Record<string, number>>
 ) => {
@@ -214,7 +214,7 @@ const includeProgressId = (
  * @param updatedProgress - Replacement progress record.
  * @returns A new save with the updated progress collection.
  */
-const replaceProgress = (save: SaveGame, updatedProgress: ObjectiveProgress): SaveGame => ({
+export const replaceProgress = (save: SaveGame, updatedProgress: ObjectiveProgress): SaveGame => ({
   ...save,
   objectiveProgress: save.objectiveProgress.map((progress) =>
     progress.id === updatedProgress.id ? updatedProgress : progress
