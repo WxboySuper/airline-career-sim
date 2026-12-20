@@ -1,0 +1,26 @@
+packages/game-core/src/routes/eligibility.ts
+  s_e85b3267c47721::t_fb8128973ac911 2-40,42-189
+  s_e85b3267c47721::t_ac5df89b3cf6d4 1,41
+packages/game-core/src/index.ts
+  s_e85b3267c47721::t_41c44775933319 844-863
+packages/game-core/src/routes/eligibility.test.ts
+  s_e85b3267c47721::t_3f8ee0005bb64d 247
+  s_e85b3267c47721::t_ac5df89b3cf6d4 101-105
+  s_e85b3267c47721::t_c0d78f40b043d6 1-100,106-246,248-331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "371f5dd8d45f8b303e99ff8bef912a590df61b02",
+  "prompts": {},
+  "sessions": {
+    "s_e85b3267c47721": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "361ed9e8-e9d5-43b1-8fc0-9c45bf571c1e",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
