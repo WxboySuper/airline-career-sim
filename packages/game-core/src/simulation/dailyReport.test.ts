@@ -144,7 +144,11 @@ describe("buildDailyOperationsReport", () => {
       operatingCost: Math.abs(firstFuel.amount),
       maintenanceCost: Math.abs(firstMaintenance.amount)
     });
-    expect(report.flights[1]).toMatchObject({ revenue: 900, operatingCost: 200, maintenanceCost: 30 });
+    expect(report.flights[1]).toMatchObject({
+      revenue: 900,
+      operatingCost: 200,
+      maintenanceCost: 30
+    });
   });
 
   it("returns zero totals and no events or condition changes for an empty day", () => {
