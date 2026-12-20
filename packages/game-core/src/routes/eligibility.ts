@@ -73,13 +73,15 @@ export type RouteEligibilityResult =
 /**
  * Airport classes the airline may serve during Act 1.
  *
- * Docs describe Act 1 as limited to small airports ("no large airport access"), with
- * "limited airport classes" as a pressure point, but do not yet name the unlock that opens
- * each larger class. Any class missing from this list is refused until a later issue adds
- * its unlock. TODO: grant regional and larger classes through feature unlocks once the
- * progression docs define them.
+ * docs/ActOne.md allows Local Field, Community Airport, and "limited Regional Airport access".
+ * Local Field and Community are open by class. Regional is listed here too, but only an
+ * airport the airline has explicitly unlocked passes: the unlock check runs before this class
+ * check, so a locked regional airport reports `airport-locked`. Commercial, Major, and
+ * Global Gateway airports (hub-scale, and Act 1 has no hub mechanics) are refused with
+ * `airport-class-not-allowed`.
+ * TODO: define the feature unlocks that widen regional and larger class access in later acts.
  */
-const ACT_ONE_OPEN_AIRPORT_CLASSES: readonly AirportClass[] = ["airstrip", "community"];
+const ACT_ONE_OPEN_AIRPORT_CLASSES: readonly AirportClass[] = ["airstrip", "community", "regional"];
 
 /**
  * Checks whether Act 1 lets the airline serve an airport class.
