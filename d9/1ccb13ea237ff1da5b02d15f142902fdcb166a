@@ -1,0 +1,30 @@
+packages/game-core/src/contracts/failure.ts
+  s_8c995192361c70::t_8ade078168d9d5 1-95
+packages/game-core/src/contracts/effects.ts
+  s_8c995192361c70::t_9baa7b69bafc2f 2-141,143-189
+  s_8c995192361c70::t_05e3b623b169aa 1,142
+packages/game-core/src/index.ts
+  s_8c995192361c70::t_d136c6ae7715f4 935-942
+packages/game-core/src/contracts/completion.ts
+  s_8c995192361c70::t_c33777daa24484 1-94
+packages/game-core/src/contracts/settlement.ts
+  s_8c995192361c70::t_49f8aca6881fef 1-81
+packages/game-core/src/contracts/deadlines.ts
+  s_8c995192361c70::t_a4905d1830718b 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d91ccb13ea237ff1da5b02d15f142902fdcb166a",
+  "prompts": {},
+  "sessions": {
+    "s_8c995192361c70": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4035a482-506b-4a96-b4ff-eece3a76abf0",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
