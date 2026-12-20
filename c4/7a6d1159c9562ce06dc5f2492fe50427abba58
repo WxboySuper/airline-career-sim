@@ -1,0 +1,19 @@
+packages/game-core/src/contracts/progress.test.ts
+  s_d11c0aaab20f01::t_f9a099cca9394c 1-562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c47a6d1159c9562ce06dc5f2492fe50427abba58",
+  "prompts": {},
+  "sessions": {
+    "s_d11c0aaab20f01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c2e96cac-1a62-489d-9353-b6d9a2bba159",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
