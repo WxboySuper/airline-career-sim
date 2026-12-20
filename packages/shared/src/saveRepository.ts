@@ -1,4 +1,5 @@
 import type { SaveGame, SaveId } from "./index";
+import { CURRENT_FORMAT_VERSION } from "./saveEnvelope";
 
 /** Metadata returned by save repositories without loading the save payload. */
 export interface SaveMetadata {
@@ -97,7 +98,7 @@ export function createInMemorySaveRepository(): SaveRepository {
       const metadata: SaveMetadata = {
         id: data.id,
         name: data.airline.name,
-        formatVersion: 1,
+        formatVersion: CURRENT_FORMAT_VERSION,
         createdAt: data.simulationConfig.createdAt,
         updatedAt: data.simulationConfig.createdAt,
         revision: 1
