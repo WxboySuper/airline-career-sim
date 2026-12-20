@@ -1,0 +1,25 @@
+packages/game-core/src/contracts/requirementProgress.ts
+  s_d11c0aaab20f01::t_f9a099cca9394c 1-237
+packages/game-core/src/contracts/progress.ts
+  s_d11c0aaab20f01::t_f9a099cca9394c 1-116
+packages/shared/src/index.ts
+  s_d11c0aaab20f01::t_ad16c2c4af530a 713-717
+packages/game-core/src/index.ts
+  s_d11c0aaab20f01::t_db4ceeb3997c07 931-936
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a9b2da17785b2480e844f054dfbb98f9bed7c1fb",
+  "prompts": {},
+  "sessions": {
+    "s_d11c0aaab20f01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c2e96cac-1a62-489d-9353-b6d9a2bba159",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
