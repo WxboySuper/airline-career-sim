@@ -841,6 +841,26 @@ export type {
   RouteLimitReachedError,
   RouteOpenCandidate
 } from "./routes/authority";
+export {
+  AIRPORT_CLASS_NOT_ALLOWED,
+  AIRPORT_LOCKED,
+  AIRPORT_MISSING,
+  checkAirportEligibility,
+  checkRouteAirportEligibility,
+  checkRouteEligibility
+} from "./routes/eligibility";
+export type {
+  AirportClassNotAllowedError,
+  AirportEligibilityResult,
+  AirportLockedError,
+  AirportMissingError,
+  RouteAirportEligibilityError,
+  RouteAirportRole,
+  RouteAirportsResult,
+  RouteEligibilityCandidate,
+  RouteEligibilityError,
+  RouteEligibilityResult
+} from "./routes/eligibility";
 
 /**
  * Adds a prevalidated route to a save without mutating the original object.
