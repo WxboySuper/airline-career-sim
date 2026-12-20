@@ -735,6 +735,17 @@ export const createRoutePlan = (save: SaveGame, input: RoutePlanInput): Gameplay
   });
 };
 
+export {
+  makeObjectiveAvailable,
+  activateObjective,
+  completeObjective
+} from "./progression/objectives";
+export type {
+  ObjectiveTransitionSuccess,
+  ObjectiveTransitionFailure,
+  ObjectiveTransitionError,
+  ObjectiveTransitionResult
+} from "./progression/objectives";
 export { simulateScheduledFlightOutcomesForDay } from "./simulation/flightOutcomes";
 export { applyFlightFinancialOutcomes } from "./simulation/revenue";
 export { applyAircraftUsageOutcomes } from "./simulation/wear";
