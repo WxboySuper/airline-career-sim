@@ -1,0 +1,23 @@
+packages/game-core/src/progression/unlocks.ts
+  s_456be35bbd37ab::t_1c630b50b27f27 1-22
+packages/game-core/src/progression/unlocks.test.ts
+  s_456be35bbd37ab::t_6153f55e7983d3 1-31
+packages/game-core/src/index.ts
+  s_456be35bbd37ab::t_c4e5744a19b969 66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b929c5c98a728da9e00e563cfe200d04f54f7991",
+  "prompts": {},
+  "sessions": {
+    "s_456be35bbd37ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29455-7d3d-7480-8a81-643caf20f544",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
