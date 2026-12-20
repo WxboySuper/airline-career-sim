@@ -1,0 +1,24 @@
+packages/game-core/src/simulation/flightOutcomes.ts
+  s_fab0d7458442dd::t_dc7909f365c8ad 162
+  s_fab0d7458442dd::t_f04bbc9291087c 4
+packages/game-core/src/simulation/random.ts
+  s_fab0d7458442dd::t_0488e9e1820477 1-23
+packages/game-core/src/simulation/random.test.ts
+  s_fab0d7458442dd::t_1068a63a7f46ee 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9171a9e56629acf20a6572c915f413d3b2b6174c",
+  "prompts": {},
+  "sessions": {
+    "s_fab0d7458442dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "89f8bcbf-b8e0-466b-8452-e607be7a33f1",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
