@@ -1,0 +1,25 @@
+packages/game-core/src/progression/commuterCertification.ts
+  s_99a7b1f47e57b4::t_535e058085a478 1-37,39-84,86-115,117-333,335-428
+  s_99a7b1f47e57b4::t_092d72f968ec28 38,85,116,334
+packages/game-core/src/index.ts
+  s_99a7b1f47e57b4::t_df88a0d7bffb75 71-92
+packages/game-core/src/progression/commuterCertification.test.ts
+  s_99a7b1f47e57b4::t_25b2d583d5afb9 1-3,10-38,40-78,80-105,107-569
+  s_99a7b1f47e57b4::t_092d72f968ec28 4-9,39,79,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "69298de8c3b13a9f5867544e2e52d4ebbd22a81d",
+  "prompts": {},
+  "sessions": {
+    "s_99a7b1f47e57b4": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b80a566ffeneTNaGUZoCPC5p",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
