@@ -1,12 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { contractIdSchema } from "@airline-career-sim/shared";
 import { completeContract } from "./completion";
-import {
-  DEADLINE,
-  FIXTURE_CONTRACT_ID,
-  makeContract,
-  makeSave
-} from "./settlementFixtures";
+import { DEADLINE, FIXTURE_CONTRACT_ID, makeContract, makeSave } from "./settlementFixtures";
 
 const TWO_REQUIREMENTS = [
   { type: "operate-route" as const, description: "Operate two flights", targetValue: 2 },
@@ -104,7 +99,9 @@ describe("completeContract", () => {
   });
 
   it("refuses progress that does not line up with the requirements", () => {
-    const save = makeSave([makeContract({ requirements: TWO_REQUIREMENTS, requirementProgress: [2] })]);
+    const save = makeSave([
+      makeContract({ requirements: TWO_REQUIREMENTS, requirementProgress: [2] })
+    ]);
 
     expect(completeContract(save, FIXTURE_CONTRACT_ID)).toEqual({
       ok: false,

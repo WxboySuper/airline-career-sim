@@ -77,7 +77,10 @@ describe("failContract", () => {
   });
 
   it("charges each penalty once, so a second failure is refused and cash does not move again", () => {
-    const first = failContract(makeSave([makeContract({ penalties: MULTI_PENALTIES })]), FIXTURE_CONTRACT_ID);
+    const first = failContract(
+      makeSave([makeContract({ penalties: MULTI_PENALTIES })]),
+      FIXTURE_CONTRACT_ID
+    );
     expect(first.ok).toBe(true);
     if (!first.ok) {
       return;
@@ -129,7 +132,11 @@ describe("failContract", () => {
   });
 
   it("clamps reputation at zero when the penalty is larger than the score", () => {
-    const base = makeSave([makeContract({ penalties: [{ type: "reputation", amount: 9, description: "Reputation hit." }] })]);
+    const base = makeSave([
+      makeContract({
+        penalties: [{ type: "reputation", amount: 9, description: "Reputation hit." }]
+      })
+    ]);
     const save = { ...base, airline: { ...base.airline, reputation: 4 } };
 
     const result = failContract(save, FIXTURE_CONTRACT_ID);
@@ -142,7 +149,9 @@ describe("failContract", () => {
   });
 
   it("skips a zero-amount cash penalty so no empty transaction is written", () => {
-    const save = makeSave([makeContract({ penalties: [{ type: "cash", amount: 0, description: "No charge." }] })]);
+    const save = makeSave([
+      makeContract({ penalties: [{ type: "cash", amount: 0, description: "No charge." }] })
+    ]);
 
     const result = failContract(save, FIXTURE_CONTRACT_ID);
 

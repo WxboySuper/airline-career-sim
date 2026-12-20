@@ -77,7 +77,10 @@ const findCompletionRefusal = (
  * @param contractId - ID of the active contract to complete.
  * @returns The updated save on success, or a structured error with a stable code.
  */
-export const completeContract = (save: SaveGame, contractId: ContractId): ContractSettlementResult => {
+export const completeContract = (
+  save: SaveGame,
+  contractId: ContractId
+): ContractSettlementResult => {
   const lookup = findActiveContract(save, contractId);
   if (!lookup.ok) {
     return lookup;

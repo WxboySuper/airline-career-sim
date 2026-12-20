@@ -12,7 +12,11 @@ import { findContract } from "./state";
 export type ContractSettlementError =
   | { code: "contract-not-found"; contractId: ContractId }
   | { code: "contract-not-active"; contractId: ContractId; status: Contract["status"] }
-  | { code: "contract-requirements-unmet"; contractId: ContractId; unmetRequirementIndexes: number[] }
+  | {
+      code: "contract-requirements-unmet";
+      contractId: ContractId;
+      unmetRequirementIndexes: number[];
+    }
   | { code: "contract-deadline-passed"; contractId: ContractId; deadline: string }
   | { code: "contract-deadline-not-reached"; contractId: ContractId; deadline: string }
   | { code: "contract-has-no-deadline"; contractId: ContractId }
@@ -33,13 +37,19 @@ export type ActiveContractLookup =
  * @param contractId - ID of the contract to settle.
  * @returns The active contract, or a refusal when it is missing or not active.
  */
-export const findActiveContract = (save: SaveGame, contractId: ContractId): ActiveContractLookup => {
+export const findActiveContract = (
+  save: SaveGame,
+  contractId: ContractId
+): ActiveContractLookup => {
   const contract = findContract(save, contractId);
   if (!contract) {
     return { ok: false, error: { code: "contract-not-found", contractId } };
   }
   if (contract.status !== "active") {
-    return { ok: false, error: { code: "contract-not-active", contractId, status: contract.status } };
+    return {
+      ok: false,
+      error: { code: "contract-not-active", contractId, status: contract.status }
+    };
   }
   return { ok: true, value: contract };
 };
@@ -75,7 +85,5 @@ export const applyContractSettlement = (
     currentCash: save.financeState.currentCash + adjustments.cash,
     transactionHistory: [...save.financeState.transactionHistory, ...adjustments.transactions]
   },
-  contracts: save.contracts.map((item) =>
-    item.id === contract.id ? { ...item, status } : item
-  )
+  contracts: save.contracts.map((item) => (item.id === contract.id ? { ...item, status } : item))
 });
