@@ -169,18 +169,6 @@ Airport access should expand as the airline gains:
 
 This helps the player learn airline growth in layers.
 
-## Route Creation Gates
-
-Creating a route plan checks route authority before airports. The first refusal is reported:
-
-1. Route authority: the route kind must be granted (`authority-insufficient`), and a scheduled route needs a free slot (`route-limit-reached`, reported as `act1-route-limit-reached`).
-2. Origin airport: it must be unlocked (`origin-airport-locked`) and in an Act 1 class (`origin-airport-class-not-allowed`).
-3. Destination airport: the same two checks, reported as `destination-airport-*`.
-
-Private contracts need the private contracts unlock and do not use a scheduled slot. Act 1 airport classes are airstrip, community, and regional. Regional airports need an explicit unlock. Commercial, major, and global gateway airports are refused.
-
-The gate lives in `checkRouteEligibility` (`packages/game-core/src/routes/eligibility.ts`) and is the only place these rules are evaluated for route creation.
-
 ## Future Airport Expansion
 
 Airport expansion is a future branch feature.
