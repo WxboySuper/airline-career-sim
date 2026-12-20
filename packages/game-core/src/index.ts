@@ -932,6 +932,11 @@ export type {
 export { acceptContract } from "./contracts/acceptance";
 export type { ContractAcceptanceError, ContractAcceptanceResult } from "./contracts/acceptance";
 export { findContract, isContractActive, listActiveContracts } from "./contracts/state";
+export { completeContract } from "./contracts/completion";
+export { failContract, failContractAtDeadline } from "./contracts/failure";
+export { evaluateContractDeadlines } from "./contracts/deadlines";
+export type { ContractDeadlineLapse } from "./contracts/deadlines";
+export type { ContractSettlementError, ContractSettlementResult } from "./contracts/settlement";
 export { updateContractProgressFromOperations } from "./contracts/progress";
 export type { ContractProgressError, ContractProgressResult } from "./contracts/progress";
 export type {
