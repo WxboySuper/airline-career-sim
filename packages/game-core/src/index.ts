@@ -830,6 +830,16 @@ export type {
   RandomSource,
   ScheduledFlightOutcome
 } from "./simulation/types";
+export { canOpenRoute, evaluateRouteAuthority } from "./routes/authority";
+export type {
+  AuthorityInsufficientError,
+  RouteAuthorityError,
+  RouteAuthorityResult,
+  RouteAuthorityRouteType,
+  RouteAuthorityStatus,
+  RouteLimitReachedError,
+  RouteOpenCandidate
+} from "./routes/authority";
 
 /**
  * Adds a prevalidated route to a save without mutating the original object.
