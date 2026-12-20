@@ -36,6 +36,14 @@ import type {
 } from "@airline-career-sim/shared";
 
 import { z } from "zod";
+import { AUTHORITY_INSUFFICIENT, ROUTE_LIMIT_REACHED } from "./routes/authority";
+import {
+  AIRPORT_CLASS_NOT_ALLOWED,
+  AIRPORT_LOCKED,
+  AIRPORT_MISSING,
+  checkRouteEligibility
+} from "./routes/eligibility";
+import type { RouteAirportRole, RouteEligibilityError } from "./routes/eligibility";
 import {
   saveGameSchema,
   acquisitionOptionSchema,
@@ -595,20 +603,6 @@ const validateRouteConstraints = (
       entityId: input.destinationAirportId
     });
   }
-  if (!save.unlockedAirportIds.includes(input.originAirportId)) {
-    errors.push({
-      code: "origin-airport-locked",
-      message: "Origin airport is not currently available to the airline.",
-      entityId: input.originAirportId
-    });
-  }
-  if (!save.unlockedAirportIds.includes(input.destinationAirportId)) {
-    errors.push({
-      code: "destination-airport-locked",
-      message: "Destination airport is not currently available to the airline.",
-      entityId: input.destinationAirportId
-    });
-  }
   const existingScheduled = save.routes.filter((route) => route.routeType === "scheduled").length;
   const isPlanningScheduled = (input.routeType ?? "scheduled") === "scheduled";
 
@@ -654,17 +648,90 @@ const validateActOneRouteRules = (
       message: "Only scheduled and private contract route placeholders are supported here."
     });
   }
-  const routeLimit = canAddRouteForCurrentAct(save);
-  if (routeType === "scheduled" && !routeLimit.allowed) {
-    errors.push({
-      code: "act1-route-limit-reached",
-      message: "Act 1 scheduled route limit has been reached."
-    });
+};
+
+/**
+ * Maps one route eligibility refusal onto a route plan validation error.
+ *
+ * Returns undefined for a missing airport: `validateRouteAirports` already reports it, so
+ * reporting it again would duplicate the error.
+ *
+ * @param error - Refusal from `checkRouteEligibility`.
+ * @returns The route plan validation error, or undefined when it is already reported elsewhere.
+ */
+const toRoutePlanError = (error: RouteEligibilityError): GameplayValidationError | undefined => {
+  switch (error.code) {
+    case ROUTE_LIMIT_REACHED:
+      return {
+        code: "act1-route-limit-reached",
+        message: "Act 1 scheduled route limit has been reached."
+      };
+    case AUTHORITY_INSUFFICIENT:
+      return {
+        code: "route-authority-insufficient",
+        message: `The airline's current authority does not allow a ${error.routeType} route.`
+      };
+    case AIRPORT_LOCKED:
+      return {
+        code: `${error.role}-airport-locked`,
+        message: `${AIRPORT_ROLE_LABELS[error.role]} airport is not currently available to the airline.`,
+        entityId: error.airportId
+      };
+    case AIRPORT_CLASS_NOT_ALLOWED:
+      return {
+        code: `${error.role}-airport-class-not-allowed`,
+        message: `${AIRPORT_ROLE_LABELS[error.role]} airport class ${error.airportClass} is not open to the airline in Act 1.`,
+        entityId: error.airportId
+      };
+    case AIRPORT_MISSING:
+      return undefined;
+  }
+};
+
+/** Display label for each route airport role, used in validation messages. */
+const AIRPORT_ROLE_LABELS: Record<RouteAirportRole, string> = {
+  origin: "Origin",
+  destination: "Destination"
+};
+
+/**
+ * Gates a candidate route on route authority and airport eligibility.
+ *
+ * Delegates to `checkRouteEligibility`, which reports the first refusal: authority first, then
+ * the origin, then the destination. Each refusal becomes one validation error on the plan.
+ *
+ * @param save - Current save state.
+ * @param input - Route plan request.
+ * @param routeType - Normalized route type.
+ * @param errors - Error collection to append to.
+ */
+const validateRouteEligibility = (
+  save: SaveGame,
+  input: RoutePlanInput,
+  routeType: Route["routeType"],
+  errors: GameplayValidationError[]
+) => {
+  const eligibility = checkRouteEligibility(save, {
+    routeType,
+    originAirportId: input.originAirportId,
+    destinationAirportId: input.destinationAirportId
+  });
+  if (eligibility.ok) {
+    return;
+  }
+  const error = toRoutePlanError(eligibility.error);
+  if (error) {
+    errors.push(error);
   }
 };
 
 /**
- * Creates a validated scheduled route plan for the early Act 1 loop.
+ * Creates a validated route plan for the early Act 1 loop.
+ *
+ * Route authority and airport eligibility are gated by `checkRouteEligibility`, so a plan is
+ * refused when the route kind is not granted, the scheduled slots are full, or an airport is
+ * locked or outside the Act 1 classes. Other checks cover airport identity, aircraft fit,
+ * distance, runway, and duplicate routes.
  *
  * @param save - Save state supplying airports, unlocks, airline, and aircraft.
  * @param input - Route plan request.
@@ -679,6 +746,7 @@ export const createRoutePlan = (save: SaveGame, input: RoutePlanInput): Gameplay
   validateRouteAirports(input, origin, destination, errors);
   validateRouteConstraints(save, input, errors);
   validateActOneRouteRules(save, input, routeType, errors);
+  validateRouteEligibility(save, input, routeType, errors);
 
   const aircraftType = findAircraftTypeForInstance(save, input.aircraftInstanceId);
   if (!aircraftType) {

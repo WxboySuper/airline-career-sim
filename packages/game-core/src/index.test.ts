@@ -1748,4 +1748,94 @@ describe("game-core package", () => {
       }).errors
     ).toContainEqual(expect.objectContaining({ code: "destination-airport-missing" }));
   });
+
+  it("refuses a private contract route until the private contracts unlock is held", () => {
+    const save = buildStarterSave();
+    const planPrivateContract = (candidate: typeof save) =>
+      createRoutePlan(candidate, {
+        originAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kmcw" as AirportId,
+        aircraftInstanceId: candidate.aircraft[0].id,
+        routeType: "private_contract"
+      });
+
+    expect(planPrivateContract(save)).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({ code: "route-authority-insufficient" })
+      ])
+    });
+
+    const withPrivateContracts = {
+      ...save,
+      airline: {
+        ...save.airline,
+        featureUnlocks: [
+          ...save.airline.featureUnlocks,
+          "unlock:private-contracts" as FeatureUnlockId
+        ]
+      }
+    };
+    expect(planPrivateContract(withPrivateContracts)).toMatchObject({ ok: true });
+  });
+
+  it("keeps private contracts off the scheduled slot limit at creation", () => {
+    const save = buildStarterSave();
+    const route1 = createRoutePlan(save, {
+      originAirportId: "airport:kalo" as AirportId,
+      destinationAirportId: "airport:kmcw" as AirportId,
+      aircraftInstanceId: save.aircraft[0].id
+    });
+    if (!route1.ok) throw new Error("Route 1 failed");
+    const withScheduledRoute = addRouteToSave(save, route1.value);
+    if (!withScheduledRoute.ok) throw new Error("Add route 1 failed");
+    const withPrivateContracts = {
+      ...withScheduledRoute.value,
+      airline: {
+        ...withScheduledRoute.value.airline,
+        featureUnlocks: [
+          ...withScheduledRoute.value.airline.featureUnlocks,
+          "unlock:private-contracts" as FeatureUnlockId
+        ]
+      }
+    };
+
+    // The scheduled slot is full, yet a private contract still opens: contracts use no slot.
+    expect(
+      createRoutePlan(withPrivateContracts, {
+        originAirportId: "airport:kmcw" as AirportId,
+        destinationAirportId: "airport:kalo" as AirportId,
+        aircraftInstanceId: withPrivateContracts.aircraft[0].id,
+        routeType: "private_contract"
+      })
+    ).toMatchObject({ ok: true });
+  });
+
+  it("refuses an unlocked airport whose class Act 1 does not serve", () => {
+    const save = buildStarterSave();
+    const commercialDestinationSave = {
+      ...save,
+      airports: save.airports.map((airport) =>
+        airport.id === "airport:kmcw"
+          ? { ...airport, airportClass: "commercial" as const }
+          : airport
+      )
+    };
+
+    expect(
+      createRoutePlan(commercialDestinationSave, {
+        originAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kmcw" as AirportId,
+        aircraftInstanceId: save.aircraft[0].id
+      })
+    ).toMatchObject({
+      ok: false,
+      errors: expect.arrayContaining([
+        expect.objectContaining({
+          code: "destination-airport-class-not-allowed",
+          entityId: "airport:kmcw"
+        })
+      ])
+    });
+  });
 });
