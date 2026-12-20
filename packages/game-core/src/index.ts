@@ -3070,3 +3070,16 @@ export const runActOneOpeningCoreLoop = (
     }
   });
 };
+
+export {
+  AIRCRAFT_LOW_CONDITION_THRESHOLD,
+  calculateAircraftCancellationRisk,
+  calculateAircraftEffectiveReliability,
+  evaluateAircraftReadiness,
+  isAircraftMaintenanceBlocked
+} from "./simulation/aircraftReadiness";
+export type {
+  AircraftReadinessReasonCode,
+  AircraftReadinessResult,
+  AircraftReadinessStatus
+} from "./simulation/aircraftReadiness";

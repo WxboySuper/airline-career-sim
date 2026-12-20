@@ -1,6 +1,11 @@
 import type { AircraftInstance, ScheduledFlight } from "@airline-career-sim/shared";
 
 import { checkOperationsReadiness } from "../index";
+import {
+  evaluateAircraftReadiness,
+  isAircraftMaintenanceBlocked,
+  type AircraftReadinessResult
+} from "./aircraftReadiness";
 import { createSeededRandomSource } from "./random";
 import type {
   FlightOutcomeSimulationInput,
@@ -10,9 +15,6 @@ import type {
 } from "./types";
 
 const DAY_CODES = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"] as const;
-const UNAVAILABLE_MAINTENANCE_STATUSES = new Set(["grounded", "in-maintenance"]);
-const CONDITION_CANCELLATION_RISK_PER_POINT = 0.002;
-const RELIABILITY_CANCELLATION_RISK_PER_POINT = 0.001;
 const CONDITION_DELAY_RISK_PER_POINT = 0.004;
 const RELIABILITY_DELAY_RISK_PER_POINT = 0.003;
 
@@ -99,7 +101,7 @@ const createFlightOutcome = (
   const aircraftType = aircraft
     ? save.aircraftTypes.find((item) => item.id === aircraft.aircraftTypeId)
     : undefined;
-  if (aircraft && isAircraftUnavailable(aircraft)) {
+  if (aircraft && isAircraftMaintenanceBlocked(aircraft.maintenanceStatus)) {
     return cancelledOutcome(base, "aircraft-unavailable");
   }
 
@@ -111,11 +113,9 @@ const createFlightOutcome = (
     return cancelledOutcome(base, "aircraft-unavailable");
   }
 
-  return evaluateMechanicalOutcome(base, flight, aircraft, aircraftType.reliabilityRating, random);
+  const readiness = evaluateAircraftReadiness(aircraft, aircraftType);
+  return evaluateMechanicalOutcome(base, flight, aircraft, readiness, random);
 };
-
-const isAircraftUnavailable = (aircraft: AircraftInstance): boolean =>
-  UNAVAILABLE_MAINTENANCE_STATUSES.has(aircraft.maintenanceStatus);
 
 const cancelledOutcome = (
   base: Omit<ScheduledFlightOutcome, "operated" | "delayMinutes" | "blockTimeActuallyFlownMinutes">,
@@ -132,20 +132,16 @@ const evaluateMechanicalOutcome = (
   base: Omit<ScheduledFlightOutcome, "operated" | "delayMinutes" | "blockTimeActuallyFlownMinutes">,
   flight: ScheduledFlight,
   aircraft: AircraftInstance,
-  typeReliability: number,
+  readiness: AircraftReadinessResult,
   random: RandomSource
 ): ScheduledFlightOutcome => {
-  const reliability = clampScore(typeReliability + aircraft.reliabilityModifier);
-  const cancellationRisk =
-    (100 - aircraft.condition) * CONDITION_CANCELLATION_RISK_PER_POINT +
-    (100 - reliability) * RELIABILITY_CANCELLATION_RISK_PER_POINT;
-  if (random() < cancellationRisk) {
+  if (random() < readiness.cancellationRisk) {
     return cancelledOutcome(base, "mechanical-failure");
   }
 
   const delayRisk =
-    (100 - aircraft.condition) * CONDITION_DELAY_RISK_PER_POINT +
-    (100 - reliability) * RELIABILITY_DELAY_RISK_PER_POINT;
+    (100 - clampScore(aircraft.condition)) * CONDITION_DELAY_RISK_PER_POINT +
+    (100 - readiness.effectiveReliability) * RELIABILITY_DELAY_RISK_PER_POINT;
   const delayMinutes = random() < delayRisk ? 15 + Math.floor(random() * 46) : 0;
   return {
     ...base,
