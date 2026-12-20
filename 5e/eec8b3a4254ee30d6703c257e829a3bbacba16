@@ -1,0 +1,19 @@
+docs/AirportsAndRoutes.md
+  s_6d3f1decb78b5d::t_85e0b2e261a6fa 172-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5eeec8b3a4254ee30d6703c257e829a3bbacba16",
+  "prompts": {},
+  "sessions": {
+    "s_6d3f1decb78b5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dac704c8-ec3b-4394-97b7-c2e54bbe49b7",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
