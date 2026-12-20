@@ -8,8 +8,7 @@ import { applyAircraftUsageOutcomes } from "./wear";
 
 /** Describes the result of simulating one operating day: the updated save and its daily report. */
 export type OperatingDayResult =
-  | { ok: true; save: SaveGame; report: DailyOperationsReport }
-  | { ok: false; message: string };
+  { ok: true; save: SaveGame; report: DailyOperationsReport } | { ok: false; message: string };
 
 /**
  * Runs one operating day through the shared simulation steps, in the order every caller uses:
