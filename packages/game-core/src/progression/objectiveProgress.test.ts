@@ -13,6 +13,7 @@ import {
 import {
   createNewAirlineSave,
   updateObjectiveProgressFromDailyReport,
+  markDailyOperationsReportReviewed,
   updateObjectiveProgressFromFlightOutcomes,
   updateObjectiveProgressFromManualOperations,
   validateSaveGameRelationships,
@@ -589,5 +590,41 @@ describe("objective progress from manual operations", () => {
     expect(withoutActiveObjectives).toEqual(withoutActiveSnapshot);
     expect(activeResult.ok).toBe(true);
     expect(save).toEqual(snapshot);
+  });
+
+  it("marks the first report reviewed for active review objectives and caps progress", () => {
+    const save = withActiveObjectives(createSave(), [OBJECTIVE_REVIEW_REPORT]);
+    const report = makeReport({ statuses: ["completed"] });
+    const result = markDailyOperationsReportReviewed(save, report);
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    expect(
+      getProgress(result.value, OBJECTIVE_REVIEW_REPORT).requirementProgress[
+        "review-first-operations-report"
+      ]
+    ).toBe(1);
+    expect(save.objectiveProgress).not.toEqual(result.value.objectiveProgress);
+    const repeated = markDailyOperationsReportReviewed(result.value, report);
+    expect(repeated.ok).toBe(true);
+    if (!repeated.ok) return;
+    expect(
+      getProgress(repeated.value, OBJECTIVE_REVIEW_REPORT).requirementProgress[
+        "review-first-operations-report"
+      ]
+    ).toBe(1);
+  });
+
+  it("does not advance review requirements for inactive objectives", () => {
+    const save = createSave();
+    const result = markDailyOperationsReportReviewed(save, makeReport({ statuses: ["completed"] }));
+    expect(result).toEqual({ ok: true, value: save });
+  });
+
+  it("rejects a report with no flights and no date", () => {
+    const emptyReport = makeReport({ date: "", statuses: [] });
+    expect(markDailyOperationsReportReviewed(createSave(), emptyReport)).toEqual({
+      ok: false,
+      error: "report-empty"
+    });
   });
 });

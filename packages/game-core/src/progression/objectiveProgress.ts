@@ -250,3 +250,42 @@ export const updateObjectiveProgressFromDailyReport = (
   dailyReport: DailyOperationsReport
 ): ObjectiveTransitionResult<SaveGame> =>
   updateObjectiveProgressFromManualOperations(save, { dailyReport });
+
+/**
+ * Marks a daily operations report as reviewed on active objectives that ask for a report review.
+ * Call once for each distinct report. The function does not complete objectives or apply rewards.
+ *
+ * @param save - Current save state.
+ * @param dailyReport - Report the player reviewed.
+ * @returns Structured success with an updated save or a stable failure code.
+ */
+export const markDailyOperationsReportReviewed = (
+  save: SaveGame,
+  dailyReport: DailyOperationsReport
+): ObjectiveTransitionResult<SaveGame> => {
+  if (dailyReport.flights.length === 0 && dailyReport.date.length === 0) {
+    return fail("report-empty");
+  }
+  let currentSave = save;
+  for (const objectiveId of new Set(save.objectiveState.activeObjectiveIds)) {
+    const objective = findObjective(currentSave, objectiveId);
+    if (!objective) return fail("objective-not-found");
+    const progress = findProgress(currentSave, objectiveId);
+    if (!progress) return fail("objective-progress-missing");
+    if (progress.status !== "active") return fail("objective-not-active");
+    const reviewRequirements = objective.requirements.filter(
+      (requirement) => requirement.type === "review-report"
+    );
+    if (reviewRequirements.length === 0) continue;
+    const requirementProgress = withRequirementDefaults(objective, progress.requirementProgress);
+    for (const requirement of reviewRequirements) {
+      const targetValue = requirement.targetValue ?? 1;
+      requirementProgress[requirement.id] = Math.min(
+        targetValue,
+        requirementProgress[requirement.id] + 1
+      );
+    }
+    currentSave = replaceProgress(currentSave, { ...progress, requirementProgress });
+  }
+  return succeed(currentSave);
+};
