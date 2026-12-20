@@ -1,0 +1,23 @@
+packages/game-core/src/catchup/resume.ts
+  s_fab0d7458442dd::t_9f199dd2bd2b70 1-33
+packages/game-core/src/index.ts
+  s_fab0d7458442dd::t_d0b6ba59559a50 761
+packages/game-core/src/catchup/resume.test.ts
+  s_fab0d7458442dd::t_dc13fb3984ab41 1-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "31ccffc16453c0ea99009e6a9ac2d87a53b0e698",
+  "prompts": {},
+  "sessions": {
+    "s_fab0d7458442dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "89f8bcbf-b8e0-466b-8452-e607be7a33f1",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
