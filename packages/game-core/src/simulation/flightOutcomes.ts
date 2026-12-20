@@ -1,6 +1,7 @@
 import type { AircraftInstance, ScheduledFlight } from "@airline-career-sim/shared";
 
 import { checkOperationsReadiness } from "../index";
+import { createSeededRandomSource } from "./random";
 import type {
   FlightOutcomeSimulationInput,
   FlightOutcomeSimulationResult,
@@ -158,13 +159,5 @@ const clampScore = (value: number): number => Math.max(0, Math.min(100, value));
 
 const createRandomSource = (input: FlightOutcomeSimulationInput): RandomSource => {
   if (input.randomSource) return input.randomSource;
-
-  let state = input.seed >>> 0;
-  return () => {
-    state = (state + 0x6d2b79f5) >>> 0;
-    let mixed = state;
-    mixed = Math.imul(mixed ^ (mixed >>> 15), mixed | 1);
-    mixed ^= mixed + Math.imul(mixed ^ (mixed >>> 7), mixed | 61);
-    return ((mixed ^ (mixed >>> 14)) >>> 0) / 4294967296;
-  };
+  return createSeededRandomSource(input.seed);
 };
