@@ -750,6 +750,17 @@ export { simulateScheduledFlightOutcomesForDay } from "./simulation/flightOutcom
 export { applyFlightFinancialOutcomes } from "./simulation/revenue";
 export { applyAircraftUsageOutcomes } from "./simulation/wear";
 export { buildDailyOperationsReport } from "./simulation/dailyReport";
+export { getCatchUpBlockReason, getCatchUpEligibility } from "./catchup/eligibility";
+export type { CatchUpClockInput, CatchUpEligibility } from "./catchup/eligibility";
+export { calculateCatchUpDuration } from "./catchup/duration";
+export type { CatchUpDuration } from "./catchup/duration";
+export type {
+  CatchUpBlockReason,
+  CatchUpError,
+  CatchUpErrorCode,
+  CatchUpIneligibleReason,
+  CatchUpResult
+} from "./catchup/types";
 export type {
   DailyAircraftConditionChange,
   DailyFlightReportLine,
