@@ -1,0 +1,28 @@
+packages/game-core/src/catchup/report.test.ts
+  s_43160e45e50155::t_f14d5b467bf380 174
+  s_43160e45e50155::t_abe5c88ba4a49f 165-166
+  s_43160e45e50155::t_90ae308d529a3f 133,140,149,158,171,177-179,230-236
+  s_43160e45e50155::t_6af20ef5e9fe15 1-123,125-132,134-139,141-148,150-157,159-164,167-170,172-173,175-176,180-229,237-303
+  s_43160e45e50155::t_8663c14e400b08 124
+packages/game-core/src/catchup/report.ts
+  s_43160e45e50155::t_90ae308d529a3f 3-6
+  s_43160e45e50155::t_4cb1b9119b9678 1-2,7-210
+packages/game-core/src/index.ts
+  s_43160e45e50155::t_7f9d5f377cbe3e 780-788
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fa9bd8b54305076ce0359171ab8bb765cdc31091",
+  "prompts": {},
+  "sessions": {
+    "s_43160e45e50155": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "edd553dd-d47d-4d5d-b7d9-44e432197570",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
