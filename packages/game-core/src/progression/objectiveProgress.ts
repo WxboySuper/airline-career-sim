@@ -154,7 +154,7 @@ const nextRequirementValue = (
     case "maintain-reliability":
       return Math.min(targetValue, currentValue + summary.cleanOperatingDays);
     case "reach-cash-reserve":
-      return summary.currentCash > 0 ? targetValue : 0;
+      return summary.currentCash >= targetValue ? targetValue : 0;
     default:
       return currentValue;
   }
@@ -184,8 +184,9 @@ const applyOperationsProgressToObjective = (
 /**
  * Updates requirement progress for active objectives from one day's simulated operations.
  * Operated operating days advance run-operating-period requirements, clean operating days with
- * no cancellations advance maintain-reliability requirements, and positive current cash fulfills
- * reach-cash-reserve requirements. Progress is capped at each requirement target.
+ * no cancellations advance maintain-reliability requirements, and current cash at or above the
+ * requirement target fulfills reach-cash-reserve requirements. Progress is capped at each
+ * requirement target.
  *
  * The function is pure and never completes objectives, applies rewards or unlocks, or changes
  * non-active objectives. Call it once per simulated day; when both flight outcomes and a daily
