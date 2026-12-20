@@ -1,0 +1,21 @@
+apps/desktop/prototype/index.html
+  s_06f71fb2ffd2d2::t_5340364e24cbf8 1-832
+apps/desktop/src-tauri/tauri.prototype.conf.json
+  s_06f71fb2ffd2d2::t_c7d45fdacb8240 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cc6875f8be2f736cef014116a975f15c2fea84e1",
+  "prompts": {},
+  "sessions": {
+    "s_06f71fb2ffd2d2": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6ad5083effeaPlNqyGUeBVxSI",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
