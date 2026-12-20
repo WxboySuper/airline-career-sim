@@ -1,0 +1,21 @@
+packages/game-core/src/catchup/duration.test.ts
+  s_9729552ac2f8ea::t_134f5645b1031d 1-212
+packages/game-core/src/catchup/eligibility.test.ts
+  s_9729552ac2f8ea::t_d874331e76fc20 1-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "326cbf898af9065d241304fbe7964181260a28f5",
+  "prompts": {},
+  "sessions": {
+    "s_9729552ac2f8ea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "53506f0c-c7bf-4ada-a915-930e2d8cca13",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
