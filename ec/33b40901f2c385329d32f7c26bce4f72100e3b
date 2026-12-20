@@ -1,0 +1,40 @@
+packages/game-core/src/scheduling/timing.test.ts
+  s_7d099614c82177::t_cec4b4e2b81bea 7-8,107-119
+  s_6d3f1decb78b5d::t_0f0e7469856fb2 120-121
+packages/game-core/src/index.ts
+  s_7d099614c82177::t_8fc53b174ebba3 360-369
+  s_7d099614c82177::t_8312d31a497387 1037
+  s_c336634486abff::t_43df3a42a30ac8 65-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ec33b40901f2c385329d32f7c26bce4f72100e3b",
+  "prompts": {},
+  "sessions": {
+    "s_6d3f1decb78b5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dac704c8-ec3b-4394-97b7-c2e54bbe49b7",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_7d099614c82177": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6b484e46ffepPcChEdjhucmgZ",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_c336634486abff": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9899508b-c753-47e1-9d35-239bcbb31eb6",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
