@@ -142,7 +142,28 @@ describe("airport eligibility for route candidates", () => {
     }
   );
 
-  it.each(["regional", "commercial", "major", "global-gateway"] as const)(
+  it("lets the airline serve a regional airport that is explicitly unlocked, as Act 1 limited regional access", () => {
+    const airport = airportOfClass("airport:test-regional", "regional");
+    const save = withAirport(freshSave(), airport, true);
+
+    const result = checkAirportEligibility(save, "destination", airport.id);
+
+    expect(result.ok).toBe(true);
+  });
+
+  it("refuses a regional airport that is not unlocked with airport-locked, not a class error", () => {
+    const airport = airportOfClass("airport:locked-regional", "regional");
+    const save = withAirport(freshSave(), airport, false);
+
+    const result = checkAirportEligibility(save, "origin", airport.id);
+
+    expect(result).toEqual({
+      ok: false,
+      error: { code: AIRPORT_LOCKED, role: "origin", airportId: airport.id }
+    });
+  });
+
+  it.each(["commercial", "major", "global-gateway"] as const)(
     "refuses a %s airport in Act 1 even when the airline has unlocked it",
     (airportClass) => {
       const airport = airportOfClass(`airport:test-${airportClass}`, airportClass);
