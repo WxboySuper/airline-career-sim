@@ -1,0 +1,28 @@
+packages/game-core/src/catchup/stopRules.test.ts
+  s_bcafe5a41bfcb1::t_1a9a9c5dba14cc 1-92,94-128,130-170,172-205,208-243
+  s_bcafe5a41bfcb1::t_15dde57fac10d8 93,129,171
+  s_bcafe5a41bfcb1::t_324b8060192ea3 206-207
+packages/game-core/src/catchup/stop.ts
+  s_bcafe5a41bfcb1::t_15dde57fac10d8 89-92
+  s_bcafe5a41bfcb1::t_f51d69a43be3d9 1-88,93-112
+packages/game-core/src/catchup/run.ts
+  s_bcafe5a41bfcb1::t_15dde57fac10d8 10,22-26,32-34,37-40,44,53-54,58-59,62-63,86-89,93-99,104-130,144-146,150,152-153,169-170,172
+packages/game-core/src/index.ts
+  s_bcafe5a41bfcb1::t_b9dd9b14da74f1 773-778
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2a6bfc6c3251c59aa3dda9233f3363aaf577512f",
+  "prompts": {},
+  "sessions": {
+    "s_bcafe5a41bfcb1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b11cfdc2-9e54-47d9-9ff9-c0635448c378",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
