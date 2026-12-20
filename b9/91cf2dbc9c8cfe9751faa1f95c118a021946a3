@@ -1,0 +1,23 @@
+packages/game-core/src/simulation/dailyReport.ts
+  s_aca05769a358e2::t_efef269884024b 63
+packages/shared/src/index.ts
+  s_aca05769a358e2::t_efef269884024b 564-565
+packages/game-core/src/simulation/revenue.ts
+  s_aca05769a358e2::t_efef269884024b 76-77,86-87,96-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b991cf2dbc9c8cfe9751faa1f95c118a021946a3",
+  "prompts": {},
+  "sessions": {
+    "s_aca05769a358e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2914d-e4b2-79d2-b906-0fd558910d0e",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
