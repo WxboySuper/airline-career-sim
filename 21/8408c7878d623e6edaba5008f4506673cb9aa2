@@ -1,0 +1,21 @@
+packages/game-core/src/simulation/operatingDay.test.ts
+  s_fab0d7458442dd::t_d373b701abef89 1-94
+packages/game-core/src/simulation/operatingDay.ts
+  s_fab0d7458442dd::t_c2fee69d95e3ff 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "218408c7878d623e6edaba5008f4506673cb9aa2",
+  "prompts": {},
+  "sessions": {
+    "s_fab0d7458442dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "89f8bcbf-b8e0-466b-8452-e607be7a33f1",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
