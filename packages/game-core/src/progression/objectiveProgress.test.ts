@@ -233,7 +233,7 @@ describe("objective progress from manual operations", () => {
     });
   });
 
-  it("counts one clean operating day per date and ignores days with cancellations", () => {
+  it("counts one qualifying operating day per date and ignores days below target", () => {
     let save = withActiveObjectives(createSave(), [OBJECTIVE_REPEATABLE]);
 
     const firstDay = updateObjectiveProgressFromFlightOutcomes(save, [
@@ -272,7 +272,85 @@ describe("objective progress from manual operations", () => {
     expect(getProgress(thirdDay.value, OBJECTIVE_REPEATABLE).status).toBe("active");
   });
 
-  it("advances daily report progress for completed and delayed flights only", () => {
+  it("counts a day at the reliability target even when some flights were cancelled", () => {
+    const save = withActiveObjectives(createSave(), [OBJECTIVE_REPEATABLE]);
+    const statuses: Array<"completed" | "delayed" | "cancelled"> = [
+      ...Array.from({ length: 16 }, () => "completed" as const),
+      "delayed",
+      ...Array.from({ length: 3 }, () => "cancelled" as const)
+    ];
+
+    const result = updateObjectiveProgressFromDailyReport(save, makeReport({ statuses }));
+
+    if (!result.ok) {
+      throw new Error(result.error);
+    }
+    expect(getProgress(result.value, OBJECTIVE_REPEATABLE).requirementProgress).toEqual({
+      "operate-clean-repeatable-days": 1
+    });
+  });
+
+  it("counts days above the reliability target from flight outcomes", () => {
+    const save = withActiveObjectives(createSave(), [OBJECTIVE_REPEATABLE]);
+    const delayedOutcome = {
+      ...makeOutcome({ operated: true, operatingDate: "2026-05-11" }),
+      delayMinutes: 25
+    };
+    const outcomes: ScheduledFlightOutcome[] = [
+      delayedOutcome,
+      ...Array.from({ length: 16 }, () =>
+        makeOutcome({ operated: true, operatingDate: "2026-05-11" })
+      ),
+      ...Array.from({ length: 3 }, () =>
+        makeOutcome({ operated: false, operatingDate: "2026-05-11" })
+      )
+    ];
+
+    const result = updateObjectiveProgressFromFlightOutcomes(save, outcomes);
+
+    if (!result.ok) {
+      throw new Error(result.error);
+    }
+    expect(getProgress(result.value, OBJECTIVE_REPEATABLE).requirementProgress).toEqual({
+      "operate-clean-repeatable-days": 1
+    });
+  });
+
+  it("does not count days below the reliability target", () => {
+    const save = withActiveObjectives(createSave(), [OBJECTIVE_REPEATABLE]);
+    const statuses: Array<"completed" | "cancelled"> = [
+      ...Array.from({ length: 16 }, () => "completed" as const),
+      ...Array.from({ length: 3 }, () => "cancelled" as const)
+    ];
+
+    const result = updateObjectiveProgressFromDailyReport(save, makeReport({ statuses }));
+
+    if (!result.ok) {
+      throw new Error(result.error);
+    }
+    expect(getProgress(result.value, OBJECTIVE_REPEATABLE).requirementProgress).toEqual({
+      "operate-clean-repeatable-days": 0
+    });
+  });
+
+  it("caps qualifying reliability days at the requirement target", () => {
+    const save = withActiveObjectives(createSave(), [OBJECTIVE_REPEATABLE]);
+    const outcomes = ["2026-05-11", "2026-05-12", "2026-05-13", "2026-05-14"].map((operatingDate) =>
+      makeOutcome({ operated: true, operatingDate })
+    );
+
+    const result = updateObjectiveProgressFromFlightOutcomes(save, outcomes);
+
+    if (!result.ok) {
+      throw new Error(result.error);
+    }
+    expect(getProgress(result.value, OBJECTIVE_REPEATABLE).requirementProgress).toEqual({
+      "operate-clean-repeatable-days": 3
+    });
+    expect(getProgress(result.value, OBJECTIVE_REPEATABLE).status).toBe("active");
+  });
+
+  it("advances daily report progress for qualifying days only", () => {
     const save = withActiveObjectives(createSave(), [OBJECTIVE_RUN_PERIOD, OBJECTIVE_REPEATABLE]);
 
     const cleanReport = updateObjectiveProgressFromDailyReport(
