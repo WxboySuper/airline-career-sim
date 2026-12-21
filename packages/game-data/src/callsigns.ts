@@ -5,8 +5,8 @@ Nuthatch Waxwing Oriole Tanager Vireo Warbler Curlew Godwit Avocet Plover Tern G
 Nighthawk Sparrowhawk Redtail Goldfinch Bluebird Chickadee Flicker Phoebe Pipit Dunlin Teal
 Pintail Canvasback Goldeneye Merganser Bittern Egret Sandhill Whooper Trumpeter Snowgoose
 
-Tailwind Crosswind Updraft Thermal Squall Zephyr Chinook Derecho Cirrus Stratus Nimbus Cumulus
-Anvil Sleet Hoarfrost Rime Thunderhead Lightning Rainshaft Sundog Aurora Solstice Equinox
+Tailwind Crosswind Updraft Thermal Squall Zephyr Chinook Derecho Stratus Nimbus Cumulus
+Anvil Sleet Hoarfrost Rime Thunderhead Lightning Rainshaft Sundog Solstice Equinox
 Daybreak Sundown Twilight Moonrise Halo Mistral Gale Flurry Drizzle
 
 Prairie Tallgrass Bluestem Switchgrass Coneflower Sunflower Clover Sorghum Haymaker Harvest
@@ -23,7 +23,7 @@ Lantern Signal Semaphore Courier Dispatch Postrider Wayfarer Outrider Pathfinder
 Trailhead Milepost Junction Crossroads Waypost Roundhouse Caboose Telegraph Compass Sextant
 Meridian Longitude Vantage Outpost Lookout Watchtower Weathervane Windmill Lighthouse
 
-Polaris Vega Altair Rigel Lyra Orion Perseid Leonid Comet Nova Zenith Parallax
+Polaris Vega Altair Rigel Lyra Orion Perseid Leonid Comet Zenith Parallax
 `
   .trim()
   .split(/\s+/);
@@ -57,17 +57,45 @@ export const CALL_SIGN_POOL: readonly string[] = [
   ...new Set([...CALL_SIGN_WORDS, ...CALL_SIGN_PAIRS])
 ];
 
-/**
- * Picks a call sign from the pool.
- *
- * @param current - Call sign already entered, which is never returned again.
- * @param random - Source of randomness in [0, 1).
- * @returns A call sign different from the current one.
- */
-export function pickCallSign(current = "", random: () => number = Math.random): string {
-  const taken = current.trim().toLowerCase();
-  const options = CALL_SIGN_POOL.filter((callSign) => callSign.toLowerCase() !== taken);
+/** Endings that turn a call sign into an airline name. */
+export const AIRLINE_NAME_SUFFIXES = [
+  "Air",
+  "Airways",
+  "Airlines",
+  "Air Lines",
+  "Aviation",
+  "Air Service",
+  "Air Express",
+  "Air Link"
+] as const;
+
+/** An airline name and the radio call sign that goes with it. */
+export interface AirlineNameSuggestion {
+  airlineName: string;
+  callsign: string;
+}
+
+const pickFrom = (options: readonly string[], random: () => number): string => {
   const picked = options[Math.floor(random() * options.length)];
-  if (!picked) throw new Error("The call sign pool is empty.");
+  if (!picked) throw new Error("There are no names to pick from.");
   return picked;
+};
+
+/**
+ * Suggests a matching airline name and call sign.
+ *
+ * @param current - Call sign already entered, which is never suggested again.
+ * @param random - Source of randomness in [0, 1).
+ * @returns An airline name built on its call sign.
+ */
+export function pickAirlineName(
+  current = "",
+  random: () => number = Math.random
+): AirlineNameSuggestion {
+  const taken = current.trim().toLowerCase();
+  const callsign = pickFrom(
+    CALL_SIGN_POOL.filter((word) => word.toLowerCase() !== taken),
+    random
+  );
+  return { callsign, airlineName: `${callsign} ${pickFrom(AIRLINE_NAME_SUFFIXES, random)}` };
 }

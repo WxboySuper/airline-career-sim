@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { CALL_SIGN_POOL, pickCallSign } from "./callsigns";
+import { CALL_SIGN_POOL, pickAirlineName } from "./callsigns";
 
 describe("call sign pool", () => {
   it("is large enough that repeated generating keeps offering new names", () => {
@@ -21,10 +21,19 @@ describe("call sign pool", () => {
     for (const name of CALL_SIGN_POOL) expect(name.length).toBeLessThanOrEqual(24);
   });
 
-  it("never hands back the call sign already entered", () => {
+  it("suggests an airline name that goes with its call sign", () => {
+    for (const roll of [0, 0.37, 0.99]) {
+      const { airlineName, callsign } = pickAirlineName("", () => roll);
+
+      expect(airlineName.startsWith(`${callsign} `)).toBe(true);
+      expect(airlineName.length).toBeLessThanOrEqual(48);
+    }
+  });
+
+  it("never suggests the call sign already entered", () => {
     const first = CALL_SIGN_POOL[0] ?? "";
 
-    expect(pickCallSign(first.toUpperCase(), () => 0)).not.toBe(first);
-    expect(pickCallSign("", () => 0)).toBe(first);
+    expect(pickAirlineName(first.toUpperCase(), () => 0).callsign).not.toBe(first);
+    expect(pickAirlineName("", () => 0).callsign).toBe(first);
   });
 });
