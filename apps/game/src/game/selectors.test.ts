@@ -8,12 +8,7 @@ import type {
   SaveGame
 } from "@airline-career-sim/shared";
 
-import {
-  buildFirstSchedule,
-  claimObjective,
-  createCareerSave,
-  openFirstRoute
-} from "./actions";
+import { buildFirstSchedule, claimObjective, createCareerSave, openFirstRoute } from "./actions";
 import {
   formatOperatingDays,
   getFinanceSummary,

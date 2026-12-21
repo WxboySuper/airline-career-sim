@@ -149,7 +149,9 @@ button:disabled {
 .ops-map__label[data-home="true"] {
   border-color: rgba(200, 249, 255, 0.92);
   background: rgba(7, 29, 43, 0.96);
-  box-shadow: 0 0 0 1px rgba(126, 226, 255, 0.25), 0 6px 18px rgba(0, 8, 14, 0.6);
+  box-shadow:
+    0 0 0 1px rgba(126, 226, 255, 0.25),
+    0 6px 18px rgba(0, 8, 14, 0.6);
 }
 
 .ops-map__label[data-unlocked="false"] {
@@ -579,7 +581,10 @@ button:disabled {
   bottom: 12px;
   z-index: 20;
   display: grid;
-  grid-template-columns: minmax(230px, 1.25fr) minmax(150px, 0.9fr) minmax(190px, 1.1fr) minmax(190px, 1.3fr);
+  grid-template-columns: minmax(230px, 1.25fr) minmax(150px, 0.9fr) minmax(190px, 1.1fr) minmax(
+      190px,
+      1.3fr
+    );
   align-items: center;
   gap: 0.75rem 1rem;
   padding: 0.55rem 0.75rem;

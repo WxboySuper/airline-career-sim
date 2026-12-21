@@ -77,7 +77,9 @@ const RUNWAY_CLASS_LABELS: Record<string, string> = {
  */
 export function formatMoney(amount: number): string {
   const rounded = Math.round(amount);
-  const absolute = Math.abs(rounded).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  const absolute = Math.abs(rounded)
+    .toString()
+    .replace(/\B(?=(\d{3})+(?!\d))/g, ",");
   return `${rounded < 0 ? "-" : ""}$${absolute}`;
 }
 

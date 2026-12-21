@@ -87,8 +87,8 @@ export function FinancePanel({ save }: WorkspacePanelProps) {
           <h3>Transactions</h3>
           {transactions.length === 0 ? (
             <p className="empty-copy">
-              No transactions recorded yet. Open a route, schedule a round trip, and resume the clock
-              to record real passenger revenue and operating costs.
+              No transactions recorded yet. Open a route, schedule a round trip, and resume the
+              clock to record real passenger revenue and operating costs.
             </p>
           ) : (
             <div className="table-scroll">
@@ -139,9 +139,7 @@ export function FinancePanel({ save }: WorkspacePanelProps) {
                         category.category as Parameters<typeof formatTransactionCategory>[0]
                       )}
                     </span>
-                    <span
-                      className={category.total < 0 ? "num--negative" : "num--positive"}
-                    >
+                    <span className={category.total < 0 ? "num--negative" : "num--positive"}>
                       {formatSignedMoney(category.total)}
                     </span>
                   </li>
@@ -208,9 +206,7 @@ export function ReportsPanel({ save, store }: WorkspacePanelProps) {
               <header className="report-entry__header">
                 <div>
                   <p className="eyebrow">{report.reportType}</p>
-                  <h3>
-                    {formatOperatingDate(report.simulatedTimeRange.startsAt.slice(0, 10))}
-                  </h3>
+                  <h3>{formatOperatingDate(report.simulatedTimeRange.startsAt.slice(0, 10))}</h3>
                   <p className="report-entry__id">{report.id}</p>
                 </div>
                 <button

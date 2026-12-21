@@ -43,9 +43,7 @@ export interface NewCareerInput {
 }
 
 /** Result of creating a fresh career save. */
-export type CreateCareerResult =
-  | { ok: true; save: SaveGame }
-  | { ok: false; message: string };
+export type CreateCareerResult = { ok: true; save: SaveGame } | { ok: false; message: string };
 
 /** Result of a player-triggered game action. */
 export type GameActionResult =
@@ -201,9 +199,8 @@ export function syncObjectiveProgressFromState(save: SaveGame): SaveGame {
 function finalizeAction(save: SaveGame, message: string): GameActionResult {
   const synced = syncObjectiveProgressFromState(save);
   const completed = completeReadyObjectives(synced);
-  const paused = completed.completedObjectiveIds.length > 0
-    ? pauseSimulation(completed.save)
-    : completed.save;
+  const paused =
+    completed.completedObjectiveIds.length > 0 ? pauseSimulation(completed.save) : completed.save;
   return {
     ok: true,
     save: paused,
@@ -361,10 +358,7 @@ export function claimObjective(save: SaveGame, objectiveId: ObjectiveId): GameAc
     };
   }
   const objective = save.objectives.find((item) => item.id === objectiveId);
-  return finalizeAction(
-    claimed.value,
-    `Reward claimed for ${objective?.title ?? objectiveId}.`
-  );
+  return finalizeAction(claimed.value, `Reward claimed for ${objective?.title ?? objectiveId}.`);
 }
 
 /**

@@ -1,7 +1,11 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
-import { createInMemorySaveRepository, type AircraftTypeId, type AirportId } from "@airline-career-sim/shared";
+import {
+  createInMemorySaveRepository,
+  type AircraftTypeId,
+  type AirportId
+} from "@airline-career-sim/shared";
 
 import { createGameStore } from "../game/store";
 import { ContextDrawer } from "./ContextDrawer";
@@ -125,17 +129,13 @@ describe("contextual drawer and workspace rendering", () => {
     if (!afterDay) throw new Error("Expected save after day.");
     expect(afterDay.reports).toHaveLength(1);
 
-    const financeMarkup = renderToStaticMarkup(
-      <FinancePanel save={afterDay} store={store} />
-    );
+    const financeMarkup = renderToStaticMarkup(<FinancePanel save={afterDay} store={store} />);
     expect(financeMarkup).toContain("Cash &amp; Operating Ledger");
     expect(financeMarkup).toContain("Current cash");
     expect(financeMarkup).toContain("Recurring obligations");
     expect(financeMarkup).toContain("Recorded income");
 
-    const reportsMarkup = renderToStaticMarkup(
-      <ReportsPanel save={afterDay} store={store} />
-    );
+    const reportsMarkup = renderToStaticMarkup(<ReportsPanel save={afterDay} store={store} />);
     expect(reportsMarkup).toContain("Daily Operations Reports");
     expect(reportsMarkup).toContain("Mark report reviewed");
     expect(reportsMarkup).toContain("May 4, 2026");

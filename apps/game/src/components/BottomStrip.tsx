@@ -1,7 +1,4 @@
-import {
-  formatCountdown,
-  formatPaceDetails
-} from "../game/format";
+import { formatCountdown, formatPaceDetails } from "../game/format";
 import {
   formatOperatingDays,
   getNextScheduledFlight,
@@ -89,12 +86,8 @@ export function BottomStrip({ save, nowIso, events, store }: BottomStripProps) {
         <p className="strip-label">Next flight</p>
         {nextFlight ? (
           <p className="strip-value">
-            {nextFlight.departureTimeLocal} {nextFlight.originCode} →{" "}
-            {nextFlight.destinationCode}
-            <span className="strip-sub">
-              {" "}
-              · {formatOperatingDays(nextFlight.daysOfOperation)}
-            </span>
+            {nextFlight.departureTimeLocal} {nextFlight.originCode} → {nextFlight.destinationCode}
+            <span className="strip-sub"> · {formatOperatingDays(nextFlight.daysOfOperation)}</span>
           </p>
         ) : (
           <p className="strip-value strip-value--muted">No active scheduled flight</p>

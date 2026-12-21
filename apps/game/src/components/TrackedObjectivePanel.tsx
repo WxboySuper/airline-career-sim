@@ -16,7 +16,8 @@ export interface TrackedObjectivePanelProps {
 }
 
 const HINTS_BY_REQUIREMENT: Record<string, string> = {
-  "choose-route": "Pick an unlocked airport on the map and open the first route from your home base.",
+  "choose-route":
+    "Pick an unlocked airport on the map and open the first route from your home base.",
   "build-schedule": "Select your route on the map and build a daily round trip.",
   "run-operating-period": "Resume the clock and let a scheduled operating day complete.",
   "review-report": "Open Reports and mark an operations report reviewed.",

@@ -89,7 +89,8 @@ export function getTrackedObjectiveId(save: SaveGame): string | undefined {
  */
 export function getPendingClaimObjective(save: SaveGame): ObjectiveView | null {
   const completed = save.objectiveProgress.filter(
-    (progress) => progress.status === "complete" && !isObjectiveRewardClaimed(save, progress.objectiveId)
+    (progress) =>
+      progress.status === "complete" && !isObjectiveRewardClaimed(save, progress.objectiveId)
   );
   if (completed.length === 0) return null;
   const ranked = completed
@@ -130,7 +131,8 @@ export function getTrackedObjectiveView(save: SaveGame): ObjectiveView | null {
       objective,
       progress,
       claimed: isObjectiveRewardClaimed(save, progress.objectiveId),
-      pendingClaim: progress.status === "complete" && !isObjectiveRewardClaimed(save, progress.objectiveId)
+      pendingClaim:
+        progress.status === "complete" && !isObjectiveRewardClaimed(save, progress.objectiveId)
     };
   };
 
@@ -234,8 +236,7 @@ export function getUpcomingDayProgress(save: SaveGame, nowIso: string): DayProgr
   if (Number.isNaN(anchorMs) || Number.isNaN(nowMs)) return null;
   const elapsedMs = Math.max(0, nowMs - anchorMs);
   const remainder = elapsedMs % requiredMs;
-  const remainingMs =
-    remainder === 0 ? (elapsedMs === 0 ? requiredMs : 0) : requiredMs - remainder;
+  const remainingMs = remainder === 0 ? (elapsedMs === 0 ? requiredMs : 0) : requiredMs - remainder;
   return {
     elapsedMs,
     requiredMs,

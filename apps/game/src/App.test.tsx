@@ -1,7 +1,11 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
-import { createInMemorySaveRepository, type AircraftTypeId, type AirportId } from "@airline-career-sim/shared";
+import {
+  createInMemorySaveRepository,
+  type AircraftTypeId,
+  type AirportId
+} from "@airline-career-sim/shared";
 
 import { App } from "./App";
 import { GameScreen } from "./components/GameScreen";
@@ -48,9 +52,7 @@ describe("game app", () => {
     const store = await readyStore();
     const state = store.getState();
 
-    const markup = renderToStaticMarkup(
-      <GameScreen state={state} store={store} nowIso={NOW} />
-    );
+    const markup = renderToStaticMarkup(<GameScreen state={state} store={store} nowIso={NOW} />);
 
     expect(markup).toContain('class="game-shell"');
     expect(markup).toContain('class="ops-map"');

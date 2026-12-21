@@ -90,7 +90,9 @@ describe("game store", () => {
       airportId: DESTINATION_ID
     });
     expect(await store.openFirstRoute(DESTINATION_ID)).toBe(true);
-    expect(store.getState().events.join(" ")).toContain("Objective complete: Choose the First Route");
+    expect(store.getState().events.join(" ")).toContain(
+      "Objective complete: Choose the First Route"
+    );
     expect(store.getState().save?.simulationConfig.paused).toBe(true);
 
     await store.resume();
@@ -112,7 +114,9 @@ describe("game store", () => {
 
     await store.select({ kind: "route", routeId: ROUTE_ID as never });
     expect(await store.buildFirstSchedule(ROUTE_ID as never, "08:00", 35)).toBe(true);
-    expect(store.getState().events.join(" ")).toContain("Objective complete: Build the First Schedule");
+    expect(store.getState().events.join(" ")).toContain(
+      "Objective complete: Build the First Schedule"
+    );
     expect(await store.claimObjective()).toBe(true);
 
     await store.setMode("finance");
@@ -120,7 +124,10 @@ describe("game store", () => {
     await store.setMode("reports");
     expect(store.getState().mode).toBe("reports");
     await store.setMode("map");
-    await store.select({ kind: "aircraft", aircraftId: store.getState().save?.aircraft[0]?.id as never });
+    await store.select({
+      kind: "aircraft",
+      aircraftId: store.getState().save?.aircraft[0]?.id as never
+    });
     expect(store.getState().events.join(" ")).toContain("Inspected aircraft condition");
     await store.select(null);
     expect(store.getState().selection).toBeNull();
@@ -136,13 +143,17 @@ describe("game store", () => {
     expect(
       afterDay.objectiveProgress.find((progress) => progress.objectiveId === OBJECTIVE_RUN)?.status
     ).toBe("complete");
-    expect(store.getState().events.join(" ")).toContain("Objective complete: Run the First Operating Period");
+    expect(store.getState().events.join(" ")).toContain(
+      "Objective complete: Run the First Operating Period"
+    );
 
     expect(await store.claimObjective(OBJECTIVE_RUN as never)).toBe(true);
     const report = afterDay.reports[0];
     if (!report) throw new Error("Expected persisted report.");
     expect(await store.reviewReport(report.id)).toBe(true);
-    expect(store.getState().events.join(" ")).toContain("Objective complete: Review the First Report");
+    expect(store.getState().events.join(" ")).toContain(
+      "Objective complete: Review the First Report"
+    );
     expect(await store.claimObjective()).toBe(true);
     expect(store.getState().save?.objectiveState.trackedObjectiveId).toBe(OBJECTIVE_REPEATABLE);
 
@@ -170,7 +181,12 @@ describe("game store", () => {
       ...save,
       lastSimulatedAt: NOW,
       simulationConfig: { ...save.simulationConfig, paused: false },
-      simulationPace: { ...save.simulationPace, id: "fast", displayName: "Fast", realMinutesPerGameDay: 30 }
+      simulationPace: {
+        ...save.simulationPace,
+        id: "fast",
+        displayName: "Fast",
+        realMinutesPerGameDay: 30
+      }
     };
     await repository.replace(running);
 

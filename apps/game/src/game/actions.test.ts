@@ -318,8 +318,7 @@ describe("pause, resume, and live operations ticks", () => {
       ])
     );
     expect(
-      tick.save.objectiveProgress.find((progress) => progress.objectiveId === OBJECTIVE_RUN)
-        ?.status
+      tick.save.objectiveProgress.find((progress) => progress.objectiveId === OBJECTIVE_RUN)?.status
     ).toBe("complete");
   });
 
@@ -408,7 +407,10 @@ describe("pause, resume, and live operations ticks", () => {
       ...resume.save,
       objectiveState: {
         ...resume.save.objectiveState,
-        activeObjectiveIds: [...resume.save.objectiveState.activeObjectiveIds, "objective:missing" as ObjectiveId]
+        activeObjectiveIds: [
+          ...resume.save.objectiveState.activeObjectiveIds,
+          "objective:missing" as ObjectiveId
+        ]
       }
     };
 

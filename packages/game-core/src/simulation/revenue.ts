@@ -144,8 +144,7 @@ export const calculateFlightPassengers = (
   return Math.min(
     context.aircraftType.capacity,
     Math.floor(
-      (context.aircraftType.capacity * context.route.marketPlaceholder.localPassengerInterest) /
-        100
+      (context.aircraftType.capacity * context.route.marketPlaceholder.localPassengerInterest) / 100
     )
   );
 };

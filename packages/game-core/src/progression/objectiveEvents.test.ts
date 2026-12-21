@@ -141,9 +141,7 @@ describe("recordObjectiveRequirementProgress", () => {
     expect(two.ok).toBe(true);
     if (!two.ok) return;
     expect(
-      getProgress(two.value, OBJECTIVE_THREE).requirementProgress[
-        "complete-first-operating-period"
-      ]
+      getProgress(two.value, OBJECTIVE_THREE).requirementProgress["complete-first-operating-period"]
     ).toBe(2);
   });
 
@@ -285,9 +283,7 @@ describe("claimObjectiveReward", () => {
     const withoutSuccessor: SaveGame = {
       ...save,
       objectiveProgress: save.objectiveProgress.map((progress) =>
-        progress.objectiveId === OBJECTIVE_TWO
-          ? { ...progress, status: "locked" }
-          : progress
+        progress.objectiveId === OBJECTIVE_TWO ? { ...progress, status: "locked" } : progress
       )
     };
 
@@ -305,9 +301,7 @@ describe("claimObjectiveReward", () => {
     const withCompletedSecond: SaveGame = {
       ...save,
       objectiveProgress: save.objectiveProgress.map((progress) =>
-        progress.objectiveId === OBJECTIVE_TWO
-          ? { ...progress, status: "complete" }
-          : progress
+        progress.objectiveId === OBJECTIVE_TWO ? { ...progress, status: "complete" } : progress
       )
     };
 

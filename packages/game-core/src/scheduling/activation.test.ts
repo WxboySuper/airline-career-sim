@@ -94,9 +94,9 @@ describe("activateSchedule", () => {
     expect(unchanged.value.schedules.find((item) => item.id === "schedule:other")).toEqual(
       otherSchedule
     );
-    expect(
-      unchanged.value.routes.find((route) => route.id === unrelatedRouteId)?.status
-    ).toBe("closed");
+    expect(unchanged.value.routes.find((route) => route.id === unrelatedRouteId)?.status).toBe(
+      "closed"
+    );
   });
 
   it("refuses a missing schedule without mutating the save", () => {

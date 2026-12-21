@@ -33,11 +33,7 @@ export interface ContextDrawerProps {
  */
 export function ContextDrawer({ save, selection, store }: ContextDrawerProps) {
   const heading =
-    selection.kind === "airport"
-      ? "Airport"
-      : selection.kind === "route"
-        ? "Route"
-        : "Aircraft";
+    selection.kind === "airport" ? "Airport" : selection.kind === "route" ? "Route" : "Aircraft";
 
   return (
     <aside className="context-drawer" aria-label={`${heading} details`}>
@@ -69,11 +65,7 @@ export function ContextDrawer({ save, selection, store }: ContextDrawerProps) {
         />
       ) : null}
       {selection.kind === "aircraft" ? (
-        <AircraftDetails
-          key={selection.aircraftId}
-          save={save}
-          aircraftId={selection.aircraftId}
-        />
+        <AircraftDetails key={selection.aircraftId} save={save} aircraftId={selection.aircraftId} />
       ) : null}
     </aside>
   );
@@ -173,9 +165,15 @@ function AirportDetails({ save, airportId, store }: AirportDetailsProps) {
         <div className="drawer-action">
           <p className="drawer-action__copy">
             First route: {homeAirport?.iata || homeAirport?.icao || save.airline.homeAirportId} →{" "}
-            {code}. Validated by game-core against aircraft range, runway class, and route authority.
+            {code}. Validated by game-core against aircraft range, runway class, and route
+            authority.
           </p>
-          <button className="primary-button primary-button--compact" type="button" disabled={busy} onClick={() => void action()}>
+          <button
+            className="primary-button primary-button--compact"
+            type="button"
+            disabled={busy}
+            onClick={() => void action()}
+          >
             {busy ? "Opening route…" : `Open first route to ${code}`}
           </button>
         </div>
@@ -309,13 +307,28 @@ function RouteDetails({ save, routeId, store }: RouteDetailsProps) {
         rows={[
           { label: "Distance", value: `${route.distanceNm} nm` },
           { label: "Current fare", value: formatMoney(route.fare) },
-          { label: "Local passenger interest", value: `${route.marketPlaceholder.localPassengerInterest} / 100` },
-          { label: "Business travel share", value: `${route.marketPlaceholder.businessTravelShare ?? 0} / 100` },
-          { label: "Leisure travel share", value: `${route.marketPlaceholder.leisureTravelShare ?? 0} / 100` },
-          { label: "Demand confidence", value: `${route.marketPlaceholder.demandConfidence} / 100` },
+          {
+            label: "Local passenger interest",
+            value: `${route.marketPlaceholder.localPassengerInterest} / 100`
+          },
+          {
+            label: "Business travel share",
+            value: `${route.marketPlaceholder.businessTravelShare ?? 0} / 100`
+          },
+          {
+            label: "Leisure travel share",
+            value: `${route.marketPlaceholder.leisureTravelShare ?? 0} / 100`
+          },
+          {
+            label: "Demand confidence",
+            value: `${route.marketPlaceholder.demandConfidence} / 100`
+          },
           { label: "Market source", value: route.marketPlaceholder.marketSource },
           { label: "Weekly round trips", value: String(route.frequencySummary.weeklyRoundTrips) },
-          { label: "Target daily frequency", value: String(route.frequencySummary.targetDailyFrequency) },
+          {
+            label: "Target daily frequency",
+            value: String(route.frequencySummary.targetDailyFrequency)
+          },
           { label: "Created", value: formatDate(route.createdAt) }
         ]}
       />
@@ -378,7 +391,11 @@ function RouteDetails({ save, routeId, store }: RouteDetailsProps) {
                 />
               </label>
             </div>
-            <button className="primary-button primary-button--compact" type="submit" disabled={busy}>
+            <button
+              className="primary-button primary-button--compact"
+              type="submit"
+              disabled={busy}
+            >
               {busy ? "Building schedule…" : "Build daily round trip"}
             </button>
           </form>
@@ -410,9 +427,7 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
   const manufacturer = aircraftType
     ? save.aircraftManufacturers.find((candidate) => candidate.id === aircraftType.manufacturerId)
     : undefined;
-  const schedule = save.schedules.find(
-    (candidate) => candidate.id === aircraft.assignedScheduleId
-  );
+  const schedule = save.schedules.find((candidate) => candidate.id === aircraft.assignedScheduleId);
   const base = save.airports.find((candidate) => candidate.id === aircraft.assignedBase);
 
   return (
@@ -427,7 +442,9 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
         </div>
       </div>
       <div className="badge-row">
-        <span className={`tag${isAircraftMaintenanceBlocked(aircraft.maintenanceStatus) ? " tag--danger" : " tag--ok"}`}>
+        <span
+          className={`tag${isAircraftMaintenanceBlocked(aircraft.maintenanceStatus) ? " tag--danger" : " tag--ok"}`}
+        >
           {formatMaintenanceStatus(aircraft.maintenanceStatus)}
         </span>
         <span className="tag">{aircraft.ownership.acquisitionType}</span>
@@ -438,7 +455,9 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
       {aircraftType ? (
         <ReadinessPanel aircraft={aircraft} aircraftType={aircraftType} />
       ) : (
-        <p className="empty-copy">Aircraft type record is missing; readiness cannot be evaluated.</p>
+        <p className="empty-copy">
+          Aircraft type record is missing; readiness cannot be evaluated.
+        </p>
       )}
 
       <DataGrid
@@ -449,7 +468,10 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
           { label: "Category", value: aircraftType?.category ?? "—" },
           { label: "Capacity", value: aircraftType ? `${aircraftType.capacity} seats` : "—" },
           { label: "Range", value: aircraftType ? `${aircraftType.rangeNm} nm` : "—" },
-          { label: "Cruise speed", value: aircraftType ? `${aircraftType.cruiseSpeedKtas} ktas` : "—" },
+          {
+            label: "Cruise speed",
+            value: aircraftType ? `${aircraftType.cruiseSpeedKtas} ktas` : "—"
+          },
           { label: "Condition", value: `${aircraft.condition} / 100` },
           { label: "Cabin condition", value: `${aircraft.cabinCondition} / 100` },
           { label: "Age", value: `${aircraft.ageYears} years` },
@@ -457,8 +479,14 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
           { label: "Cycles", value: String(aircraft.cycles) },
           { label: "Monthly payment", value: formatMoney(aircraft.monthlyPayment) },
           { label: "Residual value", value: formatMoney(aircraft.residualValue) },
-          { label: "Ownership", value: `${aircraft.ownership.acquisitionType} · ${aircraft.ownership.legalOwner}` },
-          { label: "Assigned base", value: base ? `${base.iata || base.icao} · ${base.name}` : aircraft.assignedBase },
+          {
+            label: "Ownership",
+            value: `${aircraft.ownership.acquisitionType} · ${aircraft.ownership.legalOwner}`
+          },
+          {
+            label: "Assigned base",
+            value: base ? `${base.iata || base.icao} · ${base.name}` : aircraft.assignedBase
+          },
           {
             label: "Assigned schedule",
             value: schedule

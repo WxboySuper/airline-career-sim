@@ -29,9 +29,7 @@ export interface StartScreenProps {
 const STARTER_PACE_OPTIONS: SimulationPace[] = sampleSimulationPaces
   .filter((pace) => pace.catchUpEnabled)
   .map((pace) => simulationPaceSchema.parse(pace));
-const STARTER_AIRPORTS = starterAirports.filter(
-  (airport) => airport.flags.startingAirportEligible
-);
+const STARTER_AIRPORTS = starterAirports.filter((airport) => airport.flags.startingAirportEligible);
 const STARTER_AIRCRAFT_OPTIONS: AircraftType[] = aircraftTypes
   .filter((aircraftType) => aircraftType.starterAircraft)
   .map((aircraftType) => aircraftTypeSchema.parse(aircraftType));
@@ -69,8 +67,7 @@ export function StartScreen({ store, state }: StartScreenProps) {
   const [starterAirportId, setStarterAirportId] = useState<AirportId>(DEFAULT_AIRPORT_ID);
   const [starterAircraftTypeId, setStarterAircraftTypeId] =
     useState<AircraftTypeId>(DEFAULT_AIRCRAFT_TYPE_ID);
-  const [simulationPaceId, setSimulationPaceId] =
-    useState<SimulationPace["id"]>(DEFAULT_PACE_ID);
+  const [simulationPaceId, setSimulationPaceId] = useState<SimulationPace["id"]>(DEFAULT_PACE_ID);
   const [difficulty, setDifficulty] = useState<Difficulty>("standard");
   const [creating, setCreating] = useState(false);
   const [continuingId, setContinuingId] = useState<string | null>(null);

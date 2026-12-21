@@ -13,8 +13,7 @@ const createSave = (): SaveGame =>
     founderName: "Casey Morgan",
     airlineCode: "NTH",
     starterAirportId: "airport:kalo" as AirportId,
-    starterAircraftTypeId: aircraftTypes.find((type) => type.starterAircraft)
-      ?.id as AircraftTypeId,
+    starterAircraftTypeId: aircraftTypes.find((type) => type.starterAircraft)?.id as AircraftTypeId,
     simulationPaceId: "standard",
     difficulty: "standard",
     createdAt: "2026-05-04T08:00:00.000Z",
