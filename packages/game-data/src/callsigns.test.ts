@@ -36,4 +36,9 @@ describe("call sign pool", () => {
     expect(pickAirlineName(first.toUpperCase(), () => 0).callsign).not.toBe(first);
     expect(pickAirlineName("", () => 0).callsign).toBe(first);
   });
+
+  it("works without arguments, and fails loudly if the random source is out of range", () => {
+    expect(CALL_SIGN_POOL).toContain(pickAirlineName().callsign);
+    expect(() => pickAirlineName("", () => 1)).toThrow(/no names/);
+  });
 });
