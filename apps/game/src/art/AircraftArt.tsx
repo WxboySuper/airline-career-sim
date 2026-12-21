@@ -938,7 +938,12 @@ function SideTail({
   const finTop = top - spec.tailFinHeight;
   const finBase = spec.tailX + 10;
   const finFront = finBase + 32;
-  const finPath = `M ${finBase} ${top + 1} L ${finBase + spec.tailFinSweep} ${finTop} L ${finFront + spec.tailFinSweep} ${finTop} L ${finFront} ${top + 1} Z`;
+  // The fuselage top rises from the tail to the cabin, so each fin root follows that line.
+  const tailY = spec.bodyY - spec.tailRise;
+  const noseInset = spec.noseStyle === "blunt" ? 26 : spec.noseStyle === "round" ? 38 : 50;
+  const rootY = (x: number) =>
+    tailY + ((top - tailY) * (x - spec.tailX)) / (spec.noseX - noseInset - spec.tailX) + 1.5;
+  const finPath = `M ${finBase} ${rootY(finBase)} L ${finBase + spec.tailFinSweep} ${finTop} L ${finFront + spec.tailFinSweep} ${finTop} L ${finFront} ${rootY(finFront)} Z`;
   const tailplaneY = spec.tailMount === "t" ? finTop + 3 : spec.bodyY - spec.tailRise - 1;
   const emblemSize = Math.min(20, Math.max(14, spec.tailFinHeight * 0.52));
   const emblemX = finBase + spec.tailFinSweep + (finFront - finBase - emblemSize) / 2 + 2;

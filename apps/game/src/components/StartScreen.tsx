@@ -128,9 +128,6 @@ export function StartScreen({ store, state }: StartScreenProps) {
         </span>
         <div>
           <h1>Airline Career Simulator</h1>
-          <p className="start-screen__lede">
-            Found a small air service, choose its colors, and grow it route by route.
-          </p>
         </div>
       </header>
       <div className="start-layout">
