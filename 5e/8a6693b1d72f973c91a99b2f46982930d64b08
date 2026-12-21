@@ -1,0 +1,33 @@
+apps/game/src/App.test.tsx
+  s_12f9c1f5d36da8::t_1fefb914bc156a 52
+packages/game-data/src/callsigns.test.ts
+  s_12f9c1f5d36da8::t_d2f98f43766be5 1-30
+apps/game/src/game/actions.test.ts
+  s_12f9c1f5d36da8::t_1fefb914bc156a 425-434
+apps/game/src/components/StartScreen.tsx
+  s_12f9c1f5d36da8::t_d2f98f43766be5 6,96,131,254-278
+apps/game/src/game/actions.ts
+  s_12f9c1f5d36da8::t_d2f98f43766be5 41-42,126
+apps/game/src/styles.css
+  s_12f9c1f5d36da8::t_d2f98f43766be5 1694-1708
+packages/game-data/src/index.ts
+  s_12f9c1f5d36da8::t_d2f98f43766be5 5
+packages/game-data/src/callsigns.ts
+  s_12f9c1f5d36da8::t_d2f98f43766be5 1-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5e8a6693b1d72f973c91a99b2f46982930d64b08",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
