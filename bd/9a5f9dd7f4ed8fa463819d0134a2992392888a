@@ -1,0 +1,41 @@
+apps/game/src/platform/desktop.test.ts
+  s_12f9c1f5d36da8::t_6399cee96ce365 1-20
+apps/game/src/App.test.tsx
+  s_12f9c1f5d36da8::t_847c1475113ce7 54,59-60
+apps/game/src/platform/desktop.ts
+  s_12f9c1f5d36da8::t_847c1475113ce7 1-15
+apps/game/src/components/ContextDrawer.tsx
+  s_12f9c1f5d36da8::t_847c1475113ce7 439
+apps/game/src/components/StartScreen.tsx
+  s_12f9c1f5d36da8::t_1c851325e2595d 12,80-84
+  s_12f9c1f5d36da8::t_847c1475113ce7 27-29,66-72,74-79,87,104,110-112,149-151,154-165,167-168,171,174,176-213,219,222-225,227,254,256-277,280,282,298-308,364,402,406,429-430,432
+apps/game/src/art/AircraftArt.tsx
+  s_12f9c1f5d36da8::t_2c19be1a537fec 167-186,307-326,611,614,620,626
+  s_12f9c1f5d36da8::t_6399cee96ce365 609
+  s_12f9c1f5d36da8::t_847c1475113ce7 39-40,43
+apps/game/src/styles.css
+  s_12f9c1f5d36da8::t_847c1475113ce7 1534,1536-1539,1541-1545,1550-1552,1559-1563,1570-1575,1577-1580,1582,1584-1585,1588,1590-1592,1594-1602,1604,1606-1607,1609,1612-1615,1619-1630,1632,1634,1637-1651,1653-1657,1659,1661-1665,1667-1673,1675-1687
+  s_12f9c1f5d36da8::t_2c19be1a537fec 1553-1558,1564-1569
+  s_12f9c1f5d36da8::t_3fa196159b52ac 1547-1548
+  s_12f9c1f5d36da8::t_1c851325e2595d 1689-1692
+apps/desktop/src-tauri/capabilities/default.json
+  s_12f9c1f5d36da8::t_847c1475113ce7 6
+apps/game/src/art/aircraftArt.test.ts
+  s_12f9c1f5d36da8::t_2c19be1a537fec 15,40,44,53-54,56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bd9a5f9dd7f4ed8fa463819d0134a2992392888a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
