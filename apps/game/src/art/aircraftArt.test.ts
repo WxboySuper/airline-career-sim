@@ -96,3 +96,28 @@ describe("aircraft art coverage", () => {
     expect(courierTop).not.toBe(arcTop);
   });
 });
+
+describe("side profile tail fin", () => {
+  it("sits on the fuselage for every aircraft type instead of floating above it", () => {
+    for (const [aircraftTypeId, spec] of Object.entries(AIRCRAFT_ART_SPECS)) {
+      const side = spec.side;
+      const markup = renderToStaticMarkup(
+        createElement(AircraftArt, { aircraftTypeId, variant: "side" })
+      );
+      const fin = new RegExp(
+        `d="M ${side.tailX + 10} ([\\d.]+) L \\S+ \\S+ L \\S+ \\S+ L ${side.tailX + 42} ([\\d.]+) Z"`
+      ).exec(markup);
+      expect(fin, aircraftTypeId).not.toBeNull();
+
+      const top = side.bodyY - side.bodyHeight / 2;
+      const tailY = side.bodyY - side.tailRise;
+      const noseInset = { blunt: 26, round: 38 }[side.noseStyle as "blunt" | "round"] ?? 50;
+      const endX = side.noseX - noseInset;
+      const surfaceAt = (x: number) =>
+        tailY + ((top - tailY) * (x - side.tailX)) / (endX - side.tailX);
+
+      expect(Number(fin?.[1]), aircraftTypeId).toBeGreaterThanOrEqual(surfaceAt(side.tailX + 10));
+      expect(Number(fin?.[2]), aircraftTypeId).toBeGreaterThanOrEqual(surfaceAt(side.tailX + 42));
+    }
+  });
+});
