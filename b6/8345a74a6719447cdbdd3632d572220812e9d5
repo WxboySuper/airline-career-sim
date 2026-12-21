@@ -1,0 +1,19 @@
+apps/desktop/prototype/index.html
+  s_12f9c1f5d36da8::t_785c5cd6433aa5 1-92,102-139,151-185,205-226,239,243-266,269-295,352-357,382-391,393-428,474-483,548-565,631-669,839-843,845-865,867-905,907
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b68345a74a6719447cdbdd3632d572220812e9d5",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
