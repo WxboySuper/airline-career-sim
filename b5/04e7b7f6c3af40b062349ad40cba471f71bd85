@@ -1,0 +1,45 @@
+apps/desktop/src-tauri/src/lib.rs
+  s_12f9c1f5d36da8::t_99fdb81d555322 4-5
+apps/desktop/src-tauri/capabilities/default.json
+  s_12f9c1f5d36da8::t_99fdb81d555322 5-13
+apps/desktop/src-tauri/Cargo.toml
+  s_12f9c1f5d36da8::t_c47fbf536222fd 17-19
+apps/game/src/styles.css
+  s_12f9c1f5d36da8::t_99fdb81d555322 1751-1754
+  s_12f9c1f5d36da8::t_92a76941fed6dc 1755-1759
+apps/game/src/components/StartScreen.tsx
+  s_12f9c1f5d36da8::t_99fdb81d555322 31,201
+  s_12f9c1f5d36da8::t_d73f4cd1d88d7d 202
+apps/desktop/README.md
+  s_12f9c1f5d36da8::t_96c5143c266f39 21-27
+apps/desktop/src-tauri/Cargo.lock
+  s_12f9c1f5d36da8::t_78e24492fa830d 24,27-28,46-54,314-319,345-353,716-725,770-779,1015-1025,1045,1048,1192-1197,1288-1302,1323,1327,1450-1460,1468,1531-1559,1691-1696,1750-1755,1846-1857,2010,2026-2037,2101-2106,2113-2126,2257,2413,2419-2421,2426,2438-2451,2467-2552,2568-2573,2581,2607-2629,2819-2833,2930-2935,2989-3009,3055,3088-3098,3122,3214-3273,3284,3307,3372-3384,3488-3497,3517,3541,3650-3655,3680-3685,3948-3956,4068-4069,4111-4116,4133-4143,4153-4161,4171-4179,4186-4195,4222-4244,4271-4276,4283-4288,4295-4306,4313-4318,4325-4330,4337-4342,4349-4354,4404,4450-4459,4504-4523,4557-4574
+apps/desktop/src-tauri/tauri.conf.json
+  s_12f9c1f5d36da8::t_9a2e43dac135d7 4,23-25,28-31,39-50
+apps/game/src/components/UpdateNotice.tsx
+  s_12f9c1f5d36da8::t_7c404c27bab755 1-46
+apps/game/src/platform/updater.test.ts
+  s_12f9c1f5d36da8::t_9fc5c85132895b 1-48
+apps/game/src/platform/updater.ts
+  s_12f9c1f5d36da8::t_e87b94064ed93e 1-36
+apps/game/package.json
+  s_12f9c1f5d36da8::t_44842c61db3f4b 18-19
+pnpm-lock.yaml
+  s_12f9c1f5d36da8::t_46a06c491c81a7 73-78,842-844,916-921,2758-2759,2807-2814
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b504e7b7f6c3af40b062349ad40cba471f71bd85",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
