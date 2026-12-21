@@ -1,0 +1,23 @@
+packages/shared/src/index.test.ts
+  s_6636b055ef3040::t_9e321b52e6c47b 494-569
+  s_6636b055ef3040::t_e7345ea13a43d1 9
+apps/game/src/game/persistence.test.ts
+  s_6636b055ef3040::t_350f87bb1223f5 1-280
+  s_6636b055ef3040::t_4ddbe00391368e 281-289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "041190e6f6b10d1dafcc79d60764305acad19949",
+  "prompts": {},
+  "sessions": {
+    "s_6636b055ef3040": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69b3e25fffeS1ZPvHgiAkBuLF",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
