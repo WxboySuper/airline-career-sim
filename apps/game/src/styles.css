@@ -1807,4 +1807,7 @@ label.board__row:focus-within,
   width: min(420px, 100%);
   margin: 0 auto 16px;
 }
-.board__foot button.primary-button, .board__foot button.secondary-button { flex: 0 0 200px; }
+.board__foot button.primary-button,
+.board__foot button.secondary-button {
+  flex: 0 0 200px;
+}
