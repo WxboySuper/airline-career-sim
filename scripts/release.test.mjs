@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { devVersion, isNewer, updaterManifest } from "./release.mjs";
+import { devVersion, isNewer, isPublished, newestRelease, updaterManifest } from "./release.mjs";
 
 describe("release versions", () => {
   it("orders dev builds by number and puts the stable release after them", () => {
@@ -38,5 +38,43 @@ describe("release versions", () => {
       url: "https://example.invalid/setup.exe"
     });
     expect(() => updaterManifest({ ...manifest, version: "latest" })).toThrow(/Unsupported/);
+  });
+});
+
+describe("publishing the update feed", () => {
+  const release = (tag, names = ["airline-career-sim-setup.exe", "airline-career-sim-setup.exe.sig"], draft = false) => ({
+    tag_name: tag,
+    draft,
+    assets: names.map((name) => ({ name, state: "uploaded" }))
+  });
+
+  it("points at the newest signed build no matter which job finishes last", () => {
+    const releases = [release("v0.1.0-dev.10"), release("v0.1.0-dev.9"), release("v0.1.0-dev.8")];
+
+    expect(newestRelease(releases)).toBe("v0.1.0-dev.10");
+    expect(newestRelease([...releases].reverse())).toBe("v0.1.0-dev.10");
+  });
+
+  it("skips the feed release, drafts, foreign tags and half-uploaded builds", () => {
+    const releases = [
+      release("updater", ["latest.json"]),
+      release("v0.3.0", undefined, true),
+      release("0.2.0"),
+      release("v0.2.0", ["airline-career-sim-setup.exe"]),
+      release("v0.1.0")
+    ];
+
+    expect(newestRelease(releases)).toBe("v0.1.0");
+    expect(newestRelease([])).toBeUndefined();
+  });
+
+  it("never replaces an installer that is already signed and published", () => {
+    expect(isPublished(release("v0.1.0"))).toBe(true);
+    expect(isPublished(release("v0.1.0", ["airline-career-sim-setup.exe"]))).toBe(false);
+    expect(isPublished(release("v0.1.0", []))).toBe(false);
+  });
+
+  it("builds local copies that any published dev release can replace", () => {
+    expect(devVersion("0.1.0-dev.0", [], 1)).toBe("0.1.0-dev.1");
   });
 });
