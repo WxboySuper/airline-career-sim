@@ -1,0 +1,21 @@
+apps/game/src/map/OpsMap.tsx
+  s_483f7b9ac34ccb::t_29d68bbdd5ab4e 20,73
+apps/game/src/map/maplibreWorker.ts
+  s_483f7b9ac34ccb::t_0dc66c3cff371e 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "75908134dcaeb9441cbf60448d8157b6d0e7e4c9",
+  "prompts": {},
+  "sessions": {
+    "s_483f7b9ac34ccb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69d437efffeTMvQlMNbO8W6Aw",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
