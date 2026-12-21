@@ -45,7 +45,7 @@ describe("game app", () => {
     expect(markup).toContain("New Career");
     expect(markup).toContain("Continue Career");
     expect(markup).toContain("Aster A-8 Courier");
-    expect(markup).toContain("Standard — 60 real min / game day");
+    expect(markup).toContain("Standard: 60 minutes per day");
     expect(markup).toContain("Found the Airline");
   });
 
