@@ -1,0 +1,99 @@
+apps/game/src/game/actions.test.ts
+  s_6636b055ef3040::t_70318be6224ce3 1-171,174-214,228-234,246-422
+  s_6636b055ef3040::t_9a3a02e7537681 172-173,215-227,235-245
+apps/game/src/game/selectors.ts
+  s_6636b055ef3040::t_0241e67b006f6d 1-303
+apps/game/src/game/selectors.test.ts
+  s_6636b055ef3040::t_74f4496733cd79 1-337
+apps/game/src/game/browserRepository.ts
+  s_6636b055ef3040::t_0468ba1f0efe19 1-21,37-38
+  s_6636b055ef3040::t_30bc49ab2b1296 22-36
+apps/game/src/game/store.ts
+  s_6636b055ef3040::t_2f16a0db66a34d 1-390
+apps/game/package.json
+  s_6636b055ef3040::t_cf9d85bbd94e88 28
+  s_6636b055ef3040::t_f4233180f060dd 14,16
+apps/game/src/styles.css
+  s_6636b055ef3040::t_1e9f3b44c555be 2-20,31-36,46-62,65-93,97-98,101,110,123-124,136,145,150-152,157,159,169-170,178-1419
+apps/game/src/map/saveMapState.test.ts
+  s_6636b055ef3040::t_330a0da50b3cef 1-100
+apps/game/src/components/ContextDrawer.tsx
+  s_6636b055ef3040::t_83671acdacae98 1-7,9-553
+  s_6636b055ef3040::t_11e1f565b63bb6 8
+apps/game/src/map/mapData.ts
+  s_6636b055ef3040::t_08049742240e4f 43-45,137-152
+  s_6636b055ef3040::t_107d6259a58621 153
+apps/game/src/game/format.test.ts
+  s_6636b055ef3040::t_d207ff219aea7b 1-66
+apps/game/src/components/WorkspacePanels.tsx
+  s_6636b055ef3040::t_7f9dc57214c1eb 1-293
+apps/game/src/game/actions.ts
+  s_6636b055ef3040::t_0284e1b65bad38 1-11,13-500
+  s_6636b055ef3040::t_1fd67eaecb4b11 12
+apps/game/src/game/format.ts
+  s_6636b055ef3040::t_b19eebfab2bca1 2,4-9
+  s_6636b055ef3040::t_74750979ef065d 1,3,10-222
+apps/game/src/map/mapData.test.ts
+  s_6636b055ef3040::t_4bec8ed440d54f 12,107-115
+  s_6636b055ef3040::t_e4b992beca0d6e 116
+apps/game/src/components/TopBar.tsx
+  s_6636b055ef3040::t_4a3a02cdc07c2e 18,25-27,36
+  s_6636b055ef3040::t_f019bd546710fd 1-17,19-24,28-35,37-83
+apps/game/src/components/panels.test.tsx
+  s_6636b055ef3040::t_1bfe18dcd985f7 115-126
+  s_6636b055ef3040::t_1d5827062a114f 36,40
+  s_6636b055ef3040::t_158c9972399877 1-35,37-39,41-114,127-149
+apps/game/src/components/BottomStrip.tsx
+  s_6636b055ef3040::t_de56efec72af89 1-116
+apps/game/src/components/GameScreen.tsx
+  s_6636b055ef3040::t_1428af9a014f41 1-111
+apps/game/src/App.tsx
+  s_6636b055ef3040::t_7b4ba0876044c1 1,3-7,11-12,16-17,19-20,22-50,52-66
+apps/game/src/components/StartScreen.tsx
+  s_6636b055ef3040::t_f14afc4590673e 1-28,33-34,38-39,41-47,49-76,78-157,159-173,177-260,263-302
+  s_6636b055ef3040::t_f1e962d5358e56 174-176
+  s_6636b055ef3040::t_b865f928e10df7 29-32,35-37,40,48
+  s_6636b055ef3040::t_40833de54be934 158
+  s_6636b055ef3040::t_7cad05adb5fe1e 77,261-262
+apps/game/src/App.test.tsx
+  s_6636b055ef3040::t_84624d4acdb344 4-5,7-28,35,38-54,58-64
+apps/game/src/components/TrackedObjectivePanel.tsx
+  s_6636b055ef3040::t_e78b5689c5b982 1-157
+apps/game/src/map/saveMapState.ts
+  s_6636b055ef3040::t_59fa1a54c3d354 1-54
+apps/game/src/map/OpsMap.tsx
+  s_6636b055ef3040::t_0c451d07905ed6 14,16,76-77,81-84
+apps/game/src/game/store.test.ts
+  s_6636b055ef3040::t_da11603338e387 1-211,213-280
+  s_6636b055ef3040::t_b532282abc165a 212
+apps/game/src/game/browserRepository.test.ts
+  s_6636b055ef3040::t_849cb396772ea2 1-83
+apps/game/tsconfig.json
+  s_48c58a8a983bfc::t_5c0c4468076261 10-15
+pnpm-lock.yaml
+  s_6636b055ef3040::t_cf5347a2cec792 61-63,67-69,98-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "67cdaf1766b5cf7a442aabed6aeeba567e3aedff",
+  "prompts": {},
+  "sessions": {
+    "s_48c58a8a983bfc": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69b50789ffeTECqWZ1htSkJSY",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_6636b055ef3040": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69b3e25fffeS1ZPvHgiAkBuLF",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
