@@ -1704,3 +1704,47 @@ select.field__input {
   margin-bottom: 20px;
   padding: 10px 24px;
 }
+
+/* Airport panel: demand and market as bars, operating facts as large values. */
+.airport-meter {
+  display: grid;
+  grid-template-columns: 110px 1fr 56px;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+}
+.airport-meter__track {
+  height: 8px;
+  background: #112b3e;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.airport-meter__fill {
+  display: block;
+  height: 100%;
+  background: #4fd3f0;
+}
+.airport-meter__word {
+  text-align: right;
+  color: var(--muted);
+}
+.airport-tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin: 0;
+  background: var(--line);
+}
+.airport-tiles > div {
+  padding: 8px 10px;
+  background: #071824;
+}
+.airport-tiles dt {
+  color: var(--muted);
+  font-size: 12px;
+}
+.airport-tiles dd {
+  margin: 2px 0 0;
+  font-size: 20px;
+  font-weight: 700;
+}
