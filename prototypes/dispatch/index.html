@@ -1,0 +1,363 @@
+﻿<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blackwater Air | Dispatch</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #0b171f;
+      color: #edf4f2;
+      font: 15px system-ui;
+    }
+    header,
+    footer,
+    section,
+    article {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 18px 24px;
+    }
+    header,
+    footer {
+      background: #11242e;
+      flex-wrap: wrap;
+    }
+    header {
+      border-bottom: 1px solid #35505d;
+    }
+    strong {
+      font-size: 20px;
+    }
+    small,
+    label,
+    output {
+      font: 12px monospace;
+      letter-spacing: 1px;
+      color: #adc1c9;
+      text-transform: uppercase;
+    }
+    b,
+    output {
+      color: #81e7ca;
+    }
+    header span,
+    footer span {
+      margin-left: auto;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1fr 325px;
+    }
+    section {
+      display: block;
+      min-width: 0;
+      background:
+        radial-gradient(ellipse at center, #214553, transparent 80%),
+        linear-gradient(#29404b55 1px, transparent 1px),
+        linear-gradient(90deg, #29404b55 1px, transparent 1px);
+      background-size:
+        auto,
+        42px 42px,
+        42px 42px;
+    }
+    svg {
+      width: 100%;
+      display: block;
+      max-height: 430px;
+    }
+    aside {
+      padding: 24px;
+      border-left: 1px solid #35505d;
+    }
+    h1 {
+      font-size: 25px;
+      margin: 8px 0;
+    }
+    p {
+      color: #bed0d6;
+      line-height: 1.5;
+    }
+    button {
+      background: #182e39;
+      border: 1px solid #405965;
+      border-radius: 4px;
+      padding: 12px;
+      color: inherit;
+      cursor: pointer;
+      font: inherit;
+    }
+    button[aria-pressed="true"],
+    button:hover:enabled {
+      border-color: #81e7ca;
+      background: #173e40;
+    }
+    aside button {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      margin: 6px 0;
+    }
+    button:disabled {
+      cursor: default;
+      opacity: 0.65;
+    }
+    button:focus-visible {
+      outline: 3px solid orange;
+    }
+    article {
+      padding: 10px 0;
+      border-bottom: 1px solid #29404b;
+      justify-content: space-between;
+    }
+    #run {
+      background: #88ead0;
+      color: #092822;
+      font-weight: bold;
+    }
+    #track {
+      height: 4px;
+      background: #375461;
+    }
+    #progress {
+      height: 100%;
+      background: #88ead0;
+    }
+    footer {
+      border-top: 1px solid #35505d;
+    }
+    @media (max-width: 760px) {
+      main {
+        display: block;
+      }
+      section,
+      aside {
+        padding: 14px;
+      }
+      header span,
+      footer span {
+        margin: 0;
+      }
+      header,
+      footer {
+        gap: 10px;
+      }
+    }
+  </style>
+  <header>
+    <strong><b>◢◢</b> Blackwater Air</strong><small>Founder / Day 01</small
+    ><span>Available cash　<b id="cash"></b></span><output id="clock"></output>
+  </header>
+  <main>
+    <section>
+      <small>01　/　Route planning　　 Alabama · schematic</small>
+      <svg
+        viewBox="0 0 580 365"
+        role="img"
+        aria-label="Selected round trip from Aliceville shown in mint"
+      >
+        <g fill="#86a8b8" font-family="monospace" font-size="12">
+          <text x="12" y="30">↑ N</text>
+          <text x="210" y="164" letter-spacing="6">ALABAMA</text>
+        </g>
+        <g id="routes"></g>
+        <g id="pins"></g>
+      </svg>
+      <small>Aircraft rotation　 /　 N214BW　 ·　 6 seats</small>
+      <article id="out"></article>
+      <article id="back"></article>
+    </section>
+    <aside>
+      <small>Career　 /　 First service</small>
+      <h1>Fly a round trip</h1>
+      <p>Choose a destination. Bring your only aircraft back to Aliceville by noon.</p>
+      <div id="choices"></div>
+      <p>
+        <label for="load">Passengers each way　</label><b id="count"></b><br /><input
+          style="width: 100%; accent-color: #81e7ca"
+          type="range"
+          id="load"
+          min="0"
+          max="6"
+          value="4"
+        />
+      </p>
+      <article>Ticket sales <span id="sales"></span></article>
+      <article>Operating costs <span id="cost"></span></article>
+      <article>Net cash <strong id="net"></strong></article>
+      <p id="risk"></p>
+      <small>Demo fares and costs</small>
+    </aside>
+  </main>
+  <div id="track"><div id="progress"></div></div>
+  <footer>
+    <button id="run"></button><span id="status" role="status"></span
+    ><button id="reset">Reset demo</button>
+  </footer>
+  <script>
+    const el = (id) => document.getElementById(id);
+    const airports = {
+      AIV: ["Aliceville", 33.1064987183, -88.1977996826],
+      HAB: ["Hamilton", 34.11759949, -87.99819946],
+      GAD: ["Gadsden", 33.9725990295, -86.0889968872],
+      ALX: ["Alexander City", 32.9146995544, -85.9629974365]
+    };
+    const options = [
+      ["HAB", 35, 65, 390],
+      ["GAD", 65, 95, 620],
+      ["ALX", 55, 85, 570]
+    ];
+    const money = (n) =>
+      n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+    const time = (m) =>
+      String(8 + Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
+    let selected = 1,
+      minute = 0,
+      timer = null,
+      started = false;
+    function point(code) {
+      const [city, lat, lon] = airports[code];
+      return { city, x: 65 + (lon + 88.2) * 195, y: 265 - (lat - 33.1) * 192 };
+    }
+    function map() {
+      const home = point("AIV");
+      el("routes").innerHTML = options
+        .map(([code], i) => {
+          const { x, y } = point(code);
+          return (
+            '<path d="M' +
+            home.x +
+            " " +
+            home.y +
+            " Q" +
+            (home.x + x) / 2 +
+            " " +
+            (y - 55) +
+            " " +
+            x +
+            " " +
+            y +
+            '" fill="none" stroke="' +
+            (selected === i ? '#81e7ca" stroke-width="3' : '#73909c" stroke-dasharray="5 6') +
+            '"/>'
+          );
+        })
+        .join("");
+      el("pins").innerHTML = Object.keys(airports)
+        .map((code) => {
+          const { x, y, city } = point(code);
+          const color =
+            code === "AIV" ? "#ffca77" : code === options[selected][0] ? "#81e7ca" : "#aac1cb";
+          return (
+            '<g transform="translate(' +
+            x +
+            " " +
+            y +
+            ')" fill="' +
+            color +
+            '"><circle r="11" fill="none" stroke="currentColor"/><circle r="5"/><text y="33" text-anchor="middle" font-weight="bold">' +
+            code +
+            '</text><text y="51" text-anchor="middle">' +
+            city +
+            "</text></g>"
+          );
+        })
+        .join("");
+    }
+    function render() {
+      const [code, duration, fare, cost] = options[selected];
+      const end = duration * 2 + 30,
+        done = minute >= end;
+      const passengers = Number(el("load").value),
+        sales = passengers * fare * 2,
+        net = sales - cost;
+      const set = (id, value) => {
+        el(id).textContent = value;
+      };
+      set("clock", time(minute) + " CT · " + (done ? "Complete" : timer ? "Running" : "Paused"));
+      set("cash", money(18500 + (done ? net : 0)));
+      set("count", passengers + "/6");
+      set("sales", money(sales));
+      set("cost", money(-cost));
+      set("net", money(net));
+      el("net").style.color = net < 0 ? "#ffb286" : "#81e7ca";
+      set(
+        "risk",
+        "Break even with " +
+          Math.ceil(cost / (2 * fare)) +
+          " passengers each way. " +
+          (net < 0 ? "This flight loses cash." : "")
+      );
+      set(
+        "out",
+        "08:00    AIV → " + code + "　 /　 " + time(duration) + (minute >= duration ? "　 ✓" : "")
+      );
+      set(
+        "back",
+        time(duration + 30) + "    " + code + " → AIV　 /　 " + time(end) + (done ? "　 ✓" : "")
+      );
+      set(
+        "status",
+        done
+          ? "Round trip complete. Cash updated."
+          : !started
+            ? "Ready at AIV. Dispatch locks the plan."
+            : minute < duration
+              ? "En route to " + code
+              : minute < duration + 30
+                ? "Turning at " + code
+                : "Returning to AIV"
+      );
+      set("run", done ? "Arrived" : timer ? "Pause" : started ? "Resume" : "Dispatch flight");
+      el("run").disabled = done;
+      el("load").disabled = started;
+      el("progress").style.width = (100 * minute) / end + "%";
+      Array.from(el("choices").children).forEach((button, i) => {
+        button.disabled = started;
+        button.setAttribute("aria-pressed", String(i === selected));
+      });
+    }
+    options.forEach(([code, duration, fare], i) => {
+      const button = document.createElement("button");
+      button.textContent = point(code).city + " · " + duration + " min · " + money(fare);
+      button.onclick = () => {
+        selected = i;
+        map();
+        render();
+      };
+      el("choices").append(button);
+    });
+    function pause() {
+      clearInterval(timer);
+      timer = null;
+    }
+    el("load").oninput = render;
+    el("run").onclick = () => {
+      if (timer) pause();
+      else {
+        started = true;
+        timer = setInterval(() => {
+          minute += 5;
+          if (minute >= options[selected][1] * 2 + 30) pause();
+          render();
+        }, 500);
+      }
+      render();
+    };
+    el("reset").onclick = () => {
+      pause();
+      started = false;
+      minute = 0;
+      selected = 1;
+      el("load").value = "4";
+      map();
+      render();
+    };
+    map();
+    render();
+  </script>
+</html>
