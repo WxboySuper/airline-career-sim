@@ -1,71 +1,23 @@
-import type { AirportClass, AirportId, RawAirportEntry, RouteId } from "@airline-career-sim/shared";
+import type { AirportId, RouteId } from "@airline-career-sim/shared";
+
+import { generatedMapStarterRawAirports } from "./generated/mapStarterAirports";
+import { curatedAirportStubs } from "./starterAirportData";
 
 /**
- * Raw airport records for the starter Ops Map, normalized from `data/airports.json`.
+ * Raw airport records for the starter Ops Map, generated from `data/airports.json`.
  *
- * These are the two real-world airports used by the first map view: Chicago O'Hare (home)
- * and Milwaukee Mitchell (destination of the starter route).
+ * Do not hand-edit these values. Regenerate them with
+ * `pnpm --filter @airline-career-sim/game-data generate:map-starter`.
  */
-export const mapStarterRawAirports = {
-  KORD: {
-    icao: "KORD",
-    iata: "ORD",
-    name: "Chicago O'Hare International Airport",
-    city: "Chicago",
-    state: "Illinois",
-    country: "US",
-    elevationFeet: 672,
-    latitude: 41.97859955,
-    longitude: -87.90480042,
-    timezone: "America/Chicago"
-  },
-  KMKE: {
-    icao: "KMKE",
-    iata: "MKE",
-    name: "General Mitchell International Airport",
-    city: "Milwaukee",
-    state: "Wisconsin",
-    country: "US",
-    elevationFeet: 723,
-    latitude: 42.9472007751,
-    longitude: -87.8965988159,
-    timezone: "America/Chicago"
-  }
-} as const satisfies Record<string, RawAirportEntry>;
+export const mapStarterRawAirports = generatedMapStarterRawAirports;
 
 /**
- * Known but locked starter airports from the existing curated starter data.
+ * All curated starter airports from the existing game-data package.
  *
- * These keep the map's locked-airport treatment visible before real game state drives it.
+ * The starter map shows every airport the curated starter data knows about as a known,
+ * locked airport until live game state drives unlock status.
  */
-export const mapStarterLockedAirports = [
-  {
-    icao: "KALO",
-    iata: "ALO",
-    name: "Waterloo Regional Airport",
-    city: "Waterloo",
-    state: "IA",
-    country: "United States",
-    elevationFeet: 873,
-    latitude: 42.5571,
-    longitude: -92.4003,
-    timezone: "America/Chicago",
-    airportClass: "community"
-  },
-  {
-    icao: "KMCW",
-    iata: "MCW",
-    name: "Mason City Municipal Airport",
-    city: "Mason City",
-    state: "IA",
-    country: "United States",
-    elevationFeet: 1214,
-    latitude: 43.1578,
-    longitude: -93.3313,
-    timezone: "America/Chicago",
-    airportClass: "community"
-  }
-] as const satisfies readonly (RawAirportEntry & { airportClass: AirportClass })[];
+export const mapStarterLockedAirports = curatedAirportStubs;
 
 /** Branded ID for the starter home airport (Chicago O'Hare). */
 export const mapStarterHomeAirportId = "airport:kord" as AirportId;

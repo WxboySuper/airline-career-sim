@@ -51,8 +51,9 @@ export function toMapAirportFromRaw(
 /**
  * Builds the starter map state: home ORD, route ORD-MKE, and locked known airports.
  *
- * Coordinates for ORD and MKE come from `@airline-career-sim/game-data`, which mirrors
- * `data/airports.json`. Known locked airports come from the existing curated starter data.
+ * Coordinates for ORD and MKE come from generated data in `@airline-career-sim/game-data`
+ * derived from `data/airports.json`. Known locked airports come from the existing curated
+ * starter data.
  *
  * @returns Typed airports, routes, and home airport ID for the map.
  */
