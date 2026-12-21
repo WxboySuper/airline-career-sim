@@ -1,0 +1,38 @@
+apps/game/src/assets/natural-earth/ne_50m_lakes.geojson
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 1-41316
+apps/game/src/assets/natural-earth/ne_50m_admin_1_states_provinces_lines.geojson
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 1-48049
+apps/game/src/assets/natural-earth/ne_50m_rivers_lake_centerlines.geojson
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 2-36210
+packages/shared/src/index.ts
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 184
+apps/game/src/components/StartScreen.tsx
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 64-66,68-69,86-88,102-105,133-180,182-190,215,217-222,224-240,242,259,261-270,324,326,362,364-368,370-376
+apps/game/src/map/mapData.ts
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 256-261
+apps/game/src/assets/natural-earth/ne_50m_land.geojson
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 1-77725
+apps/game/src/styles.css
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 3-13,108,148,150,187,199-200,569,802,889,920,971,1077,1136,1161,1238,1331,1333,1383,1393,1413,1467,1514,1589,1710-1809
+  s_12f9c1f5d36da8::t_14a1fc95063d55 1810
+apps/game/src/identity/livery.test.ts
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 60
+apps/game/src/assets/natural-earth/ne_50m_admin_0_boundary_lines_land.geojson
+  s_12f9c1f5d36da8::t_25a3d9ed1e7e0d 1-39377
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0ca2c79484a916cea4913c1d92ec631fd61ec49f",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
