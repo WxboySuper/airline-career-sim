@@ -1,0 +1,19 @@
+apps/game/src/map/maplibreWorker.test.ts
+  s_483f7b9ac34ccb::t_8e1091e26f74f8 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e66e916a791eddcac94fa020484b50d2c9ca0b66",
+  "prompts": {},
+  "sessions": {
+    "s_483f7b9ac34ccb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69d437efffeTMvQlMNbO8W6Aw",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
