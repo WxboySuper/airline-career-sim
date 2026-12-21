@@ -1,0 +1,59 @@
+packages/game-core/src/scheduling/activation.ts
+  s_6636b055ef3040::t_063932b7b703b9 1-77
+packages/game-core/src/simulation/revenue.ts
+  s_6636b055ef3040::t_f81864d120a070 44-45,101-124,126-151
+  s_6636b055ef3040::t_3cf4681ff6b076 46,100,125
+packages/game-core/src/catchup/resume.ts
+  s_6636b055ef3040::t_907fb2d111606d 34-49
+packages/game-core/src/progression/objectiveEvents.test.ts
+  s_6636b055ef3040::t_c2b4316bd6458a 365,367,370,373-374
+  s_6636b055ef3040::t_a1a406008824af 13-17
+  s_6636b055ef3040::t_1fd1695c825ddb 1-12,18-222,224-364,366,368-369,371-372,375-394
+  s_6636b055ef3040::t_1ef57284ab518b 223
+packages/game-core/src/simulation/dailyReport.ts
+  s_6636b055ef3040::t_38ab29d618edae 36,124-127
+  s_c336634486abff::t_ae43a10c36e6d2 3
+packages/game-core/src/index.ts
+  s_6636b055ef3040::t_3139570c20469a 887-898,900,903
+  s_6636b055ef3040::t_c82b65f0360767 927
+packages/game-core/src/scheduling/activation.test.ts
+  s_6636b055ef3040::t_96c66792b7c6f3 1-2,12-131,133,135-139,144-147,163-165,172-176,178-180,183-184
+  s_6636b055ef3040::t_d74d97c64ef768 3-11,132,134,140-143,148-162,166-171,177,181-182
+packages/game-core/src/simulation/operationsReportRecord.ts
+  s_6636b055ef3040::t_7de29508f2526f 1-66
+packages/game-core/src/catchup/resume.test.ts
+  s_6636b055ef3040::t_292fe368e8fa78 7,99-128
+packages/game-core/src/progression/objectiveEvents.ts
+  s_6636b055ef3040::t_05b299cffc1c0d 1-124
+packages/game-core/src/simulation/dailyReport.test.ts
+  s_6636b055ef3040::t_3604bb5263aa50 162
+packages/game-core/src/simulation/operationsReportRecord.test.ts
+  s_6636b055ef3040::t_b73e4009bfee52 1-81,87-173
+  s_6636b055ef3040::t_4ef246afacffe2 82-86
+packages/game-core/src/progression/objectives.ts
+  s_6636b055ef3040::t_0f181f23218a43 30-32,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "117cdc979c40673731cd0eeca1e69fcd2b836287",
+  "prompts": {},
+  "sessions": {
+    "s_6636b055ef3040": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69b3e25fffeS1ZPvHgiAkBuLF",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_c336634486abff": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9899508b-c753-47e1-9d35-239bcbb31eb6",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
