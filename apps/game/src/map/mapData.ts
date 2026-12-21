@@ -253,12 +253,12 @@ export interface MapStyleOptions {
   liveryColor?: string;
 }
 
-const MAP_WATER = "#14222B";
-const MAP_LAND = "#374249";
-const MAP_LAND_OUTLINE = "#4A5861";
-const MAP_RIVER = "#3E5866";
-const MAP_STATE_BORDER = "#46545D";
-const MAP_COUNTRY_BORDER = "#76858F";
+const MAP_WATER = "#04101a";
+const MAP_LAND = "#10283a";
+const MAP_LAND_OUTLINE = "#2d5268";
+const MAP_RIVER = "#2f6480";
+const MAP_STATE_BORDER = "#37617a";
+const MAP_COUNTRY_BORDER = "#6ea7c4";
 
 /**
  * Builds the fully offline MapLibre style for the Ops Map.
