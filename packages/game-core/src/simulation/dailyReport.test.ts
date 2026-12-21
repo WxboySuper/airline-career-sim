@@ -159,6 +159,7 @@ describe("buildDailyOperationsReport", () => {
       date: "2026-05-11",
       flights: [],
       totals: { revenue: 0, operatingCost: 0, maintenanceCost: 0, net: 0 },
+      passengersCarried: 0,
       aircraftConditionChanges: [],
       notableEvents: []
     });
