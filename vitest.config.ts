@@ -9,11 +9,7 @@ export const baseVitestConfig = defineConfig({
 
 export default defineConfig({
   test: {
-    include: [
-      "packages/*/src/**/*.test.ts",
-      "apps/*/src/**/*.test.ts",
-      "scripts/**/*.test.mjs"
-    ],
+    include: ["packages/*/src/**/*.test.ts", "apps/*/src/**/*.test.ts", "scripts/**/*.test.mjs"],
     environment: "node",
     coverage: {
       provider: "v8",
