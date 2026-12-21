@@ -42,7 +42,11 @@ describe("release versions", () => {
 });
 
 describe("publishing the update feed", () => {
-  const release = (tag, names = ["airline-career-sim-setup.exe", "airline-career-sim-setup.exe.sig"], draft = false) => ({
+  const release = (
+    tag,
+    names = ["airline-career-sim-setup.exe", "airline-career-sim-setup.exe.sig"],
+    draft = false
+  ) => ({
     tag_name: tag,
     draft,
     assets: names.map((name) => ({ name, state: "uploaded" }))

@@ -1757,3 +1757,7 @@ select.field__input {
   gap: 14px;
   font-size: 14px;
 }
+.title-menu button:disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}

@@ -16,19 +16,23 @@ on:
       version:
         required: true
         type: string
+    secrets:
+      TAURI_SIGNING_PRIVATE_KEY:
+        required: true
+      TAURI_SIGNING_PRIVATE_KEY_PASSWORD:
+        required: true
 
 permissions:
   contents: read
+
+env:
+  # Empty on pull requests, which never publish and never see the signing key.
+  RELEASE_TAG: ${{ inputs.version && format('v{0}', inputs.version) || github.event.release.tag_name }}
 
 jobs:
   build:
     if: github.event.release.tag_name != 'updater'
     runs-on: windows-latest
-    permissions:
-      contents: write
-    env:
-      # Empty on pull requests, which never publish and never see the signing key.
-      RELEASE_VERSION: ${{ inputs.version || github.event.release.tag_name }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,6 +42,11 @@ jobs:
         with:
           node-version: "22"
           cache: "pnpm"
+
+      - name: Check the release tag
+        if: env.RELEASE_TAG != ''
+        shell: bash
+        run: node scripts/release.mjs check-tag "$RELEASE_TAG"
 
       - uses: dtolnay/rust-toolchain@stable
 
@@ -50,19 +59,19 @@ jobs:
       - run: pnpm build
 
       - name: Build installer
-        if: env.RELEASE_VERSION == ''
+        if: env.RELEASE_TAG == ''
         working-directory: apps/desktop
         run: pnpm exec tauri build
 
       - name: Build signed installer
-        if: env.RELEASE_VERSION != ''
+        if: env.RELEASE_TAG != ''
         working-directory: apps/desktop
         shell: bash
         env:
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         run: |
-          printf '{"version":"%s","bundle":{"createUpdaterArtifacts":true}}' "${RELEASE_VERSION#v}" > release.conf.json
+          printf '{"version":"%s","bundle":{"createUpdaterArtifacts":true}}' "${RELEASE_TAG#v}" > release.conf.json
           pnpm exec tauri build --config release.conf.json
 
       - name: Collect installer
@@ -71,7 +80,7 @@ jobs:
           mkdir out
           bundle=apps/desktop/src-tauri/target/release/bundle/nsis
           cp "$bundle"/*-setup.exe out/airline-career-sim-setup.exe
-          if [ -n "$RELEASE_VERSION" ]; then
+          if [ -n "$RELEASE_TAG" ]; then
             cp "$bundle"/*-setup.exe.sig out/airline-career-sim-setup.exe.sig
           fi
 
@@ -79,33 +88,63 @@ jobs:
         with:
           name: airline-career-sim-windows
           path: out
+          overwrite: true
 
-      - name: Publish release and update feed
-        if: env.RELEASE_VERSION != ''
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
+  publish:
+    needs: build
+    if: inputs.version != '' || github.event_name == 'release'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: airline-career-sim-windows
+          path: out
+
+      - name: Attach the installer to its release
         run: |
-          version="${RELEASE_VERSION#v}"
-          tag="v$version"
           # Dev builds have no release yet; manual releases already do.
-          if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" --prerelease --target "$GITHUB_SHA" --title "$tag" --generate-notes
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" --prerelease --target "$GITHUB_SHA" --title "$RELEASE_TAG" --generate-notes
           fi
-          gh release upload "$tag" out/airline-career-sim-setup.exe out/airline-career-sim-setup.exe.sig --clobber
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$RELEASE_TAG" > release.json
+          # A signed build never changes: installed apps may already hold its signature.
+          if node scripts/release.mjs is-published release.json; then
+            echo "$RELEASE_TAG already has a signed installer; keeping it."
+          else
+            gh release upload "$RELEASE_TAG" out/airline-career-sim-setup.exe out/airline-career-sim-setup.exe.sig --clobber
+          fi
 
+  feed:
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    # One writer at a time. A replaced pending run is harmless: each run reads every release.
+    concurrency:
+      group: update-feed
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Point the update feed at the newest build
+        run: |
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases" > releases.json
+          tag=$(node scripts/release.mjs newest releases.json)
+          gh release download "$tag" --pattern airline-career-sim-setup.exe.sig --output newest.sig
           url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$tag/airline-career-sim-setup.exe"
-          node scripts/release.mjs manifest "$version" out/airline-career-sim-setup.exe.sig "$url"
+          node scripts/release.mjs manifest "${tag#v}" newest.sig "$url"
 
-          # Installed apps read latest.json from one fixed release. Never move it backwards.
+          # Installed apps read latest.json from this one fixed release.
           if ! gh release view updater >/dev/null 2>&1; then
             gh release create updater --prerelease --target "$GITHUB_SHA" --title "Update feed" \
               --notes "Read by the in-app updater. Download the app from the versioned releases."
           fi
-          current=""
-          if gh release download updater --pattern latest.json --output current.json 2>/dev/null; then
-            current=$(node -p "require('./current.json').version")
-          fi
-          if [ -z "$current" ] || node scripts/release.mjs is-newer "$version" "$current"; then
-            gh release upload updater latest.json --clobber
-          fi
+          gh release upload updater latest.json --clobber

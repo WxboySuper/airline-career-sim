@@ -19,9 +19,7 @@ const render = async () => {
   vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT", true);
   const host = document.createElement("div");
   const root = createRoot(host);
-  await act(async () =>
-    root.render(createElement(StartScreen, { store: {} as GameStore, state }))
-  );
+  await act(async () => root.render(createElement(StartScreen, { store: {} as GameStore, state })));
   const button = (label: string) => {
     const found = [...host.querySelectorAll("button")].find((b) => b.textContent === label);
     if (!found) throw new Error(`No "${label}" button.`);

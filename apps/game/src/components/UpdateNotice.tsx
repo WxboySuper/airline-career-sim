@@ -5,10 +5,18 @@ import { findUpdate, type AvailableUpdate } from "../platform/updater";
 /**
  * Title screen notice that offers a newer desktop build.
  *
- * @param props - Whether another title screen view is showing.
+ * @param props - Visibility, whether updating is blocked, and notification of an install in progress.
  * @returns The notice, or nothing while the game is current or offline.
  */
-export function UpdateNotice({ hidden }: { hidden: boolean }) {
+export function UpdateNotice({
+  hidden,
+  disabled,
+  onInstalling
+}: {
+  hidden: boolean;
+  disabled: boolean;
+  onInstalling: (installing: boolean) => void;
+}) {
   const [update, setUpdate] = useState<AvailableUpdate>();
   const [percent, setPercent] = useState<number>();
   const [failed, setFailed] = useState(false);
@@ -23,10 +31,12 @@ export function UpdateNotice({ hidden }: { hidden: boolean }) {
   const install = () => {
     setFailed(false);
     setPercent(0);
+    onInstalling(true);
     update.install(setPercent).catch((error: unknown) => {
       console.warn("Update failed", error);
       setFailed(true);
       setPercent(undefined);
+      onInstalling(false);
     });
   };
 
@@ -37,7 +47,7 @@ export function UpdateNotice({ hidden }: { hidden: boolean }) {
         type="button"
         className="primary-button"
         onClick={install}
-        disabled={percent !== undefined}
+        disabled={disabled || percent !== undefined}
       >
         {percent === undefined ? "Update and restart" : `Updating… ${percent}%`}
       </button>

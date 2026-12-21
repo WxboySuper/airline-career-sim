@@ -106,6 +106,7 @@ export function StartScreen({ store, state }: StartScreenProps) {
   const [continuingId, setContinuingId] = useState<string | null>(null);
   const [view, setView] = useState<"title" | "load" | "found">("title");
   const [step, setStep] = useState(0);
+  const [updating, setUpdating] = useState(false);
   const named = airlineName.trim() !== "" && founderName.trim() !== "";
 
   const livery = { colorId: liveryColorId, emblemId: tailEmblemId };
@@ -173,21 +174,21 @@ export function StartScreen({ store, state }: StartScreenProps) {
             <button
               type="button"
               onClick={() => void handleContinue(latestSave.id)}
-              disabled={continuingId !== null}
+              disabled={updating || continuingId !== null}
             >
               Continue
             </button>
           ) : null}
-          <button type="button" onClick={() => setView("found")}>
+          <button type="button" onClick={() => setView("found")} disabled={updating}>
             New Career
           </button>
           {latestSave ? (
-            <button type="button" onClick={() => setView("load")}>
+            <button type="button" onClick={() => setView("load")} disabled={updating}>
               Load game
             </button>
           ) : null}
           {quit ? (
-            <button type="button" onClick={quit}>
+            <button type="button" onClick={quit} disabled={updating}>
               Quit
             </button>
           ) : null}
@@ -198,7 +199,11 @@ export function StartScreen({ store, state }: StartScreenProps) {
           </p>
         ) : null}
 
-        <UpdateNotice hidden={view !== "title"} />
+        <UpdateNotice
+          hidden={view !== "title"}
+          disabled={continuingId !== null}
+          onInstalling={setUpdating}
+        />
 
         <section hidden={view !== "load"} aria-labelledby="continue-career-heading">
           <h2 id="continue-career-heading">Continue Career</h2>
