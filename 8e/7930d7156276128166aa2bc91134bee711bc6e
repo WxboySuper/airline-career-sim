@@ -1,0 +1,80 @@
+apps/game/src/map/selection.ts
+  s_483f7b9ac34ccb::t_709885538a6fe8 1-33
+apps/game/src/map/assets.ts
+  s_483f7b9ac34ccb::t_08f36fa3a7a3b4 1-16
+apps/game/src/assets/natural-earth/ne_50m_lakes.geojson
+  s_483f7b9ac34ccb::t_fd749036bb73d9 1
+apps/game/src/assets/natural-earth/ne_50m_admin_0_boundary_lines_land.geojson
+  s_483f7b9ac34ccb::t_fd749036bb73d9 1
+apps/game/src/App.tsx
+  s_483f7b9ac34ccb::t_52da2cf0f8bf08 3-11,16-17,19,22-27
+apps/game/src/styles.css
+  s_483f7b9ac34ccb::t_9380c048c26714 5-11
+  s_483f7b9ac34ccb::t_1c096d4c423141 2-3,14-17,21-24,26-28,31-33,36-39,42-79,82-86,89-91,94-98,100-103
+apps/game/src/map/mapData.test.ts
+  s_483f7b9ac34ccb::t_f31a5cb6974907 197-202
+  s_483f7b9ac34ccb::t_b09a8c7ca93e37 2-187,191-196,203-260
+  s_483f7b9ac34ccb::t_9380c048c26714 188-190
+  s_483f7b9ac34ccb::t_637b828b071be5 1
+apps/game/src/assets/natural-earth/ne_50m_admin_1_states_provinces_lines.geojson
+  s_483f7b9ac34ccb::t_fd749036bb73d9 1
+apps/game/src/assets/natural-earth/ne_50m_land.geojson
+  s_483f7b9ac34ccb::t_fd749036bb73d9 1
+apps/game/package.json
+  s_483f7b9ac34ccb::t_556a97277d2d6a 16
+  s_483f7b9ac34ccb::t_dd0319e1019a7f 22
+  s_483f7b9ac34ccb::t_67197092523523 21
+  s_483f7b9ac34ccb::t_2193f3ae44b857 14
+apps/game/src/map/starterState.test.ts
+  s_483f7b9ac34ccb::t_55d92e9a7b5513 1-2,6-8,10-51,53-54,56-89
+  s_483f7b9ac34ccb::t_2d7535faf5be58 3-5,52,55
+  s_483f7b9ac34ccb::t_9380c048c26714 9
+apps/game/src/map/OpsMap.tsx
+  s_483f7b9ac34ccb::t_cd1176c5dc5a51 1-20,22-160,169,173-188,190-234
+  s_483f7b9ac34ccb::t_0f11c2d7bbf4c7 21
+  s_483f7b9ac34ccb::t_9380c048c26714 161-165,189
+  s_483f7b9ac34ccb::t_cf263d841b6953 166-168,170-172
+apps/game/src/assets/natural-earth/ne_50m_rivers_lake_centerlines.geojson
+  s_483f7b9ac34ccb::t_fd749036bb73d9 1-469
+apps/game/src/map/greatCircle.test.ts
+  s_483f7b9ac34ccb::t_9380c048c26714 53-55,77-79
+  s_483f7b9ac34ccb::t_dc47efd5ea45a3 1-52,56-76,80-84
+apps/game/src/map/mapData.ts
+  s_483f7b9ac34ccb::t_9380c048c26714 384
+  s_483f7b9ac34ccb::t_87f049713bb1c0 1-383,385-421
+apps/game/src/map/starterState.ts
+  s_483f7b9ac34ccb::t_35e72746435a4e 1-83
+apps/game/src/map/selection.test.ts
+  s_483f7b9ac34ccb::t_70534493d89236 1-27,34-40,50-51
+  s_483f7b9ac34ccb::t_9380c048c26714 28-33,41-49
+apps/game/src/map/types.ts
+  s_483f7b9ac34ccb::t_9380c048c26714 35
+  s_483f7b9ac34ccb::t_a2956154693c9e 1-34,36-43
+apps/game/src/assets/natural-earth/README.md
+  s_483f7b9ac34ccb::t_7b1dbf6309341f 1-15
+apps/game/src/map/greatCircle.ts
+  s_483f7b9ac34ccb::t_b77d2f32ced232 1-19,21-91,93-124
+  s_483f7b9ac34ccb::t_9380c048c26714 20,92
+apps/game/src/App.test.tsx
+  s_483f7b9ac34ccb::t_c4c2e73d5f8ace 1,7,10-17
+apps/game/tsconfig.json
+  s_483f7b9ac34ccb::t_349aff859f8d69 10
+pnpm-lock.yaml
+  s_483f7b9ac34ccb::t_9ab10dc3e5426d 61-63,67-69,77-82,560-588,1173-1175,1326-1328,1497-1499,1624-1629,1738-1741,1746-1748,1752-1754,1819-1822,1854-1856,1888-1890,1905-1907,2051-2053,2253-2270,2489-2526,3129-3132,3269-3270,3496-3497,3612-3615,3706-3731,3737-3738,3741-3742,3802-3805,3846-3847,3880-3881,3892-3893,4013-4014,4157-4161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e7930d7156276128166aa2bc91134bee711bc6e",
+  "prompts": {},
+  "sessions": {
+    "s_483f7b9ac34ccb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69d437efffeTMvQlMNbO8W6Aw",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
