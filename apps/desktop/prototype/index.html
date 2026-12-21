@@ -91,13 +91,45 @@ svg#map.drag{cursor:grabbing}
 .layers button[aria-pressed=true]::before{content:"\25CF  ";color:var(--net);font-size:11px}
 .layers button:disabled,[aria-disabled=true]{border-style:dashed;color:var(--muted)}
 
-.notice{left:50%;transform:translateX(-50%);max-width:min(560px,calc(100vw - 28px));white-space:nowrap;bottom:158px;display:none;align-items:center;gap:12px;padding:8px 8px 8px 14px}
-.notice.show{display:flex}
-.notice.warn{border-color:#8a4b32}
-.tools{right:14px;bottom:84px;display:flex;flex-direction:column;padding:4px}
-body.drawer-open .tools{right:404px}
-.tools button{width:38px;height:38px;border:0;background:transparent;border-radius:6px;font-size:20px;line-height:1}
-.tools button:hover{background:#1d3550}
+      .notice {
+        left: 50%;
+        transform: translateX(-50%);
+        max-width: min(560px, calc(100vw - 28px));
+        white-space: nowrap;
+        bottom: 158px;
+        display: none;
+        align-items: center;
+        gap: 12px;
+        padding: 8px 8px 8px 14px;
+      }
+      .notice.show {
+        display: flex;
+      }
+      .notice.warn {
+        border-color: #8a4b32;
+      }
+      .tools {
+        right: 14px;
+        bottom: 84px;
+        display: flex;
+        flex-direction: column;
+        padding: 4px;
+      }
+      body.drawer-open .tools {
+        right: 404px;
+      }
+      .tools button {
+        width: 38px;
+        height: 38px;
+        border: 0;
+        background: transparent;
+        border-radius: 6px;
+        font-size: 20px;
+        line-height: 1;
+      }
+      .tools button:hover {
+        background: #1d3550;
+      }
 
 .dock{left:14px;bottom:84px;display:flex;gap:2px;padding:5px}
 .dock button{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:64px;padding:7px 8px 5px;border:0;background:transparent;border-radius:6px;color:var(--sub);font-size:13px;font-weight:600}
@@ -138,15 +170,65 @@ body.drawer-open .tools{right:404px}
 .toast{position:fixed;z-index:9;left:50%;top:200px;transform:translate(-50%,-20px);opacity:0;pointer-events:none;background:#2a2108;border:1px solid var(--reward);color:#ffe9b0;padding:12px 18px;border-radius:10px;font-weight:700;transition:.3s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
-@media (max-width:1180px){.pace .long{display:none}.layers{flex-wrap:wrap;max-width:260px}}
+      @media (max-width: 1180px) {
+        .pace .long {
+          display: none;
+        }
+        .layers {
+          flex-wrap: wrap;
+          max-width: 260px;
+        }
+      }
 
-@media (max-width:900px){.stat.opt{display:none}.objective{width:290px}.dock button{min-width:54px}}
-@media (max-width:760px){.dock{left:8px;right:8px;overflow:auto}.layers{display:none}.drawer{left:8px;right:8px;width:auto}body.drawer-open .tools{right:14px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:1ms!important}}
+      @media (max-width: 900px) {
+        .stat.opt {
+          display: none;
+        }
+        .objective {
+          width: 290px;
+        }
+        .dock button {
+          min-width: 54px;
+        }
+      }
+      @media (max-width: 760px) {
+        .dock {
+          left: 8px;
+          right: 8px;
+          overflow: auto;
+        }
+        .layers {
+          display: none;
+        }
+        .drawer {
+          left: 8px;
+          right: 8px;
+          width: auto;
+        }
+        body.drawer-open .tools {
+          right: 14px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+          animation-duration: 1ms !important;
+        }
+      }
 
-[hidden]{display:none!important}
-body.drawer-open .notice{left:calc((100vw - 404px)/2);max-width:calc(100vw - 420px)}
-@media (max-width:1180px){.notice{white-space:normal;width:max-content}}
+      [hidden] {
+        display: none !important;
+      }
+      body.drawer-open .notice {
+        left: calc((100vw - 404px) / 2);
+        max-width: calc(100vw - 420px);
+      }
+      @media (max-width: 1180px) {
+        .notice {
+          white-space: normal;
+          width: max-content;
+        }
+      }
 
 body.drawer-open .layers{right:404px}
 @media (max-width:1300px){body.drawer-open .layers{flex-wrap:wrap;max-width:300px}}
@@ -184,23 +266,59 @@ body.drawer-open .legend{right:454px}
 .repbar .old{background:#3b6fb0}.repbar .gain{background:var(--reward);opacity:.9}
 .contract-leader{stroke:var(--locked);stroke-width:1.2;stroke-dasharray:3 3;fill:none;vector-effect:non-scaling-stroke}
 
-.btn.reward{margin:0;display:inline-block}
+      .btn.reward {
+        margin: 0;
+        display: inline-block;
+      }
 
-.apt.hub .dot{stroke-width:calc(3.5px*var(--u,1))}
-.apt.locked .lbl{font-size:calc(11.5px*var(--u,1))}
-.lg.lockapt{width:10px;height:10px;border:2px solid var(--locked);border-radius:50%;margin:0 15px 0 3px}
-.tm{grid-column:1/-1;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--sub);margin-top:6px}
-.dbody{padding-bottom:28px}
-</style></head><body><a class="skip" href="#map">Skip to map</a>
-<header class="top" aria-label="Airline status">
-  <div class="brand"><span class="mark" aria-hidden="true">N</span><h1 style="margin:0;font-size:15px;letter-spacing:.08em">NORTHLINE AIR</h1></div>
-  <div class="stat"><small>Cash</small><b class="cash" id="cashTop">$125,000</b></div>
-  <div class="stat"><small>Reputation</small><b id="repTop" title="Reputation moves with reliable service, finished contracts and on-time flying.">18 / 100</b></div>
-  <div class="stat opt"><small>On-time flights</small><b id="topRel">No flights yet</b></div>
-  <div class="spacer"></div>
-  <div class="actlabel">Act 1 · Founder operator</div>
-  <span class="pill run" id="statePill">RUNNING</span>
-</header>
+      .apt.hub .dot {
+        stroke-width: calc(3.5px * var(--u, 1));
+      }
+      .apt.locked .lbl {
+        font-size: calc(11.5px * var(--u, 1));
+      }
+      .lg.lockapt {
+        width: 10px;
+        height: 10px;
+        border: 2px solid var(--locked);
+        border-radius: 50%;
+        margin: 0 15px 0 3px;
+      }
+      .tm {
+        grid-column: 1/-1;
+        font-size: 12px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--sub);
+        margin-top: 6px;
+      }
+      .dbody {
+        padding-bottom: 28px;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#map">Skip to map</a>
+    <header class="top" aria-label="Airline status">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">N</span>
+        <h1 style="margin: 0; font-size: 15px; letter-spacing: 0.08em">NORTHLINE AIR</h1>
+      </div>
+      <div class="stat"><small>Cash</small><b class="cash" id="cashTop">$125,000</b></div>
+      <div class="stat">
+        <small>Reputation</small
+        ><b
+          id="repTop"
+          title="Reputation moves with reliable service, finished contracts and on-time flying."
+          >18 / 100</b
+        >
+      </div>
+      <div class="stat opt"><small>On-time flights</small><b id="topRel">No flights yet</b></div>
+      <div class="spacer"></div>
+      <div class="actlabel">Act 1 · Founder operator</div>
+      <span class="pill run" id="statePill">RUNNING</span>
+    </header>
 
 <section class="panel objective" aria-labelledby="otitle">
   <p class="eyebrow" id="oeyebrow">Tracked career objective</p>
@@ -225,20 +343,75 @@ body.drawer-open .legend{right:454px}
   <button aria-disabled="true" aria-label="Market Potential, locked: opens with Scheduled Commuter status" title="Opens with Scheduled Commuter status">Market Potential</button>
 </div>
 
-<nav class="dock" aria-label="Airline tools">
-  <button data-mode="inbox"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l3-8h12l3 8v6H3z"/><path d="M3 13h5l1 3h6l1-3h5"/></svg>Inbox<span class="badge" id="inboxBadge">1</span></button>
-  <button data-mode="career"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 5h13l-3 4 3 4H5"/></svg>Career</button>
-  <button data-mode="fleet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14l9-2 3-8 2 1-1 7 6 1 1 2-7 0-1 5-2 0-1-5-9-1z"/></svg>Fleet</button>
-  <button data-mode="schedule"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Schedule</button>
-  <button data-mode="contracts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg>Contracts</button>
-  <button data-mode="finance"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9c-.5-1-1.500-1.500-2.500-1.500-1.500 0-2.500.8-2.500 2s1 1.600 2.500 2 2.500.8 2.500 2-1 2-2.500 2c-1.200 0-2.200-.6-2.700-1.600M12 6v1.500M12 16.500V18"/></svg>Finance</button>
-  <button data-mode="reports"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Reports<span class="badge" id="reportBadge" hidden>1</span></button>
-  <button aria-disabled="true" aria-label="Settings, not part of this mockup" title="Settings are outside this mockup"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.600 5.600l2.100 2.100M16.300 16.300l2.100 2.100M5.600 18.400l2.100-2.100M16.300 7.700l2.100-2.100"/></svg>Settings</button>
-</nav>
+    <nav class="dock" aria-label="Airline tools">
+      <button data-mode="inbox">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 13l3-8h12l3 8v6H3z" />
+          <path d="M3 13h5l1 3h6l1-3h5" /></svg
+        >Inbox<span class="badge" id="inboxBadge">1</span>
+      </button>
+      <button data-mode="career">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 21V4" />
+          <path d="M5 5h13l-3 4 3 4H5" /></svg
+        >Career
+      </button>
+      <button data-mode="fleet">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 14l9-2 3-8 2 1-1 7 6 1 1 2-7 0-1 5-2 0-1-5-9-1z" /></svg
+        >Fleet
+      </button>
+      <button data-mode="schedule">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 7v5l3 2" /></svg
+        >Schedule
+      </button>
+      <button data-mode="contracts">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 3h9l4 4v14H6z" />
+          <path d="M9 12h7M9 16h7" /></svg
+        >Contracts
+      </button>
+      <button data-mode="finance">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" />
+          <path
+            d="M14.5 9c-.5-1-1.500-1.500-2.500-1.500-1.500 0-2.500.8-2.500 2s1 1.600 2.500 2 2.500.8 2.500 2-1 2-2.500 2c-1.200 0-2.200-.6-2.700-1.600M12 6v1.500M12 16.500V18"
+          /></svg
+        >Finance
+      </button>
+      <button data-mode="reports">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7" /></svg
+        >Reports<span class="badge" id="reportBadge" hidden>1</span>
+      </button>
+      <button
+        aria-disabled="true"
+        aria-label="Settings, not part of this mockup"
+        title="Settings are outside this mockup"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path
+            d="M12 3v3M12 18v3M3 12h3M18 12h3M5.600 5.600l2.100 2.100M16.300 16.300l2.100 2.100M5.600 18.400l2.100-2.100M16.300 7.700l2.100-2.100"
+          /></svg
+        >Settings
+      </button>
+    </nav>
 
 <div class="notice" id="notice" role="group" aria-label="Notification"><span id="noticeText"></span><button class="btn primary" id="noticeBtn">Open</button><button class="btn ghost" id="noticeClose" aria-label="Dismiss notification">×</button></div>
 
-<details class="panel legend"><summary>Legend</summary><ul><li><i class="lg route"></i>Operated route</li><li><i class="lg cand"></i>Candidate (blocked for now)</li><li><i class="lg lock"></i>Locked route</li><li><i class="lg apt"></i>Unlocked airport</li><li><i class="lg lockapt"></i>Locked airport</li><li><i class="lg dia"></i>Contract (locked)</li></ul></details>
+    <details class="panel legend">
+      <summary>Legend</summary>
+      <ul>
+        <li><i class="lg route"></i>Operated route</li>
+        <li><i class="lg cand"></i>Candidate (blocked for now)</li>
+        <li><i class="lg lock"></i>Locked route</li>
+        <li><i class="lg apt"></i>Unlocked airport</li>
+        <li><i class="lg lockapt"></i>Locked airport</li>
+        <li><i class="lg dia"></i>Contract (locked)</li>
+      </ul>
+    </details>
 
 <div class="panel tools" role="group" aria-label="Map controls">
   <button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Reset map view">⌂</button>
@@ -294,60 +467,116 @@ const CANDIDATES = [
 for (const c of CANDIDATES) { c.nm = Math.round(haversineNm(byIata[c.from], byIata[c.to])); c.block = blockMinutes(c.nm); c.fare = fareFor(c.nm); }
 const UNLOCKED = new Set(['ORD', 'MKE', 'SBN', 'GRB']);
 
-/* Daily template: two round trips, one aircraft (NL-101). */
-const TEMPLATE = [
-  { from: 'ORD', to: 'MKE', dep: 8 * 60 },
-  { from: 'MKE', to: 'ORD', dep: 9 * 60 + 30 },
-  { from: 'ORD', to: 'MKE', dep: 13 * 60 },
-  { from: 'MKE', to: 'ORD', dep: 14 * 60 + 30 }
-];
-const LEASE_DAILY = Math.round(8500 * 12 / 365); /* $8,500 per month lease, charged daily (about $279) */
-const OVERHEAD_DAILY = 120; /* insurance and hangar share */
-const OVERTIME = { [15 * 60]: 120, [17 * 60]: 220 }; /* crew overtime for a late afternoon round trip */
-const DELAYS = { '1:2': 12 }; /* day 2, third flight leaves 12 minutes late. A delay is not a cancellation. */
+      /* Daily template: two round trips, one aircraft (NL-101). */
+      const TEMPLATE = [
+        { from: "ORD", to: "MKE", dep: 8 * 60 },
+        { from: "MKE", to: "ORD", dep: 9 * 60 + 30 },
+        { from: "ORD", to: "MKE", dep: 13 * 60 },
+        { from: "MKE", to: "ORD", dep: 14 * 60 + 30 }
+      ];
+      const LEASE_DAILY = Math.round(
+        (8500 * 12) / 365
+      ); /* $8,500 per month lease, charged daily (about $279) */
+      const OVERHEAD_DAILY = 120; /* insurance and hangar share */
+      const OVERTIME = {
+        [15 * 60]: 120,
+        [17 * 60]: 220
+      }; /* crew overtime for a late afternoon round trip */
+      const DELAYS = {
+        "1:2": 12
+      }; /* day 2, third flight leaves 12 minutes late. A delay is not a cancellation. */
 
-function makeLegs(day) {
-  return TEMPLATE.map((t, i) => {
-    const r = ROUTES[0], delay = DELAYS[day + ':' + i] || (i === 3 && TEMPLATE[2].dep >= 17 * 60 ? 12 : 0); /* evening congestion */
-    const dep = day * 1440 + t.dep + delay, arr = dep + r.block;
-    const pax = Math.min(8, 4 + ((day * 3 + i * 5) % 4) + (i >= 2 ? Math.max(0, Math.floor((TEMPLATE[2].dep - 13 * 60) / 120)) : 0)); /* 8 seats */
-    const revenue = pax * r.fare;
-    const fuel = Math.round(r.nm * 2.2), fees = 112, crew = 60;
-    return { day, i, from: t.from, to: t.to, sched: day * 1440 + t.dep, dep, arr, delay, pax, nm: r.nm, revenue, cost: fuel + fees + crew, fuel, fees, crew, done: false };
-  });
-}
+      function makeLegs(day) {
+        return TEMPLATE.map((t, i) => {
+          const r = ROUTES[0],
+            delay =
+              DELAYS[day + ":" + i] ||
+              (i === 3 && TEMPLATE[2].dep >= 17 * 60 ? 12 : 0); /* evening congestion */
+          const dep = day * 1440 + t.dep + delay,
+            arr = dep + r.block;
+          const pax = Math.min(
+            8,
+            4 +
+              ((day * 3 + i * 5) % 4) +
+              (i >= 2 ? Math.max(0, Math.floor((TEMPLATE[2].dep - 13 * 60) / 120)) : 0)
+          ); /* 8 seats */
+          const revenue = pax * r.fare;
+          const fuel = Math.round(r.nm * 2.2),
+            fees = 112,
+            crew = 60;
+          return {
+            day,
+            i,
+            from: t.from,
+            to: t.to,
+            sched: day * 1440 + t.dep,
+            dep,
+            arr,
+            delay,
+            pax,
+            nm: r.nm,
+            revenue,
+            cost: fuel + fees + crew,
+            fuel,
+            fees,
+            crew,
+            done: false
+          };
+        });
+      }
 
-function createSim() {
-  const sim = {
-    t: START_MINUTE, cash: 125000, rep: 18, days: {}, reports: [], cleanDays: 0, closed: -1,
-    objective: { state: 'active', tracked: true }, claimed: false,
-    inbox: [{ id: 'm1', from: 'Maya Reyes', subject: 'Read the report before chasing growth', body: 'The first report is not a grade. It is the first honest look at what the airline can handle.\n\nCheck what the flight earned, what it cost, and whether the operation stayed reliable. If the numbers are ugly, good. Better to learn that with one route than with a network we cannot afford.', read: false, at: 'Day 1, 07:40' }],
-    log: [], listeners: []
-  };
-  sim.legsOf = (d) => sim.days[d] || (sim.days[d] = makeLegs(d));
-  sim.dayOf = () => Math.floor(sim.t / 1440);
-  sim.emit = (type, data) => sim.listeners.forEach((f) => f(type, data));
-  sim.advance = (toT) => {
-    sim.t = toT;
-    const dayNow = sim.dayOf();
-    for (let d = Math.max(0, sim.closed + 1); d <= dayNow; d++) {
-      const legs = sim.legsOf(d);
-      for (const leg of legs) if (!leg.done && leg.arr <= sim.t) land(sim, leg);
-      if (legs.every((l) => l.done) && d > sim.closed) closeDay(sim, d, legs);
-      else break;
-    }
-  };
-  /* The one real founder decision: when the afternoon round trip leaves. Applies to days that have not started. */
-  sim.setAfternoon = (dep) => {
-    TEMPLATE[2].dep = dep; TEMPLATE[3].dep = dep + 90;
-    for (const d of Object.keys(sim.days)) if (Number(d) > sim.dayOf() && Number(d) > sim.closed) delete sim.days[d];
-    sim.legsOf(sim.dayOf() + 1); sim.legsOf(sim.dayOf() + 2);
-    sim.emit('schedule', dep);
-  };
-  sim.afternoon = () => TEMPLATE[2].dep;
-  sim.legsOf(0); sim.legsOf(1);
-  return sim;
-}
+      function createSim() {
+        const sim = {
+          t: START_MINUTE,
+          cash: 125000,
+          rep: 18,
+          days: {},
+          reports: [],
+          cleanDays: 0,
+          closed: -1,
+          objective: { state: "active", tracked: true },
+          claimed: false,
+          inbox: [
+            {
+              id: "m1",
+              from: "Maya Reyes",
+              subject: "Read the report before chasing growth",
+              body: "The first report is not a grade. It is the first honest look at what the airline can handle.\n\nCheck what the flight earned, what it cost, and whether the operation stayed reliable. If the numbers are ugly, good. Better to learn that with one route than with a network we cannot afford.",
+              read: false,
+              at: "Day 1, 07:40"
+            }
+          ],
+          log: [],
+          listeners: []
+        };
+        sim.legsOf = (d) => sim.days[d] || (sim.days[d] = makeLegs(d));
+        sim.dayOf = () => Math.floor(sim.t / 1440);
+        sim.emit = (type, data) => sim.listeners.forEach((f) => f(type, data));
+        sim.advance = (toT) => {
+          sim.t = toT;
+          const dayNow = sim.dayOf();
+          for (let d = Math.max(0, sim.closed + 1); d <= dayNow; d++) {
+            const legs = sim.legsOf(d);
+            for (const leg of legs) if (!leg.done && leg.arr <= sim.t) land(sim, leg);
+            if (legs.every((l) => l.done) && d > sim.closed) closeDay(sim, d, legs);
+            else break;
+          }
+        };
+        /* The one real founder decision: when the afternoon round trip leaves. Applies to days that have not started. */
+        sim.setAfternoon = (dep) => {
+          TEMPLATE[2].dep = dep;
+          TEMPLATE[3].dep = dep + 90;
+          for (const d of Object.keys(sim.days))
+            if (Number(d) > sim.dayOf() && Number(d) > sim.closed) delete sim.days[d];
+          sim.legsOf(sim.dayOf() + 1);
+          sim.legsOf(sim.dayOf() + 2);
+          sim.emit("schedule", dep);
+        };
+        sim.afternoon = () => TEMPLATE[2].dep;
+        sim.legsOf(0);
+        sim.legsOf(1);
+        return sim;
+      }
 
 function land(sim, leg) {
   leg.done = true;
@@ -356,28 +585,38 @@ function land(sim, leg) {
   sim.emit('land', leg);
 }
 
-const TEMPLATE_DEP = (legs) => legs[2].sched % 1440;
-function closeDay(sim, d, legs) {
-  sim.closed = d;
-  const rep = {
-    day: d + 1, legs: legs.length, pax: legs.reduce((s, l) => s + l.pax, 0),
-    revenue: legs.reduce((s, l) => s + l.revenue, 0), cost: legs.reduce((s, l) => s + l.cost, 0),
-    delays: legs.filter((l) => l.delay > 0).length, cancellations: 0
-  };
-  rep.fuel = legs.reduce((a, l) => a + l.fuel, 0); rep.fees = legs.reduce((a, l) => a + l.fees, 0); rep.crew = legs.reduce((a, l) => a + l.crew, 0);
-  rep.lease = LEASE_DAILY; rep.overhead = OVERHEAD_DAILY; rep.overtime = OVERTIME[legs[2].sched % 1440] || 0; rep.flightNet = rep.revenue - rep.cost; rep.net = rep.flightNet - LEASE_DAILY - rep.overhead - rep.overtime;
-  sim.cash -= LEASE_DAILY + rep.overhead + rep.overtime;
-  rep.repChange = legs[3].delay && TEMPLATE_DEP(legs) >= 17 * 60 ? -1 : 0;
-  sim.rep = Math.max(0, sim.rep + rep.repChange);
-  rep.date = dateText(d * 1440);
-  sim.reports.unshift(rep);
-  if (rep.cancellations === 0 && sim.objective.state === 'active') {
-    sim.cleanDays = Math.min(3, sim.cleanDays + 1);
-    if (sim.cleanDays >= 3) sim.objective.state = 'complete';
-  }
-  sim.legsOf(d + 2);
-  sim.emit('day', rep);
-}
+      const TEMPLATE_DEP = (legs) => legs[2].sched % 1440;
+      function closeDay(sim, d, legs) {
+        sim.closed = d;
+        const rep = {
+          day: d + 1,
+          legs: legs.length,
+          pax: legs.reduce((s, l) => s + l.pax, 0),
+          revenue: legs.reduce((s, l) => s + l.revenue, 0),
+          cost: legs.reduce((s, l) => s + l.cost, 0),
+          delays: legs.filter((l) => l.delay > 0).length,
+          cancellations: 0
+        };
+        rep.fuel = legs.reduce((a, l) => a + l.fuel, 0);
+        rep.fees = legs.reduce((a, l) => a + l.fees, 0);
+        rep.crew = legs.reduce((a, l) => a + l.crew, 0);
+        rep.lease = LEASE_DAILY;
+        rep.overhead = OVERHEAD_DAILY;
+        rep.overtime = OVERTIME[legs[2].sched % 1440] || 0;
+        rep.flightNet = rep.revenue - rep.cost;
+        rep.net = rep.flightNet - LEASE_DAILY - rep.overhead - rep.overtime;
+        sim.cash -= LEASE_DAILY + rep.overhead + rep.overtime;
+        rep.repChange = legs[3].delay && TEMPLATE_DEP(legs) >= 17 * 60 ? -1 : 0;
+        sim.rep = Math.max(0, sim.rep + rep.repChange);
+        rep.date = dateText(d * 1440);
+        sim.reports.unshift(rep);
+        if (rep.cancellations === 0 && sim.objective.state === "active") {
+          sim.cleanDays = Math.min(3, sim.cleanDays + 1);
+          if (sim.cleanDays >= 3) sim.objective.state = "complete";
+        }
+        sim.legsOf(d + 2);
+        sim.emit("day", rep);
+      }
 
 /* Where is the aircraft at sim time t? Derived from the same leg table that books revenue. */
 function aircraftAt(sim, t) {
@@ -427,49 +666,157 @@ function addLabel(parent, text, ax, ay, pri, cls, opts) {
   labelItems.push(item); return item;
 }
 
-function build() {
-  for (const c of CANDIDATES) {
-    const a = byIata[c.from], b = byIata[c.to];
-    const g = el('g', { 'data-cand': c.id }, L.cand);
-    c.path = el('path', { class: 'cand' + (c.state === 'locked' ? ' locked' : ''), d: curvePath(a, b) }, g);
-    c.hit = el('path', { class: 'hit', d: curvePath(a, b), tabindex: '0', role: 'button', 'aria-label': 'Candidate route ' + c.from + ' to ' + c.to + ', ' + c.nm + ' nautical miles' }, g);
-    c.node = g;
-    c.hit.addEventListener('click', () => openRoute(c));
-    c.hit.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openRoute(c); } });
-  }
-  for (const r of ROUTES) {
-    const a = byIata[r.from], b = byIata[r.to];
-    const g = el('g', {}, L.route);
-    r.path = el('path', { class: 'netline', d: curvePath(a, b) }, g);
-    r.hit = el('path', { class: 'hit', d: curvePath(a, b), tabindex: '0', role: 'button', 'aria-label': 'Route ' + r.from + ' to ' + r.to + ', ' + r.nm + ' nautical miles, operated' }, g);
-    r.node = g;
-    r.hit.addEventListener('click', () => openRoute(r));
-    r.hit.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openRoute(r); } });
-    const mid = curvePt(a, b, 0.5);
-    r.lbl = addLabel(L.route, r.from + ' to ' + r.to + ' · ' + r.nm + ' nm', mid.x, mid.y, 90, 'rt', { kind: 'route', route: r });
-  }
-  for (const a of AIRPORTS) {
-    const unlocked = UNLOCKED.has(a.iata);
-    const g = el('g', { class: 'apt ' + (isNet(a.iata) ? 'net' : unlocked ? 'open' : 'locked') + (classOf(a) === 'Major hub' ? ' hub' : ''), role: 'button', tabindex: '0', 'aria-label': a.name + ' (' + a.iata + '), ' + (isNet(a.iata) ? 'on your network' : unlocked ? 'unlocked' : 'locked') }, L.apt);
-    a.node = g;
-    a.ring = el('circle', { class: 'ring', cx: a.x, cy: a.y, r: 12 }, g);
-    a.dot = el('circle', { class: 'dot', cx: a.x, cy: a.y, r: 6 }, g);
-    a.hitc = el('circle', { cx: a.x, cy: a.y, r: 14, fill: 'transparent' }, g);
-    if (a.iata === HOME) a.star = el('path', { class: 'home', d: 'M0 -4.2L1.2 -1.3L4.3 -1.2L1.9 0.8L2.7 3.8L0 2.1L-2.7 3.8L-1.9 0.8L-4.3 -1.2L-1.2 -1.3Z' }, g);
-    const pri = a.iata === HOME ? 100 : isNet(a.iata) ? 95 : unlocked ? 70 : 10;
-    a.lbl = addLabel(g, a.iata === HOME ? a.iata + ' · Home' : a.iata, a.x, a.y, pri, unlocked ? '' : 'dim', { kind: 'apt', near: !unlocked });
-    g.addEventListener('click', () => openAirport(a));
-    g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openAirport(a); } });
-  }
-  /* Contracts layer: the Weekend Shuttle contract is locked until "Let the Schedule Run" unlocks private contracts. */
-  const sb = byIata.SBN;
-  const cg = el('g', { id: 'contractMark', role: 'button', tabindex: '0', 'aria-label': 'Weekend Shuttle contract at South Bend, locked' }, L.contract);
-  window.contractLabel = el('text', { class: 'lbl dim' }, cg); window.contractLabel.textContent = 'Weekend Shuttle';
-  window.contractLeader = el('path', { class: 'contract-leader' }, cg);
-  el('path', { class: 'contract', d: 'M0 -9L9 0L0 9L-9 0Z', transform: 'translate(' + (sb.x + 14) + ' ' + (sb.y - 14) + ')' }, cg);
-  cg.addEventListener('click', openContract);
-  cg.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openContract(); } });
-  window.contractMark = cg; window.contractMarkPos = { x: sb.x + 14, y: sb.y - 14 };
+      function build() {
+        for (const c of CANDIDATES) {
+          const a = byIata[c.from],
+            b = byIata[c.to];
+          const g = el("g", { "data-cand": c.id }, L.cand);
+          c.path = el(
+            "path",
+            { class: "cand" + (c.state === "locked" ? " locked" : ""), d: curvePath(a, b) },
+            g
+          );
+          c.hit = el(
+            "path",
+            {
+              class: "hit",
+              d: curvePath(a, b),
+              tabindex: "0",
+              role: "button",
+              "aria-label":
+                "Candidate route " + c.from + " to " + c.to + ", " + c.nm + " nautical miles"
+            },
+            g
+          );
+          c.node = g;
+          c.hit.addEventListener("click", () => openRoute(c));
+          c.hit.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openRoute(c);
+            }
+          });
+        }
+        for (const r of ROUTES) {
+          const a = byIata[r.from],
+            b = byIata[r.to];
+          const g = el("g", {}, L.route);
+          r.path = el("path", { class: "netline", d: curvePath(a, b) }, g);
+          r.hit = el(
+            "path",
+            {
+              class: "hit",
+              d: curvePath(a, b),
+              tabindex: "0",
+              role: "button",
+              "aria-label":
+                "Route " + r.from + " to " + r.to + ", " + r.nm + " nautical miles, operated"
+            },
+            g
+          );
+          r.node = g;
+          r.hit.addEventListener("click", () => openRoute(r));
+          r.hit.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openRoute(r);
+            }
+          });
+          const mid = curvePt(a, b, 0.5);
+          r.lbl = addLabel(
+            L.route,
+            r.from + " to " + r.to + " · " + r.nm + " nm",
+            mid.x,
+            mid.y,
+            90,
+            "rt",
+            { kind: "route", route: r }
+          );
+        }
+        for (const a of AIRPORTS) {
+          const unlocked = UNLOCKED.has(a.iata);
+          const g = el(
+            "g",
+            {
+              class:
+                "apt " +
+                (isNet(a.iata) ? "net" : unlocked ? "open" : "locked") +
+                (classOf(a) === "Major hub" ? " hub" : ""),
+              role: "button",
+              tabindex: "0",
+              "aria-label":
+                a.name +
+                " (" +
+                a.iata +
+                "), " +
+                (isNet(a.iata) ? "on your network" : unlocked ? "unlocked" : "locked")
+            },
+            L.apt
+          );
+          a.node = g;
+          a.ring = el("circle", { class: "ring", cx: a.x, cy: a.y, r: 12 }, g);
+          a.dot = el("circle", { class: "dot", cx: a.x, cy: a.y, r: 6 }, g);
+          a.hitc = el("circle", { cx: a.x, cy: a.y, r: 14, fill: "transparent" }, g);
+          if (a.iata === HOME)
+            a.star = el(
+              "path",
+              {
+                class: "home",
+                d: "M0 -4.2L1.2 -1.3L4.3 -1.2L1.9 0.8L2.7 3.8L0 2.1L-2.7 3.8L-1.9 0.8L-4.3 -1.2L-1.2 -1.3Z"
+              },
+              g
+            );
+          const pri = a.iata === HOME ? 100 : isNet(a.iata) ? 95 : unlocked ? 70 : 10;
+          a.lbl = addLabel(
+            g,
+            a.iata === HOME ? a.iata + " · Home" : a.iata,
+            a.x,
+            a.y,
+            pri,
+            unlocked ? "" : "dim",
+            { kind: "apt", near: !unlocked }
+          );
+          g.addEventListener("click", () => openAirport(a));
+          g.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openAirport(a);
+            }
+          });
+        }
+        /* Contracts layer: the Weekend Shuttle contract is locked until "Let the Schedule Run" unlocks private contracts. */
+        const sb = byIata.SBN;
+        const cg = el(
+          "g",
+          {
+            id: "contractMark",
+            role: "button",
+            tabindex: "0",
+            "aria-label": "Weekend Shuttle contract at South Bend, locked"
+          },
+          L.contract
+        );
+        window.contractLabel = el("text", { class: "lbl dim" }, cg);
+        window.contractLabel.textContent = "Weekend Shuttle";
+        window.contractLeader = el("path", { class: "contract-leader" }, cg);
+        el(
+          "path",
+          {
+            class: "contract",
+            d: "M0 -9L9 0L0 9L-9 0Z",
+            transform: "translate(" + (sb.x + 14) + " " + (sb.y - 14) + ")"
+          },
+          cg
+        );
+        cg.addEventListener("click", openContract);
+        cg.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openContract();
+          }
+        });
+        window.contractMark = cg;
+        window.contractMarkPos = { x: sb.x + 14, y: sb.y - 14 };
 
   /* Aircraft */
   const pg = el('g', { class: 'plane', role: 'button', tabindex: '0', 'aria-label': 'Aircraft NL-101' }, L.plane);
@@ -482,68 +829,155 @@ function build() {
   pg.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openAircraft(); } });
 }
 
-/* ---------- view, scaling, label collision ---------- */
-function clampView() {
-  const cx = Math.min(1300, Math.max(380, view.x + view.w / 2)), cy = Math.min(760, Math.max(240, view.y + view.h / 2));
-  view.x = cx - view.w / 2; view.y = cy - view.h / 2;
-}
-function applyView() {
-  const r = svg.getBoundingClientRect();
-  if (!r.width || !r.height) return;
-  view.h = (view.w * r.height) / r.width;
-  clampView();
-  svg.setAttribute('viewBox', view.x + ' ' + view.y + ' ' + view.w + ' ' + view.h);
-  U = view.w / r.width;
-  svg.style.setProperty('--u', U);
-  for (const a of AIRPORTS) {
-    a.dot.setAttribute('r', (a.iata === HOME ? 9 : isNet(a.iata) ? 7 : classOf(a) === 'Major hub' ? 7 : classOf(a) === 'Community airport' ? 4 : 5.5) * U);
-    a.ring.setAttribute('r', 14 * U); a.hitc.setAttribute('r', 15 * U);
-    if (a.star) a.star.setAttribute('transform', 'translate(' + a.x + ' ' + a.y + ') scale(' + U * 1.1 + ')');
-  }
-  const cm = window.contractMark; if (cm) { const sbn = byIata.SBN, mp = window.contractMarkPos; window.contractLabel.setAttribute('x', mp.x + 12 * U); window.contractLabel.setAttribute('y', mp.y - 2 * U); window.contractLeader.setAttribute('d', 'M' + sbn.x + ' ' + sbn.y + ' L' + (mp.x - 5 * U) + ' ' + (mp.y + 5 * U)); } if (cm) cm.lastChild.setAttribute('transform', 'translate(' + window.contractMarkPos.x + ' ' + window.contractMarkPos.y + ') scale(' + U + ')');
-  layoutLabels(); renderAircraft();
-}
-function layoutLabels() {
-  const W = svg.clientWidth, H = svg.clientHeight, placed = [];
-  const hit = (r) => placed.some((p) => r.x < p.x + p.w && r.x + r.w > p.x && r.y < p.y + p.h && r.y + r.h > p.y);
-  const items = labelItems.slice().sort((a, b) => b.pri - a.pri);
-  for (const it of items) {
-    const show = layers_visible(it);
-    if (!show) { it.el.classList.add('hidden'); continue; }
-    const sx = (it.ax - view.x) / U, sy = (it.ay - view.y) / U;
-    const offs = it.kind === 'route' ? [[-14, 4, 'end'], [14, 4, 'start'], [0, -14, 'middle'], [0, 24, 'middle']] : [[12, -9, 'start'], [-12, -9, 'end'], [12, 20, 'start'], [-12, 20, 'end']];
-    let ok = false;
-    for (const [dx, dy, anc] of offs) {
-      const x = sx + dx, y = sy + dy, w = it.w, rect = { x: anc === 'start' ? x : anc === 'end' ? x - w : x - w / 2, y: y - 13, w, h: 17 };
-      if (rect.x < 6 || rect.y < 70 || rect.x + rect.w > W - 6 || rect.y + rect.h > H - 76) continue;
-      if (hit(rect)) continue;
-      it.el.setAttribute('x', it.ax + dx * U); it.el.setAttribute('y', it.ay + dy * U); it.el.setAttribute('text-anchor', anc);
-      placed.push(rect); ok = true; break;
-    }
-    it.el.classList.toggle('hidden', !ok);
-  }
-}
-function layers_visible(it) {
-  if (it.kind === 'route') return layers.network && it.route && screenLen(it.route) > 110;
-  const iata = it.el.textContent.slice(0, 3);
-  if (iata === HOME) return true;
-  if (isNet(iata)) return layers.network;
-  if (UNLOCKED.has(iata)) return layers.unlocked;
-  return true; /* locked airports are named dimly; the collision pass drops what does not fit */
-}
-function screenLen(r) { const a = byIata[r.from], b = byIata[r.to]; return Math.hypot(b.x - a.x, b.y - a.y) / U; }
+      /* ---------- view, scaling, label collision ---------- */
+      function clampView() {
+        const cx = Math.min(1300, Math.max(380, view.x + view.w / 2)),
+          cy = Math.min(760, Math.max(240, view.y + view.h / 2));
+        view.x = cx - view.w / 2;
+        view.y = cy - view.h / 2;
+      }
+      function applyView() {
+        const r = svg.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        view.h = (view.w * r.height) / r.width;
+        clampView();
+        svg.setAttribute("viewBox", view.x + " " + view.y + " " + view.w + " " + view.h);
+        U = view.w / r.width;
+        svg.style.setProperty("--u", U);
+        for (const a of AIRPORTS) {
+          a.dot.setAttribute(
+            "r",
+            (a.iata === HOME
+              ? 9
+              : isNet(a.iata)
+                ? 7
+                : classOf(a) === "Major hub"
+                  ? 7
+                  : classOf(a) === "Community airport"
+                    ? 4
+                    : 5.5) * U
+          );
+          a.ring.setAttribute("r", 14 * U);
+          a.hitc.setAttribute("r", 15 * U);
+          if (a.star)
+            a.star.setAttribute(
+              "transform",
+              "translate(" + a.x + " " + a.y + ") scale(" + U * 1.1 + ")"
+            );
+        }
+        const cm = window.contractMark;
+        if (cm) {
+          const sbn = byIata.SBN,
+            mp = window.contractMarkPos;
+          window.contractLabel.setAttribute("x", mp.x + 12 * U);
+          window.contractLabel.setAttribute("y", mp.y - 2 * U);
+          window.contractLeader.setAttribute(
+            "d",
+            "M" + sbn.x + " " + sbn.y + " L" + (mp.x - 5 * U) + " " + (mp.y + 5 * U)
+          );
+        }
+        if (cm)
+          cm.lastChild.setAttribute(
+            "transform",
+            "translate(" +
+              window.contractMarkPos.x +
+              " " +
+              window.contractMarkPos.y +
+              ") scale(" +
+              U +
+              ")"
+          );
+        layoutLabels();
+        renderAircraft();
+      }
+      function layoutLabels() {
+        const W = svg.clientWidth,
+          H = svg.clientHeight,
+          placed = [];
+        const hit = (r) =>
+          placed.some(
+            (p) => r.x < p.x + p.w && r.x + r.w > p.x && r.y < p.y + p.h && r.y + r.h > p.y
+          );
+        const items = labelItems.slice().sort((a, b) => b.pri - a.pri);
+        for (const it of items) {
+          const show = layers_visible(it);
+          if (!show) {
+            it.el.classList.add("hidden");
+            continue;
+          }
+          const sx = (it.ax - view.x) / U,
+            sy = (it.ay - view.y) / U;
+          const offs =
+            it.kind === "route"
+              ? [
+                  [-14, 4, "end"],
+                  [14, 4, "start"],
+                  [0, -14, "middle"],
+                  [0, 24, "middle"]
+                ]
+              : [
+                  [12, -9, "start"],
+                  [-12, -9, "end"],
+                  [12, 20, "start"],
+                  [-12, 20, "end"]
+                ];
+          let ok = false;
+          for (const [dx, dy, anc] of offs) {
+            const x = sx + dx,
+              y = sy + dy,
+              w = it.w,
+              rect = {
+                x: anc === "start" ? x : anc === "end" ? x - w : x - w / 2,
+                y: y - 13,
+                w,
+                h: 17
+              };
+            if (rect.x < 6 || rect.y < 70 || rect.x + rect.w > W - 6 || rect.y + rect.h > H - 76)
+              continue;
+            if (hit(rect)) continue;
+            it.el.setAttribute("x", it.ax + dx * U);
+            it.el.setAttribute("y", it.ay + dy * U);
+            it.el.setAttribute("text-anchor", anc);
+            placed.push(rect);
+            ok = true;
+            break;
+          }
+          it.el.classList.toggle("hidden", !ok);
+        }
+      }
+      function layers_visible(it) {
+        if (it.kind === "route") return layers.network && it.route && screenLen(it.route) > 110;
+        const iata = it.el.textContent.slice(0, 3);
+        if (iata === HOME) return true;
+        if (isNet(iata)) return layers.network;
+        if (UNLOCKED.has(iata)) return layers.unlocked;
+        return true; /* locked airports are named dimly; the collision pass drops what does not fit */
+      }
+      function screenLen(r) {
+        const a = byIata[r.from],
+          b = byIata[r.to];
+        return Math.hypot(b.x - a.x, b.y - a.y) / U;
+      }
 
-function renderLayers() {
-  for (const r of ROUTES) r.node.classList.toggle('hidden', !layers.network);
-  for (const c of CANDIDATES) c.node.classList.toggle('hidden', !layers.available);
-  for (const a of AIRPORTS) {
-    const net = isNet(a.iata), open = UNLOCKED.has(a.iata);
-    a.node.classList.toggle('hidden', a.iata === HOME ? false : net ? !layers.network : open ? !layers.unlocked : false);
-  }
-  window.contractMark.classList.toggle('hidden', !layers.contracts);
-  document.querySelectorAll('[data-layer]').forEach((b) => b.setAttribute('aria-pressed', layers[b.dataset.layer] ? 'true' : 'false'));
-  layoutLabels();
-}
+      function renderLayers() {
+        for (const r of ROUTES) r.node.classList.toggle("hidden", !layers.network);
+        for (const c of CANDIDATES) c.node.classList.toggle("hidden", !layers.available);
+        for (const a of AIRPORTS) {
+          const net = isNet(a.iata),
+            open = UNLOCKED.has(a.iata);
+          a.node.classList.toggle(
+            "hidden",
+            a.iata === HOME ? false : net ? !layers.network : open ? !layers.unlocked : false
+          );
+        }
+        window.contractMark.classList.toggle("hidden", !layers.contracts);
+        document
+          .querySelectorAll("[data-layer]")
+          .forEach((b) =>
+            b.setAttribute("aria-pressed", layers[b.dataset.layer] ? "true" : "false")
+          );
+        layoutLabels();
+      }
 
 /* ---------- aircraft rendering from the shared leg table ---------- */
 function renderAircraft() {
@@ -564,69 +998,156 @@ function renderAircraft() {
   p.g.classList.toggle('sel', selected === 'plane');
 }
 
-/* ---------- HUD ---------- */
-const stripEvent = { text: 'No blocking events', warn: false };
-function renderHud() {
-  const s = aircraftAt(sim, sim.t);
-  $('clock').textContent = clockText(sim.t);
-  $('date').textContent = dateText(sim.t);
-  $('cashTop').textContent = money(sim.cash);
-  let next;
-  if (s.state === 'flying') next = 'In flight ' + s.leg.from + ' to ' + s.leg.to + ', lands ' + clockText(s.leg.arr);
-  else if (s.next) next = clockText(s.next.dep) + ' ' + s.next.from + ' to ' + s.next.to;
-  $('next').textContent = next;
-  const o = sim.objective;
-  const n = sim.cleanDays;
-  const done = o.state === 'complete' || o.state === 'claimed', claimed = sim.claimed, swapped = sim.nextTracked;
-  $('oeyebrow').textContent = claimed && !swapped ? 'Objective complete' : 'Tracked career objective';
-  if (!swapped) { $('oprog').textContent = n + ' / 3 days'; setSegs(n, 3, done); }
-  if (!swapped) {
-    $('oprogLabel').textContent = 'Clean operating days';
-    $('otitle').textContent = 'Make It Repeatable';
-    $('odesc').textContent = 'Operate three scheduled days with no canceled flights. A day counts once its last flight lands.';
-    $('oreward').hidden = claimed;
-    $('oprimary').textContent = claimed ? 'Track next objective' : done ? 'Claim reward' : 'Open Schedule Board';
-    $('oprimary').className = 'btn ' + (done ? 'reward' : 'primary');
-  } else {
-    $('otitle').textContent = 'Let the Schedule Run';
-    $('odesc').textContent = 'Run a stable schedule across a multi-day period and prove the airline can operate while you are away. This prototype ends here.';
-    $('oprogLabel').textContent = 'Catch-up periods'; $('oprog').textContent = '0 / 1 period'; setSegs(0, 1, false);
-    $('oreward').hidden = true;
-    $('oprimary').textContent = 'Open Schedule Board'; $('oprimary').className = 'btn primary';
-  }
-  $('topRel').textContent = reliabilityNow();
-  { const rt = sim.rep + ' / 100'; if ($('repTop').textContent !== rt) $('repTop').textContent = rt; }
-  $('otrack').hidden = claimed && !swapped;
-  $('otrack').textContent = o.tracked ? 'Untrack' : 'Track';
-  $('otrack').setAttribute('aria-pressed', o.tracked ? 'true' : 'false');
-  $('ostate').textContent = done && !claimed ? 'Requirements met, claim your reward' : claimed && !swapped ? 'Reward claimed' : o.tracked ? 'Tracked' : 'Not tracked';
-  $('reportBadge').hidden = !sim.unreadReport;
-  const unread = sim.inbox.filter((m) => !m.read).length;
-  const bd = $('inboxBadge'); bd.hidden = unread === 0; bd.textContent = unread;
-  const ev = $('event'); ev.textContent = stripEvent.text; ev.className = stripEvent.warn ? 'warn' : '';
-  const pill = $('statePill'); const pt = paused ? 'PAUSED' : 'RUNNING'; if (pill.textContent !== pt) pill.textContent = pt; pill.className = 'pill ' + (paused ? 'pause' : 'run');
-}
-function announce(msg) { const a = $('live'); a.textContent = ''; setTimeout(() => (a.textContent = msg), 30); }
-function showNotice(text, warn, action) {
-  const n = $('notice'); n.classList.add('show'); n.classList.toggle('warn', !!warn);
-  $('noticeText').textContent = text; $('noticeBtn').textContent = action.label; $('noticeBtn').onclick = () => { n.classList.remove('show'); action.fn(); };
-  announce(text);
-}
-function floatAt(iata, amt) {
-  const a = byIata[iata], r = svg.getBoundingClientRect(); if (!a || !r.width) return;
-  const f = document.createElement('div'); f.className = 'float ' + (amt >= 0 ? 'gain' : 'loss'); f.textContent = (amt >= 0 ? '+' : '') + money(amt);
-  f.style.left = (r.left + (a.x - view.x) / U + 12) + 'px'; f.style.top = (r.top + (a.y - view.y) / U - 20) + 'px'; document.body.appendChild(f); setTimeout(() => f.remove(), 2300);
-}
-sim.listeners.push((type, data) => {
-  if (type === 'land') { floatAt(data.to, data.revenue - data.cost); const c = $('cashTop'); c.classList.remove('pop'); void c.offsetWidth; if (data.revenue >= data.cost) c.classList.add('pop'); if (!data.delay) { stripEvent.text = 'Landed ' + data.to + ', ' + data.pax + ' passengers, ' + money(data.revenue - data.cost) + ' on the flight'; stripEvent.warn = false; } }
-  if (type === 'land' && data.delay) { stripEvent.text = 'Flight ' + data.from + ' to ' + data.to + ' was delayed ' + data.delay + ' min'; stripEvent.warn = true; }
-  if (type === 'day') {
-    sim.unreadReport = openMode_ !== 'reports';
-    showNotice('Day ' + data.day + ' report ready: ' + money(data.net) + ' net, ' + data.pax + ' passengers' + (data.delays ? ', ' + data.delays + ' delay' : '') + '.', false, { label: 'Open report', fn: () => openMode('reports') });
-    if (sim.objective.state === 'complete') { stripEvent.text = 'Objective ready to complete'; stripEvent.warn = false; }
-    if (renderers[openMode_] ) renderers[openMode_]();
-  }
-});
+      /* ---------- HUD ---------- */
+      const stripEvent = { text: "No blocking events", warn: false };
+      function renderHud() {
+        const s = aircraftAt(sim, sim.t);
+        $("clock").textContent = clockText(sim.t);
+        $("date").textContent = dateText(sim.t);
+        $("cashTop").textContent = money(sim.cash);
+        let next;
+        if (s.state === "flying")
+          next = "In flight " + s.leg.from + " to " + s.leg.to + ", lands " + clockText(s.leg.arr);
+        else if (s.next) next = clockText(s.next.dep) + " " + s.next.from + " to " + s.next.to;
+        $("next").textContent = next;
+        const o = sim.objective;
+        const n = sim.cleanDays;
+        const done = o.state === "complete" || o.state === "claimed",
+          claimed = sim.claimed,
+          swapped = sim.nextTracked;
+        $("oeyebrow").textContent =
+          claimed && !swapped ? "Objective complete" : "Tracked career objective";
+        if (!swapped) {
+          $("oprog").textContent = n + " / 3 days";
+          setSegs(n, 3, done);
+        }
+        if (!swapped) {
+          $("oprogLabel").textContent = "Clean operating days";
+          $("otitle").textContent = "Make It Repeatable";
+          $("odesc").textContent =
+            "Operate three scheduled days with no canceled flights. A day counts once its last flight lands.";
+          $("oreward").hidden = claimed;
+          $("oprimary").textContent = claimed
+            ? "Track next objective"
+            : done
+              ? "Claim reward"
+              : "Open Schedule Board";
+          $("oprimary").className = "btn " + (done ? "reward" : "primary");
+        } else {
+          $("otitle").textContent = "Let the Schedule Run";
+          $("odesc").textContent =
+            "Run a stable schedule across a multi-day period and prove the airline can operate while you are away. This prototype ends here.";
+          $("oprogLabel").textContent = "Catch-up periods";
+          $("oprog").textContent = "0 / 1 period";
+          setSegs(0, 1, false);
+          $("oreward").hidden = true;
+          $("oprimary").textContent = "Open Schedule Board";
+          $("oprimary").className = "btn primary";
+        }
+        $("topRel").textContent = reliabilityNow();
+        {
+          const rt = sim.rep + " / 100";
+          if ($("repTop").textContent !== rt) $("repTop").textContent = rt;
+        }
+        $("otrack").hidden = claimed && !swapped;
+        $("otrack").textContent = o.tracked ? "Untrack" : "Track";
+        $("otrack").setAttribute("aria-pressed", o.tracked ? "true" : "false");
+        $("ostate").textContent =
+          done && !claimed
+            ? "Requirements met, claim your reward"
+            : claimed && !swapped
+              ? "Reward claimed"
+              : o.tracked
+                ? "Tracked"
+                : "Not tracked";
+        $("reportBadge").hidden = !sim.unreadReport;
+        const unread = sim.inbox.filter((m) => !m.read).length;
+        const bd = $("inboxBadge");
+        bd.hidden = unread === 0;
+        bd.textContent = unread;
+        const ev = $("event");
+        ev.textContent = stripEvent.text;
+        ev.className = stripEvent.warn ? "warn" : "";
+        const pill = $("statePill");
+        const pt = paused ? "PAUSED" : "RUNNING";
+        if (pill.textContent !== pt) pill.textContent = pt;
+        pill.className = "pill " + (paused ? "pause" : "run");
+      }
+      function announce(msg) {
+        const a = $("live");
+        a.textContent = "";
+        setTimeout(() => (a.textContent = msg), 30);
+      }
+      function showNotice(text, warn, action) {
+        const n = $("notice");
+        n.classList.add("show");
+        n.classList.toggle("warn", !!warn);
+        $("noticeText").textContent = text;
+        $("noticeBtn").textContent = action.label;
+        $("noticeBtn").onclick = () => {
+          n.classList.remove("show");
+          action.fn();
+        };
+        announce(text);
+      }
+      function floatAt(iata, amt) {
+        const a = byIata[iata],
+          r = svg.getBoundingClientRect();
+        if (!a || !r.width) return;
+        const f = document.createElement("div");
+        f.className = "float " + (amt >= 0 ? "gain" : "loss");
+        f.textContent = (amt >= 0 ? "+" : "") + money(amt);
+        f.style.left = r.left + (a.x - view.x) / U + 12 + "px";
+        f.style.top = r.top + (a.y - view.y) / U - 20 + "px";
+        document.body.appendChild(f);
+        setTimeout(() => f.remove(), 2300);
+      }
+      sim.listeners.push((type, data) => {
+        if (type === "land") {
+          floatAt(data.to, data.revenue - data.cost);
+          const c = $("cashTop");
+          c.classList.remove("pop");
+          void c.offsetWidth;
+          if (data.revenue >= data.cost) c.classList.add("pop");
+          if (!data.delay) {
+            stripEvent.text =
+              "Landed " +
+              data.to +
+              ", " +
+              data.pax +
+              " passengers, " +
+              money(data.revenue - data.cost) +
+              " on the flight";
+            stripEvent.warn = false;
+          }
+        }
+        if (type === "land" && data.delay) {
+          stripEvent.text =
+            "Flight " + data.from + " to " + data.to + " was delayed " + data.delay + " min";
+          stripEvent.warn = true;
+        }
+        if (type === "day") {
+          sim.unreadReport = openMode_ !== "reports";
+          showNotice(
+            "Day " +
+              data.day +
+              " report ready: " +
+              money(data.net) +
+              " net, " +
+              data.pax +
+              " passengers" +
+              (data.delays ? ", " + data.delays + " delay" : "") +
+              ".",
+            false,
+            { label: "Open report", fn: () => openMode("reports") }
+          );
+          if (sim.objective.state === "complete") {
+            stripEvent.text = "Objective ready to complete";
+            stripEvent.warn = false;
+          }
+          if (renderers[openMode_]) renderers[openMode_]();
+        }
+      });
 
 /* ---------- drawer ---------- */
 function drawerOpen(kind, title, build) {
@@ -668,173 +1189,656 @@ function syncSelection() {
   renderAircraft();
 }
 
-function panTo(a) {
-  const r = svg.getBoundingClientRect(), sx = (a.x - view.x) / U;
-  if (sx < 390 || sx > r.width - 420 || (a.y - view.y) / U < 90 || (a.y - view.y) / U > r.height - 110) { view.x = a.x - view.w * 0.45; view.y = a.y - view.h / 2; applyView(); }
-}
-function openAirport(a) {
-  panTo(a);
-  selected = a.iata; openMode_ = null; syncSelection();
-  const unlocked = UNLOCKED.has(a.iata), net = isNet(a.iata);
-  drawerOpen('Airport', a.name, (b) => {
-    sec(b, 'Identity', [['ICAO / IATA', 'K' + a.iata + ' / ' + a.iata], ['City / region', a.city + ', ' + a.state], ['Airport class', classOf(a)], ['Unlock status', unlocked ? 'Unlocked' : 'Locked', unlocked ? 'good' : '']]);
-    const cands = CANDIDATES.filter((c) => c.from === a.iata || c.to === a.iata);
-    sec(b, 'Operating profile', [['Demand rating', a.iata === 'ORD' ? 'Very high' : net || unlocked ? 'Moderate' : 'Unknown until unlocked'], ['Routes from your base', a.iata === HOME ? 'Home base' : (net ? 'Operated' : cands.length ? '1 option, blocked by route limit' : 'None')], ['Contract opportunities', a.iata === 'SBN' ? 'Weekend Shuttle (locked)' : 'None known'], ['Fees', feesOf(a)], ['Restrictions', classOf(a) === 'Major hub' ? 'Slots and gate availability' : 'None for 8-seat aircraft'], ['Notes', a.iata === HOME ? 'Home base, hangar C4' : unlocked ? 'Open to your airline' : 'Locked: opens with Scheduled Commuter status']]);
-    const acts = [];
-    if (net) acts.push({ label: 'Open Schedule Board', kind: 'primary', fn: () => openMode('schedule') });
-    for (const c of cands) acts.push({ label: 'View route ' + c.from + ' to ' + c.to, fn: () => openRoute(c) });
-    if (!unlocked) acts.push({ label: 'Unlock requirements', disabled: 'Requires Scheduled Commuter status (Act 2).' }); acts.push({ label: 'Show requirement in Career', fn: () => openMode('career') });
-    if (acts.length) actions(b, acts);
-  });
-}
-let segKey = '';
-function setSegs(n, total, gold) {
-  const key = n + '/' + total + '/' + gold; if (key === segKey) return; segKey = key;
-  const w = $('osegs'); w.classList.toggle('done', gold);
-  w.innerHTML = ''; for (let k = 0; k < total; k++) { const i = document.createElement('i'); if (k < n) i.className = 'on'; w.appendChild(i); }
-  w.setAttribute('aria-valuemax', String(total)); w.setAttribute('aria-valuenow', String(n));
-}
-function reliabilityNow() { const legs = Object.values(sim.days).flat().filter((l) => l.done); return legs.length ? Math.round((100 * legs.filter((l) => !l.delay).length) / legs.length) + '%' : 'No flights yet'; }
-function openRoute(r) {
-  const op = ROUTES.includes(r); selected = r.id; openMode_ = null; syncSelection();
-  const a = byIata[r.from], b2 = byIata[r.to];
-  const legs = Object.values(sim.days).flat().filter((l) => l.done);
-  const net = legs.length ? legs.reduce((s, l) => s + l.revenue - l.cost, 0) / legs.length : r.fare * 5.5 - (r.nm * 2.2 + 172);
-  drawerOpen(op ? 'Operated route' : 'Candidate route', a.city + ' to ' + b2.city, (b) => {
-    sec(b, 'Route', [['Origin / destination', r.from + ' to ' + r.to], ['Distance', r.nm + ' nm'], ['Demand estimate', op ? 'Steady commuter demand' : 'Moderate, unproven'], ['Current fare', money(r.fare) + ' one way'], ['Aircraft suitability', 'NL-101 Aster A-8 Courier: ' + (r.nm <= AIRCRAFT.rangeNm ? 'within range' : 'out of range')]]);
-    sec(b, 'Operations', [['Schedule status', op ? '4 flights daily' : 'Not scheduled'], ['Block time', r.block + ' min'], ['Reliability', op ? reliabilityNow() : 'No history'], ['Profit per flight', (op && legs.length ? 'Average ' : 'Estimate ') + money(net), net >= 0 ? 'good' : 'bad'], ['Competition', 'Limited regional service']]);
-    sec(b, 'Related contracts', [[r.to === 'SBN' ? 'Weekend Shuttle' : 'None', r.to === 'SBN' ? 'Locked' : 'None active']]);
-    actions(b, op ? [{ label: 'Open Schedule Board', kind: 'primary', fn: () => openMode('schedule') }, { label: 'View aircraft NL-101', fn: openAircraft }] : [{ label: 'Open this route', kind: 'primary', disabled: r.reason }]);
-  });
-}
-function openAircraft() {
-  selected = 'plane'; openMode_ = null; syncSelection();
-  const s = aircraftAt(sim, sim.t);
-  drawerOpen('Aircraft', 'NL-101 · ' + AIRCRAFT.type, (b) => {
-    sec(b, 'Right now', [['Status', s.state === 'flying' ? 'In flight ' + s.leg.from + ' to ' + s.leg.to : 'On the ground at ' + s.at], [s.state === 'flying' ? 'Arrives' : 'Next departure', s.state === 'flying' ? clockText(s.leg.arr) : clockText(s.next.dep) + ' to ' + s.next.to], ['Passengers', s.state === 'flying' ? s.leg.pax + ' of ' + AIRCRAFT.seats : 'None aboard']]);
-    sec(b, 'Airframe', [['Type', AIRCRAFT.type], ['Manufacturer', AIRCRAFT.maker], ['Capacity', AIRCRAFT.seats + ' seats'], ['Condition', AIRCRAFT.condition + '%', AIRCRAFT.condition < 60 ? 'bad' : ''], ['Cabin condition', AIRCRAFT.cabin + '%'], ['Component rating', AIRCRAFT.reliability + ' / 100']]);
-    sec(b, 'Ownership and assignment', [['Ownership', AIRCRAFT.owner], ['Payment', AIRCRAFT.payment], ['Assigned schedule', 'ORD to MKE, 4 flights daily'], ['Restrictions', AIRCRAFT.restriction]]);
-    sec(b, 'Maintenance', [['Maintenance needs', AIRCRAFT.maint]]);
-    actions(b, [{ label: 'Open Schedule Board', kind: 'primary', fn: () => openMode('schedule') }]);
-  });
-}
-function openContract() {
-  selected = null; openMode_ = null; syncSelection();
-  drawerOpen('Contract', 'Weekend Shuttle Contract', (b) => {
-    sec(b, 'Offer', [['Client', 'County Events Office'], ['Type', 'Private contract'], ['Risk', 'Low'], ['Status', 'Locked', 'locked']]);
-    sec(b, 'Terms', [['Reward', '$6,400 on completion', 'cash'], ['Deadline', '14 days after acceptance'], ['Penalty', 'Reputation -4 and a $1,200 fee if missed', 'bad']]);
-    sec(b, 'Requirements', ['Operate the requested weekend shuttle route 4 times.', 'Keep at least 85% of its flights on time.', 'Reputation 20 or higher to be offered.']);
-    actions(b, [{ label: 'Accept contract', kind: 'primary', disabled: 'Private contracts unlock after the objective "Let the Schedule Run".' }, { label: 'Open tracked objective', fn: () => openMode('career') }]);
-  });
-}
+      function panTo(a) {
+        const r = svg.getBoundingClientRect(),
+          sx = (a.x - view.x) / U;
+        if (
+          sx < 390 ||
+          sx > r.width - 420 ||
+          (a.y - view.y) / U < 90 ||
+          (a.y - view.y) / U > r.height - 110
+        ) {
+          view.x = a.x - view.w * 0.45;
+          view.y = a.y - view.h / 2;
+          applyView();
+        }
+      }
+      function openAirport(a) {
+        panTo(a);
+        selected = a.iata;
+        openMode_ = null;
+        syncSelection();
+        const unlocked = UNLOCKED.has(a.iata),
+          net = isNet(a.iata);
+        drawerOpen("Airport", a.name, (b) => {
+          sec(b, "Identity", [
+            ["ICAO / IATA", "K" + a.iata + " / " + a.iata],
+            ["City / region", a.city + ", " + a.state],
+            ["Airport class", classOf(a)],
+            ["Unlock status", unlocked ? "Unlocked" : "Locked", unlocked ? "good" : ""]
+          ]);
+          const cands = CANDIDATES.filter((c) => c.from === a.iata || c.to === a.iata);
+          sec(b, "Operating profile", [
+            [
+              "Demand rating",
+              a.iata === "ORD"
+                ? "Very high"
+                : net || unlocked
+                  ? "Moderate"
+                  : "Unknown until unlocked"
+            ],
+            [
+              "Routes from your base",
+              a.iata === HOME
+                ? "Home base"
+                : net
+                  ? "Operated"
+                  : cands.length
+                    ? "1 option, blocked by route limit"
+                    : "None"
+            ],
+            [
+              "Contract opportunities",
+              a.iata === "SBN" ? "Weekend Shuttle (locked)" : "None known"
+            ],
+            ["Fees", feesOf(a)],
+            [
+              "Restrictions",
+              classOf(a) === "Major hub"
+                ? "Slots and gate availability"
+                : "None for 8-seat aircraft"
+            ],
+            [
+              "Notes",
+              a.iata === HOME
+                ? "Home base, hangar C4"
+                : unlocked
+                  ? "Open to your airline"
+                  : "Locked: opens with Scheduled Commuter status"
+            ]
+          ]);
+          const acts = [];
+          if (net)
+            acts.push({
+              label: "Open Schedule Board",
+              kind: "primary",
+              fn: () => openMode("schedule")
+            });
+          for (const c of cands)
+            acts.push({ label: "View route " + c.from + " to " + c.to, fn: () => openRoute(c) });
+          if (!unlocked)
+            acts.push({
+              label: "Unlock requirements",
+              disabled: "Requires Scheduled Commuter status (Act 2)."
+            });
+          acts.push({ label: "Show requirement in Career", fn: () => openMode("career") });
+          if (acts.length) actions(b, acts);
+        });
+      }
+      let segKey = "";
+      function setSegs(n, total, gold) {
+        const key = n + "/" + total + "/" + gold;
+        if (key === segKey) return;
+        segKey = key;
+        const w = $("osegs");
+        w.classList.toggle("done", gold);
+        w.innerHTML = "";
+        for (let k = 0; k < total; k++) {
+          const i = document.createElement("i");
+          if (k < n) i.className = "on";
+          w.appendChild(i);
+        }
+        w.setAttribute("aria-valuemax", String(total));
+        w.setAttribute("aria-valuenow", String(n));
+      }
+      function reliabilityNow() {
+        const legs = Object.values(sim.days)
+          .flat()
+          .filter((l) => l.done);
+        return legs.length
+          ? Math.round((100 * legs.filter((l) => !l.delay).length) / legs.length) + "%"
+          : "No flights yet";
+      }
+      function openRoute(r) {
+        const op = ROUTES.includes(r);
+        selected = r.id;
+        openMode_ = null;
+        syncSelection();
+        const a = byIata[r.from],
+          b2 = byIata[r.to];
+        const legs = Object.values(sim.days)
+          .flat()
+          .filter((l) => l.done);
+        const net = legs.length
+          ? legs.reduce((s, l) => s + l.revenue - l.cost, 0) / legs.length
+          : r.fare * 5.5 - (r.nm * 2.2 + 172);
+        drawerOpen(op ? "Operated route" : "Candidate route", a.city + " to " + b2.city, (b) => {
+          sec(b, "Route", [
+            ["Origin / destination", r.from + " to " + r.to],
+            ["Distance", r.nm + " nm"],
+            ["Demand estimate", op ? "Steady commuter demand" : "Moderate, unproven"],
+            ["Current fare", money(r.fare) + " one way"],
+            [
+              "Aircraft suitability",
+              "NL-101 Aster A-8 Courier: " +
+                (r.nm <= AIRCRAFT.rangeNm ? "within range" : "out of range")
+            ]
+          ]);
+          sec(b, "Operations", [
+            ["Schedule status", op ? "4 flights daily" : "Not scheduled"],
+            ["Block time", r.block + " min"],
+            ["Reliability", op ? reliabilityNow() : "No history"],
+            [
+              "Profit per flight",
+              (op && legs.length ? "Average " : "Estimate ") + money(net),
+              net >= 0 ? "good" : "bad"
+            ],
+            ["Competition", "Limited regional service"]
+          ]);
+          sec(b, "Related contracts", [
+            [r.to === "SBN" ? "Weekend Shuttle" : "None", r.to === "SBN" ? "Locked" : "None active"]
+          ]);
+          actions(
+            b,
+            op
+              ? [
+                  { label: "Open Schedule Board", kind: "primary", fn: () => openMode("schedule") },
+                  { label: "View aircraft NL-101", fn: openAircraft }
+                ]
+              : [{ label: "Open this route", kind: "primary", disabled: r.reason }]
+          );
+        });
+      }
+      function openAircraft() {
+        selected = "plane";
+        openMode_ = null;
+        syncSelection();
+        const s = aircraftAt(sim, sim.t);
+        drawerOpen("Aircraft", "NL-101 · " + AIRCRAFT.type, (b) => {
+          sec(b, "Right now", [
+            [
+              "Status",
+              s.state === "flying"
+                ? "In flight " + s.leg.from + " to " + s.leg.to
+                : "On the ground at " + s.at
+            ],
+            [
+              s.state === "flying" ? "Arrives" : "Next departure",
+              s.state === "flying"
+                ? clockText(s.leg.arr)
+                : clockText(s.next.dep) + " to " + s.next.to
+            ],
+            [
+              "Passengers",
+              s.state === "flying" ? s.leg.pax + " of " + AIRCRAFT.seats : "None aboard"
+            ]
+          ]);
+          sec(b, "Airframe", [
+            ["Type", AIRCRAFT.type],
+            ["Manufacturer", AIRCRAFT.maker],
+            ["Capacity", AIRCRAFT.seats + " seats"],
+            ["Condition", AIRCRAFT.condition + "%", AIRCRAFT.condition < 60 ? "bad" : ""],
+            ["Cabin condition", AIRCRAFT.cabin + "%"],
+            ["Component rating", AIRCRAFT.reliability + " / 100"]
+          ]);
+          sec(b, "Ownership and assignment", [
+            ["Ownership", AIRCRAFT.owner],
+            ["Payment", AIRCRAFT.payment],
+            ["Assigned schedule", "ORD to MKE, 4 flights daily"],
+            ["Restrictions", AIRCRAFT.restriction]
+          ]);
+          sec(b, "Maintenance", [["Maintenance needs", AIRCRAFT.maint]]);
+          actions(b, [
+            { label: "Open Schedule Board", kind: "primary", fn: () => openMode("schedule") }
+          ]);
+        });
+      }
+      function openContract() {
+        selected = null;
+        openMode_ = null;
+        syncSelection();
+        drawerOpen("Contract", "Weekend Shuttle Contract", (b) => {
+          sec(b, "Offer", [
+            ["Client", "County Events Office"],
+            ["Type", "Private contract"],
+            ["Risk", "Low"],
+            ["Status", "Locked", "locked"]
+          ]);
+          sec(b, "Terms", [
+            ["Reward", "$6,400 on completion", "cash"],
+            ["Deadline", "14 days after acceptance"],
+            ["Penalty", "Reputation -4 and a $1,200 fee if missed", "bad"]
+          ]);
+          sec(b, "Requirements", [
+            "Operate the requested weekend shuttle route 4 times.",
+            "Keep at least 85% of its flights on time.",
+            "Reputation 20 or higher to be offered."
+          ]);
+          actions(b, [
+            {
+              label: "Accept contract",
+              kind: "primary",
+              disabled: 'Private contracts unlock after the objective "Let the Schedule Run".'
+            },
+            { label: "Open tracked objective", fn: () => openMode("career") }
+          ]);
+        });
+      }
 
-/* ---------- mode drawers ---------- */
-let openMode_ = null;
-const renderers = {};
-function openMode(name) {
-  if (name === 'reports') { sim.unreadReport = false; $('reportBadge').hidden = true; }
-  selected = null; openMode_ = name; syncSelection();
-  document.querySelectorAll('.dock button').forEach((b) => (b.dataset.mode === name ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
-  renderers[name](true);
-}
-function modeDrawer(kind, title, fn, first) {
-  if (first) drawerOpen(kind, title, fn);
-  else { const body = $('dbody'); const top = body.scrollTop; body.replaceChildren(); fn(body); body.scrollTop = top; }
-}
-renderers.inbox = (first) => modeDrawer('Inbox', 'Messages', (b) => {
-  sim.inbox.forEach((m) => {
-    const s = sec(b, m.at + ' · ' + m.from, [m.subject, m.body]);
-    s.querySelector('.msg').style.fontWeight = '700';
-    m.read = true;
-  });
-  actions(b, [{ label: sim.claimed ? 'Open Career' : 'Open Schedule Board', kind: 'primary', fn: () => openMode(sim.claimed ? 'career' : 'schedule') }]);
-  renderHud();
-}, first);
-renderers.career = (first) => modeDrawer('Career', sim.claimed ? 'Let the Schedule Run' : 'Make It Repeatable', (b) => {
-  if (sim.claimed) {
-    sec(b, 'Completed', [['Make It Repeatable', 'Reward claimed', 'good'], ['Unlocked', 'Operations catch-up']]);
-    sec(b, 'Current objective', [['Let the Schedule Run', sim.nextTracked ? 'Tracked' : 'Ready to track'], ['Progress', '0 / 1 period']]);
-    sec(b, 'Prototype limit', ['This prototype ends here. Running catch-up is not simulated yet.']);
-    actions(b, [sim.nextTracked ? { label: 'Open Schedule Board', kind: 'primary', fn: () => openMode('schedule') } : { label: 'Track next objective', kind: 'primary', fn: trackNext }]);
-    return;
-  }
-  sec(b, 'Objective', [['Status', sim.objective.state === 'complete' ? 'Requirements met' : 'Active'], ['Tracked', sim.objective.tracked ? 'Yes' : 'No'], ['Clean operating days', sim.cleanDays + ' of 3']]);
-  sec(b, 'Why it matters', ['The schedule is stable enough for catch-up once three days run without a canceled flight. Maya wants proof before the airline runs while you are away.']);
-  sec(b, 'Reward', [['Unlocks', 'Operations catch-up'], ['Next objective', 'Let the Schedule Run']]);
-  sec(b, 'Still locked', [['Second aircraft', 'After Act 1 certification', 'locked'], ['Second route', 'Next objective', 'locked'], ['Private contracts', 'After Let the Schedule Run', 'locked'], ['Des Moines and similar airports', 'Scheduled Commuter status', 'locked']]);
-  actions(b, [{ label: sim.objective.state === 'complete' ? 'Claim reward' : sim.claimed && !sim.nextTracked ? 'Track next: Let the Schedule Run' : 'Open Schedule Board', kind: sim.objective.state === 'complete' ? 'reward' : 'primary', fn: sim.objective.state === 'complete' ? completeObjective : sim.claimed && !sim.nextTracked ? trackNext : () => openMode('schedule') }]);
-}, first);
-renderers.fleet = (first) => modeDrawer('Fleet', 'Your aircraft', (b) => {
-  sec(b, 'NL-101 · ' + AIRCRAFT.type, [['Condition', AIRCRAFT.condition + '%'], ['Ownership', AIRCRAFT.owner + ', ' + AIRCRAFT.payment], ['Assignment', 'ORD to MKE']]);
-  sec(b, 'Second aircraft', [['Status', 'Locked', 'locked']]);
-  actions(b, [{ label: 'Open aircraft NL-101', kind: 'primary', fn: openAircraft }, { label: 'Acquire aircraft', disabled: 'Aircraft acquisition opens later in Act 1.' }, { label: 'Show requirement in Career', fn: () => openMode('career') }]);
-}, first);
-renderers.schedule = (first) => modeDrawer('Schedule Board', 'NL-101 · today and next', (b) => {
-  const day = sim.dayOf(), legs = [...sim.legsOf(day), ...sim.legsOf(day + 1)].slice(0, 8);
-  const s = document.createElement('section'); s.className = 'sec'; const h = document.createElement('h3'); h.textContent = 'Flights'; s.appendChild(h);
-  const g = document.createElement('div'); g.className = 'leglist';
-  let shownDay = day;
-  for (const l of legs) {
-    if (l.day !== shownDay) { shownDay = l.day; const d = document.createElement('div'); d.className = 'tm'; d.textContent = 'Tomorrow'; g.appendChild(d); }
-    const a = document.createElement('span'); a.textContent = clockText(l.dep) + (l.delay ? ' (+' + l.delay + ')' : '');
-    const m = document.createElement('span'); m.textContent = l.from + ' to ' + l.to + ' · ' + l.pax + ' pax';
-    const c = document.createElement('strong'); c.textContent = l.done ? 'Landed' : aircraftAt(sim, sim.t).leg === l ? 'In flight' : 'Scheduled'; if (l.delay) c.className = 'bad';
-    g.append(a, m, c);
-  }
-  s.appendChild(g); b.appendChild(s);
-  const tl = document.createElement('section'); tl.className = 'sec'; const th = document.createElement('h3'); th.textContent = 'Today on NL-101'; tl.appendChild(th);
-  const bar = document.createElement('div'); bar.className = 'timeline'; bar.setAttribute('role', 'img'); bar.setAttribute('aria-label', 'Timeline of today flights from 06:00 to 20:00');
-  for (const l of sim.legsOf(day)) { const x = document.createElement('div'); x.className = 'blk' + (l.done ? ' done' : ''); x.style.left = ((l.dep % 1440 - 360) / 840 * 100) + '%'; x.style.width = ((l.arr - l.dep) / 840 * 100) + '%'; x.title = l.from + ' to ' + l.to + ' ' + clockText(l.dep); x.textContent = l.to === 'MKE' ? '→' : '←'; bar.appendChild(x); }
-  const nowx = document.createElement('div'); nowx.className = 'now'; nowx.id = 'tlnow'; nowx.style.left = Math.max(0, Math.min(100, ((sim.t % 1440) - 360) / 840 * 100)) + '%'; bar.appendChild(nowx);
-  const turn = document.createElement('div'); turn.className = 'msg'; const tl2 = sim.legsOf(day); turn.textContent = 'Ground time between flights: ' + tl2.slice(1).map((l, k) => (l.dep - tl2[k].arr) + ' min').join(', ') + '.';
-  tl.appendChild(bar); const sc = document.createElement('div'); sc.className = 'tlscale'; sc.innerHTML = '<span>06:00</span><span>13:00</span><span>20:00</span>'; tl.appendChild(sc); tl.appendChild(turn); b.appendChild(tl);
-  const ch = document.createElement('section'); ch.className = 'sec'; const chh = document.createElement('h3'); chh.textContent = 'Your call: afternoon round trip'; ch.appendChild(chh);
-  const ow = document.createElement('div'); ow.className = 'opts';
-  for (const [dep, label] of [[13 * 60, '13:00'], [15 * 60, '15:00'], [17 * 60, '17:00']]) {
-    const bt = document.createElement('button'); bt.className = 'btn'; bt.textContent = label; bt.setAttribute('aria-pressed', sim.afternoon() === dep ? 'true' : 'false');
-    bt.addEventListener('click', () => { sim.setAfternoon(dep); announce('Afternoon round trip now departs ' + label + ' from tomorrow.'); renderers.schedule(false); renderHud(); const nb = [...document.querySelectorAll('.opts button')].find((x) => x.textContent === label); if (nb) nb.focus(); }); ow.appendChild(bt);
-  }
-  ch.appendChild(ow); const note = document.createElement('div'); note.className = 'msg'; note.textContent = 'Applies from tomorrow. 15:00 adds 1 passenger per flight and costs $120 crew overtime. 17:00 adds 2 (up to the 8 seats) and costs $220, and the evening return runs about 12 minutes late: each late evening costs 1 reputation. The Weekend Shuttle needs reputation 20.'; ch.appendChild(note); b.appendChild(ch);
-  const t3 = sim.legsOf(day); sec(b, 'Conflicts', ['No conflicts. Shortest turn today is ' + Math.min(...t3.slice(1).map((l, k) => l.dep - t3[k].arr)) + ' minutes; the 25 minute minimum is met.']);
-  actions(b, [{ label: 'Add flight', disabled: 'Route limit reached (1 of 1). A second route opens with a later objective.' }]);
-}, first);
-renderers.contracts = (first) => modeDrawer('Contracts', 'Opportunities', (b) => {
-  sec(b, 'Weekend Shuttle Contract', [['Client', 'County Events Office'], ['Status', 'Locked', 'locked']]);
-  actions(b, [{ label: 'View contract', kind: 'primary', fn: openContract }, { label: 'Show requirement in Career', fn: () => openMode('career') }]);
-}, first);
-renderers.finance = (first) => modeDrawer('Finance', 'Cash and today', (b) => {
-  const todayLegs = sim.legsOf(sim.dayOf()).filter((l) => l.done);
-  const rev = todayLegs.reduce((s, l) => s + l.revenue, 0), cost = todayLegs.reduce((s, l) => s + l.cost, 0);
-  sec(b, 'Cash', [['On hand', money(sim.cash), 'cash'], ['Monthly obligations', '$8,500 lease, about $3,650 insurance and hangar'], ['Lease cover', Math.floor(sim.cash / (LEASE_DAILY + OVERHEAD_DAILY)) + ' days of fixed costs']]);
-  sec(b, 'Today', [['Revenue', money(rev), 'cash'], ['Operating cost', money(-cost)], ['Net so far', money(rev - cost)]]);
-  sec(b, 'Recent flights', sim.log.slice(0, 5).length ? sim.log.slice(0, 5).map((e) => clockText(e.at) + ' · ' + e.text + ' · ' + money(e.revenue - e.cost)) : ['No flights have landed yet.']);
-  actions(b, [{ label: 'Open Reports', kind: 'primary', fn: () => openMode('reports') }]);
-}, first);
-renderers.reports = (first) => modeDrawer('Reports', 'Operations reports', (b) => {
-  if (!sim.reports.length) { sec(b, 'First operations report', ['The first report is written when the last flight of the day lands.']); actions(b, [{ label: 'Open Schedule Board', kind: 'primary', fn: () => openMode('schedule') }]); return; }
-  for (const r of sim.reports) sec(b, 'Day ' + r.day + ' · ' + r.date, [['Flights', r.legs + ' operated, ' + r.cancellations + ' canceled' + (r.delays ? ', ' + r.delays + ' delayed' : ''), r.delays ? 'bad' : 'good'], ['Passengers', String(r.pax)], ['Revenue', money(r.revenue), 'cash'], ['Fuel', money(-r.fuel)], ['Landing and handling', money(-r.fees)], ['Crew', money(-r.crew)], ['Flight profit', money(r.flightNet)], ['Aircraft lease (daily share)', money(-r.lease)], ['Insurance and hangar', money(-r.overhead)], ['Crew overtime', money(-r.overtime)], ['Net after costs', money(r.net), r.net >= 0 ? 'good' : 'bad'], ['Reputation change', String(r.repChange), r.repChange < 0 ? 'bad' : '']]);
-  actions(b, [{ label: 'Review schedule', kind: 'primary', fn: () => openMode('schedule') }, { label: 'Open tracked objective', fn: () => openMode('career') }]);
-}, first);
+      /* ---------- mode drawers ---------- */
+      let openMode_ = null;
+      const renderers = {};
+      function openMode(name) {
+        if (name === "reports") {
+          sim.unreadReport = false;
+          $("reportBadge").hidden = true;
+        }
+        selected = null;
+        openMode_ = name;
+        syncSelection();
+        document
+          .querySelectorAll(".dock button")
+          .forEach((b) =>
+            b.dataset.mode === name
+              ? b.setAttribute("aria-current", "true")
+              : b.removeAttribute("aria-current")
+          );
+        renderers[name](true);
+      }
+      function modeDrawer(kind, title, fn, first) {
+        if (first) drawerOpen(kind, title, fn);
+        else {
+          const body = $("dbody");
+          const top = body.scrollTop;
+          body.replaceChildren();
+          fn(body);
+          body.scrollTop = top;
+        }
+      }
+      renderers.inbox = (first) =>
+        modeDrawer(
+          "Inbox",
+          "Messages",
+          (b) => {
+            sim.inbox.forEach((m) => {
+              const s = sec(b, m.at + " · " + m.from, [m.subject, m.body]);
+              s.querySelector(".msg").style.fontWeight = "700";
+              m.read = true;
+            });
+            actions(b, [
+              {
+                label: sim.claimed ? "Open Career" : "Open Schedule Board",
+                kind: "primary",
+                fn: () => openMode(sim.claimed ? "career" : "schedule")
+              }
+            ]);
+            renderHud();
+          },
+          first
+        );
+      renderers.career = (first) =>
+        modeDrawer(
+          "Career",
+          sim.claimed ? "Let the Schedule Run" : "Make It Repeatable",
+          (b) => {
+            if (sim.claimed) {
+              sec(b, "Completed", [
+                ["Make It Repeatable", "Reward claimed", "good"],
+                ["Unlocked", "Operations catch-up"]
+              ]);
+              sec(b, "Current objective", [
+                ["Let the Schedule Run", sim.nextTracked ? "Tracked" : "Ready to track"],
+                ["Progress", "0 / 1 period"]
+              ]);
+              sec(b, "Prototype limit", [
+                "This prototype ends here. Running catch-up is not simulated yet."
+              ]);
+              actions(b, [
+                sim.nextTracked
+                  ? {
+                      label: "Open Schedule Board",
+                      kind: "primary",
+                      fn: () => openMode("schedule")
+                    }
+                  : { label: "Track next objective", kind: "primary", fn: trackNext }
+              ]);
+              return;
+            }
+            sec(b, "Objective", [
+              ["Status", sim.objective.state === "complete" ? "Requirements met" : "Active"],
+              ["Tracked", sim.objective.tracked ? "Yes" : "No"],
+              ["Clean operating days", sim.cleanDays + " of 3"]
+            ]);
+            sec(b, "Why it matters", [
+              "The schedule is stable enough for catch-up once three days run without a canceled flight. Maya wants proof before the airline runs while you are away."
+            ]);
+            sec(b, "Reward", [
+              ["Unlocks", "Operations catch-up"],
+              ["Next objective", "Let the Schedule Run"]
+            ]);
+            sec(b, "Still locked", [
+              ["Second aircraft", "After Act 1 certification", "locked"],
+              ["Second route", "Next objective", "locked"],
+              ["Private contracts", "After Let the Schedule Run", "locked"],
+              ["Des Moines and similar airports", "Scheduled Commuter status", "locked"]
+            ]);
+            actions(b, [
+              {
+                label:
+                  sim.objective.state === "complete"
+                    ? "Claim reward"
+                    : sim.claimed && !sim.nextTracked
+                      ? "Track next: Let the Schedule Run"
+                      : "Open Schedule Board",
+                kind: sim.objective.state === "complete" ? "reward" : "primary",
+                fn:
+                  sim.objective.state === "complete"
+                    ? completeObjective
+                    : sim.claimed && !sim.nextTracked
+                      ? trackNext
+                      : () => openMode("schedule")
+              }
+            ]);
+          },
+          first
+        );
+      renderers.fleet = (first) =>
+        modeDrawer(
+          "Fleet",
+          "Your aircraft",
+          (b) => {
+            sec(b, "NL-101 · " + AIRCRAFT.type, [
+              ["Condition", AIRCRAFT.condition + "%"],
+              ["Ownership", AIRCRAFT.owner + ", " + AIRCRAFT.payment],
+              ["Assignment", "ORD to MKE"]
+            ]);
+            sec(b, "Second aircraft", [["Status", "Locked", "locked"]]);
+            actions(b, [
+              { label: "Open aircraft NL-101", kind: "primary", fn: openAircraft },
+              { label: "Acquire aircraft", disabled: "Aircraft acquisition opens later in Act 1." },
+              { label: "Show requirement in Career", fn: () => openMode("career") }
+            ]);
+          },
+          first
+        );
+      renderers.schedule = (first) =>
+        modeDrawer(
+          "Schedule Board",
+          "NL-101 · today and next",
+          (b) => {
+            const day = sim.dayOf(),
+              legs = [...sim.legsOf(day), ...sim.legsOf(day + 1)].slice(0, 8);
+            const s = document.createElement("section");
+            s.className = "sec";
+            const h = document.createElement("h3");
+            h.textContent = "Flights";
+            s.appendChild(h);
+            const g = document.createElement("div");
+            g.className = "leglist";
+            let shownDay = day;
+            for (const l of legs) {
+              if (l.day !== shownDay) {
+                shownDay = l.day;
+                const d = document.createElement("div");
+                d.className = "tm";
+                d.textContent = "Tomorrow";
+                g.appendChild(d);
+              }
+              const a = document.createElement("span");
+              a.textContent = clockText(l.dep) + (l.delay ? " (+" + l.delay + ")" : "");
+              const m = document.createElement("span");
+              m.textContent = l.from + " to " + l.to + " · " + l.pax + " pax";
+              const c = document.createElement("strong");
+              c.textContent = l.done
+                ? "Landed"
+                : aircraftAt(sim, sim.t).leg === l
+                  ? "In flight"
+                  : "Scheduled";
+              if (l.delay) c.className = "bad";
+              g.append(a, m, c);
+            }
+            s.appendChild(g);
+            b.appendChild(s);
+            const tl = document.createElement("section");
+            tl.className = "sec";
+            const th = document.createElement("h3");
+            th.textContent = "Today on NL-101";
+            tl.appendChild(th);
+            const bar = document.createElement("div");
+            bar.className = "timeline";
+            bar.setAttribute("role", "img");
+            bar.setAttribute("aria-label", "Timeline of today flights from 06:00 to 20:00");
+            for (const l of sim.legsOf(day)) {
+              const x = document.createElement("div");
+              x.className = "blk" + (l.done ? " done" : "");
+              x.style.left = (((l.dep % 1440) - 360) / 840) * 100 + "%";
+              x.style.width = ((l.arr - l.dep) / 840) * 100 + "%";
+              x.title = l.from + " to " + l.to + " " + clockText(l.dep);
+              x.textContent = l.to === "MKE" ? "→" : "←";
+              bar.appendChild(x);
+            }
+            const nowx = document.createElement("div");
+            nowx.className = "now";
+            nowx.id = "tlnow";
+            nowx.style.left =
+              Math.max(0, Math.min(100, (((sim.t % 1440) - 360) / 840) * 100)) + "%";
+            bar.appendChild(nowx);
+            const turn = document.createElement("div");
+            turn.className = "msg";
+            const tl2 = sim.legsOf(day);
+            turn.textContent =
+              "Ground time between flights: " +
+              tl2
+                .slice(1)
+                .map((l, k) => l.dep - tl2[k].arr + " min")
+                .join(", ") +
+              ".";
+            tl.appendChild(bar);
+            const sc = document.createElement("div");
+            sc.className = "tlscale";
+            sc.innerHTML = "<span>06:00</span><span>13:00</span><span>20:00</span>";
+            tl.appendChild(sc);
+            tl.appendChild(turn);
+            b.appendChild(tl);
+            const ch = document.createElement("section");
+            ch.className = "sec";
+            const chh = document.createElement("h3");
+            chh.textContent = "Your call: afternoon round trip";
+            ch.appendChild(chh);
+            const ow = document.createElement("div");
+            ow.className = "opts";
+            for (const [dep, label] of [
+              [13 * 60, "13:00"],
+              [15 * 60, "15:00"],
+              [17 * 60, "17:00"]
+            ]) {
+              const bt = document.createElement("button");
+              bt.className = "btn";
+              bt.textContent = label;
+              bt.setAttribute("aria-pressed", sim.afternoon() === dep ? "true" : "false");
+              bt.addEventListener("click", () => {
+                sim.setAfternoon(dep);
+                announce("Afternoon round trip now departs " + label + " from tomorrow.");
+                renderers.schedule(false);
+                renderHud();
+                const nb = [...document.querySelectorAll(".opts button")].find(
+                  (x) => x.textContent === label
+                );
+                if (nb) nb.focus();
+              });
+              ow.appendChild(bt);
+            }
+            ch.appendChild(ow);
+            const note = document.createElement("div");
+            note.className = "msg";
+            note.textContent =
+              "Applies from tomorrow. 15:00 adds 1 passenger per flight and costs $120 crew overtime. 17:00 adds 2 (up to the 8 seats) and costs $220, and the evening return runs about 12 minutes late: each late evening costs 1 reputation. The Weekend Shuttle needs reputation 20.";
+            ch.appendChild(note);
+            b.appendChild(ch);
+            const t3 = sim.legsOf(day);
+            sec(b, "Conflicts", [
+              "No conflicts. Shortest turn today is " +
+                Math.min(...t3.slice(1).map((l, k) => l.dep - t3[k].arr)) +
+                " minutes; the 25 minute minimum is met."
+            ]);
+            actions(b, [
+              {
+                label: "Add flight",
+                disabled:
+                  "Route limit reached (1 of 1). A second route opens with a later objective."
+              }
+            ]);
+          },
+          first
+        );
+      renderers.contracts = (first) =>
+        modeDrawer(
+          "Contracts",
+          "Opportunities",
+          (b) => {
+            sec(b, "Weekend Shuttle Contract", [
+              ["Client", "County Events Office"],
+              ["Status", "Locked", "locked"]
+            ]);
+            actions(b, [
+              { label: "View contract", kind: "primary", fn: openContract },
+              { label: "Show requirement in Career", fn: () => openMode("career") }
+            ]);
+          },
+          first
+        );
+      renderers.finance = (first) =>
+        modeDrawer(
+          "Finance",
+          "Cash and today",
+          (b) => {
+            const todayLegs = sim.legsOf(sim.dayOf()).filter((l) => l.done);
+            const rev = todayLegs.reduce((s, l) => s + l.revenue, 0),
+              cost = todayLegs.reduce((s, l) => s + l.cost, 0);
+            sec(b, "Cash", [
+              ["On hand", money(sim.cash), "cash"],
+              ["Monthly obligations", "$8,500 lease, about $3,650 insurance and hangar"],
+              [
+                "Lease cover",
+                Math.floor(sim.cash / (LEASE_DAILY + OVERHEAD_DAILY)) + " days of fixed costs"
+              ]
+            ]);
+            sec(b, "Today", [
+              ["Revenue", money(rev), "cash"],
+              ["Operating cost", money(-cost)],
+              ["Net so far", money(rev - cost)]
+            ]);
+            sec(
+              b,
+              "Recent flights",
+              sim.log.slice(0, 5).length
+                ? sim.log
+                    .slice(0, 5)
+                    .map(
+                      (e) => clockText(e.at) + " · " + e.text + " · " + money(e.revenue - e.cost)
+                    )
+                : ["No flights have landed yet."]
+            );
+            actions(b, [{ label: "Open Reports", kind: "primary", fn: () => openMode("reports") }]);
+          },
+          first
+        );
+      renderers.reports = (first) =>
+        modeDrawer(
+          "Reports",
+          "Operations reports",
+          (b) => {
+            if (!sim.reports.length) {
+              sec(b, "First operations report", [
+                "The first report is written when the last flight of the day lands."
+              ]);
+              actions(b, [
+                { label: "Open Schedule Board", kind: "primary", fn: () => openMode("schedule") }
+              ]);
+              return;
+            }
+            for (const r of sim.reports)
+              sec(b, "Day " + r.day + " · " + r.date, [
+                [
+                  "Flights",
+                  r.legs +
+                    " operated, " +
+                    r.cancellations +
+                    " canceled" +
+                    (r.delays ? ", " + r.delays + " delayed" : ""),
+                  r.delays ? "bad" : "good"
+                ],
+                ["Passengers", String(r.pax)],
+                ["Revenue", money(r.revenue), "cash"],
+                ["Fuel", money(-r.fuel)],
+                ["Landing and handling", money(-r.fees)],
+                ["Crew", money(-r.crew)],
+                ["Flight profit", money(r.flightNet)],
+                ["Aircraft lease (daily share)", money(-r.lease)],
+                ["Insurance and hangar", money(-r.overhead)],
+                ["Crew overtime", money(-r.overtime)],
+                ["Net after costs", money(r.net), r.net >= 0 ? "good" : "bad"],
+                ["Reputation change", String(r.repChange), r.repChange < 0 ? "bad" : ""]
+              ]);
+            actions(b, [
+              { label: "Review schedule", kind: "primary", fn: () => openMode("schedule") },
+              { label: "Open tracked objective", fn: () => openMode("career") }
+            ]);
+          },
+          first
+        );
 
-/* ---------- objective completion ---------- */
-function completeObjective() {
-  if (sim.objective.state !== 'complete' || sim.claimed) return;
-  sim.claimed = true; sim.objective.state = 'claimed';
-  sim.inbox.unshift({ id: 'm2', from: 'Maya Reyes', subject: 'Stable schedules can run while we are away', body: 'We have enough repeatability now to let the operation keep moving between check-ins.\n\nCatch-up should only run stable scheduled flying. It can earn revenue, apply costs, and show us what happened, but it should not make big decisions for us. If something needs judgment, the clock waits.\n\n(Prototype note: catch-up is not simulated yet.)', read: false, at: dateText(sim.t) });
-  setPaused(true);
-  const repBefore = sim.rep; sim.rep += 3; $('repTop').textContent = sim.rep + ' / 100'; $('repTop').classList.remove('pop'); void $('repTop').offsetWidth; $('repTop').classList.add('pop');
-  stripEvent.text = 'Operations catch-up unlocked'; stripEvent.warn = false;
-  announce('Objective complete. Operations catch-up unlocked.');
-  renderHud();
-  drawerOpen('Objective complete', 'Make It Repeatable', (b) => {
-    sec(b, 'What happened', ['You ran three scheduled days with no canceled flights.']);
-    const rs = sec(b, 'Reputation', [['Reputation', repBefore + ' to ' + sim.rep + ' / 100', 'cash']]); const rb = document.createElement('div'); rb.className = 'repbar'; rb.innerHTML = '<i class="old" style="width:' + repBefore + '%"></i><i class="gain" style="left:' + repBefore + '%;width:3%"></i>'; rs.appendChild(rb);
-    sec(b, 'What unlocked', [['Operations catch-up', 'Unlocked', 'cash']]);
-    sec(b, 'What changes', ['Catch-up is unlocked: stable flying will be able to run while you are away. This prototype does not simulate it yet.']);
-    sec(b, 'What next', ['Maya sent a message. The next tracked objective is "Let the Schedule Run".']);
-    actions(b, [{ label: 'Track next: Let the Schedule Run', kind: 'primary', fn: trackNext }, { label: 'Read Maya\'s message', fn: () => openMode('inbox') }]);
-  });
-}
+      /* ---------- objective completion ---------- */
+      function completeObjective() {
+        if (sim.objective.state !== "complete" || sim.claimed) return;
+        sim.claimed = true;
+        sim.objective.state = "claimed";
+        sim.inbox.unshift({
+          id: "m2",
+          from: "Maya Reyes",
+          subject: "Stable schedules can run while we are away",
+          body: "We have enough repeatability now to let the operation keep moving between check-ins.\n\nCatch-up should only run stable scheduled flying. It can earn revenue, apply costs, and show us what happened, but it should not make big decisions for us. If something needs judgment, the clock waits.\n\n(Prototype note: catch-up is not simulated yet.)",
+          read: false,
+          at: dateText(sim.t)
+        });
+        setPaused(true);
+        const repBefore = sim.rep;
+        sim.rep += 3;
+        $("repTop").textContent = sim.rep + " / 100";
+        $("repTop").classList.remove("pop");
+        void $("repTop").offsetWidth;
+        $("repTop").classList.add("pop");
+        stripEvent.text = "Operations catch-up unlocked";
+        stripEvent.warn = false;
+        announce("Objective complete. Operations catch-up unlocked.");
+        renderHud();
+        drawerOpen("Objective complete", "Make It Repeatable", (b) => {
+          sec(b, "What happened", ["You ran three scheduled days with no canceled flights."]);
+          const rs = sec(b, "Reputation", [
+            ["Reputation", repBefore + " to " + sim.rep + " / 100", "cash"]
+          ]);
+          const rb = document.createElement("div");
+          rb.className = "repbar";
+          rb.innerHTML =
+            '<i class="old" style="width:' +
+            repBefore +
+            '%"></i><i class="gain" style="left:' +
+            repBefore +
+            '%;width:3%"></i>';
+          rs.appendChild(rb);
+          sec(b, "What unlocked", [["Operations catch-up", "Unlocked", "cash"]]);
+          sec(b, "What changes", [
+            "Catch-up is unlocked: stable flying will be able to run while you are away. This prototype does not simulate it yet."
+          ]);
+          sec(b, "What next", [
+            'Maya sent a message. The next tracked objective is "Let the Schedule Run".'
+          ]);
+          actions(b, [
+            { label: "Track next: Let the Schedule Run", kind: "primary", fn: trackNext },
+            { label: "Read Maya's message", fn: () => openMode("inbox") }
+          ]);
+        });
+      }
 
 function trackNext() {
   if (!sim.claimed || sim.nextTracked) return;
