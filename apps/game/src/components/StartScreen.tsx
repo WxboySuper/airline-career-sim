@@ -3,6 +3,7 @@ import { useState, type CSSProperties, type FormEvent } from "react";
 import {
   aircraftTypes,
   difficultyPresets,
+  pickCallSign,
   sampleSimulationPaces,
   starterAirports
 } from "@airline-career-sim/game-data";
@@ -92,6 +93,7 @@ const BACKDROP_ROUTES: MapRoute[] = STARTER_AIRPORTS.slice(1).map((airport) => (
 export function StartScreen({ store, state }: StartScreenProps) {
   const [airlineName, setAirlineName] = useState("");
   const [founderName, setFounderName] = useState("");
+  const [callsign, setCallsign] = useState("");
   const [starterAirportId, setStarterAirportId] = useState<AirportId>(DEFAULT_AIRPORT_ID);
   const [starterAircraftTypeId, setStarterAircraftTypeId] =
     useState<AircraftTypeId>(DEFAULT_AIRCRAFT_TYPE_ID);
@@ -126,6 +128,7 @@ export function StartScreen({ store, state }: StartScreenProps) {
       await store.createCareer({
         airlineName,
         founderName,
+        callsign,
         starterAirportId,
         starterAircraftTypeId,
         simulationPaceId,
@@ -248,6 +251,31 @@ export function StartScreen({ store, state }: StartScreenProps) {
                   required
                 />
               </label>
+              <div className="field callsign-field">
+                <label className="field__label" htmlFor="callsign">
+                  Call sign
+                </label>
+                <div className="callsign-field__row">
+                  <input
+                    id="callsign"
+                    className="field__input"
+                    name="callsign"
+                    value={callsign}
+                    onChange={(event) => setCallsign(event.target.value)}
+                    maxLength={24}
+                  />
+                  <button
+                    type="button"
+                    className="secondary-button"
+                    onClick={() => setCallsign(pickCallSign(callsign))}
+                  >
+                    Auto-generate
+                  </button>
+                </div>
+                <span className="field__hint">
+                  What controllers call your flights. Blank uses your airline name.
+                </span>
+              </div>
             </div>
           </div>
 

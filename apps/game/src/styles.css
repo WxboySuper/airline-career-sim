@@ -1694,3 +1694,18 @@ select.field__input {
   color: #06202c;
   font-weight: 700;
 }
+.callsign-field {
+  grid-column: 1 / -1;
+}
+.callsign-field__row {
+  display: flex;
+  gap: 12px;
+}
+.callsign-field__row .field__input {
+  flex: 1;
+  text-transform: uppercase;
+}
+.callsign-field__row .secondary-button {
+  flex: 0 0 auto;
+  padding: 0 24px;
+}

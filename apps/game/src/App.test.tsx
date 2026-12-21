@@ -49,6 +49,7 @@ describe("game app", () => {
     expect(markup).toContain("Aster A-8 Courier");
     expect(markup).toContain("Standard: 60 minutes per day");
     expect(markup).toContain("Found the Airline");
+    expect(markup).toContain("Auto-generate");
   });
 
   it("offers livery colors, tail emblems, and a a tail mark preview", () => {
