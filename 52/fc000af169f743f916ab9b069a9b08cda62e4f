@@ -1,0 +1,28 @@
+apps/game/src/components/panels.test.tsx
+  s_12f9c1f5d36da8::t_906445643de2bb 11,54-56,158-168
+  s_12f9c1f5d36da8::t_260fd974f6b44b 169-170
+apps/game/src/components/ContextDrawer.tsx
+  s_12f9c1f5d36da8::t_8620b41a3ea1a6 16
+  s_12f9c1f5d36da8::t_906445643de2bb 21,155,185
+apps/game/src/components/AirportFacts.tsx
+  s_12f9c1f5d36da8::t_8620b41a3ea1a6 1,30
+  s_12f9c1f5d36da8::t_906445643de2bb 2-29,31-87
+apps/game/src/styles.css
+  s_12f9c1f5d36da8::t_906445643de2bb 1707-1750
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "52fc000af169f743f916ab9b069a9b08cda62e4f",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
