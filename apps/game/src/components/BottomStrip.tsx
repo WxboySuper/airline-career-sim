@@ -1,4 +1,5 @@
 import { formatCountdown, formatPaceDetails } from "../game/format";
+import { PauseIcon, PlayIcon } from "./Icons";
 import {
   formatOperatingDays,
   getNextScheduledFlight,
@@ -44,7 +45,7 @@ export function BottomStrip({ save, nowIso, events, store }: BottomStripProps) {
               : undefined
           }
         >
-          <span aria-hidden="true">{paused ? "▶" : "⏸"}</span>
+          <span aria-hidden="true">{paused ? <PlayIcon /> : <PauseIcon />}</span>
           {paused ? "Resume" : "Pause"}
         </button>
 

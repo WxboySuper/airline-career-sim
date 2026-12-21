@@ -1,9 +1,13 @@
+import type { CSSProperties } from "react";
+
 import { OpsMap } from "../map/OpsMap";
 import { mapStateFromSave } from "../map/saveMapState";
+import { resolveLivery } from "../identity/livery";
 import type { GameStore, GameStoreState } from "../game/store";
 
 import { BottomStrip } from "./BottomStrip";
 import { ContextDrawer } from "./ContextDrawer";
+import { AircraftIcon, FinanceIcon, MapIcon, ReportsIcon } from "./Icons";
 import { TopBar } from "./TopBar";
 import { TrackedObjectivePanel } from "./TrackedObjectivePanel";
 import { FinancePanel, ReportsPanel } from "./WorkspacePanels";
@@ -25,7 +29,12 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
   const save = state.save;
   if (!save) return null;
   const mapState = mapStateFromSave(save);
+  const livery = resolveLivery(save.airline.livery);
   const primaryAircraft = save.aircraft[0];
+  const shellStyle = {
+    "--airline": livery.color,
+    "--airline-ink": livery.ink
+  } as CSSProperties;
 
   const openAircraft = async () => {
     if (!primaryAircraft) return;
@@ -34,14 +43,20 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
   };
 
   return (
-    <div className="game-shell">
+    <div className="game-shell" style={shellStyle}>
       <div className="game-shell__map">
         <OpsMap
           key={save.id}
           airports={mapState.airports}
           routes={mapState.routes}
           homeAirportId={mapState.homeAirportId}
+          aircraft={mapState.aircraft}
+          livery={mapState.livery}
+          selectedAirportId={
+            state.selection?.kind === "airport" ? state.selection.airportId : undefined
+          }
           onSelect={(selection) => void store.select(selection)}
+          onSelectAircraft={(aircraftId) => void store.select({ kind: "aircraft", aircraftId })}
         />
       </div>
 
@@ -56,7 +71,7 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
           onClick={() => void store.setMode("map")}
         >
           <span className="command-button__icon" aria-hidden="true">
-            ◈
+            <MapIcon />
           </span>
           Map
         </button>
@@ -67,7 +82,7 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
           onClick={() => void store.setMode("finance")}
         >
           <span className="command-button__icon" aria-hidden="true">
-            ▤
+            <FinanceIcon />
           </span>
           Finance
         </button>
@@ -78,7 +93,7 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
           onClick={() => void store.setMode("reports")}
         >
           <span className="command-button__icon" aria-hidden="true">
-            ▥
+            <ReportsIcon />
           </span>
           Reports
         </button>
@@ -93,7 +108,7 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
           onClick={() => void openAircraft()}
         >
           <span className="command-button__icon" aria-hidden="true">
-            ✈
+            <AircraftIcon />
           </span>
           Aircraft
         </button>

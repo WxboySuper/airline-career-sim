@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import {
   createInMemorySaveRepository,
   type AircraftTypeId,
+  type AirlineLivery,
   type AirportId,
   type SaveRepository
 } from "@airline-career-sim/shared";
@@ -14,7 +15,7 @@ import { createGameStore } from "./game/store";
 
 const NOW = "2026-05-04T08:00:00.000Z";
 
-const readyStore = async () => {
+const readyStore = async (livery?: AirlineLivery) => {
   const store = createGameStore({
     repository: createInMemorySaveRepository(),
     now: () => NOW,
@@ -27,7 +28,8 @@ const readyStore = async () => {
     starterAirportId: "airport:kalo" as AirportId,
     starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
     simulationPaceId: "standard",
-    difficulty: "standard"
+    difficulty: "standard",
+    livery
   });
   return store;
 };
@@ -47,6 +49,30 @@ describe("game app", () => {
     expect(markup).toContain("Aster A-8 Courier");
     expect(markup).toContain("Standard: 60 minutes per day");
     expect(markup).toContain("Found the Airline");
+  });
+
+  it("offers livery colors, tail emblems, and a tinted starter aircraft preview", () => {
+    const markup = renderToStaticMarkup(<App />);
+
+    expect(markup.match(/name="liveryColorId"/g)?.length ?? 0).toBeGreaterThanOrEqual(8);
+    expect(markup.match(/name="tailEmblemId"/g)?.length ?? 0).toBeGreaterThanOrEqual(6);
+    expect(markup).toContain("start-preview__aircraft");
+    expect(markup).toContain("choice-row__aircraft");
+    expect(markup).toContain("Cobalt livery");
+    expect(markup).toContain("North star tail mark");
+    expect(markup).toContain("#3D6BFF");
+  });
+
+  it("renders the saved livery on the top-bar airline mark and shell variables", async () => {
+    const store = await readyStore({ colorId: "violet", emblemId: "cedar" });
+    const state = store.getState();
+
+    const markup = renderToStaticMarkup(<GameScreen state={state} store={store} nowIso={NOW} />);
+
+    expect(markup).toContain("top-bar__mark");
+    expect(markup).toContain("#7A5AF8");
+    expect(markup).toContain("Cedar Valley Air emblem: Cedar");
+    expect(markup).toContain("--airline:#7A5AF8");
   });
 
   it("renders the full-screen operations shell from real save state", async () => {

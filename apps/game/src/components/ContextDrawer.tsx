@@ -7,6 +7,8 @@ import {
 } from "@airline-career-sim/game-core";
 import type { AircraftInstance, AircraftType, Route, SaveGame } from "@airline-career-sim/shared";
 
+import { AircraftArt } from "../art/AircraftArt";
+import { TailEmblem } from "../art/TailEmblem";
 import {
   formatAirportClass,
   formatDate,
@@ -16,6 +18,8 @@ import {
   formatRunwayClass
 } from "../game/format";
 import type { DrawerSelection, GameStore } from "../game/store";
+import { CloseIcon } from "./Icons";
+import { resolveLivery } from "../identity/livery";
 
 /** Props for the contextual right drawer. */
 export interface ContextDrawerProps {
@@ -38,14 +42,14 @@ export function ContextDrawer({ save, selection, store }: ContextDrawerProps) {
   return (
     <aside className="context-drawer" aria-label={`${heading} details`}>
       <div className="context-drawer__header">
-        <p className="eyebrow">{heading} Context</p>
+        <p className="eyebrow">{heading} details</p>
         <button
           className="icon-button"
           type="button"
           aria-label="Close details"
           onClick={() => void store.select(null)}
         >
-          ✕
+          <CloseIcon />
         </button>
       </div>
       {selection.kind === "airport" ? (
@@ -429,9 +433,25 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
     : undefined;
   const schedule = save.schedules.find((candidate) => candidate.id === aircraft.assignedScheduleId);
   const base = save.airports.find((candidate) => candidate.id === aircraft.assignedBase);
+  const livery = resolveLivery(save.airline.livery);
 
   return (
     <div className="drawer-body">
+      <div className="aircraft-portrait">
+        <span
+          className="aircraft-portrait__mark"
+          style={{ backgroundColor: livery.color, color: livery.ink }}
+        >
+          <TailEmblem emblemId={livery.emblemId} size={20} />
+        </span>
+        <AircraftArt
+          aircraftTypeId={aircraft.aircraftTypeId}
+          variant="side"
+          livery={save.airline.livery}
+          className="aircraft-portrait__art"
+          title={`${save.airline.name} ${aircraftType?.name ?? "aircraft"} side profile`}
+        />
+      </div>
       <div className="drawer-title-row">
         <span className="drawer-code">{aircraft.registration}</span>
         <div>

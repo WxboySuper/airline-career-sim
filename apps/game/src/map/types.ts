@@ -1,4 +1,11 @@
-import type { AirportClass, AirportId, RouteId } from "@airline-career-sim/shared";
+import type {
+  AircraftInstanceId,
+  AircraftTypeId,
+  AirlineLivery,
+  AirportClass,
+  AirportId,
+  RouteId
+} from "@airline-career-sim/shared";
 
 /** Geographic coordinate used by map transforms and great-circle geometry. */
 export interface LonLat {
@@ -30,6 +37,22 @@ export interface MapRoute {
   destinationAirportId: AirportId;
 }
 
+/** Aircraft position and state derived from a save's schedule and game clock. */
+export interface MapAircraft {
+  id: AircraftInstanceId;
+  aircraftTypeId: AircraftTypeId;
+  registration: string;
+  livery?: AirlineLivery;
+  latitude: number;
+  longitude: number;
+  headingDegrees: number;
+  status: "parked" | "airborne";
+  airportId?: AirportId;
+  routeId?: RouteId;
+  originCode?: string;
+  destinationCode?: string;
+}
+
 /** A map entity selected by clicking an airport or route. */
 export type MapSelection =
   { kind: "airport"; airportId: AirportId } | { kind: "route"; routeId: RouteId };
@@ -39,5 +62,9 @@ export interface MapViewProps {
   airports: readonly MapAirport[];
   routes: readonly MapRoute[];
   homeAirportId: AirportId;
+  aircraft?: readonly MapAircraft[];
+  livery?: AirlineLivery;
+  selectedAirportId?: AirportId;
   onSelect?: (selection: MapSelection) => void;
+  onSelectAircraft?: (aircraftId: AircraftInstanceId) => void;
 }
