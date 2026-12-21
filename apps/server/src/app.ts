@@ -48,7 +48,7 @@ const createSaveRequestSchema = z.object({
  */
 const toSaveCreationErrorBody = (error: unknown) => {
   if (error instanceof z.ZodError) {
-    return { ok: false as const, errors: error.flatten() };
+    return { ok: false as const, errors: z.flattenError(error) };
   }
   if (error instanceof Error) {
     return { ok: false as const, error: error.message };
@@ -77,7 +77,7 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
     if (!parsed.success) {
       return reply.code(400).send({
         ok: false,
-        errors: parsed.error.flatten()
+        errors: z.flattenError(parsed.error)
       });
     }
 
@@ -124,7 +124,7 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
     if (!parsedSave.success) {
       return reply.code(400).send({
         ok: false,
-        errors: parsedSave.error.flatten()
+        errors: z.flattenError(parsedSave.error)
       });
     }
 

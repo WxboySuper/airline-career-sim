@@ -78,4 +78,16 @@ describe("save envelope", () => {
       expect.objectContaining<Partial<SaveEnvelopeError>>({ code: "invalid-shape" })
     );
   });
+
+  it("accepts savedAt with numeric timezone offsets and rejects offset-free timestamps", () => {
+    const withOffset = createSaveEnvelope(game, {
+      savedAt: "2026-05-11T08:00:00-05:00",
+      revision: 5
+    });
+    expect(withOffset.savedAt).toBe("2026-05-11T08:00:00-05:00");
+
+    expect(() => createSaveEnvelope(game, { savedAt: "2026-05-11T08:00:00", revision: 5 })).toThrow(
+      expect.objectContaining<Partial<SaveEnvelopeError>>({ code: "invalid-shape" })
+    );
+  });
 });

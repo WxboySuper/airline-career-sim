@@ -128,9 +128,9 @@ describe("server", () => {
     expect(saves.ok && saves.value.founderProfile.name).toBe(first.save.founderProfile.name);
   });
 
-  it("rejects invalid save create payloads", async () => {
+  it("rejects invalid save create payloads with flattened errors", async () => {
     const server = createServer(createInMemorySaveRepository());
-    const response = await server.inject({
+    const missingFieldsResponse = await server.inject({
       method: "POST",
       url: "/dev/saves",
       payload: {
@@ -138,8 +138,110 @@ describe("server", () => {
       }
     });
 
+    expect(missingFieldsResponse.statusCode).toBe(400);
+    const missingFieldsBody = missingFieldsResponse.json() as {
+      ok: boolean;
+      errors: { formErrors: string[]; fieldErrors: Record<string, string[]> };
+    };
+    expect(missingFieldsBody.ok).toBe(false);
+    expect(Array.isArray(missingFieldsBody.errors.formErrors)).toBe(true);
+    expect(missingFieldsBody.errors.fieldErrors.userId?.length).toBeGreaterThan(0);
+    expect(missingFieldsBody.errors.fieldErrors.founderName?.length).toBeGreaterThan(0);
+    expect(missingFieldsBody.errors.fieldErrors.airlineCode?.length).toBeGreaterThan(0);
+
+    const topLevelResponse = await server.inject({
+      method: "POST",
+      url: "/dev/saves",
+      payload: []
+    });
+    expect(topLevelResponse.statusCode).toBe(400);
+    const topLevelBody = topLevelResponse.json() as {
+      ok: boolean;
+      errors: { formErrors: string[]; fieldErrors: Record<string, string[]> };
+    };
+    expect(topLevelBody.ok).toBe(false);
+    expect(topLevelBody.errors.formErrors.length).toBeGreaterThan(0);
+    expect(topLevelBody.errors.fieldErrors).toEqual({});
+
+    await server.close();
+  });
+
+  it("returns flattened Zod errors when save creation produces an invalid SaveGame", async () => {
+    const server = createServer(createInMemorySaveRepository());
+    const response = await server.inject({
+      method: "POST",
+      url: "/dev/saves",
+      payload: {
+        userId: "user:server-test",
+        airlineName: "Bad Timestamp Air",
+        founderName: "Avery Stone",
+        airlineCode: "BTA",
+        starterAirportId: "airport:kalo",
+        createdAt: "2026-05-11T08:00:00",
+        currentGameTime: "2026-05-11T08:00:00"
+      }
+    });
+
     await server.close();
     expect(response.statusCode).toBe(400);
+    const body = response.json() as {
+      ok: boolean;
+      errors: { formErrors: string[]; fieldErrors: Record<string, string[]> };
+    };
+    expect(body.ok).toBe(false);
+    expect(Array.isArray(body.errors.formErrors)).toBe(true);
+    expect(body.errors.fieldErrors.currentGameTime?.length).toBeGreaterThan(0);
+  });
+
+  it("returns flattened 400 errors when replacing a save with invalid payloads", async () => {
+    const save = createNewAirlineSave({
+      userId: "user:server-test",
+      airlineName: "Update Error Air",
+      founderName: "Avery Stone",
+      airlineCode: "UEA",
+      starterAirportId: "airport:kalo",
+      starterAircraftTypeId: "aircraft-type:aster-a8-courier"
+    });
+    const server = createServer(createInMemorySaveRepository());
+
+    const nestedResponse = await server.inject({
+      method: "PUT",
+      url: `/dev/saves/${save.id}`,
+      payload: {
+        ...save,
+        currentGameTime: "2026-05-11T08:00:00",
+        founderProfile: {
+          ...save.founderProfile,
+          name: ""
+        }
+      }
+    });
+    expect(nestedResponse.statusCode).toBe(400);
+    const nestedBody = nestedResponse.json() as {
+      ok: boolean;
+      errors: { formErrors: string[]; fieldErrors: Record<string, string[]> };
+    };
+    expect(nestedBody.ok).toBe(false);
+    expect(Array.isArray(nestedBody.errors.formErrors)).toBe(true);
+    expect(nestedBody.errors.fieldErrors.currentGameTime?.length).toBeGreaterThan(0);
+    expect(nestedBody.errors.fieldErrors.founderProfile?.length).toBeGreaterThan(0);
+
+    const topLevelResponse = await server.inject({
+      method: "PUT",
+      url: `/dev/saves/${save.id}`,
+      payload: [],
+      headers: { "content-type": "application/json" }
+    });
+    expect(topLevelResponse.statusCode).toBe(400);
+    const topLevelBody = topLevelResponse.json() as {
+      ok: boolean;
+      errors: { formErrors: string[]; fieldErrors: Record<string, string[]> };
+    };
+    expect(topLevelBody.ok).toBe(false);
+    expect(topLevelBody.errors.formErrors.length).toBeGreaterThan(0);
+    expect(topLevelBody.errors.fieldErrors).toEqual({});
+
+    await server.close();
   });
 
   it("returns 400 when bootstrap receives unknown starter catalog IDs", async () => {

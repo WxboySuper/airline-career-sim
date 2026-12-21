@@ -5,6 +5,7 @@ import {
   acquisitionOptionSchema,
   acquisitionTypeSchema,
   aircraftInstanceSchema,
+  dailyFinancialSummarySchema,
   difficultySchema,
   saveGameSchema,
   objectiveRequirementSchema,
@@ -43,6 +44,79 @@ describe("shared package", () => {
       saveGameSchema.safeParse({
         ...sampleSaveGame,
         currentGameTime: "2020-01-01T00:00:00.000Z"
+      }).success
+    ).toBe(false);
+  });
+
+  it("accepts ISO timestamps with Z or numeric timezone offsets and rejects offset-free strings", () => {
+    expect(
+      saveGameSchema.safeParse({
+        ...sampleSaveGame,
+        currentGameTime: "2026-06-01T12:00:00.000Z"
+      }).success
+    ).toBe(true);
+    expect(
+      saveGameSchema.safeParse({
+        ...sampleSaveGame,
+        currentGameTime: "2026-06-01T12:00:00+02:00"
+      }).success
+    ).toBe(true);
+    expect(
+      saveGameSchema.safeParse({
+        ...sampleSaveGame,
+        currentGameTime: "2026-06-01T12:00:00-05:00"
+      }).success
+    ).toBe(true);
+    expect(
+      saveGameSchema.safeParse({
+        ...sampleSaveGame,
+        currentGameTime: "2026-06-01T12:00:00"
+      }).success
+    ).toBe(false);
+    expect(
+      saveGameSchema.safeParse({
+        ...sampleSaveGame,
+        currentGameTime: "not-a-timestamp"
+      }).success
+    ).toBe(false);
+  });
+
+  it("validates ISO calendar dates on daily financial summaries", () => {
+    const baseSummary = {
+      revenue: 5000,
+      expenses: 3200,
+      profitLoss: 1800,
+      transactions: []
+    };
+
+    expect(
+      dailyFinancialSummarySchema.safeParse({
+        ...baseSummary,
+        date: "2026-05-11"
+      }).success
+    ).toBe(true);
+    expect(
+      dailyFinancialSummarySchema.safeParse({
+        ...baseSummary,
+        date: "2026-02-30"
+      }).success
+    ).toBe(false);
+    expect(
+      dailyFinancialSummarySchema.safeParse({
+        ...baseSummary,
+        date: "2026-13-01"
+      }).success
+    ).toBe(false);
+    expect(
+      dailyFinancialSummarySchema.safeParse({
+        ...baseSummary,
+        date: "05/11/2026"
+      }).success
+    ).toBe(false);
+    expect(
+      dailyFinancialSummarySchema.safeParse({
+        ...baseSummary,
+        date: "2026-05-11T08:00:00Z"
       }).success
     ).toBe(false);
   });
