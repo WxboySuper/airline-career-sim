@@ -3,7 +3,13 @@ import {
   createSaveEnvelope,
   openSaveEnvelope
 } from "@airline-career-sim/shared";
-import type { SaveGame, SaveId, SaveMetadata, SaveRepository } from "@airline-career-sim/shared";
+import type {
+  OpenedSaveEnvelope,
+  SaveGame,
+  SaveId,
+  SaveMetadata,
+  SaveRepository
+} from "@airline-career-sim/shared";
 
 /** Configuration for the browser IndexedDB save repository. */
 export interface IndexedDbSaveRepositoryOptions {
@@ -18,7 +24,9 @@ interface StoredSave {
   envelope: string;
 }
 
+const DATABASE_VERSION = 2;
 const STORE_NAME = "saves";
+const METADATA_STORE_NAME = "save_metadata";
 
 function requestResult<T>(request: IDBRequest<T>): Promise<T> {
   return new Promise((resolve, reject) => {
@@ -37,8 +45,15 @@ function transactionComplete(transaction: IDBTransaction): Promise<void> {
   });
 }
 
-function metadataFrom(raw: string): SaveMetadata {
-  const envelope = openSaveEnvelope(raw);
+function abortTransaction(transaction: IDBTransaction): void {
+  try {
+    transaction.abort();
+  } catch {
+    // Transaction already completed or aborted.
+  }
+}
+
+function metadataFromEnvelope(envelope: OpenedSaveEnvelope): SaveMetadata {
   return {
     id: envelope.game.id,
     name: envelope.game.airline.name,
@@ -49,8 +64,25 @@ function metadataFrom(raw: string): SaveMetadata {
   };
 }
 
+function metadataFrom(raw: string): SaveMetadata {
+  return metadataFromEnvelope(openSaveEnvelope(raw));
+}
+
 function unwrapSave(raw: string): SaveGame {
   return openSaveEnvelope(raw).game;
+}
+
+function backfillMetadata(savesStore: IDBObjectStore, metadataStore: IDBObjectStore): void {
+  const getAllRequest = savesStore.getAll() as IDBRequest<StoredSave[]>;
+  getAllRequest.onsuccess = () => {
+    for (const record of getAllRequest.result) {
+      try {
+        metadataStore.put(metadataFrom(record.envelope));
+      } catch {
+        // Leave damaged or unsupported envelopes intact in `saves` without corrupt metadata.
+      }
+    }
+  };
 }
 
 /** Creates a browser-local SaveRepository backed by one IndexedDB envelope per save id. */
@@ -64,12 +96,35 @@ export function createIndexedDbSaveRepository(
   const database = (): Promise<IDBDatabase> => {
     if (databasePromise) return databasePromise;
     databasePromise = new Promise((resolve, reject) => {
-      const request = factory.open(databaseName, 1);
-      request.onupgradeneeded = () =>
-        request.result.createObjectStore(STORE_NAME, { keyPath: "id" });
-      request.onsuccess = () => resolve(request.result);
-      request.onerror = () => reject(request.error ?? new Error("Could not open save database."));
-      request.onblocked = () => reject(new Error("Opening the save database was blocked."));
+      const request = factory.open(databaseName, DATABASE_VERSION);
+      request.onupgradeneeded = (event) => {
+        const db = request.result;
+        if (!db.objectStoreNames.contains(STORE_NAME)) {
+          db.createObjectStore(STORE_NAME, { keyPath: "id" });
+        }
+        if (!db.objectStoreNames.contains(METADATA_STORE_NAME)) {
+          const metadataStore = db.createObjectStore(METADATA_STORE_NAME, { keyPath: "id" });
+          if (event.oldVersion > 0 && request.transaction) {
+            backfillMetadata(request.transaction.objectStore(STORE_NAME), metadataStore);
+          }
+        }
+      };
+      request.onsuccess = () => {
+        const db = request.result;
+        db.onversionchange = () => {
+          db.close();
+          databasePromise = undefined;
+        };
+        resolve(db);
+      };
+      request.onerror = () => {
+        databasePromise = undefined;
+        reject(request.error ?? new Error("Could not open save database."));
+      };
+      request.onblocked = () => {
+        databasePromise = undefined;
+        reject(new Error("Opening the save database was blocked."));
+      };
     });
     return databasePromise;
   };
@@ -91,8 +146,9 @@ export function createIndexedDbSaveRepository(
         savedAt: save.simulationConfig.createdAt,
         revision: 1
       });
+      const metadata = metadataFromEnvelope(envelope);
       const db = await database();
-      const tx = db.transaction(STORE_NAME, "readwrite");
+      const tx = db.transaction([STORE_NAME, METADATA_STORE_NAME], "readwrite");
       const done = transactionComplete(tx);
       try {
         await requestResult(
@@ -101,9 +157,11 @@ export function createIndexedDbSaveRepository(
             envelope: JSON.stringify(envelope)
           } satisfies StoredSave)
         );
+        await requestResult(tx.objectStore(METADATA_STORE_NAME).put(metadata));
         await done;
-        return { ok: true, value: structuredClone(envelope.game) };
+        return { ok: true, value: envelope.game };
       } catch (error) {
+        abortTransaction(tx);
         await done.catch(() => undefined);
         if (error instanceof DOMException && error.name === "ConstraintError") {
           return { ok: false, error: "duplicate-id" };
@@ -114,37 +172,66 @@ export function createIndexedDbSaveRepository(
     async getById(saveId) {
       const record = await read(saveId);
       return record
-        ? { ok: true, value: structuredClone(unwrapSave(record.envelope)) }
+        ? { ok: true, value: unwrapSave(record.envelope) }
         : { ok: false, error: "not-found" };
     },
     async list() {
       const db = await database();
-      const tx = db.transaction(STORE_NAME, "readonly");
+      const tx = db.transaction([STORE_NAME, METADATA_STORE_NAME], "readonly");
       const done = transactionComplete(tx);
-      const records = await requestResult(
-        tx.objectStore(STORE_NAME).getAll() as IDBRequest<StoredSave[]>
+      const savesStore = tx.objectStore(STORE_NAME);
+      const metadataStore = tx.objectStore(METADATA_STORE_NAME);
+      const [metadataRecords, saveKeys] = await Promise.all([
+        requestResult(metadataStore.getAll() as IDBRequest<SaveMetadata[]>),
+        requestResult(savesStore.getAllKeys())
+      ]);
+      const indexedIds = new Set<IDBValidKey>(metadataRecords.map((entry) => entry.id));
+      const unindexedKeys = saveKeys.filter((id) => !indexedIds.has(id));
+      if (unindexedKeys.length === 0) {
+        await done;
+        return metadataRecords;
+      }
+      const unindexedRecords = await Promise.all(
+        unindexedKeys.map((id) =>
+          requestResult(savesStore.get(id) as IDBRequest<StoredSave | undefined>)
+        )
       );
       await done;
-      return records.map(({ envelope }) => metadataFrom(envelope));
+      const results = [...metadataRecords];
+      for (const record of unindexedRecords) {
+        if (record) {
+          results.push(metadataFrom(record.envelope));
+        }
+      }
+      return results;
     },
     async replace(save, expectedRevision) {
       const db = await database();
-      const tx = db.transaction(STORE_NAME, "readwrite");
+      const tx = db.transaction([STORE_NAME, METADATA_STORE_NAME], "readwrite");
       const done = transactionComplete(tx);
-      const store = tx.objectStore(STORE_NAME);
+      const savesStore = tx.objectStore(STORE_NAME);
+      const metadataStore = tx.objectStore(METADATA_STORE_NAME);
       try {
-        const record = await requestResult(
-          store.get(save.id) as IDBRequest<StoredSave | undefined>
+        const existingMetadata = await requestResult(
+          metadataStore.get(save.id) as IDBRequest<SaveMetadata | undefined>
         );
-        if (!record) {
-          tx.abort();
-          await done.catch(() => undefined);
-          return { ok: false, error: "not-found" };
+        let revision: number;
+        if (existingMetadata) {
+          revision = existingMetadata.revision;
+        } else {
+          const record = await requestResult(
+            savesStore.get(save.id) as IDBRequest<StoredSave | undefined>
+          );
+          if (!record) {
+            abortTransaction(tx);
+            await done.catch(() => undefined);
+            return { ok: false, error: "not-found" };
+          }
+          const existing = openSaveEnvelope(record.envelope);
+          revision = existing.revision ?? 1;
         }
-        const existing = openSaveEnvelope(record.envelope);
-        const revision = existing.revision ?? 1;
         if (expectedRevision !== undefined && expectedRevision !== revision) {
-          tx.abort();
+          abortTransaction(tx);
           await done.catch(() => undefined);
           return { ok: false, error: "revision-conflict" };
         }
@@ -153,29 +240,35 @@ export function createIndexedDbSaveRepository(
           revision: revision + 1
         });
         await requestResult(
-          store.put({ id: save.id, envelope: JSON.stringify(next) } satisfies StoredSave)
+          savesStore.put({ id: save.id, envelope: JSON.stringify(next) } satisfies StoredSave)
         );
+        await requestResult(metadataStore.put(metadataFromEnvelope(next)));
         await done;
-        return { ok: true, value: structuredClone(next.game) };
+        return { ok: true, value: next.game };
       } catch (error) {
-        await done;
+        abortTransaction(tx);
+        await done.catch(() => undefined);
         throw error;
       }
     },
     async delete(saveId) {
       const db = await database();
-      const tx = db.transaction(STORE_NAME, "readwrite");
+      const tx = db.transaction([STORE_NAME, METADATA_STORE_NAME], "readwrite");
       const done = transactionComplete(tx);
-      const store = tx.objectStore(STORE_NAME);
-      const record = await requestResult(store.get(saveId) as IDBRequest<StoredSave | undefined>);
+      const savesStore = tx.objectStore(STORE_NAME);
+      const metadataStore = tx.objectStore(METADATA_STORE_NAME);
+      const record = await requestResult(
+        savesStore.get(saveId) as IDBRequest<StoredSave | undefined>
+      );
       if (!record) {
-        tx.abort();
+        abortTransaction(tx);
         await done.catch(() => undefined);
         return { ok: false, error: "not-found" };
       }
       // Validate before deletion so unsupported or damaged records remain recoverable.
       unwrapSave(record.envelope);
-      await requestResult(store.delete(saveId));
+      await requestResult(savesStore.delete(saveId));
+      await requestResult(metadataStore.delete(saveId));
       await done;
       return { ok: true };
     }
