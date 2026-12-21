@@ -1,5 +1,6 @@
 import type { SaveGame } from "@airline-career-sim/shared";
 
+import { buildOperatingDayLookupIndex, type OperatingDayLookupIndex } from "./lookupIndex";
 import type { ScheduledFlightOutcome } from "./types";
 
 const DISTANCE_PER_FARE_UNIT_NM = 100;
@@ -19,9 +20,28 @@ export const applyFlightFinancialOutcomes = (
   save: SaveGame,
   outcomes: readonly ScheduledFlightOutcome[]
 ): SaveGame => {
-  const transactions = outcomes.flatMap((outcome) =>
-    outcome.operated ? createFlightTransactions(save, outcome) : []
-  );
+  if (!outcomes.some((outcome) => outcome.operated)) return save;
+  return applyFlightFinancialOutcomesWithIndex(save, outcomes, buildOperatingDayLookupIndex(save));
+};
+
+/**
+ * Applies passenger revenue and flight operating costs for operated outcomes using a pre-built lookup index.
+ *
+ * @param save - Save state to update.
+ * @param outcomes - Flight outcomes for the operating period.
+ * @param lookup - Pre-built lookup maps for flights, routes, aircraft, and aircraft types.
+ * @returns A new save with cash balances and transaction history updated.
+ */
+export const applyFlightFinancialOutcomesWithIndex = (
+  save: SaveGame,
+  outcomes: readonly ScheduledFlightOutcome[],
+  lookup: OperatingDayLookupIndex
+): SaveGame => {
+  const transactions: SaveGame["financeState"]["transactionHistory"] = [];
+  for (const outcome of outcomes) {
+    if (!outcome.operated) continue;
+    transactions.push(...createFlightTransactions(outcome, lookup));
+  }
   if (transactions.length === 0) return save;
 
   const netCashChange = transactions.reduce((sum, transaction) => sum + transaction.amount, 0);
@@ -38,15 +58,13 @@ export const applyFlightFinancialOutcomes = (
 };
 
 const createFlightTransactions = (
-  save: SaveGame,
-  outcome: ScheduledFlightOutcome
+  outcome: ScheduledFlightOutcome,
+  lookup: OperatingDayLookupIndex
 ): SaveGame["financeState"]["transactionHistory"] => {
-  const flight = findFlight(save, outcome.flightId);
-  const route = save.routes.find((item) => item.id === flight?.routeId);
-  const aircraft = save.aircraft.find((item) => item.id === outcome.aircraftInstanceId);
-  const aircraftType = aircraft
-    ? save.aircraftTypes.find((item) => item.id === aircraft.aircraftTypeId)
-    : undefined;
+  const flight = lookup.flightsById.get(outcome.flightId);
+  const route = flight ? lookup.routesById.get(flight.routeId) : undefined;
+  const aircraft = lookup.aircraftById.get(outcome.aircraftInstanceId);
+  const aircraftType = aircraft ? lookup.aircraftTypesById.get(aircraft.aircraftTypeId) : undefined;
   if (!flight || !route || !aircraft || !aircraftType) return [];
 
   const blockHours = outcome.blockTimeActuallyFlownMinutes / 60;
@@ -98,6 +116,3 @@ const createFlightTransactions = (
     }
   ];
 };
-
-const findFlight = (save: SaveGame, flightId: ScheduledFlightOutcome["flightId"]) =>
-  save.schedules.flatMap((schedule) => schedule.flights).find((flight) => flight.id === flightId);

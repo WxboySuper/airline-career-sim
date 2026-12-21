@@ -6,6 +6,7 @@ import {
   isAircraftMaintenanceBlocked,
   type AircraftReadinessResult
 } from "./aircraftReadiness";
+import { buildAircraftLookupIndex, type AircraftLookupIndex } from "./lookupIndex";
 import { createSeededRandomSource } from "./random";
 import type {
   FlightOutcomeSimulationInput,
@@ -30,6 +31,19 @@ const RELIABILITY_DELAY_RISK_PER_POINT = 0.003;
  */
 export const simulateScheduledFlightOutcomesForDay = (
   input: FlightOutcomeSimulationInput
+): FlightOutcomeSimulationResult =>
+  simulateScheduledFlightOutcomesForDayWithIndex(input, buildAircraftLookupIndex(input.save));
+
+/**
+ * Simulates active scheduled flights for one UTC calendar day using a pre-built aircraft lookup index.
+ *
+ * @param input - Save, operating date, and deterministic random input.
+ * @param lookup - Pre-built lookup maps for aircraft instances and aircraft types.
+ * @returns The outcomes and readiness details for the requested day.
+ */
+export const simulateScheduledFlightOutcomesForDayWithIndex = (
+  input: FlightOutcomeSimulationInput,
+  lookup: AircraftLookupIndex
 ): FlightOutcomeSimulationResult => {
   const date = parseOperatingDate(input.operatingDate);
   const readiness = checkOperationsReadiness(input.save);
@@ -53,7 +67,7 @@ export const simulateScheduledFlightOutcomesForDay = (
       if (!isOperatingFlight(flight, weekday)) continue;
       outcomes.push(
         createFlightOutcome(
-          input.save,
+          lookup,
           flight,
           input.operatingDate,
           readiness.ready,
@@ -83,7 +97,7 @@ const isOperatingFlight = (flight: ScheduledFlight, weekday: (typeof DAY_CODES)[
   flight.status === "active" && flight.daysOfOperation.includes(weekday);
 
 const createFlightOutcome = (
-  save: FlightOutcomeSimulationInput["save"],
+  lookup: AircraftLookupIndex,
   flight: ScheduledFlight,
   operatingDate: string,
   operationsReady: boolean,
@@ -97,10 +111,8 @@ const createFlightOutcome = (
     readinessErrors: operationsReady ? [] : [...readinessErrors]
   };
 
-  const aircraft = save.aircraft.find((item) => item.id === flight.aircraftInstanceId);
-  const aircraftType = aircraft
-    ? save.aircraftTypes.find((item) => item.id === aircraft.aircraftTypeId)
-    : undefined;
+  const aircraft = lookup.aircraftById.get(flight.aircraftInstanceId);
+  const aircraftType = aircraft ? lookup.aircraftTypesById.get(aircraft.aircraftTypeId) : undefined;
   if (aircraft && isAircraftMaintenanceBlocked(aircraft.maintenanceStatus)) {
     return cancelledOutcome(base, "aircraft-unavailable");
   }

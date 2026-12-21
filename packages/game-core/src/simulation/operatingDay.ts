@@ -1,8 +1,9 @@
 import type { SaveGame } from "@airline-career-sim/shared";
 
-import { buildDailyOperationsReport, type DailyOperationsReport } from "./dailyReport";
-import { simulateScheduledFlightOutcomesForDay } from "./flightOutcomes";
-import { applyFlightFinancialOutcomes } from "./revenue";
+import { buildDailyOperationsReportWithIndex, type DailyOperationsReport } from "./dailyReport";
+import { simulateScheduledFlightOutcomesForDayWithIndex } from "./flightOutcomes";
+import { buildOperatingDayLookupIndex } from "./lookupIndex";
+import { applyFlightFinancialOutcomesWithIndex } from "./revenue";
 import type { RandomSource } from "./types";
 import { applyAircraftUsageOutcomes } from "./wear";
 
@@ -29,22 +30,29 @@ export const runOperatingDay = (
   operatingDate: string,
   randomSource: RandomSource
 ): OperatingDayResult => {
-  const simulation = simulateScheduledFlightOutcomesForDay({
-    save,
-    operatingDate,
-    randomSource
-  });
+  const lookup = buildOperatingDayLookupIndex(save);
+  const simulation = simulateScheduledFlightOutcomesForDayWithIndex(
+    {
+      save,
+      operatingDate,
+      randomSource
+    },
+    lookup
+  );
   if (simulation.dateError) return { ok: false, message: simulation.dateError };
 
-  const financialResult = applyFlightFinancialOutcomes(save, simulation.outcomes);
+  const financialResult = applyFlightFinancialOutcomesWithIndex(save, simulation.outcomes, lookup);
   const wearResult = applyAircraftUsageOutcomes(financialResult, simulation.outcomes);
-  const report = buildDailyOperationsReport({
-    date: operatingDate,
-    flightOutcomes: simulation.outcomes,
-    saveBefore: save,
-    financialResult,
-    wearResult
-  });
+  const report = buildDailyOperationsReportWithIndex(
+    {
+      date: operatingDate,
+      flightOutcomes: simulation.outcomes,
+      saveBefore: save,
+      financialResult,
+      wearResult
+    },
+    lookup.aircraftById
+  );
 
   return { ok: true, save: wearResult, report };
 };
