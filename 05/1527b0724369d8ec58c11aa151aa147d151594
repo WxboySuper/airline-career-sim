@@ -1,0 +1,21 @@
+apps/game/index.html
+  s_483f7b9ac34ccb::t_fd2b1a2f0e0ffb 6
+apps/game/public/favicon.svg
+  s_483f7b9ac34ccb::t_e98d0792307baf 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "051527b0724369d8ec58c11aa151aa147d151594",
+  "prompts": {},
+  "sessions": {
+    "s_483f7b9ac34ccb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69d437efffeTMvQlMNbO8W6Aw",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
