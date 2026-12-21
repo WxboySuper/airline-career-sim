@@ -1,0 +1,20 @@
+packages/game-core/src/simulation/operationsReportRecord.test.ts
+  s_6636b055ef3040::t_d5b26dbf31886a 149-156,167-169
+  s_6636b055ef3040::t_a1949323a2017e 6,30-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7cc386377b24ef410f08137b773161358065dbd4",
+  "prompts": {},
+  "sessions": {
+    "s_6636b055ef3040": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69b3e25fffeS1ZPvHgiAkBuLF",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
