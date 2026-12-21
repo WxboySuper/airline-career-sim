@@ -1,0 +1,14 @@
+{
+  "name": "@airline-career-sim/ui-base",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": "./src/base.css",
+    "./base.css": "./src/base.css",
+    "./tokens.css": "./src/tokens.css"
+  }
+}

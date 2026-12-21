@@ -1,3 +1,4 @@
+import "@airline-career-sim/ui-base/base.css";
 import "./styles.css";
 
 /**
