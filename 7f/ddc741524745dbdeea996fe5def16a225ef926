@@ -1,0 +1,34 @@
+packages/game-data/src/mapStarterData.test.ts
+  s_483f7b9ac34ccb::t_4b99feef357bf9 13,29,37,52,59-61,65-68
+packages/game-data/src/mapStarterData.ts
+  s_483f7b9ac34ccb::t_f27d33659e8891 1-4,7,9-10,12,15,17-18,20
+packages/game-data/package.json
+  s_483f7b9ac34ccb::t_a6d809603a2759 18
+packages/game-data/src/index.ts
+  s_483f7b9ac34ccb::t_c837d3d5a25e81 2,5
+packages/game-data/src/generated/mapStarterAirports.ts
+  s_483f7b9ac34ccb::t_abfc53b231c43d 8-18,20-30
+  s_483f7b9ac34ccb::t_6df8007d780bf3 1-7,19,31-32
+apps/game/src/map/starterState.ts
+  s_483f7b9ac34ccb::t_02d9a71426b34e 54-56
+packages/game-data/src/starterAirportData.ts
+  s_483f7b9ac34ccb::t_8220c63f06bb16 1-74
+scripts/generate-map-starter-airports.mjs
+  s_483f7b9ac34ccb::t_816181463fa073 1-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7fddc741524745dbdeea996fe5def16a225ef926",
+  "prompts": {},
+  "sessions": {
+    "s_483f7b9ac34ccb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69d437efffeTMvQlMNbO8W6Aw",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
