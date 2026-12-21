@@ -1,0 +1,44 @@
+apps/game/src/game/store.ts
+  s_6636b055ef3040::t_bd4cbe0434a26a 51,190-194,198-199,201
+  s_6636b055ef3040::t_a627cf9f07c3e6 263,297,417-421
+  s_6636b055ef3040::t_67116cc65000a3 98-99,136-139,144,152-153,206-209,219
+  s_6636b055ef3040::t_eb293a8544d8cc 318,321-326,336-337,344,351,361-366,378-383
+  s_10cbb719fa6abb::t_8f283242b6041a 83,422-423
+apps/game/src/App.tsx
+  s_6636b055ef3040::t_25194bc5b6f617 61-65
+apps/game/src/App.test.tsx
+  s_6636b055ef3040::t_0075722dde50ee 7-8,69-95
+apps/game/src/styles.css
+  s_6636b055ef3040::t_c402da084dfd10 311-316
+apps/game/src/components/TopBar.tsx
+  s_6636b055ef3040::t_a3f25736ff02e5 78-83
+packages/shared/src/index.ts
+  s_6636b055ef3040::t_07d6e546f36e60 619-620
+  s_6636b055ef3040::t_f3c0b07ffbb100 325-326,527-528
+  s_6636b055ef3040::t_420eb8e6a7c978 1006-1007
+  s_6636b055ef3040::t_19b689b39bdd3f 67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "086cf9d6928b41d74fe641c9de82dca57354e163",
+  "prompts": {},
+  "sessions": {
+    "s_10cbb719fa6abb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "93dfd16c-72ce-415e-843f-85ef3ad79f6d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_6636b055ef3040": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69b3e25fffeS1ZPvHgiAkBuLF",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
