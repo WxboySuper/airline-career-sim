@@ -1,0 +1,23 @@
+apps/game/src/art/AircraftArt.tsx
+  s_12f9c1f5d36da8::t_d328786bde1ff8 941-946
+packages/shared/src/index.ts
+  s_12f9c1f5d36da8::t_a63403cd1929a3 184
+apps/game/src/identity/livery.test.ts
+  s_12f9c1f5d36da8::t_a91cf471f410b4 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e11cf2d046dfa69a7f923e042fe92146d815915a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
