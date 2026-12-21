@@ -1,0 +1,22 @@
+apps/game/src/components/StartScreen.test.ts
+  s_12f9c1f5d36da8::t_29fb1c7d9b0b8b 1-53
+scripts/release.test.mjs
+  s_12f9c1f5d36da8::t_29fb1c7d9b0b8b 3,43-79
+  s_12f9c1f5d36da8::t_b421f28e8976a5 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bb72c1b77ba55b73582100ccfe1fc16223ed2d21",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
