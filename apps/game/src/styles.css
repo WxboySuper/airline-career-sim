@@ -308,6 +308,12 @@ button:disabled {
   color: var(--ok);
 }
 
+.status-pill--unsaved {
+  border-color: rgba(255, 123, 123, 0.65);
+  background: rgba(72, 18, 22, 0.65);
+  color: #ffd9d9;
+}
+
 .tag--accent {
   border-color: rgba(127, 232, 255, 0.6);
   color: var(--cyan);

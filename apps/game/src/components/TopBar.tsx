@@ -75,6 +75,12 @@ export function TopBar({ state, store }: TopBarProps) {
         </div>
       </dl>
 
+      {state.unsavedChanges ? (
+        <span className="status-pill status-pill--unsaved" role="status">
+          Unsaved changes
+        </span>
+      ) : null}
+
       <button className="ghost-button" type="button" onClick={() => void store.leaveToTitle()}>
         Saves
       </button>

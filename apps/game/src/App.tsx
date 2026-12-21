@@ -58,6 +58,11 @@ export function App({ store: providedStore }: AppProps = {}) {
       {state.error ? (
         <div className="error-toast" role="alert">
           <span>{state.error}</span>
+          {state.unsavedChanges ? (
+            <button className="ghost-button" type="button" onClick={() => void store.retrySave()}>
+              Retry save
+            </button>
+          ) : null}
           <button className="ghost-button" type="button" onClick={() => store.clearError()}>
             Dismiss
           </button>

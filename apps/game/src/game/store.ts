@@ -48,6 +48,7 @@ export interface GameStoreState {
   selection: DrawerSelection | null;
   events: string[];
   error: string | null;
+  unsavedChanges: boolean;
 }
 
 /** Dependencies accepted by the game state store. */
@@ -79,6 +80,7 @@ export interface GameStore {
   ): Promise<boolean>;
   reviewReport(reportId: string): Promise<boolean>;
   claimObjective(objectiveId?: ObjectiveId): Promise<boolean>;
+  retrySave(): Promise<boolean>;
   clearError(): void;
 }
 
@@ -93,7 +95,8 @@ const initialGameState = (): GameStoreState => ({
   mode: "map",
   selection: null,
   events: [],
-  error: null
+  error: null,
+  unsavedChanges: false
 });
 
 /**
@@ -130,12 +133,15 @@ export function createGameStore(options: GameStoreOptions): GameStore {
       try {
         const stored = await options.repository.replace(save);
         if (!stored.ok) {
-          setState({ error: "Career progress could not be saved to browser storage." });
+          setState({
+            error: "Career progress could not be saved to browser storage.",
+            unsavedChanges: true
+          });
           return false;
         }
         knownRevision = (knownRevision ?? 1) + 1;
         if (state.save?.id === save.id) {
-          setState({ revision: knownRevision });
+          setState({ revision: knownRevision, unsavedChanges: false, error: null });
         }
         return true;
       } catch (error) {
@@ -143,7 +149,8 @@ export function createGameStore(options: GameStoreOptions): GameStore {
           error:
             error instanceof Error
               ? `Career progress could not be saved: ${error.message}`
-              : "Career progress could not be saved to browser storage."
+              : "Career progress could not be saved to browser storage.",
+          unsavedChanges: true
         });
         return false;
       }
@@ -180,19 +187,26 @@ export function createGameStore(options: GameStoreOptions): GameStore {
       const title = result.save.objectives.find((objective) => objective.id === objectiveId)?.title;
       return `Objective complete: ${title ?? objectiveId}. Simulation paused.`;
     });
+    const events = appendEvents([result.message, ...completionMessages]);
+    if (previous && result.save === previous && !state.unsavedChanges) {
+      setState({ error: null, events });
+      return true;
+    }
     setState({
       save: result.save,
       error: null,
-      events: appendEvents([result.message, ...completionMessages])
+      unsavedChanges: true,
+      events
     });
-    if (!previous || result.save !== previous) {
-      await persistSave(result.save);
-    }
-    return true;
+    return persistSave(result.save);
   };
 
   const runTick = async (nowIso?: string): Promise<void> => {
     if (state.screen !== "game" || !state.save || state.save.simulationConfig.paused) return;
+    if (state.unsavedChanges) {
+      await persistSave(state.save);
+      return;
+    }
     const result = advanceOperationsTick(state.save, nowIso ?? now(), seed);
     if (!result.ok) {
       setState({ error: result.message });
@@ -202,6 +216,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
     setState({
       save: result.save,
       error: null,
+      unsavedChanges: true,
       events: appendEvents(result.messages)
     });
     await persistSave(result.save);
@@ -245,6 +260,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
           mode: "map",
           selection: null,
           error: null,
+          unsavedChanges: false,
           events: [`Career founded: ${stored.value.airline.name}. The clock starts paused.`]
         });
         return true;
@@ -278,6 +294,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
           mode: "map",
           selection: null,
           error: null,
+          unsavedChanges: false,
           events: [`Loaded ${loaded.value.airline.name}.`]
         });
         if (!loaded.value.simulationConfig.paused) {
@@ -298,10 +315,15 @@ export function createGameStore(options: GameStoreOptions): GameStore {
     async leaveToTitle() {
       if (state.save) {
         let current = state.save;
+        let needsPersist = state.unsavedChanges;
         if (!current.simulationConfig.paused) {
           current = pauseSimulation(current);
-          setState({ save: current });
-          await persistSave(current);
+          setState({ save: current, unsavedChanges: true });
+          needsPersist = true;
+        }
+        if (needsPersist) {
+          const saved = await persistSave(current);
+          if (!saved) return;
         }
       }
       await writeQueue;
@@ -311,21 +333,22 @@ export function createGameStore(options: GameStoreOptions): GameStore {
         revision: null,
         mode: "map",
         selection: null,
-        error: null
+        error: null,
+        unsavedChanges: false
       });
       knownRevision = null;
       await refreshSaves();
     },
 
     async setMode(mode) {
-      setState({ mode, error: null });
+      setState({ mode, error: state.unsavedChanges ? state.error : null });
       if (mode === "finance" && state.save) {
         await commitActionResult(reviewFinanceAction(state.save));
       }
     },
 
     async select(selection) {
-      setState({ selection, error: null });
+      setState({ selection, error: state.unsavedChanges ? state.error : null });
       if (selection?.kind === "aircraft" && state.save) {
         await commitActionResult(reviewMaintenanceAction(state.save));
       }
@@ -335,7 +358,12 @@ export function createGameStore(options: GameStoreOptions): GameStore {
       const save = state.save;
       if (!save || save.simulationConfig.paused) return;
       const paused = pauseGame(save);
-      setState({ save: paused, error: null, events: appendEvents(["Simulation paused."]) });
+      setState({
+        save: paused,
+        error: null,
+        unsavedChanges: true,
+        events: appendEvents(["Simulation paused."])
+      });
       await persistSave(paused);
     },
 
@@ -347,7 +375,12 @@ export function createGameStore(options: GameStoreOptions): GameStore {
         setState({ error: resumed.message });
         return;
       }
-      setState({ save: resumed.save, error: null, events: appendEvents(["Simulation resumed."]) });
+      setState({
+        save: resumed.save,
+        error: null,
+        unsavedChanges: true,
+        events: appendEvents(["Simulation resumed."])
+      });
       await persistSave(resumed.save);
     },
 
@@ -379,6 +412,13 @@ export function createGameStore(options: GameStoreOptions): GameStore {
         return false;
       }
       return commitActionResult(claimObjectiveAction(save, targetId));
+    },
+
+    async retrySave() {
+      const save = state.save;
+      if (!save) return false;
+      if (!state.unsavedChanges) return true;
+      return persistSave(save);
     },
 
     clearError() {
