@@ -17,6 +17,7 @@ import {
   toAirportFeatureCollection,
   toRouteFeatureCollection
 } from "./mapData";
+import { configureMaplibreWorker } from "./maplibreWorker";
 import { resolveMapSelection } from "./selection";
 import type { MapViewProps } from "./types";
 
@@ -69,6 +70,7 @@ export function OpsMap({ airports, routes, homeAirportId, onSelect }: MapViewPro
       return;
     }
 
+    configureMaplibreWorker();
     const map = new MapLibreMap({
       container,
       style: buildMapStyle(naturalEarthAssetUrls),
