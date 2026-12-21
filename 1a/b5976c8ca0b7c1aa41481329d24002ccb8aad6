@@ -1,0 +1,23 @@
+scripts/release.mjs
+  s_12f9c1f5d36da8::t_729625e06fe409 1-70
+scripts/release.test.mjs
+  s_12f9c1f5d36da8::t_2868bf0244ffd6 1-42
+vitest.config.ts
+  s_12f9c1f5d36da8::t_cd692845da6518 12-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1ab5976c8ca0b7c1aa41481329d24002ccb8aad6",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
