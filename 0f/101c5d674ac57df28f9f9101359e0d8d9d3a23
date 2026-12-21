@@ -1,0 +1,33 @@
+packages/game-core/src/index.ts
+  s_58b67ee491bf78::t_85bc72ca95c901 2782
+  s_58b67ee491bf78::t_434b89b05cf54f 10,2184-2185
+apps/game/src/identity/livery.test.ts
+  s_58b67ee491bf78::t_294140fae1a49c 1-14,18-72
+  s_58b67ee491bf78::t_d77a8a330f80f2 15-17
+apps/game/src/identity/livery.ts
+  s_58b67ee491bf78::t_856447b00fa944 90,92
+  s_58b67ee491bf78::t_d77a8a330f80f2 122-131,141-148
+  s_58b67ee491bf78::t_92391ddd31273d 1-89,91,93-121,132-140,149-171
+packages/shared/src/index.ts
+  s_58b67ee491bf78::t_d8f1937b8e4a3b 149-187,199-200
+apps/game/src/game/persistence.test.ts
+  s_58b67ee491bf78::t_18db49bdb87464 289-311
+apps/game/src/game/actions.ts
+  s_58b67ee491bf78::t_d5af2d613b31b8 24-34,45-46,129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f101c5d674ac57df28f9f9101359e0d8d9d3a23",
+  "prompts": {},
+  "sessions": {
+    "s_58b67ee491bf78": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d697bef76ffeVWRoEKj92g0gjZ",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
