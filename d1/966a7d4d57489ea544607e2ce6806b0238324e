@@ -1,0 +1,20 @@
+prototypes/dispatch/index.html
+  s_36fbae561fb3c3::t_eb1847237e7b0d 1-2
+  s_36fbae561fb3c3::t_43ef5bc9234212 3-363
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d1966a7d4d57489ea544607e2ce6806b0238324e",
+  "prompts": {},
+  "sessions": {
+    "s_36fbae561fb3c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29643-d629-7b32-84ac-e02ddcad7bc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
