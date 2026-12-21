@@ -1,0 +1,111 @@
+name: Build App
+
+# Builds the Windows desktop app. Pull requests only prove it builds; releases publish it.
+on:
+  release:
+    types: [published]
+  pull_request:
+    paths:
+      - "apps/desktop/**"
+      - "apps/game/**"
+      - "packages/**"
+      - "scripts/release.mjs"
+      - ".github/workflows/build-app.yml"
+  workflow_call:
+    inputs:
+      version:
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.event.release.tag_name != 'updater'
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    env:
+      # Empty on pull requests, which never publish and never see the signing key.
+      RELEASE_VERSION: ${{ inputs.version || github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: apps/desktop/src-tauri
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm build
+
+      - name: Build installer
+        if: env.RELEASE_VERSION == ''
+        working-directory: apps/desktop
+        run: pnpm exec tauri build
+
+      - name: Build signed installer
+        if: env.RELEASE_VERSION != ''
+        working-directory: apps/desktop
+        shell: bash
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: |
+          printf '{"version":"%s","bundle":{"createUpdaterArtifacts":true}}' "${RELEASE_VERSION#v}" > release.conf.json
+          pnpm exec tauri build --config release.conf.json
+
+      - name: Collect installer
+        shell: bash
+        run: |
+          mkdir out
+          bundle=apps/desktop/src-tauri/target/release/bundle/nsis
+          cp "$bundle"/*-setup.exe out/airline-career-sim-setup.exe
+          if [ -n "$RELEASE_VERSION" ]; then
+            cp "$bundle"/*-setup.exe.sig out/airline-career-sim-setup.exe.sig
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: airline-career-sim-windows
+          path: out
+
+      - name: Publish release and update feed
+        if: env.RELEASE_VERSION != ''
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${RELEASE_VERSION#v}"
+          tag="v$version"
+          # Dev builds have no release yet; manual releases already do.
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --prerelease --target "$GITHUB_SHA" --title "$tag" --generate-notes
+          fi
+          gh release upload "$tag" out/airline-career-sim-setup.exe out/airline-career-sim-setup.exe.sig --clobber
+
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$tag/airline-career-sim-setup.exe"
+          node scripts/release.mjs manifest "$version" out/airline-career-sim-setup.exe.sig "$url"
+
+          # Installed apps read latest.json from one fixed release. Never move it backwards.
+          if ! gh release view updater >/dev/null 2>&1; then
+            gh release create updater --prerelease --target "$GITHUB_SHA" --title "Update feed" \
+              --notes "Read by the in-app updater. Download the app from the versioned releases."
+          fi
+          current=""
+          if gh release download updater --pattern latest.json --output current.json 2>/dev/null; then
+            current=$(node -p "require('./current.json').version")
+          fi
+          if [ -z "$current" ] || node scripts/release.mjs is-newer "$version" "$current"; then
+            gh release upload updater latest.json --clobber
+          fi

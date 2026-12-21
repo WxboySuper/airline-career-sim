@@ -1,0 +1,30 @@
+name: Dev Release
+
+# Every merge to main cuts a prerelease that installed apps update to.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: version
+        run: echo "version=$(node scripts/release.mjs dev-version "$GITHUB_RUN_NUMBER")" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: version
+    permissions:
+      contents: write
+    uses: ./.github/workflows/build-app.yml
+    with:
+      version: ${{ needs.version.outputs.version }}
+    secrets: inherit
