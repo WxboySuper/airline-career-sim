@@ -286,4 +286,27 @@ describe("save persistence integrity", () => {
       expect(stored.value.routes).toHaveLength(1);
     }
   });
+
+  it("round-trips a chosen livery through the save envelope and keeps old saves loadable", () => {
+    const created = createCareerSave(
+      { ...newCareerInput, livery: { colorId: "violet", emblemId: "cedar" } },
+      NOW
+    );
+    if (!created.ok) throw new Error(created.message);
+    expect(created.save.airline.livery).toEqual({ colorId: "violet", emblemId: "cedar" });
+
+    const envelope = createSaveEnvelope(created.save, { savedAt: NOW, revision: 2 });
+    const reopened = openSaveEnvelope(JSON.stringify(envelope));
+    expect(reopened.game.airline.livery).toEqual({ colorId: "violet", emblemId: "cedar" });
+
+    const oldSave: SaveGame = {
+      ...created.save,
+      airline: { ...created.save.airline }
+    };
+    delete oldSave.airline.livery;
+    const oldEnvelope = createSaveEnvelope(oldSave, { savedAt: NOW, revision: 1 });
+    const oldReopened = openSaveEnvelope(JSON.stringify(oldEnvelope));
+    expect(oldReopened.game.airline.livery).toBeUndefined();
+    expect(oldReopened.game.airline.name).toBe("Cedar Valley Air");
+  });
 });

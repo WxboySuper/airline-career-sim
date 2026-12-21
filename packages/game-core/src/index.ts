@@ -7,6 +7,7 @@ import type {
   AircraftType,
   AircraftTypeId,
   AirlineIdentity,
+  AirlineLivery,
   AirlineStatus,
   AirlineId,
   CareerObjective,
@@ -2180,6 +2181,8 @@ export type CreateNewAirlineSaveOptions = {
   airlineCode: string;
   primaryMarketArea?: string;
   brandingSeed?: string;
+  /** Optional player-chosen livery persisted on the airline record. */
+  livery?: AirlineLivery;
   founderBackgroundArchetype?: string;
   founderReputationModifier?: number;
   founderFinanceModifier?: number;
@@ -2776,6 +2779,7 @@ export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): Save
       primaryMarketArea:
         options.primaryMarketArea ?? starterAirport.curated.marketArea ?? starterAirport.city,
       brandingSeed: starterAirlineIdentity.brandingSeed,
+      ...(options.livery ? { livery: options.livery } : {}),
       status: "active" as AirlineStatus,
       currentPhase: "founder-operator",
       cash: financeState.currentCash,
