@@ -40,6 +40,9 @@ export const DEFAULT_MAP_CENTER: LonLat = { longitude: -88.8, latitude: 41.6 };
 /** Initial zoom level for the full-screen Midwest view. */
 export const DEFAULT_MAP_ZOOM = 5.4;
 
+/** Zoom level used when focusing on a save's home airport. */
+export const HOME_MAP_ZOOM = 6.6;
+
 /** Layer IDs that respond to pointer clicks and hover. */
 export const MAP_SELECTION_LAYER_IDS = ["airport-hit", "route-hit"] as const;
 
@@ -130,6 +133,23 @@ export function getAirportCode(airport: Pick<MapAirport, "iata" | "icao">): stri
 
 const hasFiniteCoordinates = (point: LonLat): boolean =>
   Number.isFinite(point.latitude) && Number.isFinite(point.longitude);
+
+/**
+ * Resolves the map center for an airport with valid coordinates.
+ *
+ * @param airports - Airports available to the map.
+ * @param airportId - Airport to center on.
+ * @returns Coordinate usable as a MapLibre center, or null when unavailable.
+ */
+export function getAirportMapCenter(
+  airports: readonly Pick<MapAirport, "id" | "latitude" | "longitude">[],
+  airportId: string
+): LonLat | null {
+  const airport = airports.find((candidate) => candidate.id === airportId);
+  if (!airport) return null;
+  const center: LonLat = { longitude: airport.longitude, latitude: airport.latitude };
+  return hasFiniteCoordinates(center) ? center : null;
+}
 
 /**
  * Converts airports and home state into a typed GeoJSON FeatureCollection.

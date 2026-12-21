@@ -58,9 +58,15 @@ importers:
 
   apps/game:
     dependencies:
+      '@airline-career-sim/game-core':
+        specifier: workspace:*
+        version: link:../../packages/game-core
       '@airline-career-sim/game-data':
         specifier: workspace:*
         version: link:../../packages/game-data
+      '@airline-career-sim/save-browser':
+        specifier: workspace:*
+        version: link:../../packages/save-browser
       '@airline-career-sim/shared':
         specifier: workspace:*
         version: link:../../packages/shared
@@ -89,6 +95,9 @@ importers:
       '@vitejs/plugin-react':
         specifier: ^6.0.5
         version: 6.3.1(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16))
+      fake-indexeddb:
+        specifier: ^6.2.9
+        version: 6.2.9
       jsdom:
         specifier: ^31.3.0
         version: 31.3.0
