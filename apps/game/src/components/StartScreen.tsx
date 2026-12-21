@@ -28,6 +28,7 @@ import { LIVERY_COLOR_PRESETS, TAIL_EMBLEM_PRESETS, resolveLivery } from "../ide
 import { OpsMap } from "../map/OpsMap";
 import type { MapAirport, MapRoute } from "../map/types";
 import { desktopQuit } from "../platform/desktop";
+import { UpdateNotice } from "./UpdateNotice";
 
 /** Props for the start screen. */
 export interface StartScreenProps {
@@ -196,6 +197,8 @@ export function StartScreen({ store, state }: StartScreenProps) {
             {latestSave.name} · last played {formatDate(latestSave.updatedAt)}
           </p>
         ) : null}
+
+        <UpdateNotice hidden={view !== "title"} />
 
         <section hidden={view !== "load"} aria-labelledby="continue-career-heading">
           <h2 id="continue-career-heading">Continue Career</h2>

@@ -1748,3 +1748,12 @@ select.field__input {
   font-size: 20px;
   font-weight: 700;
 }
+.update-notice {
+  position: absolute;
+  top: 28px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+}
