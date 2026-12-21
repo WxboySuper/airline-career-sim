@@ -1,0 +1,24 @@
+apps/game/src/components/StartScreen.tsx
+  s_12f9c1f5d36da8::t_79cd7b93ae7fe5 20,59,65-66,107-108,145,180,184,196,209-210,212
+apps/game/src/App.test.tsx
+  s_12f9c1f5d36da8::t_5a73ef4542934a 48
+apps/game/src/styles.css
+  s_12f9c1f5d36da8::t_79cd7b93ae7fe5 1431-1445
+  s_12f9c1f5d36da8::t_3c25d1b5e55886 1446-1501
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e9db6d2902a9dcc838a01c08d7cd831597b2db2",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
