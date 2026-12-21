@@ -1,10 +1,6 @@
 import { buildAirportPipelineFromValidated, validateCuratedAirportExport } from "./airportPipeline";
 
 export * from "./actOneContent";
-export type DataModuleStatus = "foundation-ready";
-
-export const dataModuleStatus: DataModuleStatus = "foundation-ready";
-
 export * from "./airportPipeline";
 
 export const sampleSimulationPaces = [
@@ -713,37 +709,6 @@ export const sampleSchedules = [
   }
 ];
 
-export const goal07DeveloperFixtures = {
-  starterAirports: sampleSaveAirports.slice(0, 2),
-  starterAircraft: sampleAircraft[0],
-  validStarterRoute: sampleRoutes[0],
-  invalidStarterRoutePlan: {
-    originAirportId: "airport:kalo",
-    destinationAirportId: "airport:kalo",
-    aircraftInstanceId: "aircraft:nc101as"
-  },
-  validRoundTrip: {
-    aircraftInstanceId: "aircraft:nc101as",
-    routeId: "route:kalo-kmcw",
-    firstDepartureTimeLocal: "08:00",
-    turnTimeMinutes: 30
-  },
-  invalidOverlappingSchedule: {
-    aircraftInstanceId: "aircraft:nc101as",
-    routeId: "route:kalo-kmcw",
-    departureTimeLocal: "08:15",
-    turnTimeMinutes: 30
-  }
-} as const;
-
-export const sampleFeatureUnlocks = [
-  {
-    id: "unlock:operations-report",
-    name: "Operations Report",
-    description: "Review the result of completed operating periods."
-  }
-];
-
 export const sampleObjectives = [
   {
     id: "objective:operate-first-route",
@@ -895,29 +860,6 @@ export const sampleInboxMessages = [
   }
 ];
 
-export const sampleReports = [
-  {
-    id: "report:first-operating-period",
-    reportType: "manual-period",
-    createdAt: "2026-05-04T10:00:00.000-05:00",
-    simulatedTimeRange: {
-      startsAt: "2026-05-04T08:00:00.000-05:00",
-      endsAt: "2026-05-04T10:00:00.000-05:00"
-    },
-    flightsOperated: 0,
-    passengersCarried: 0,
-    revenue: 0,
-    costs: 0,
-    profitLoss: 0,
-    reliability: 100,
-    aircraftConditionChanges: [],
-    contractProgress: [],
-    objectiveProgress: [],
-    warnings: [],
-    suggestedNextAction: "Run the first scheduled flight."
-  }
-];
-
 export const sampleFounderProfile = {
   id: "founder:local-founder",
   name: "Local Founder",
@@ -1041,5 +983,3 @@ export const sampleSaveGame = {
     autosaveEnabled: true
   }
 };
-
-export const goal07StarterSaveFixture = sampleSaveGame;
