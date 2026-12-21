@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { AircraftInstanceId, AirportId, SaveGame, UserId } from "@airline-career-sim/shared";
 
 import { runActOneOpeningCoreLoop } from "../index";
+import { activateSchedule } from "../scheduling/activation";
 import { buildCatchUpReport } from "../catchup/report";
 import { runOperationsCatchUp } from "../catchup/run";
 import { buildOperationsReportRecord, recordDailyOperationsReport } from "./operationsReportRecord";
@@ -26,7 +27,9 @@ const createScheduledSave = (): SaveGame => {
     turnTimeMinutes: 30
   });
   if (!opening.ok) throw new Error("Could not create operating save.");
-  return opening.value.finalSave;
+  const activated = activateSchedule(opening.value.finalSave, opening.value.createdSchedule.id);
+  if (!activated.ok) throw new Error("Could not activate operating schedule.");
+  return activated.value;
 };
 
 const makeReport = (overrides: Partial<DailyOperationsReport> = {}): DailyOperationsReport => ({
@@ -143,6 +146,14 @@ describe("operations report records", () => {
       ],
       passengersCarried: 12,
       totals: { revenue: 500, operatingCost: 100, maintenanceCost: 25, net: 375 },
+      aircraftConditionChanges: [
+        {
+          aircraftInstanceId: "aircraft:a" as never,
+          conditionBefore: 80,
+          conditionAfter: 79.5,
+          change: -0.5
+        }
+      ],
       notableEvents: ["Flight cancelled"]
     });
 
@@ -153,6 +164,9 @@ describe("operations report records", () => {
     expect(cancelledRecord.profitLoss).toBe(375);
     expect(cancelledRecord.passengersCarried).toBe(12);
     expect(cancelledRecord.warnings).toEqual(["Flight cancelled"]);
+    expect(cancelledRecord.aircraftConditionChanges).toEqual([
+      { aircraftId: "aircraft:a", conditionBefore: 80, conditionAfter: 79.5 }
+    ]);
 
     const emptyRecord = buildOperationsReportRecord(save, makeReport());
     expect(emptyRecord.reliability).toBe(100);
