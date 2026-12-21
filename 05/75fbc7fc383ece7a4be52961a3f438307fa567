@@ -1,0 +1,29 @@
+packages/game-data/src/mapStarterData.test.ts
+  s_483f7b9ac34ccb::t_6a1510a7acd3c4 1-28,30-94
+  s_483f7b9ac34ccb::t_bb4719a798ba3f 29
+tsconfig.base.json
+  s_483f7b9ac34ccb::t_9380c048c26714 10
+packages/game-data/src/index.ts
+  s_483f7b9ac34ccb::t_ed3fed296efc54 4
+packages/game-data/src/mapStarterData.ts
+  s_483f7b9ac34ccb::t_239f4e9ba49613 2-90
+  s_483f7b9ac34ccb::t_edb8b5ef2c7e5f 1
+packages/game-data/package.json
+  s_483f7b9ac34ccb::t_f19b531e719505 10-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0575fbc7fc383ece7a4be52961a3f438307fa567",
+  "prompts": {},
+  "sessions": {
+    "s_483f7b9ac34ccb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d69d437efffeTMvQlMNbO8W6Aw",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
