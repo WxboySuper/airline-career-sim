@@ -187,6 +187,20 @@ describe("game app", () => {
     expect(markup).not.toContain("Fleet Ledger");
   });
 
+  it("renders the inbox workspace from the shell mode with an unread command badge", async () => {
+    const store = await readyStore();
+    const state = { ...store.getState(), mode: "inbox" as const };
+    const markup = renderToStaticMarkup(<GameScreen state={state} store={store} nowIso={NOW} />);
+
+    expect(markup).toContain('aria-label="Inbox, 2 unread"');
+    expect(markup).toContain("command-button__badge");
+    expect(markup).toContain("Inbox workspace");
+    expect(markup).toContain("Pick the route that lets us come home");
+    expect(markup).toContain("We are open, but keep it simple");
+    expect(markup).toContain("Maya Reyes");
+    expect(markup).not.toContain("Fleet Ledger");
+  });
+
   it("shows unsaved save failure state and retry action instead of hiding it", async () => {
     const base = createInMemorySaveRepository();
     const failing: SaveRepository = {

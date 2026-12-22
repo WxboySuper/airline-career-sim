@@ -6,6 +6,7 @@ import {
 
 /** Feature unlock IDs used to gate the shell's workspace and aircraft panels. */
 export const FEATURE_UNLOCK_IDS = {
+  inbox: featureUnlockIdSchema.parse("unlock:inbox"),
   finance: featureUnlockIdSchema.parse("unlock:business-finance-view"),
   reports: featureUnlockIdSchema.parse("unlock:operations-report"),
   maintenance: featureUnlockIdSchema.parse("unlock:maintenance-view"),

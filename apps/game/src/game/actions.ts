@@ -11,6 +11,7 @@ import {
   getCatchUpEligibility,
   isObjectiveRewardClaimed,
   markDailyOperationsReportReviewed,
+  markInboxMessageRead as markInboxMessageReadCore,
   pauseSimulation,
   recordDailyOperationsReport,
   recordObjectiveRequirementProgress,
@@ -28,6 +29,7 @@ import {
   type AirlineLivery,
   type AirportId,
   type Difficulty,
+  type InboxMessageId,
   type ObjectiveId,
   type RouteId,
   type SaveGame,
@@ -369,6 +371,22 @@ export function claimObjective(save: SaveGame, objectiveId: ObjectiveId): GameAc
   }
   const objective = save.objectives.find((item) => item.id === objectiveId);
   return finalizeAction(claimed.value, `Reward claimed for ${objective?.title ?? objectiveId}.`);
+}
+
+/**
+ * Marks one saved inbox message read for the player.
+ *
+ * @param save - Current save state.
+ * @param messageId - Inbox message selected by the player.
+ * @returns Updated save or a player-facing error message.
+ */
+export function markInboxMessageRead(save: SaveGame, messageId: InboxMessageId): GameActionResult {
+  const message = save.inboxMessages.find((candidate) => candidate.id === messageId);
+  if (!message) {
+    return { ok: false, message: "The selected inbox message was not found." };
+  }
+  const marked = markInboxMessageReadCore(save, messageId);
+  return finalizeAction(marked, `Read inbox message: ${message.subject}.`);
 }
 
 /**
