@@ -1,0 +1,278 @@
+{
+  "KLAS": {
+    "icao": "KLAS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "major",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "urban",
+    "marketArea": "Las Vegas, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Clark County ownership, public use, scheduled air carrier service, and a 14,835 ft longest runway. It is a large hub with international service; scheduled cargo was not verified in the sources used."
+  },
+  "KLOL": {
+    "icao": "KLOL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Lovelock, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Pershing County ownership, public use, and a 5,529 ft asphalt runway with no scheduled service. Lovelock is a town of about 2,000 on I-80."
+  },
+  "KLSV": {
+    "icao": "KLSV",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "urban",
+    "marketArea": "Las Vegas, Nevada",
+    "startingAirportEligible": false,
+    "notes": "Nellis Air Force Base is an active USAF base. FAA NASR lists military ownership and a 10,120 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KLWL": {
+    "icao": "KLWL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Wells, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Wells ownership, public use, and a 5,508 ft asphalt runway with no scheduled service. Wells is a town of about 1,300, below the town-demand threshold."
+  },
+  "KMEV": {
+    "icao": "KMEV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "suburban",
+    "marketArea": "Minden-Gardnerville, Nevada (Carson Valley)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Douglas County ownership, public use, and a 7,399 ft asphalt runway with no scheduled service. The Carson Valley market of roughly 25,000 sits near Lake Tahoe."
+  },
+  "KNFL": {
+    "icao": "KNFL",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Fallon, Nevada",
+    "startingAirportEligible": false,
+    "notes": "Naval Air Station Fallon is an active US Navy air station. FAA NASR lists it as a military-controlled field with a 14,001 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KO43": {
+    "icao": "KO43",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Yerington, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Yerington ownership, public use, and a 5,822 ft asphalt runway with no scheduled service. Yerington is a town of about 3,000 in Lyon County."
+  },
+  "KRNO": {
+    "icao": "KRNO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Reno, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Reno-Tahoe Airport Authority ownership, public use, scheduled air carrier service, and an 11,001 ft longest runway. Scheduled cargo was not verified, so it is marked false."
+  },
+  "KTMT": {
+    "icao": "KTMT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Austin, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Lander County ownership, public use, and a 5,999 ft asphalt runway with no scheduled service. Austin has about 200 residents, so it is not a starting-field candidate."
+  },
+  "KTNX": {
+    "icao": "KTNX",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Tonopah, Nevada",
+    "startingAirportEligible": false,
+    "notes": "Tonopah Test Range is a restricted USAF test range. FAA NASR lists military ownership and a 11,998 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KTPH": {
+    "icao": "KTPH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Tonopah, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Nye County ownership, public use, and a 7,160 ft asphalt runway with no scheduled service. Tonopah is a town of about 2,000 on US-95."
+  },
+  "KVGT": {
+    "icao": "KVGT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "urban",
+    "marketArea": "North Las Vegas, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Clark County ownership, public use, and a 5,005 ft asphalt runway with no scheduled service. It sits inside the Las Vegas metro, so it is not a starting-field candidate."
+  },
+  "KWMC": {
+    "icao": "KWMC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Winnemucca, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City and County of Winnemucca ownership, public use, and a 7,000 ft asphalt runway with no scheduled service. Winnemucca is a town of about 8,000 on I-80."
+  }
+}
