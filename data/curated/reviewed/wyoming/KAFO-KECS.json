@@ -1,0 +1,191 @@
+{
+  "KAFO": {
+    "icao": "KAFO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Afton_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Afton, Wyoming (Star Valley)",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 7,025 ft asphalt runway and no tower. FAA NASR shows no Part 139 scheduled carrier. Star Valley is a real market, so it is eligible, though a small one."
+  },
+  "KBPI": {
+    "icao": "KBPI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Miley_Memorial_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Big Piney, Wyoming (Upper Green River)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Big Piney-Marbleton Airport Board, open to the public, with a 6,803 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says 99% of operations are general aviation. Demand is thin, so the eligibility call is marginal."
+  },
+  "KBYG": {
+    "icao": "KBYG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Johnson_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Buffalo, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 6,143 ft asphalt runway and no tower. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says the airport has no scheduled commercial service and is about 97% general aviation."
+  },
+  "KCOD": {
+    "icao": "KCOD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Yellowstone_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Cody, Wyoming (Yellowstone gateway)",
+    "startingAirportEligible": false,
+    "notes": "Owned by the City of Cody and run by a joint powers board, with an 8,268 ft asphalt runway and no tower. FAA NASR lists Part 139 class I scheduled service, and Wikipedia says airline operations are under 1% of traffic. Scheduled service rules it out of starting eligibility."
+  },
+  "KCPR": {
+    "icao": "KCPR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Casper-Natrona_County_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Casper, Wyoming",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with an ATCT and a 10,165 ft asphalt runway. FAA NASR lists Part 139 class I scheduled service, and Wikipedia says SkyWest and CommutAir fly as United Express regional jets. Scheduled cargo was not verified."
+  },
+  "KCYS": {
+    "icao": "KCYS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Cheyenne_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Cheyenne, Wyoming",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Cheyenne Regional Airport Board, with an ATCT and a 9,270 ft concrete runway. FAA NASR lists Part 139 class I scheduled service. Wikipedia says the Cheyenne Air National Guard Base is the main operating base for the Wyoming Air and Army National Guard. FAA JOINT_USE is blank, but the operating base is on the field, so it is marked military."
+  },
+  "KDGW": {
+    "icao": "KDGW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Converse_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Douglas, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 6,534 ft asphalt runway and a 4,760 ft gravel-dirt secondary. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says 97% of operations are general aviation."
+  },
+  "KEAN": {
+    "icao": "KEAN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Phifer_Airfield"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Wheatland, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 5,900 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and the Wikipedia page describes general aviation only."
+  },
+  "KECS": {
+    "icao": "KECS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airport-data.com/airport/ECS/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Newcastle, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 5,310 ft asphalt runway and no tower. FAA NASR shows no Part 139 scheduled carrier. Wikipedia had no page under the tried titles, so Airport-Data is cited."
+  }
+}
