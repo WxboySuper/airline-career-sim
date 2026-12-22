@@ -1,0 +1,19 @@
+data/curated/reviewed/georgia/KCSG-KTBR.json
+  s_2f986957dd7592::t_67532b2f8aed8e 1-533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "41e4a87f895341f2f90a55ffdbd40940074c29c7",
+  "prompts": {},
+  "sessions": {
+    "s_2f986957dd7592": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a265fda2-816c-4b5e-a7cc-cabf2518f321",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
