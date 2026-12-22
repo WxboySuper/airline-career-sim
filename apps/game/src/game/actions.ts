@@ -380,10 +380,7 @@ export function claimObjective(save: SaveGame, objectiveId: ObjectiveId): GameAc
  * @param messageId - Inbox message selected by the player.
  * @returns Updated save or a player-facing error message.
  */
-export function markInboxMessageRead(
-  save: SaveGame,
-  messageId: InboxMessageId
-): GameActionResult {
+export function markInboxMessageRead(save: SaveGame, messageId: InboxMessageId): GameActionResult {
   const message = save.inboxMessages.find((candidate) => candidate.id === messageId);
   if (!message) {
     return { ok: false, message: "The selected inbox message was not found." };
