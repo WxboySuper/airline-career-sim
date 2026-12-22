@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useState } from "react";
 
 import {
   calculateAircraftEffectiveReliability,
@@ -21,6 +21,7 @@ import { CloseIcon } from "./Icons";
 import { resolveLivery } from "../identity/livery";
 import { AirportFacts } from "./AirportFacts";
 import { FEATURE_UNLOCK_IDS, LockedFeatureNotice } from "./LockedFeature";
+import { getRouteSchedules, ScheduleForm } from "./ScheduleForm";
 
 /** Props for the contextual right drawer. */
 export interface ContextDrawerProps {
@@ -240,9 +241,6 @@ interface RouteDetailsProps {
  * @returns Route drawer contents.
  */
 function RouteDetails({ save, routeId, store }: RouteDetailsProps) {
-  const [departureTime, setDepartureTime] = useState("08:00");
-  const [turnTime, setTurnTime] = useState("35");
-  const [busy, setBusy] = useState(false);
   const route = save.routes.find((candidate) => candidate.id === routeId);
   if (!route) {
     return <p className="empty-copy">This route is not part of the current save.</p>;
@@ -253,19 +251,7 @@ function RouteDetails({ save, routeId, store }: RouteDetailsProps) {
   const destinationCode = destination
     ? destination.iata || destination.icao
     : route.destinationAirportId;
-  const schedules = save.schedules.filter((schedule) =>
-    schedule.flights.some((flight) => flight.routeId === route.id)
-  );
-
-  const handleSchedule = async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    setBusy(true);
-    try {
-      await store.buildFirstSchedule(route.id, departureTime, Number(turnTime));
-    } finally {
-      setBusy(false);
-    }
-  };
+  const schedules = getRouteSchedules(save, route.id);
 
   return (
     <div className="drawer-body">
@@ -346,44 +332,7 @@ function RouteDetails({ save, routeId, store }: RouteDetailsProps) {
             ))}
           </div>
         ) : (
-          <form className="schedule-form" onSubmit={(event) => void handleSchedule(event)}>
-            <p className="drawer-action__copy">
-              Build the simplified Act 1 daily round trip with your first aircraft. Game-core
-              validates turn time, route endpoints, and aircraft suitability.
-            </p>
-            <div className="form-grid">
-              <label className="field">
-                <span className="field__label">First departure (HH:MM)</span>
-                <input
-                  className="field__input"
-                  type="time"
-                  value={departureTime}
-                  onChange={(event) => setDepartureTime(event.target.value)}
-                  required
-                />
-              </label>
-              <label className="field">
-                <span className="field__label">Turn time (min)</span>
-                <input
-                  className="field__input"
-                  type="number"
-                  min={25}
-                  max={240}
-                  step={5}
-                  value={turnTime}
-                  onChange={(event) => setTurnTime(event.target.value)}
-                  required
-                />
-              </label>
-            </div>
-            <button
-              className="primary-button primary-button--compact"
-              type="submit"
-              disabled={busy}
-            >
-              {busy ? "Building schedule…" : "Build daily round trip"}
-            </button>
-          </form>
+          <ScheduleForm routeId={route.id} store={store} />
         )}
       </section>
     </div>
