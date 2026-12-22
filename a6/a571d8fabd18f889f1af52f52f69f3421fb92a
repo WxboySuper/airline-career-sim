@@ -1,0 +1,35 @@
+packages/game-data/src/regionalPartner.ts
+  s_2ecbd24a965937::t_a1e07d2cc544ab 1
+  s_2ecbd24a965937::t_ca6cc5365862b4 2-21
+packages/game-data/src/regionalPartner.test.ts
+  s_2ecbd24a965937::t_ca6cc5365862b4 1-22
+  s_12f9c1f5d36da8::t_1f360dd6832590 23-27
+packages/game-data/src/index.ts
+  s_2ecbd24a965937::t_ca6cc5365862b4 10
+packages/shared/src/index.ts
+  s_12f9c1f5d36da8::t_66cdaa383c1dde 1102-1126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a6a571d8fabd18f889f1af52f52f69f3421fb92a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_2ecbd24a965937": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e37-ff92-7452-a165-8d7c48d9b569",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
