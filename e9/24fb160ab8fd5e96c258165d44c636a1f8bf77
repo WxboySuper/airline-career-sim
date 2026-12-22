@@ -1,0 +1,35 @@
+scripts/airport-curation/publish.mjs
+  s_12f9c1f5d36da8::t_48d862243862a8 11
+  s_c4e36dbe63f9ee::t_36b087d4ab1585 12-18,57
+scripts/airport-curation/refresh.mjs
+  s_12f9c1f5d36da8::t_48d862243862a8 1-26,29-46
+  s_12f9c1f5d36da8::t_753676487371df 27-28
+  s_12f9c1f5d36da8::t_b2390fd79548bc 47-71
+scripts/airport-curation/lib.mjs
+  s_12f9c1f5d36da8::t_48d862243862a8 237-266
+  s_c4e36dbe63f9ee::t_8e164faf4c7529 267-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e924fb160ab8fd5e96c258165d44c636a1f8bf77",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_c4e36dbe63f9ee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "192e7de0-c7d5-4e96-b8bf-9dedf35a94d8",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
