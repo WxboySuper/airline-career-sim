@@ -1,0 +1,21 @@
+data/curated/reviewed/indiana/KGFD-KVPZ.json
+  s_12f9c1f5d36da8::t_d4e3a4b4587b36 1-465
+data/curated/reviewed/michigan/KACB-KADG.json
+  s_12f9c1f5d36da8::t_66f7d39dc81de0 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4db6806ea3b3682172e0759838b2c24171008c78",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
