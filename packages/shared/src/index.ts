@@ -64,6 +64,8 @@ export const featureUnlockIdSchema = brandedIdSchema<"FeatureUnlockId">("unlock"
 export const founderIdSchema = brandedIdSchema<"FounderId">("founder");
 
 const scoreSchema = z.number().int().min(0).max(100);
+/** Continuous 0-100 physical condition score; wear accumulates fractionally between flights. */
+const conditionScoreSchema = z.number().min(0).max(100);
 const positiveMoneySchema = z.number().int().nonnegative();
 const moneySchema = z.number().int();
 const isoDateTimeSchema = z.string().datetime({ offset: true });
@@ -320,8 +322,8 @@ export const aircraftTypeSchema = z.object({
       ageYears: z.number().nonnegative(),
       flightHours: z.number().nonnegative(),
       cycles: z.number().int().nonnegative(),
-      condition: scoreSchema,
-      cabinCondition: scoreSchema,
+      condition: conditionScoreSchema,
+      cabinCondition: conditionScoreSchema,
       reliabilityModifier: z.number().int().min(-50).max(50)
     })
     .optional(),
@@ -522,8 +524,8 @@ export const acquisitionOptionSchema = z
     upfrontCost: positiveMoneySchema,
     monthlyPayment: positiveMoneySchema,
     deliveryTimeDays: z.number().int().nonnegative(),
-    condition: scoreSchema.optional(),
-    cabinCondition: scoreSchema.optional(),
+    condition: conditionScoreSchema.optional(),
+    cabinCondition: conditionScoreSchema.optional(),
     reliabilityModifier: z.number().int().min(-50).max(50).optional(),
     legalOwner: legalOwnerSchema,
     paymentResponsibleParty: paymentResponsiblePartySchema,
@@ -614,8 +616,8 @@ export const aircraftInstanceSchema = z.object({
   ageYears: z.number().nonnegative(),
   flightHours: z.number().nonnegative(),
   cycles: z.number().int().nonnegative(),
-  condition: scoreSchema,
-  cabinCondition: scoreSchema,
+  condition: conditionScoreSchema,
+  cabinCondition: conditionScoreSchema,
   reliabilityModifier: z.number().min(-50).max(50),
   maintenanceStatus: z.enum([
     "available",
@@ -1001,8 +1003,8 @@ export const operationsReportSchema = z.object({
   aircraftConditionChanges: z.array(
     z.object({
       aircraftId: aircraftInstanceIdSchema,
-      conditionBefore: scoreSchema,
-      conditionAfter: scoreSchema
+      conditionBefore: conditionScoreSchema,
+      conditionAfter: conditionScoreSchema
     })
   ),
   contractProgress: z.array(z.string()).default([]),

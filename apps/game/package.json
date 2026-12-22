@@ -11,14 +11,21 @@
     "typecheck": "tsc -b --pretty false"
   },
   "dependencies": {
+    "@airline-career-sim/game-core": "workspace:*",
+    "@airline-career-sim/game-data": "workspace:*",
+    "@airline-career-sim/save-browser": "workspace:*",
     "@airline-career-sim/shared": "workspace:*",
+    "maplibre-gl": "^6.23.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
   "devDependencies": {
+    "@maplibre/maplibre-gl-style-spec": "^27.6.0",
+    "@types/geojson": "^7946.0.16",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.5",
+    "fake-indexeddb": "^6.2.9",
     "jsdom": "^31.3.0",
     "typescript": "^6.0.3",
     "vite": "^8.2.1",

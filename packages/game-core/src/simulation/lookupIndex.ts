@@ -85,13 +85,3 @@ export const buildAircraftLookupIndex = (save: SaveGame): AircraftLookupIndex =>
   aircraftById: indexById(save.aircraft),
   aircraftTypesById: indexById(save.aircraftTypes)
 });
-
-/**
- * Builds an aircraft instance lookup map for standalone daily operations reporting.
- *
- * @param aircraft - Aircraft instances from the pre-wear save state.
- * @returns Constant-time lookup map from aircraft instance ID to aircraft instance.
- */
-export const buildAircraftByIdIndex = (
-  aircraft: SaveGame["aircraft"]
-): ReadonlyMap<AircraftInstanceId, AircraftInstance> => indexById(aircraft);

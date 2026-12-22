@@ -1,11 +1,7 @@
-import type {
-  AircraftInstance,
-  AircraftInstanceId,
-  FlightId,
-  SaveGame
-} from "@airline-career-sim/shared";
+import type { AircraftInstanceId, FlightId, SaveGame } from "@airline-career-sim/shared";
 
-import { buildAircraftByIdIndex } from "./lookupIndex";
+import { buildOperatingDayLookupIndex, type OperatingDayLookupIndex } from "./lookupIndex";
+import { calculateFlightPassengersWithIndex } from "./revenue";
 import type { ScheduledFlightOutcome } from "./types";
 
 /** Describes the reported result and engine-recorded finances for one flight. */
@@ -38,6 +34,7 @@ export type DailyOperationsReport = {
     maintenanceCost: number;
     net: number;
   };
+  passengersCarried: number;
   aircraftConditionChanges: DailyAircraftConditionChange[];
   notableEvents: string[];
 };
@@ -95,18 +92,18 @@ const indexDailyFlightTransactions = (
 export const buildDailyOperationsReport = (
   input: DailyOperationsReportInput
 ): DailyOperationsReport =>
-  buildDailyOperationsReportWithIndex(input, buildAircraftByIdIndex(input.saveBefore.aircraft));
+  buildDailyOperationsReportWithIndex(input, buildOperatingDayLookupIndex(input.saveBefore));
 
 /**
- * Builds a daily report using a pre-built pre-wear aircraft lookup map.
+ * Builds a daily report using a pre-built operating-day lookup index.
  *
  * @param input - Outcomes, operating date, and engine saves before and after finance and wear.
- * @param aircraftBeforeById - Pre-built lookup map of aircraft instances from `saveBefore`.
+ * @param lookup - Pre-built lookup maps from `saveBefore`.
  * @returns A report containing per-flight results, daily totals, condition changes, and events.
  */
 export const buildDailyOperationsReportWithIndex = (
   input: DailyOperationsReportInput,
-  aircraftBeforeById: ReadonlyMap<AircraftInstanceId, AircraftInstance>
+  lookup: OperatingDayLookupIndex
 ): DailyOperationsReport => {
   const transactionsByFlightId = indexDailyFlightTransactions(
     input.financialResult.financeState.transactionHistory,
@@ -139,7 +136,7 @@ export const buildDailyOperationsReportWithIndex = (
     { revenue: 0, operatingCost: 0, maintenanceCost: 0 }
   );
   const aircraftConditionChanges = input.wearResult.aircraft.flatMap((after) => {
-    const before = aircraftBeforeById.get(after.id);
+    const before = lookup.aircraftById.get(after.id);
     if (!before || before.condition === after.condition) return [];
     return [
       {
@@ -166,6 +163,10 @@ export const buildDailyOperationsReportWithIndex = (
     date: input.date,
     flights,
     totals: { ...totals, net: totals.revenue - totals.operatingCost - totals.maintenanceCost },
+    passengersCarried: input.flightOutcomes.reduce(
+      (sum, outcome) => sum + calculateFlightPassengersWithIndex(outcome, lookup),
+      0
+    ),
     aircraftConditionChanges,
     notableEvents: notableEvents.slice(0, 5)
   };

@@ -27,6 +27,9 @@ export type ObjectiveTransitionError =
   | "objective-not-active"
   | "objective-not-trackable"
   | "objective-requirements-unmet"
+  | "objective-not-complete"
+  | "unknown-unlock"
+  | "invalid-progress-amount"
   | "report-empty";
 
 /** Failed result of an Act 1 objective transition. */
@@ -117,7 +120,7 @@ const resolveActOneObjective = (
  * @param objective - Completed objective definition.
  * @returns Deduplicated successor objective IDs.
  */
-const getNextObjectiveIds = (objective: CareerObjective): ObjectiveId[] => {
+export const getNextObjectiveIds = (objective: CareerObjective): ObjectiveId[] => {
   const nextIds = new Set<ObjectiveId>(objective.rewards.nextObjectiveIds);
   if (objective.nextObjectiveId) {
     nextIds.add(objective.nextObjectiveId);

@@ -264,12 +264,33 @@ const runUnindexedFinancialAndReportBaseline = (
     return [];
   });
 
+  const passengersCarried = outcomes.reduce((sum, outcome) => {
+    if (!outcome.operated) return sum;
+    const flight = save.schedules
+      .flatMap((schedule) => schedule.flights)
+      .find((candidate) => candidate.id === outcome.flightId);
+    const route = save.routes.find((item) => item.id === flight?.routeId);
+    const aircraft = save.aircraft.find((item) => item.id === outcome.aircraftInstanceId);
+    const aircraftType = aircraft
+      ? save.aircraftTypes.find((item) => item.id === aircraft.aircraftTypeId)
+      : undefined;
+    if (!flight || !route || !aircraft || !aircraftType) return sum;
+    return (
+      sum +
+      Math.min(
+        aircraftType.capacity,
+        Math.floor((aircraftType.capacity * route.marketPlaceholder.localPassengerInterest) / 100)
+      )
+    );
+  }, 0);
+
   return {
     save: wearResult,
     report: {
       date: operatingDate,
       flights,
       totals: { ...totals, net: totals.revenue - totals.operatingCost - totals.maintenanceCost },
+      passengersCarried,
       aircraftConditionChanges,
       notableEvents: notableEvents.slice(0, 5)
     }
@@ -372,7 +393,7 @@ describe("operating-day lookup index performance and equivalence", () => {
           financialResult: instrumentedFinancial,
           wearResult
         },
-        lookup.aircraftById
+        lookup
       );
 
       return counter.reads;
@@ -412,7 +433,7 @@ describe("operating-day lookup index performance and equivalence", () => {
         financialResult: warmupFinance,
         wearResult: warmupWear
       },
-      warmupLookup.aircraftById
+      warmupLookup
     );
 
     const baselineStart = performance.now();
@@ -438,7 +459,7 @@ describe("operating-day lookup index performance and equivalence", () => {
           financialResult,
           wearResult
         },
-        lookup.aircraftById
+        lookup
       );
     }
     const indexedMs = performance.now() - indexedStart;

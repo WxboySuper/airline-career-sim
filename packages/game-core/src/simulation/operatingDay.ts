@@ -51,7 +51,7 @@ export const runOperatingDay = (
       financialResult,
       wearResult
     },
-    lookup.aircraftById
+    lookup
   );
 
   return { ok: true, save: wearResult, report };
