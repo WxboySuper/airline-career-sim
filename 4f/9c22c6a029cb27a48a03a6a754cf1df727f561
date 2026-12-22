@@ -1,0 +1,25 @@
+data/curated/reviewed/alaska-2.json
+  s_46d93a9b8c93bb::t_bafa4fe3b9e217 399,401,403-406,408-419,720,722,724-727,729-740
+data/curated/reviewed/florida-2.json
+  s_46d93a9b8c93bb::t_a7ceeec09a9484 634,637-640,649,651,653
+data/curated/reviewed/south-dakota.json
+  s_46d93a9b8c93bb::t_18ef91db389d05 151,154-157,159-160,165-166,169-170,237,240-243,245-246,252,255-256
+data/curated/reviewed/texas-2.json
+  s_46d93a9b8c93bb::t_157225c50f37a6 26,29-32,34-35,40-42,44-45,70,73-76,78-79,86,88-89,135,138-141,143-144,149-150,153-154,495,498-501,504,511,513-514,518,521-524,527,534-537
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f9c22c6a029cb27a48a03a6a754cf1df727f561",
+  "prompts": {},
+  "sessions": {
+    "s_46d93a9b8c93bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aba1c295-8e1c-4a48-a957-a32d975814e6",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
