@@ -1,0 +1,19 @@
+data/curated/reviewed/massachusetts.json
+  s_90e43fb6701204::t_0f3bbcaa921007 1-440
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "750bf7d7dcc51b0a58f1096b5ff5860f80d54301",
+  "prompts": {},
+  "sessions": {
+    "s_90e43fb6701204": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "764ae809-da6c-4916-951e-b6c2ebc84000",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
