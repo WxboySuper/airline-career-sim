@@ -289,12 +289,12 @@
   },
   "KIPT": {
     "icao": "KIPT",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Williamsport_Regional_Airport"],
-    "airportScale": "community",
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Williamsport_Regional_Airport", "https://www.flymag.com/contour-airlines-restores-williamsport-flights-with-charlotte-route/", "https://www.sungazette.com/news/top-news/2026/09/cleared-for-takeoff-commercial-flights-to-resume-at-williamsport-regional-airport-starting-oct-19/"],
+    "airportScale": "regional",
     "airportUseType": "public",
-    "hasCommercialService": false,
+    "hasCommercialService": true,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
@@ -302,8 +302,8 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Williamsport, Pennsylvania",
-    "startingAirportEligible": false,
-    "notes": "Public airport 5 miles east of Williamsport PA, owned by the Williamsport Municipal Airport Authority. Runways 9/27 (6,825 ft) and 12/30 (4,273 ft) are both asphalt. Sources conflict: the lead says Southern Airways Express ended in August 2026, while Contour's Charlotte service (start announced for Oct 19 2026) is not confirmed to have begun. PA ANG and USAF use is training only. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use field with a 6,825 x 150 ft runway (09/27), a tower and ARFF index A. Southern Airways Express stopped in August 2026 and Contour announced daily Embraer 135 service to Charlotte from October 19, 2026. The launch is not confirmed by a report from after that date, so this is a judgment call."
   },
   "KJST": {
     "icao": "KJST",
@@ -506,21 +506,21 @@
   },
   "KPIT": {
     "icao": "KPIT",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Pittsburgh_International_Airport"],
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport", "https://www.aviationpros.com/airport-business/news/55337966/aer-lingus-launching-new-nonstop-pittsburghdublin-service-in-2026"],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
-    "hasInternationalService": false,
-    "isCargoRelevant": false,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
     "isMilitary": true,
     "runwayClass": "heavy",
     "terrainContext": "mixed",
     "remoteness": "suburban",
-    "marketArea": "Pittsburgh",
+    "marketArea": "Pittsburgh, Pennsylvania",
     "startingAirportEligible": false,
-    "notes": "Medium-hub public and military airport owned by the Allegheny County Airport Authority, 17 miles west of downtown Pittsburgh. Runway 10R/28L is 11,500 ft concrete. The infobox lists it as Public/Military. Airline, cargo, and international service lists come from the unread part of a truncated article, so they are not verified. Customs since 1968 is confirmed. Needs research before use. Source: Wikipedia (truncated); AirNav was unavailable (503)."
+    "notes": "FAA NASR: public-use airport with an 11,500 x 200 ft runway (10R/28L), a tower and ARFF index D. Wikipedia reports 9.8 million passengers and 191 million lb of cargo and mail in 2025. Aer Lingus began nonstop Dublin service in May 2026. The 911th Airlift Wing and the 171st Air Refueling Wing share the airfield, so isMilitary is true."
   },
   "KPNE": {
     "icao": "KPNE",

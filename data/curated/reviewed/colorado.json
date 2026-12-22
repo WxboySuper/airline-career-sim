@@ -351,12 +351,9 @@
   },
   "KFNL": {
     "icao": "KFNL",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Northern_Colorado_Regional_Airport",
-      "https://www.flightaware.com/resources/airport/KFNL/"
-    ],
+    "researchUrls": ["https://www.airnav.com/airport/KFNL", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Northern_Colorado_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -365,10 +362,10 @@
     "isMilitary": false,
     "runwayClass": "large",
     "terrainContext": "flat",
-    "remoteness": "suburban",
+    "remoteness": "small_city",
     "marketArea": "Fort Collins-Loveland, Colorado",
-    "startingAirportEligible": false,
-    "notes": "Public airport with an 8,500 x 100 ft asphalt runway (FlightAware). Avelo ended its service in June 2022 (Wikipedia and local news), and no service was confirmed for 2025-26, so commercial status is unverified."
+    "startingAirportEligible": true,
+    "notes": "AirNav: public-use field with an 8,500 x 100 ft runway (15/33), a tower and ARFF index B. Wikipedia says Avelo ceased all service here by June 2022. 2026 aggregators point to planned service, but none is confirmed, so hasCommercialService is false. NASR still carries an ARFF S code, which conflicts with this and is noted as a judgment call."
   },
   "KGJT": {
     "icao": "KGJT",
@@ -576,12 +573,10 @@
   },
   "KPUB": {
     "icao": "KPUB",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KPUB/"
-    ],
-    "airportScale": "regional",
+    "researchUrls": ["https://www.airnav.com/airport/KPUB", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Pueblo_Memorial_Airport"],
+    "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
@@ -591,8 +586,8 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Pueblo, Colorado",
-    "startingAirportEligible": false,
-    "notes": "Pueblo Memorial Airport has a 10,498 x 150 ft asphalt runway (FlightAware). Scheduled airline status was not verified in the sources read, so the record needs research before it can be trusted."
+    "startingAirportEligible": true,
+    "notes": "AirNav and FAA NASR: public-use, city-owned field with a 10,498 x 150 ft runway (08R/26L) and a tower. Wikipedia describes it as primarily general aviation, with only small past enplanement counts, so there is no confirmed current scheduled airline. Pueblo Army Air Base history is not a current tenant, so isMilitary is false."
   },
   "KRIL": {
     "icao": "KRIL",

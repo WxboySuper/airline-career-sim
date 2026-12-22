@@ -402,24 +402,21 @@
   },
   "KCCR": {
     "icao": "KCCR",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
-      "https://en.wikipedia.org/wiki/Buchanan_Field_Airport"
-    ],
+    "researchUrls": ["https://www.airnav.com/airport/KCCR", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Buchanan_Field"],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
-    "hasCommercialService": false,
+    "runwayClass": "medium",
     "terrainContext": "flat",
     "remoteness": "urban",
-    "airportScale": "community",
-    "airportUseType": "public",
-    "runwayClass": "medium",
-    "marketArea": "Concord / East Bay",
-    "notes": "Buchanan Field is public with a 5,001 ft asphalt/concrete runway. JSX appears on trackers and Wikipedia flying Burbank, Orange County and Las Vegas, but the FAA scheduled-service flag reads U (not scheduled), and the JSX schedule could not be checked on its own site. Left as needs_research.",
-    "startingAirportEligible": false
+    "marketArea": "Concord, California",
+    "startingAirportEligible": true,
+    "notes": "AirNav and FAA NASR: public-use field with a 5,001 x 150 ft longest runway (01L/19R), a tower and ARFF index A. NASR shows ARFF code U (no scheduled service), and AirNav restricts Part 121 passenger operations, so no scheduled airline is confirmed. The Army Air Base history does not describe a current military tenant."
   },
   "KCEC": {
     "icao": "KCEC",

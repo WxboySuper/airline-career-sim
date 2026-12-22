@@ -1,21 +1,22 @@
 {
   "38WA": {
     "icao": "38WA",
-    "curationStatus": "needs_research",
+    "curationStatus": "excluded",
+    "excludedReason": "Private use only: FAA NASR lists Blakely Island as privately owned with private use (PR), so it is not open to the public.",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Bellingham_International_Airport"],
-    "airportScale": "community",
-    "airportUseType": "unknown",
-    "hasCommercialService": true,
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Blakely_Island_Airport"],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "runwayClass": "tiny",
     "terrainContext": "island",
     "remoteness": "isolated",
-    "marketArea": "Blakely Island, San Juan Islands",
+    "marketArea": "Blakely Island, Washington",
     "startingAirportEligible": false,
-    "notes": "OurAirports lists one 2,200 ft asphalt runway and scheduled service, and Wikipedia's Bellingham International article lists San Juan Airlines flights to Blakely Island. Public-use status is not confirmed by any source I could read (AirNav is down, no Wikipedia article exists), so this needs research."
+    "notes": "FAA NASR: private ownership and private use, with a 2,200 x 40 ft asphalt runway (01/19). Not a public airport, so it is excluded."
   },
   "K3W7": {
     "icao": "K3W7",

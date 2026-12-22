@@ -85,11 +85,9 @@
   },
   "KALI": {
     "icao": "KALI",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
-    ],
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Alice_International_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -100,8 +98,8 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Alice, Texas",
-    "startingAirportEligible": false,
-    "notes": "Sources conflict: one aggregator lists 1 airline on 1 route, Flightradar24 lists 12 destinations, and the Wikipedia article names no airline. FAA NASR: public, 5,997 ft asphalt runway. Needs an airport or carrier check before a decision."
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use, city-operated field with a 5,997 x 100 ft asphalt runway (13/31), no tower and no ARFF. Wikipedia reports 75% military operations, but no unit or joint-use agreement is confirmed (NASR E115 is N), so isMilitary is false. No scheduled airline was found."
   },
   "KAMA": {
     "icao": "KAMA",
@@ -130,7 +128,7 @@
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
       "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
-      "https://en.wikipedia.org/wiki/Austin–Bergstrom_International_Airport"
+      "https://en.wikipedia.org/wiki/Austinï¿½Bergstrom_International_Airport"
     ],
     "airportScale": "metro",
     "airportUseType": "public",
@@ -143,7 +141,7 @@
     "remoteness": "urban",
     "marketArea": "Austin, Texas",
     "startingAirportEligible": false,
-    "notes": "FAA NASR: public, 12,250 ft concrete longest runway. Wikipedia: Southwest operating base, Delta focus city, Aeroméxico and Air Canada international flights. Wikipedia reports 276M lb of cargo; carrier detail not read, so the cargo flag rests on that volume."
+    "notes": "FAA NASR: public, 12,250 ft concrete longest runway. Wikipedia: Southwest operating base, Delta focus city, Aeromï¿½xico and Air Canada international flights. Wikipedia reports 276M lb of cargo; carrier detail not read, so the cargo flag rests on that volume."
   },
   "KBBD": {
     "icao": "KBBD",
@@ -164,7 +162,7 @@
     "remoteness": "rural",
     "marketArea": "Brady, Texas",
     "startingAirportEligible": true,
-    "notes": "FAA NASR: public, 4,605 ft asphalt longest runway, 3,520 ft turf. Wikipedia mentions only airline service that ended in 1958–59 (Trans-Texas DC-3s), so no current airline is listed."
+    "notes": "FAA NASR: public, 4,605 ft asphalt longest runway, 3,520 ft turf. Wikipedia mentions only airline service that ended in 1958ï¿½59 (Trans-Texas DC-3s), so no current airline is listed."
   },
   "KBGD": {
     "icao": "KBGD",
@@ -211,11 +209,9 @@
   },
   "KBKD": {
     "icao": "KBKD",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
-    ],
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Stephens_County_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -226,8 +222,8 @@
     "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Breckenridge, Texas",
-    "startingAirportEligible": false,
-    "notes": "FAA NASR: public, 5,002 ft asphalt longest runway (17/35). No airline source was read: the Wikipedia page was not found and AirNav is unreachable, so airline status is unverified."
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use field with a 5,002 x 100 ft asphalt runway (17/35), no tower and no ARFF. No scheduled service code is listed, and no military use is shown."
   },
   "KBMT": {
     "icao": "KBMT",
@@ -252,11 +248,9 @@
   },
   "KBPG": {
     "icao": "KBPG",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
-    ],
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Big_Spring_McMahon-Wrinkle_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -267,8 +261,8 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Big Spring, Texas",
-    "startingAirportEligible": false,
-    "notes": "FAA NASR: public, 8,803 ft concrete runway (17/35). The Wikipedia article was not retrievable (rate-limited, title lookups failed) and AirNav is unreachable. A charter-site snippet says no scheduled service since 1976, not confirmed from a page."
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use, municipal field with an 8,803 x 100 ft concrete runway (17/35), no tower and no ARFF. It has a military landing-rights agreement but no joint use, so isMilitary is false. Wikipedia describes it as a general aviation airport, so no scheduled airline is confirmed."
   },
   "KBPT": {
     "icao": "KBPT",
@@ -392,7 +386,7 @@
     "runwayClass": "small",
     "terrainContext": "flat",
     "remoteness": "small_city",
-    "marketArea": "Bryan–College Station, Texas",
+    "marketArea": "Bryanï¿½College Station, Texas",
     "startingAirportEligible": true,
     "notes": "FAA NASR: public, 4,000 ft asphalt runway. Wikipedia names no airline service; the nearby commercial airport is Easterwood (CLL)."
   },
@@ -545,11 +539,9 @@
   },
   "KCXO": {
     "icao": "KCXO",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
-    ],
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Lone_Star_Executive_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -559,17 +551,15 @@
     "runwayClass": "large",
     "terrainContext": "flat",
     "remoteness": "suburban",
-    "marketArea": "Conroe / North Houston, Texas",
-    "startingAirportEligible": false,
-    "notes": "FAA NASR: public, 7,501 ft concrete longest runway. Aggregator counts conflict (36 destinations across 9 carriers vs 75 across 23) and the listed carriers are business-jet operators. The Wikipedia article names no scheduled airline. Needs an airport or carrier check."
+    "marketArea": "Conroe, Texas (North Houston)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use field with a 7,501 x 150 ft concrete runway (14/32) and a tower. It is a general aviation reliever for Houston with no scheduled carrier code (ARFF blank). It has military landing rights only, so isMilitary is false."
   },
   "KCZT": {
     "icao": "KCZT",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
-    ],
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Dimmit_County_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -580,8 +570,8 @@
     "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Carrizo Springs, Texas",
-    "startingAirportEligible": false,
-    "notes": "FAA NASR: public, 5,003 ft asphalt longest runway (13/31). The Wikipedia page was not retrievable and AirNav is unreachable. One aggregator says no scheduled airline; another lists NetJets business-jet operations. Unverified."
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use field with a 5,003 x 75 ft asphalt runway (13/31), no tower and no ARFF. No scheduled service and no military use are listed. The town is small, so the eligibility call is a judgment."
   },
   "KDAL": {
     "icao": "KDAL",
@@ -621,7 +611,7 @@
     "runwayClass": "heavy",
     "terrainContext": "flat",
     "remoteness": "suburban",
-    "marketArea": "Dallas–Fort Worth",
+    "marketArea": "Dallasï¿½Fort Worth",
     "startingAirportEligible": false,
     "notes": "FAA NASR: public, longest runway 13,400 ft concrete/asphalt. Wikipedia: fourth-busiest airport worldwide by passengers, American Airlines hub, 269 destinations from 29 airlines, UPS and other cargo hub operations."
   },
@@ -691,11 +681,9 @@
   },
   "KDWH": {
     "icao": "KDWH",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
-    ],
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/David_Wayne_Hooks_Memorial_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -704,18 +692,16 @@
     "isMilitary": false,
     "runwayClass": "medium",
     "terrainContext": "flat",
-    "remoteness": "suburban",
-    "marketArea": "Houston (Tomball), Texas",
-    "startingAirportEligible": false,
-    "notes": "FAA NASR: public use with private ownership (PR), 7,009 ft asphalt longest runway. Aggregators conflict: one lists 19 destinations, another lists business-jet operators as scheduled. No scheduled airline found in the sources read. Needs an airport check."
+    "remoteness": "urban",
+    "marketArea": "Houston, Texas",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use field with a 7,009 x 100 ft runway (17R/35L) and a tower. Wikipedia says it is privately owned by Northwest Airport Management, LP, but it is open to the public. It is a general aviation reliever with no scheduled airline. It is included as eligible by the public-use rule, and the private ownership is a judgment call."
   },
   "KARM": {
     "icao": "KARM",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
-    ],
+    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Wharton_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -724,10 +710,10 @@
     "isMilitary": false,
     "runwayClass": "medium",
     "terrainContext": "flat",
-    "remoteness": "rural",
+    "remoteness": "small_city",
     "marketArea": "Wharton, Texas",
-    "startingAirportEligible": false,
-    "notes": "FAA NASR: public, 5,004 ft asphalt longest runway (poor condition). The Wikipedia page read was not about this airport, so airline status is unverified."
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use, city-owned field with a 5,004 x 75 ft asphalt runway (14/32), no tower and no ARFF. It has a military landing-rights agreement but no joint use, so isMilitary is false. No scheduled service is listed."
   },
   "KASL": {
     "icao": "KASL",
