@@ -68,6 +68,8 @@ import {
   aircraftTypes as starterAircraftTypes,
   actOneFeatureUnlocks,
   actOneObjectives,
+  actTwoFeatureUnlocks,
+  actTwoObjectives,
   ACT_ONE_DEFAULT_TRACKED_OBJECTIVE_ID,
   getActOneInitialInboxMessages,
   getActOneStartingFeatureUnlocks,
@@ -145,12 +147,18 @@ const starterDifficultyPresetCatalog = z
   .array(difficultyPresetSchema)
   .min(1)
   .parse(starterDifficultyPresets);
-const actOneFeatureUnlockCatalog = z.array(featureUnlockSchema).min(1).parse(actOneFeatureUnlocks);
+const starterFeatureUnlockCatalog = z
+  .array(featureUnlockSchema)
+  .min(1)
+  .parse([...actOneFeatureUnlocks, ...actTwoFeatureUnlocks]);
 const initialInboxMessages = z
   .array(inboxMessageSchema)
   .min(1)
   .parse(getActOneInitialInboxMessages());
-const starterObjectiveCatalog = z.array(careerObjectiveSchema).min(1).parse(actOneObjectives);
+const starterObjectiveCatalog = z
+  .array(careerObjectiveSchema)
+  .min(1)
+  .parse([...actOneObjectives, ...actTwoObjectives]);
 const starterSimulationPaceCatalog = z
   .array(simulationPaceSchema)
   .min(1)
@@ -2843,7 +2851,7 @@ export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): Save
       lastInboxSyncAt: createdAt
     },
     reports: [],
-    featureUnlocks: actOneFeatureUnlockCatalog,
+    featureUnlocks: starterFeatureUnlockCatalog,
     trackedObjectiveId: activeObjective.id,
     objectiveState,
     storyState: buildStoryState(activeObjective),

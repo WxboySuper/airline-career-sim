@@ -664,7 +664,9 @@ describe("Act 1 objective state transitions", () => {
   it("progresses through the full Act 1 objective chain and stops after the final objective", () => {
     let save = createSave();
     const startingUnlocks = save.airline.featureUnlocks;
-    const objectIds = save.objectives.map((objective) => objective.id);
+    const objectIds = save.objectives
+      .filter((objective) => objective.actId === "act1")
+      .map((objective) => objective.id);
 
     for (const objectiveId of objectIds) {
       let progress = getProgress(save, objectiveId);
@@ -689,7 +691,15 @@ describe("Act 1 objective state transitions", () => {
 
     expect(save.objectiveState.completedObjectiveIds).toEqual(objectIds);
     expect(save.objectiveState.activeObjectiveIds).toEqual([]);
-    expect(save.objectiveProgress.every((progress) => progress.status === "complete")).toBe(true);
+    const actOneProgress = save.objectiveProgress.filter((progress) =>
+      objectIds.includes(progress.objectiveId)
+    );
+    expect(actOneProgress.every((progress) => progress.status === "complete")).toBe(true);
+    const actTwoProgress = save.objectiveProgress.filter(
+      (progress) => !objectIds.includes(progress.objectiveId)
+    );
+    expect(actTwoProgress.length).toBeGreaterThan(0);
+    expect(actTwoProgress.every((progress) => progress.status === "locked")).toBe(true);
     expect(save.airline.featureUnlocks).toEqual(startingUnlocks);
     expect(validateSaveGameRelationships(saveGameSchema.parse(save))).toEqual([]);
   });
