@@ -1,0 +1,172 @@
+{
+  "KTMA": {
+    "icao": "KTMA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTMA/runways.html",
+      "https://en.wikipedia.org/wiki/Henry_Tift_Myers_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Tifton, Georgia",
+    "startingAirportEligible": true,
+    "notes": "Public airport with a 3,807 ft paved runway 10/28; runway 03/21 is closed. OurAirports lists no scheduled airline service. Tifton is a town of about 17,000."
+  },
+  "KTOC": {
+    "icao": "KTOC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTOC/runways.html",
+      "https://en.wikipedia.org/wiki/Toccoa_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Toccoa, Georgia",
+    "startingAirportEligible": false,
+    "notes": "Stephens County public airport with a 5,008 ft paved runway 03/21 and a 2,951 ft runway 09/27. OurAirports lists no scheduled airline service. Toccoa is a town of about 9,000, so it is set as not eligible to start a service on demand grounds."
+  },
+  "KTVI": {
+    "icao": "KTVI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTVI/runways.html",
+      "https://en.wikipedia.org/wiki/Thomasville_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Thomasville, Georgia",
+    "startingAirportEligible": true,
+    "notes": "City of Thomasville airport with a 6,004 ft paved runway 04/22 (threshold displaced 506 ft) and a 4,999 ft runway 14/32. OurAirports lists no scheduled airline service. Thomasville is a town of about 20,000."
+  },
+  "KVAD": {
+    "icao": "KVAD",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVAD/runways.html",
+      "https://en.wikipedia.org/wiki/Moody_Air_Force_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Valdosta, Georgia",
+    "startingAirportEligible": false,
+    "notes": "Air Force base with a 9,300 ft runway 19L/01R and no civil service. OurAirports tags it #military.",
+    "excludedReason": "Air Force base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KVDI": {
+    "icao": "KVDI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVDI/runways.html",
+      "https://en.wikipedia.org/wiki/Vidalia_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Vidalia, Georgia",
+    "startingAirportEligible": true,
+    "notes": "Public airport with a 6,002 ft concrete runway 07/25 and a 5,002 ft runway 14/32. OurAirports lists no scheduled airline service. Vidalia has about 10,000 people, which is borderline for local demand."
+  },
+  "KVLD": {
+    "icao": "KVLD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVLD/runways.html",
+      "https://en.Wikipedia.org/wiki/Valdosta_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Valdosta, Georgia",
+    "startingAirportEligible": true,
+    "notes": "Public airport with a 5,598 ft asphalt runway 04/22; runway 13/31 is closed. Wikipedia says Delta flies to Atlanta, and a 2026 aggregator shows a single Atlanta nonstop operated by a Delta partner. The operating airline is not confirmed against a live schedule."
+  },
+  "KWDR": {
+    "icao": "KWDR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KWDR/runways.html",
+      "https://en.wikipedia.org/wiki/Barrow_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Winder (Barrow County), Georgia",
+    "startingAirportEligible": true,
+    "notes": "County public airport with a 5,202 ft asphalt runway 13/31 and a 3,607 ft runway 05/23. OurAirports lists no scheduled airline service. It sits in the northeast Atlanta exurbs."
+  },
+  "KWRB": {
+    "icao": "KWRB",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KWRB/runways.html",
+      "https://en.wikipedia.org/wiki/Robins_Air_Force_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Warner Robins, Georgia",
+    "startingAirportEligible": false,
+    "notes": "Air Force Materiel Command base with a 12,001 ft runway 15/33 and no civil service. OurAirports tags it #military.",
+    "excludedReason": "Air Force base: civilian use only by prior permission. AirNav's public label does not override this."
+  }
+}
