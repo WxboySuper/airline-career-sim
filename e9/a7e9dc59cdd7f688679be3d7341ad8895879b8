@@ -1,0 +1,19 @@
+data/curated/reviewed/montana.json
+  s_01bf13e1fdc56b::t_ddf12f95615b20 1-495
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e9a7e9dc59cdd7f688679be3d7341ad8895879b8",
+  "prompts": {},
+  "sessions": {
+    "s_01bf13e1fdc56b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "23515844-f20f-4212-995b-69c2e9264c8b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
