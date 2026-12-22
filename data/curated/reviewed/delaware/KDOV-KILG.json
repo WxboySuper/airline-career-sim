@@ -1,0 +1,63 @@
+{
+  "KDOV": {
+    "icao": "KDOV",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KDOV"
+    ],
+    "airportScale": "major",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Dover, Delaware",
+    "startingAirportEligible": false,
+    "notes": "Dover Air Force Base is a USAF base with runways of 12,903 ft and 9,602 ft and a control tower. AirNav's 'open to the public' label does not override the military rule; its Dover Civil Air Terminal needs 72 hours PPR.",
+    "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'open to the public' label does not override this."
+  },
+  "KGED": {
+    "icao": "KGED",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KGED"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Georgetown, Delaware (Sussex County)",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned by Sussex County Council, open to the public, with a 5,500 ft asphalt runway and a 3,109 ft secondary runway, no control tower and FBO services. AirNav states no scheduled airline or passenger service, and it sits about 2 miles SE of Georgetown, DE. Unlike the other two Delaware fields, it has no military or joint-use tenant."
+  },
+  "KILG": {
+    "icao": "KILG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KILG"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Wilmington, Delaware",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned by the Delaware River & Bay Authority and open to the public, with 7,275 ft and 7,012 ft runways and a control tower. Avelo Airlines runs scheduled passenger service here, and the airport has joint-use Air National Guard operations, so isMilitary is true and it cannot be a starting airport. AirNav lists no military ownership, and this is not a pure military base."
+  }
+}

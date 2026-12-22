@@ -1,0 +1,148 @@
+{
+  "KABY": {
+    "icao": "KABY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KABY/runways.html",
+      "https://en.wikipedia.org/wiki/Southwest_Georgia_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Albany, Georgia",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport with a 6,601 ft asphalt runway 05/23 and a 5,200 ft second runway. Delta Connection flies to Atlanta, and UPS Airlines runs scheduled cargo; the Wikipedia airline section is marked unreferenced (dated 2022), so the carrier list is not fully current. AirNav was down, so runway data comes from OurAirports."
+  },
+  "KAGS": {
+    "icao": "KAGS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KAGS/runways.html",
+      "https://en.wikipedia.org/wiki/Augusta_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Augusta, Georgia",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport with an 8,001 ft asphalt runway 17/35. American Eagle flies to Charlotte and Dallas/Fort Worth and Delta Connection flies to Atlanta, per Wikipedia. Fort Gordon drives a military share of operations (16% in the year ending July 2022) and periodic military charters, but the field is not a joint-use military base."
+  },
+  "KAHN": {
+    "icao": "KAHN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KAHN/runways.html"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Athens, Georgia",
+    "startingAirportEligible": true,
+    "notes": "Public airport in a university city of about 130,000 with a 6,122 ft paved runway 09/27 and a 3,995 ft runway 02/20. OurAirports lists no scheduled airline service. The Wikipedia page for Ben Epps did not load, so the ownership and use label rest on OurAirports only."
+  },
+  "KATL": {
+    "icao": "KATL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KATL/runways.html",
+      "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport"
+    ],
+    "airportScale": "global_gateway",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Atlanta, Georgia",
+    "startingAirportEligible": false,
+    "notes": "City-owned Hartsfield-Jackson, the world's busiest passenger airport and a Delta hub. Its longest runway is 12,390 ft (Wikipedia infobox), and it has international service and scheduled cargo carriers. It is not a starting airport because it is a global gateway."
+  },
+  "KAYS": {
+    "icao": "KAYS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KAYS/runways.html",
+      "https://en.wikipedia.org/wiki/Waycross-Ware_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Waycross, Georgia",
+    "startingAirportEligible": true,
+    "notes": "Public airport with a 5,992 ft paved runway 01/19 and a 5,044 ft runway 05/23. OurAirports lists no scheduled airline service. Waycross is a town of about 12,000, so there is some local demand for a small air service."
+  },
+  "KBGE": {
+    "icao": "KBGE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBGE/runways.html",
+      "https://en.wikipedia.org/wiki/Decatur_County_Industrial_Air_Park"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Bainbridge, Georgia",
+    "startingAirportEligible": true,
+    "notes": "County-owned public airport. Three runways are closed; the open 09/27 runway is 5,502 ft, which sets the class. The 14/32 runway (5,003 ft) is also open. OurAirports lists no scheduled airline service. Bainbridge is a town of about 11,000."
+  },
+  "KBQK": {
+    "icao": "KBQK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBQK/runways.html",
+      "https://en.wikipedia.org/wiki/Brunswick_Golden_Isles_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Brunswick, Georgia (Golden Isles)",
+    "startingAirportEligible": true,
+    "notes": "County-owned public airport with an 8,001 ft runway 07/25. Wikipedia says it is served by one commercial airline, Delta, with regional jet service to Atlanta. Aggregator airline lists conflict and look unreliable, so the carrier list is not confirmed against an airline schedule. AirNav was down."
+  }
+}
