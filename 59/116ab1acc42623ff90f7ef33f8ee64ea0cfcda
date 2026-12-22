@@ -1,0 +1,19 @@
+data/curated/reviewed/wisconsin-1.json
+  s_d450d2d7be4067::t_16b58363e7ba5c 1-443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "59116ab1acc42623ff90f7ef33f8ee64ea0cfcda",
+  "prompts": {},
+  "sessions": {
+    "s_d450d2d7be4067": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7eb0d395-753e-4c5e-871b-8061b2ddc63a",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
