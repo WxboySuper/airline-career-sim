@@ -1,0 +1,443 @@
+{
+  "KAHH": {
+    "icao": "KAHH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Amery_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Amery, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, no tower, with a 4,002 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says the field is about 98% general aviation with 13,900 operations a year."
+  },
+  "KARV": {
+    "icao": "KARV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airport-data.com/airport/ARV/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Minocqua-Woodruff, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, no tower, with a 5,150 ft asphalt runway and a 3,602 ft secondary runway. FAA NASR shows no Part 139 scheduled carrier. AirNav was down (503), so the research source is Airport-Data, with the FAA cycle as primary."
+  },
+  "KASX": {
+    "icao": "KASX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/John_F._Kennedy_Memorial_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Ashland, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "City and county-owned public-use airport with no tower, a 5,197 ft asphalt runway and a 3,498 ft secondary. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia describes it as public-use general aviation. Sits on Chequamegon Bay near Lake Superior."
+  },
+  "KATW": {
+    "icao": "KATW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Appleton_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Appleton, Wisconsin (Fox Cities)",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with an ATCT and an 8,003 ft concrete runway. FAA NASR lists Part 139 class I scheduled service, and Wikipedia calls it a small hub and the main base of Air Wisconsin regional flying."
+  },
+  "KAUW": {
+    "icao": "KAUW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Wausau_Downtown_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Wausau, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, no tower, with a 5,200 ft asphalt runway and a water runway. FAA NASR shows no Part 139 scheduled carrier. Wikipedia lists a FedEx Feeder operated by CSA Air, which is scheduled cargo, but no passenger airline."
+  },
+  "KCLI": {
+    "icao": "KCLI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Clintonville_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Clintonville, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Public municipal field with no tower, a 4,599 ft asphalt runway and a 3,812 ft secondary. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says scheduled airline flights ended in 1966."
+  },
+  "KCMY": {
+    "icao": "KCMY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airport-data.com/airport/CMY/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Sparta / Fort McCoy, Wisconsin",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists the owner as military (MR) with a joint-use flag, so it is marked military and mixed. It has an ATCT and a 4,697 ft asphalt runway serving Fort McCoy. AirNav was down (503), so the research source is Airport-Data, and the joint-use status comes from the FAA cycle."
+  },
+  "KCWA": {
+    "icao": "KCWA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Central_Wisconsin_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Wausau-Mosinee, Wisconsin",
+    "startingAirportEligible": false,
+    "notes": "Owned by Marathon and Portage counties, with an ATCT and a 7,724 ft concrete runway. FAA NASR lists Part 139 class I scheduled service, and Wikipedia calls it a non-hub primary commercial service airport."
+  },
+  "KEAU": {
+    "icao": "KEAU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Chippewa_Valley_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Eau Claire, Wisconsin",
+    "startingAirportEligible": false,
+    "notes": "Owned by Eau Claire County, with an ATCT and an 8,101 ft concrete runway. FAA NASR lists Part 139 class I scheduled service, and Wikipedia lists scheduled United Express flights to Chicago O'Hare and Sun Country service to Minneapolis."
+  },
+  "KEGV": {
+    "icao": "KEGV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Eagle_River_Union_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Eagle River, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, no tower, with a 5,000 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says scheduled commercial operations are under 1% of traffic, which is not a passenger airline."
+  },
+  "KENW": {
+    "icao": "KENW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Kenosha_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Kenosha, Wisconsin (Chicago area)",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with an ATCT and a 6,600 ft concrete runway. Wikipedia says it is a general aviation facility with no scheduled passenger service, and FAA NASR shows no Part 139 scheduled carrier. It sits on Lake Michigan within the Chicago orbit."
+  },
+  "KETB": {
+    "icao": "KETB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/West_Bend_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "West Bend, Wisconsin (Milwaukee area)",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, no tower, with a 4,494 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says it is about 65% general aviation with a fixed-base operator on field."
+  },
+  "KFLD": {
+    "icao": "KFLD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Fond_du_Lac_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Fond du Lac, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, no tower, with a 5,941 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says about 95% of traffic is general aviation."
+  },
+  "KGRB": {
+    "icao": "KGRB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Green_Bay_Austin_Straubel_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Green Bay, Wisconsin",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with an ATCT and an 8,700 ft concrete runway. FAA NASR lists Part 139 class I scheduled service, and Wikipedia calls it a non-hub primary commercial service airport, fourth busiest of eight in Wisconsin. Scheduled cargo was not verified, so cargo is false."
+  },
+  "KGTG": {
+    "icao": "KGTG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Grantsburg_Municipal_Airport"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Grantsburg, Wisconsin",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Village of Grantsburg, with 1,620 operations a year, 93% general aviation. Its longest paved runway is 2,999 ft, just under the 3,000 ft minimum (the other is turf), so it is a tiny airstrip."
+  },
+  "KHYR": {
+    "icao": "KHYR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Sawyer_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Hayward, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, no tower, with a 5,003 ft asphalt runway and a short turf runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says about 82% of traffic is general aviation."
+  },
+  "KISW": {
+    "icao": "KISW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Alexander_Field_South_Wood_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Wisconsin Rapids, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Owned by the cities of Wisconsin Rapids and Nekoosa plus two local governments, open to the public, with a 5,500 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says about 91% of traffic is general aviation."
+  },
+  "KJVL": {
+    "icao": "KJVL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Southern_Wisconsin_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Janesville, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Owned by Rock County, with an ATCT and a 7,302 ft concrete runway. FAA NASR lists Part 139 class IV with carrier code U (unscheduled), and Wikipedia says it has no scheduled commercial passenger service, so it is not counted as commercial."
+  },
+  "KLNR": {
+    "icao": "KLNR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Tri-County_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Lone Rock, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Owned by Sauk, Iowa and Richland counties, open to the public, with a 5,000 ft asphalt runway and a 1,850 ft secondary. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says about 96% of traffic is general aviation. The town is small, so demand is thin; this is a marginal eligibility call."
+  },
+  "KLSE": {
+    "icao": "KLSE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/La_Crosse_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "La Crosse, Wisconsin-Minnesota",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with an ATCT and an 8,742 ft concrete runway. FAA NASR lists Part 139 class I scheduled service, and Wikipedia calls it the closest scheduled airline airport to Fort McCoy and a non-hub primary commercial service airport."
+  },
+  "KMDZ": {
+    "icao": "KMDZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Taylor_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Medford, Wisconsin",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, no tower, with a 6,000 ft asphalt runway and a 4,435 ft secondary. FAA NASR shows no Part 139 scheduled carrier, and the Wikipedia page describes general aviation use only."
+  }
+}
