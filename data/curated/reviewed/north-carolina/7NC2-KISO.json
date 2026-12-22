@@ -1,0 +1,365 @@
+{
+  "7NC2": {
+    "icao": "7NC2",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Pine_Island_Airport"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Corolla, NC (Outer Banks)",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia says Pine Island Airport is owned by Turnpike Properties, has one 3,450 ft asphalt runway, and is for private use only with overnight parking. The FAA ID is 7NC2 and the IATA code is DUF.",
+    "excludedReason": "Privately owned airstrip for private use only; access requires the airport manager's permission.",
+    "runwayClass": "small"
+  },
+  "KAVL": {
+    "icao": "KAVL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Asheville_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "suburban",
+    "marketArea": "Asheville, NC",
+    "startingAirportEligible": false,
+    "notes": "Owned by the City of Asheville and run by the Asheville Regional Airport Authority, with an 8,002 ft asphalt runway and a control tower. Wikipedia lists American, Delta, United and Allegiant scheduled service and about 2.24 million passengers in 2025, which is small-hub traffic, so a tiny aircraft could not plausibly start service here."
+  },
+  "KCLT": {
+    "icao": "KCLT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Charlotte_Douglas_International_Airport"
+    ],
+    "airportScale": "major",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Charlotte, NC",
+    "startingAirportEligible": false,
+    "notes": "Charlotte Douglas is a large hub with runways up to 10,000 ft and international service (Wikipedia lists Toronto, London, Frankfurt, Munich, Cancun and Nassau). Its lead describes it as the primary airport for commercial and military use, so it is treated as joint-use. Wikipedia reports 224,905 tons of cargo, so cargo is marked relevant."
+  },
+  "KCTZ": {
+    "icao": "KCTZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Clinton%E2%80%93Sampson_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Clinton, NC (Sampson County)",
+    "startingAirportEligible": true,
+    "notes": "Owned by Sampson County and the City of Clinton, with a 5,002 ft asphalt runway and general aviation traffic. Wikipedia lists no scheduled airline service. Its military share is in the operations counts only, not a tenant."
+  },
+  "KECG": {
+    "icao": "KECG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Elizabeth_City_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Elizabeth City, NC",
+    "startingAirportEligible": false,
+    "notes": "A joint civil-military field: Wikipedia calls it a joint civil-military public and military use airport with a U.S. Coast Guard air station, and its owner is listed as the Coast Guard. Runways are 7,219 ft and 4,518 ft, and no scheduled airline service is listed, so it is not a starting airport."
+  },
+  "KEDE": {
+    "icao": "KEDE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Northeastern_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Edenton, NC (Chowan County)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Town of Edenton, with a 6,001 ft asphalt runway and general aviation traffic. Wikipedia says it was built in WWII as a Navy and Marine air station but is now a public civil field with no scheduled service."
+  },
+  "KEWN": {
+    "icao": "KEWN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Coastal_Carolina_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "New Bern, NC",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia lists scheduled American Eagle service to Charlotte and Breeze Airways flights, including Hartford and Orlando. It has a 6,453 ft runway and is not a tiny-start opportunity."
+  },
+  "KFAY": {
+    "icao": "KFAY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Fayetteville_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Fayetteville, NC",
+    "startingAirportEligible": false,
+    "notes": "Owned by the City of Fayetteville, with a 7,709 ft asphalt runway. Wikipedia lists scheduled American Eagle service to Charlotte and Delta Connection service to Atlanta, so it is a regional carrier airport and not a starting point."
+  },
+  "KFBG": {
+    "icao": "KFBG",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Simmons_Army_Airfield"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Fort Bragg / Fayetteville, NC",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia lists Simmons Army Airfield as a military use airport owned by the U.S. Army, supporting the XVIII Airborne Corps and the 82nd Airborne Division. Its runway is 4,650 ft asphalt, and AirNav's public-use label does not override the military rule.",
+    "excludedReason": "Military Army airfield on Fort Bragg; civilian use only by prior permission.",
+    "runwayClass": "small"
+  },
+  "KFFA": {
+    "icao": "KFFA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/First_Flight_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Kill Devil Hills, NC (Outer Banks)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the U.S. National Park Service and open to the public, with a 3,000 ft asphalt runway and about 103 operations a day, nearly all general aviation. Wikipedia lists no scheduled airline service."
+  },
+  "KGSB": {
+    "icao": "KGSB",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Seymour_Johnson_Air_Force_Base"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Goldsboro, NC",
+    "startingAirportEligible": false,
+    "notes": "Seymour Johnson Air Force Base is a USAF base in Goldsboro, NC. AirNav's public-use label does not override the military rule. Wikipedia does not give the runway length in its infobox, so runwayClass is left out.",
+    "excludedReason": "Air Force base; civilian use only by prior permission."
+  },
+  "KGSO": {
+    "icao": "KGSO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Piedmont_Triad_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Greensboro / Winston-Salem / High Point, NC (Piedmont Triad)",
+    "startingAirportEligible": false,
+    "notes": "Piedmont Triad is a regional airport with 9,000 ft and 10,001 ft runways. Wikipedia lists American, Allegiant and other scheduled passenger service and a FedEx Express mid-Atlantic hub, so cargo is marked relevant. Its scheduled service is domestic only."
+  },
+  "KHFF": {
+    "icao": "KHFF",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Camp_Mackall"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Camp Mackall / Southern Pines, NC",
+    "startingAirportEligible": false,
+    "notes": "Mackall Army Air Field is part of Camp Mackall, an active Army training facility and a subinstallation of Fort Bragg. Wikipedia lists a 5,529 ft concrete runway. The military rule applies even though AirNav may show a public-use label.",
+    "excludedReason": "Army airfield on Camp Mackall; civilian use only by prior permission.",
+    "runwayClass": "medium"
+  },
+  "KHKY": {
+    "icao": "KHKY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Hickory_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Hickory, NC",
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Hickory, with a 6,401 ft asphalt runway and about 82 operations a day, mostly general aviation and air taxi. Wikipedia describes the Delta jet service as ended in 2005, and its operations counts show under 1% commercial."
+  },
+  "KHSE": {
+    "icao": "KHSE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Billy_Mitchell_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "marketArea": "Hatteras, NC (Hatteras Island)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the National Park Service inside Cape Hatteras National Seashore, with a 3,002 ft asphalt runway and about 25 operations a day, 97% general aviation. Wikipedia lists no scheduled service."
+  },
+  "KILM": {
+    "icao": "KILM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Wilmington_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Wilmington, NC",
+    "startingAirportEligible": false,
+    "notes": "Owned by New Hanover County and run by the Wilmington Airport Authority, with an 8,016 ft runway and scheduled American Eagle and other service. Wikipedia lists only domestic destinations in its airline section, and the 2024 Caribbean item is a news headline about Avelo, not a confirmed route from ILM."
+  },
+  "KINT": {
+    "icao": "KINT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Smith_Reynolds_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Winston-Salem, NC",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Airport Commission of Forsyth County, with a 6,655 ft runway and general aviation traffic. Wikipedia says it has no scheduled passenger service, which is handled by Piedmont Triad in Greensboro."
+  },
+  "KISO": {
+    "icao": "KISO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Kinston_Regional_Jetport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Kinston, NC (Lenoir County)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the North Carolina Global TransPark Authority, with one 11,500 ft runway, mostly general aviation. Wikipedia lists scheduled FedEx Express cargo service but no passenger airlines since about 2000, so cargo is marked relevant and the field is a starting candidate."
+  }
+}
