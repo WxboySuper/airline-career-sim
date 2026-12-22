@@ -1,0 +1,23 @@
+data/curated/reviewed/louisiana/65LA-KSHV.json
+  s_12f9c1f5d36da8::t_294fc346a5249c 1-488
+data/curated/reviewed/mississippi/KVKS-KVKS.json
+  s_12f9c1f5d36da8::t_f14f9d24f4c02f 1-22
+data/curated/reviewed/oklahoma/K80F-KADH.json
+  s_12f9c1f5d36da8::t_3f2905326f6ba6 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "86a242b06c46328217e4f0b13d980750c1c3ef15",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
