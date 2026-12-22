@@ -1,0 +1,68 @@
+{
+  "38WA": {
+    "icao": "38WA",
+    "curationStatus": "excluded",
+    "excludedReason": "Private use only: FAA NASR lists Blakely Island as privately owned with private use (PR), so it is not open to the public.",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Blakely_Island_Airport"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "island",
+    "remoteness": "isolated",
+    "marketArea": "Blakely Island, Washington",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR: private ownership and private use, with a 2,200 x 40 ft asphalt runway (01/19). Not a public airport, so it is excluded."
+  },
+  "K3W7": {
+    "icao": "K3W7",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Electric_City,_Washington"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Electric City / Grand Coulee Dam, Washington",
+    "startingAirportEligible": false,
+    "notes": "OurAirports lists a 4,199 ft asphalt runway, no scheduled service and a WSDOT state-airport link, so it is a public general-aviation field. It sits in the arid Columbia Basin near Grand Coulee Dam, but the town is small and has no demand evidence for scheduled air service. Its Wikipedia article is missing, so the town article was the only place read."
+  },
+  "KALW": {
+    "icao": "KALW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Walla_Walla_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Walla Walla, Washington",
+    "startingAirportEligible": false,
+    "notes": "Port of Walla Walla owns this public airport, with a 6,527 ft asphalt runway (OurAirports). Its only scheduled service is Alaska Airlines to Seattle, a single route, so it is community-scale. No military tenant today; the Army Air Base ended in 1947."
+  }
+}
