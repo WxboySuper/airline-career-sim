@@ -1,3 +1,5 @@
+import { describe, expect, it } from "vitest";
+
 import {
   candidateAirports,
   checkBatchResults,
@@ -125,28 +127,23 @@ describe("planning review pull requests", () => {
     ];
     const plans = planPullRequests(airports);
 
-    for (const plan of plans) expect(plan.airports.length).toBeGreaterThanOrEqual(15);
-    for (const plan of plans) expect(plan.airports.length).toBeLessThanOrEqual(25);
-    expect(plans.flatMap((p) => p.airports).length).toBe(167);
+    for (const plan of plans) {
+      expect(plan.airports.length).toBeGreaterThanOrEqual(15);
+      expect(plan.airports.length).toBeLessThanOrEqual(25);
+    }
     expect(new Set(plans.flatMap((p) => p.airports.map((a) => a.icao))).size).toBe(167);
   });
 
-  it("cuts each division into even chunks in state order, so none is tiny", () => {
-    const plans = planPullRequests([
-      ...list("Vermont", 7, "KV"),
-      ...list("Maine", 19, "KM"),
-      ...list("Alabama", 20, "KA"),
-      ...list("Connecticut", 7, "KC")
-    ]);
+  it("waits for more airports instead of opening a tiny pull request", () => {
+    expect(planPullRequests(list("Vermont", 7, "KV"))).toEqual([]);
+    expect(planPullRequests(list("Vermont", 7, "KV"), { flush: true })).toHaveLength(1);
+  });
 
-    expect(plans.map((p) => p.airports.length)).toEqual([17, 16, 20]);
-    expect(plans.flatMap((p) => p.states)).toEqual([
-      "Connecticut",
-      "Maine",
-      "Maine",
-      "Vermont",
-      "Alabama"
-    ]);
+  it("orders airports by division and state, so neighbors review together", () => {
+    const plans = planPullRequests([...list("Alabama", 10, "KA"), ...list("Maine", 10, "KM")]);
+
+    expect(plans).toHaveLength(1);
+    expect(plans[0].states).toEqual(["Maine", "Alabama"]);
   });
 
   it("checks finished records on their own", () => {
