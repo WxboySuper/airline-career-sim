@@ -1,27 +1,49 @@
 name: Dev Release
 
-# Every merge to main cuts a prerelease that installed apps update to.
+# Cuts a prerelease from main on a timer, or by hand with "Run workflow". Merges do not cut releases.
+# Change the cron line to release more or less often.
 on:
-  push:
-    branches: [main]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: read
+
+# One dev release at a time, so each one's notes start where the last one ended.
+concurrency:
+  group: dev-release
+  cancel-in-progress: false
 
 jobs:
   version:
     runs-on: ubuntu-latest
     outputs:
       version: ${{ steps.version.outputs.version }}
+      needed: ${{ steps.changes.outputs.needed }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      # A scheduled run with nothing new since the last signed release does nothing.
+      - id: changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases" > releases.json
+          last=$(node scripts/release.mjs newest releases.json || true)
+          needed=true
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ -n "$last" ] && [ "$(git rev-list -n1 "$last")" = "$GITHUB_SHA" ]; then
+            needed=false
+            echo "Nothing new since $last."
+          fi
+          echo "needed=$needed" >> "$GITHUB_OUTPUT"
       - id: version
         run: echo "version=$(node scripts/release.mjs dev-version "$GITHUB_RUN_NUMBER")" >> "$GITHUB_OUTPUT"
 
   build:
     needs: version
+    if: needs.version.outputs.needed == 'true'
     permissions:
       contents: write
     uses: ./.github/workflows/build-app.yml

@@ -110,7 +110,10 @@ jobs:
         run: |
           # Dev builds have no release yet; manual releases already do.
           if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release create "$RELEASE_TAG" --prerelease --target "$GITHUB_SHA" --title "$RELEASE_TAG" --generate-notes
+            # Notes cover only what is new since the last signed release, so releases do not overlap.
+            gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases" > releases.json
+            previous=$(node scripts/release.mjs newest releases.json || true)
+            gh release create "$RELEASE_TAG" --prerelease --target "$GITHUB_SHA" --title "$RELEASE_TAG" --generate-notes ${previous:+--notes-start-tag "$previous"}
           fi
           gh api "repos/$GITHUB_REPOSITORY/releases/tags/$RELEASE_TAG" > release.json
           # A signed build never changes: installed apps may already hold its signature.
