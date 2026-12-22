@@ -1,0 +1,21 @@
+data/curated/reviewed/idaho/KGIC-KU70.json
+  s_12f9c1f5d36da8::t_750594ab1eed2f 1-290
+data/curated/reviewed/montana/K00F-KHLN.json
+  s_12f9c1f5d36da8::t_9a9e5335c98430 1-230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5812fa3684578d12efb739a302d5f4f72dc4eb45",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
