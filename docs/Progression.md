@@ -263,4 +263,20 @@ Pure checks that say whether a partner route can serve a partner contract, and w
 - Flight block checks (times, overlaps, range, runway) stay in `validateScheduledFlight`. Callers still run it for the flight itself.
 - No route list, reliability target, or category order is set. The first partner contract template still has no `partnerAircraftRequirements`, so the aircraft rules are inactive until data sets them.
 
-Not built yet: the acceptance flow, and any UI that shows these results. The 85 reliability target is still a placeholder.
+Not built yet: any UI that shows these results. The 85 reliability target is still a placeholder.
+
+### Act 3 Partner Accept or Decline (game-core)
+
+The player accepts or declines the partner offer through two pure actions in `packages/game-core/src/progression/regionalPartnerDecision.ts`. Nothing else calls them. Operations catch-up and objective reward claims cannot reach them, and a test checks that.
+
+- `acceptRegionalPartnerOffer(save)` records `decision:accept-prairie-crest-offer` in `storyState.majorDecisions` and appends the active partner contract `contract:prairie-crest-first-partner`. The contract's terms come from `firstRegionalPartnerContractTerms`. Its one requirement is a `maintain-reliability` requirement with no target.
+- `declineRegionalPartnerOffer(save)` records `decision:decline-prairie-crest-offer` and creates no contract.
+- Both return a new save and never mutate the input. Both refuse with a structured `RegionalPartnerDecisionError`:
+  - `catalog-missing`: the save predates the Act 3 catalog. The save still loads.
+  - `offer-progress-missing` and `offer-closed`: the trigger record is missing or failed.
+  - `offer-not-open` with `status: "locked"`: the trigger is not available yet. An `open` or `reviewed` offer may be decided.
+  - `offer-already-decided` with the earlier `decision`: a decision is final, so a second accept or decline is refused.
+  - `partner-contract-exists`: the partner contract is already on the save without a recorded decision.
+- Accepting does not change the trigger objective, open or link routes, or assign aircraft. Routes stay unlinked until a route list is set, so `checkPartnerRouteEligibility` passes only for a partner route that names the contract in `relatedContractIds`.
+- Left unset, because the design does not set them: reliability target, penalty type and size, cash and reputation rewards, deadline, route set, and partner aircraft requirements. The contract's `penalties` list stays empty.
+- `getRegionalPartnerOfferPanel` still reports acceptance as unavailable with its original reason. The panel is not wired to these actions yet.
