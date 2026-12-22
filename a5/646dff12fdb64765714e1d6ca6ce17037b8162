@@ -1,0 +1,26 @@
+packages/game-data/src/aircraftCatalog.test.ts
+  s_25ddd21e8cf889::t_e65c169b15e657 33,46-48,72-74,135,170-173
+  s_25ddd21e8cf889::t_095a53db5bbd9a 184-187,192,194-198
+  s_25ddd21e8cf889::t_39338f550574ba 1-32,34-45,49-71,75-134,136-169,174-183,188-191,193,199-200
+packages/game-data/src/aircraftCatalog.ts
+  s_25ddd21e8cf889::t_1c8ac9d2154bfa 1-192
+packages/game-data/src/index.ts
+  s_25ddd21e8cf889::t_af8a09a91a4661 2,5
+  s_25ddd21e8cf889::t_e6882aab963e60 518-523
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a5646dff12fdb64765714e1d6ca6ce17037b8162",
+  "prompts": {},
+  "sessions": {
+    "s_25ddd21e8cf889": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d61d566eaffebS8VM5RDDkS595",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
