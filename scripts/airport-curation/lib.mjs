@@ -129,3 +129,111 @@ export function mergeResults(resultFiles) {
 
 /** Reads a JSON file. */
 export const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
+
+/** Groups of states a researcher reviews together (US Census divisions; Alaska and Hawaii stand apart). */
+export const DIVISIONS = {
+  "New England": [
+    "Connecticut",
+    "Maine",
+    "Massachusetts",
+    "New Hampshire",
+    "Rhode Island",
+    "Vermont"
+  ],
+  "Mid-Atlantic": ["New Jersey", "New York", "Pennsylvania"],
+  "South Atlantic": [
+    "Delaware",
+    "Maryland",
+    "Virginia",
+    "West Virginia",
+    "North Carolina",
+    "South Carolina",
+    "Georgia",
+    "Florida"
+  ],
+  "East South Central": ["Kentucky", "Tennessee", "Alabama", "Mississippi"],
+  "West South Central": ["Arkansas", "Louisiana", "Oklahoma", "Texas"],
+  "East North Central": ["Illinois", "Indiana", "Michigan", "Ohio", "Wisconsin"],
+  "West North Central": [
+    "Iowa",
+    "Kansas",
+    "Minnesota",
+    "Missouri",
+    "Nebraska",
+    "North Dakota",
+    "South Dakota"
+  ],
+  Mountain: ["Arizona", "Colorado", "Idaho", "Montana", "Nevada", "New Mexico", "Utah", "Wyoming"],
+  Pacific: ["California", "Oregon", "Washington", "Hawaii"],
+  Alaska: ["Alaska"]
+};
+
+/**
+ * Plans pull requests of at most `max` airports each, in region and state order.
+ * Each region is cut into even chunks, so no pull request is left tiny.
+ *
+ * @param airports - Researched airports as `{ icao, state }`.
+ * @param max - Largest pull request allowed.
+ * @returns Pull requests as lists of airports, each with the states it covers.
+ */
+export function planPullRequests(airports, max = 25) {
+  const plans = [];
+  for (const states of Object.values(DIVISIONS)) {
+    const inRegion = airports
+      .filter((airport) => states.includes(airport.state))
+      .sort(
+        (a, b) => states.indexOf(a.state) - states.indexOf(b.state) || a.icao.localeCompare(b.icao)
+      );
+    if (inRegion.length === 0) continue;
+    const parts = Math.ceil(inRegion.length / max);
+    const size = Math.ceil(inRegion.length / parts);
+    for (let part = 0; part < parts; part += 1) {
+      const list = inRegion.slice(part * size, (part + 1) * size);
+      plans.push({ airports: list, states: [...new Set(list.map((a) => a.state))] });
+    }
+  }
+  return plans;
+}
+
+/** Checks finished records without needing the batch they came from. */
+export function checkRecords(results) {
+  return Object.entries(results).flatMap(([icao, record]) => checkRecord(icao, record));
+}
+
+/** Lays one pull request's airports out as files: one JSON file per state, named by its ICAO range. */
+export function chunkFiles(plan, results) {
+  return plan.states.map((state) => {
+    const icaos = plan.airports
+      .filter((airport) => airport.state === state)
+      .map((airport) => airport.icao)
+      .sort();
+    const slug = state.toLowerCase().replace(/[^a-z]+/g, "-");
+    return {
+      path: `data/curated/reviewed/${slug}/${icaos[0]}-${icaos[icaos.length - 1]}.json`,
+      records: Object.fromEntries(icaos.map((icao) => [icao, results[icao]]))
+    };
+  });
+}
+
+/** A short line that tells a reviewer why a record needs a second look, or nothing. */
+export function reviewFlag(record) {
+  if (record.curationStatus === "excluded") return `Excluded: ${record.excludedReason}`;
+  if (record.curationStatus === "deferred") return `Deferred: ${record.deferReason}`;
+  if (record.curationStatus === "needs_research") return "Needs research";
+  return "";
+}
+
+/** Markdown table a reviewer can scan instead of opening the files. */
+export function reviewTable(plan, results) {
+  const rows = plan.airports.map((airport) => {
+    const record = results[airport.icao];
+    const service = record.hasCommercialService ? "yes" : "no";
+    const note = reviewFlag(record) || (record.notes ?? "").slice(0, 90);
+    return `| ${airport.icao} | ${airport.name} (${airport.city}, ${airport.state}) | ${record.curationStatus} | ${record.airportScale ?? "-"} | ${record.runwayClass ?? "-"} | ${service} | ${record.startingAirportEligible ? "start" : ""} | ${note.replace(/\|/g, "/")} |`;
+  });
+  return [
+    "| Code | Airport | Status | Scale | Runway | Airline service | Start | Note |",
+    "| --- | --- | --- | --- | --- | --- | --- | --- |",
+    ...rows
+  ].join("\n");
+}
