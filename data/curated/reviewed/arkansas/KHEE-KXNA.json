@@ -1,0 +1,355 @@
+{
+  "KHEE": {
+    "icao": "KHEE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KHEE"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Helena-West Helena, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a 5,001 ft asphalt runway and a 3,011 ft secondary runway, with fuel and no tower. No airline service is listed."
+  },
+  "KHKA": {
+    "icao": "KHKA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KHKA"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Blytheville, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a 5,002 ft asphalt runway in fair condition and fuel on site. No airline service is listed, and it is a second public field in Blytheville alongside KBYH."
+  },
+  "KHOT": {
+    "icao": "KHOT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KHOT",
+      "https://en.wikipedia.org/wiki/Memorial_Field_Airport",
+      "https://fly.arkansas.gov/hot-springs.html"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Hot Springs, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a city-owned public-use field with a 6,595 ft asphalt runway and a Part 139 class II scheduled-service certificate. Wikipedia lists Southern Airways Express under Essential Air Service with single-engine Cessna 208 Caravan flights to Dallas/Fort Worth and Memphis, a thin commuter service, but the current schedule was not checked with the airline."
+  },
+  "KHRO": {
+    "icao": "KHRO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Boone_County_Regional_Airport",
+      "https://fly.arkansas.gov/harrison.html"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Harrison, Arkansas (Boone County)",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a county-owned public-use field with a 6,161 ft asphalt runway and no tower. Wikipedia lists Southern Airways Express under Essential Air Service, and the state aviation page calls it a commercial service airport, so it is a thin commuter field; the current schedule is not confirmed by an airline source."
+  },
+  "KJBR": {
+    "icao": "KJBR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Jonesboro_Municipal_Airport",
+      "https://fly.arkansas.gov/jonesboro.html"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Jonesboro, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a city-owned public-use field with a 6,200 ft asphalt runway. Wikipedia names Southern Airways Express under Essential Air Service, so it is very thin commuter service; the destinations and frequency were not confirmed with an airline source."
+  },
+  "KLIT": {
+    "icao": "KLIT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Clinton_National_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Little Rock, Arkansas",
+    "startingAirportEligible": false,
+    "notes": "FAA records show a city-owned field with three runways, the longest an 8,273 ft concrete runway, a control tower and a Part 139 class I certificate. Wikipedia lists American, Southwest, Delta, United, Frontier and Allegiant service, says it has no direct international passenger flights, and calls it a joint civil-military airport with Arkansas National Guard use."
+  },
+  "KLRF": {
+    "icao": "KLRF",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "major",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Little Rock, Arkansas (Jacksonville)",
+    "startingAirportEligible": false,
+    "notes": "FAA records list Little Rock Air Force Base as military-owned, with private facility use, a 12,001 ft concrete runway and a control tower. The scale label reflects runway size, not commercial traffic.",
+    "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'open to the public' label does not override this."
+  },
+  "KMPJ": {
+    "icao": "KMPJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Morrilton, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field 8 miles west of Morrilton, with a 5,852 ft asphalt runway and no tower. No airline service appears in the FAA data."
+  },
+  "KMXA": {
+    "icao": "KMXA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Manila, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field with a 4,201 ft asphalt runway in fair condition and no tower. No airline service appears in the FAA data, and the town is small."
+  },
+  "KPBF": {
+    "icao": "KPBF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Pine Bluff, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field named Pine Bluff Regional / Grider Field with a 5,998 ft asphalt runway in excellent condition, fuel on site and no tower. No airline service appears in the FAA data."
+  },
+  "KPGR": {
+    "icao": "KPGR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Paragould, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field with a 4,500 ft asphalt runway and a 2,792 ft turf runway, fuel on site and no tower. No airline service appears in the FAA data."
+  },
+  "KROG": {
+    "icao": "KROG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "suburban",
+    "marketArea": "Rogers, Arkansas (Northwest Arkansas)",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field named Rogers Executive (Carter Field) with a control tower and a 6,011 ft asphalt runway. No airline service appears in the FAA data, and XNA serves the same metro."
+  },
+  "KSGT": {
+    "icao": "KSGT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Stuttgart, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field named Stuttgart Municipal (Carl Humphrey Field) with a 6,015 ft asphalt runway, a 5,002 ft concrete runway and fuel on site. No airline service appears in the FAA data."
+  },
+  "KSLG": {
+    "icao": "KSLG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Siloam Springs, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field named Smith Field with a 5,001 ft asphalt runway and fuel on site, with no tower. No airline service appears in the FAA data."
+  },
+  "KSRC": {
+    "icao": "KSRC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Searcy, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field named Searcy Regional with a 6,008 ft asphalt runway in fair condition and no tower. No airline service appears in the FAA data."
+  },
+  "KTXK": {
+    "icao": "KTXK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Texarkana_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Texarkana, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field with a control tower, a 6,602 ft asphalt runway and a Part 139 class I scheduled-service certificate. Wikipedia says American Eagle flies to Dallas/Fort Worth, and it lists no international service."
+  },
+  "KXNA": {
+    "icao": "KXNA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Northwest_Arkansas_National_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "suburban",
+    "marketArea": "Northwest Arkansas (Fayetteville/Springdale/Rogers)",
+    "startingAirportEligible": false,
+    "notes": "FAA records show a public-use field with a control tower, two parallel concrete runways of 8,801 ft and 8,800 ft and a Part 139 class I certificate. Wikipedia lists American, American Eagle, Delta, Frontier, United, Allegiant and Breeze service with no confirmed nonstop international route, so it is a metro airport for the Northwest Arkansas market."
+  }
+}
