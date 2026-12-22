@@ -934,6 +934,75 @@ export const contractRequirementSchema = z.object({
 });
 export type ContractRequirement = z.infer<typeof contractRequirementSchema>;
 
+/**
+ * Kinds of restriction a partner contract places on the airline. Each one comes from the Act 3
+ * restriction mechanics in `docs/CareerStoryline.md` and `docs/Aircraft.md`.
+ *
+ * Reliability is not a kind here. A partner's reliability demand is a `maintain-reliability`
+ * requirement on `Contract.requirements`, so the existing progress engine tracks it. Penalties
+ * are not kinds here either. They live in `partnerContractPenaltySchema`.
+ */
+export const partnerContractRestrictionKindSchema = z.enum([
+  "route-freedom",
+  "aircraft-control",
+  "aircraft-at-risk",
+  "partner-controlled-opportunities"
+]);
+/** Machine-readable kind of one partner contract restriction. */
+export type PartnerContractRestrictionKind = z.infer<typeof partnerContractRestrictionKindSchema>;
+
+/**
+ * One restriction a partner contract places on the airline, with player-facing wording.
+ * A restriction carries no figures, so every restriction is complete as written.
+ */
+export const partnerContractRestrictionSchema = z
+  .object({
+    kind: partnerContractRestrictionKindSchema,
+    label: z.string().min(3),
+    detail: z.string().min(20)
+  })
+  .strict();
+/** A validated partner contract restriction. */
+export type PartnerContractRestriction = z.infer<typeof partnerContractRestrictionSchema>;
+
+/**
+ * A penalty for missing a partner contract requirement. The design does not set the penalty type
+ * or size yet, so both are optional. An unset field means "not set", never zero.
+ */
+export const partnerContractPenaltySchema = z
+  .object({
+    type: z.enum(["cash", "reputation", "operational-trust"]).optional(),
+    amount: z.number().int().nonnegative().optional(),
+    description: z.string().min(1)
+  })
+  .strict();
+/** A validated partner contract penalty. */
+export type PartnerContractPenalty = z.infer<typeof partnerContractPenaltySchema>;
+
+/**
+ * The partner-specific terms layered on a `partner` contract. Requirements stay on
+ * `Contract.requirements`, so progress tracking works without a second copy. This object holds
+ * only what the requirement list cannot express: restrictions and penalties.
+ *
+ * `partnerId` and `offerId` link the contract to the partner and to the offer it came from.
+ */
+export const partnerContractTermsSchema = z
+  .object({
+    partnerId: brandedIdSchema<"PartnerId">("partner"),
+    offerId: brandedIdSchema<"PartnerOfferId">("offer"),
+    restrictions: z.array(partnerContractRestrictionSchema).min(1),
+    penalties: z.array(partnerContractPenaltySchema).default([])
+  })
+  .strict()
+  .refine(
+    (terms) =>
+      new Set(terms.restrictions.map((restriction) => restriction.kind)).size ===
+      terms.restrictions.length,
+    { message: "Each restriction kind may appear only once.", path: ["restrictions"] }
+  );
+/** A validated partner contract terms object. */
+export type PartnerContractTerms = z.infer<typeof partnerContractTermsSchema>;
+
 export const contractSchema = z.object({
   id: contractIdSchema,
   type: z.enum(["private", "operational", "subsidy", "partner"]),
@@ -973,7 +1042,12 @@ export const contractSchema = z.object({
       minimumReliability: scoreSchema.optional(),
       restrictedToPartnerFlying: z.boolean()
     })
-    .optional()
+    .optional(),
+  /**
+   * Partner restrictions and penalties. Absent on every non-partner contract and on saves written
+   * before partner terms existed, so those saves still load.
+   */
+  partnerTerms: partnerContractTermsSchema.optional()
 });
 export type Contract = z.infer<typeof contractSchema>;
 

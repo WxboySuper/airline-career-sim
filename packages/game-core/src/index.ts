@@ -1001,6 +1001,12 @@ export { findContract, isContractActive, listActiveContracts } from "./contracts
 export { completeContract } from "./contracts/completion";
 export { failContract, failContractAtDeadline } from "./contracts/failure";
 export { evaluateContractDeadlines } from "./contracts/deadlines";
+export { checkPartnerContractTerms, listPartnerTermGaps } from "./contracts/partnerTerms";
+export type {
+  PartnerTermGap,
+  PartnerTermsCheck,
+  PartnerTermsError
+} from "./contracts/partnerTerms";
 export type { ContractDeadlineLapse } from "./contracts/deadlines";
 export type { ContractSettlementError, ContractSettlementResult } from "./contracts/settlement";
 export { updateContractProgressFromOperations } from "./contracts/progress";
