@@ -140,6 +140,19 @@ export type {
   RegionalPartnerTriggerSuccess
 } from "./progression/regionalPartnerTrigger";
 export {
+  REGIONAL_PARTNER_ACCEPTANCE_UNAVAILABLE_REASON,
+  getRegionalPartnerOfferPanel
+} from "./progression/regionalPartnerOffer";
+export type {
+  RegionalPartnerAcceptanceState,
+  RegionalPartnerOfferError,
+  RegionalPartnerOfferPanel,
+  RegionalPartnerOfferPanelFailure,
+  RegionalPartnerOfferPanelResult,
+  RegionalPartnerOfferPanelSuccess,
+  RegionalPartnerOfferStatus
+} from "./progression/regionalPartnerOffer";
+export {
   DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES,
   DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES,
   calculateBlockTimeMinutes,
