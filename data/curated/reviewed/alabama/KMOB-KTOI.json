@@ -1,0 +1,207 @@
+{
+  "KMOB": {
+    "icao": "KMOB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Mobile_Regional_Airport",
+      "https://taketravelinfo.com/airline-options-for-mobile-alabama-delta-american-united-southwest/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Mobile, Alabama",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR: public, 8,502 x 150 ft runway (15/33), tower and ARFF index B. AirNav was down during this run. A July 2026 guide lists American, Delta and United as the scheduled carriers. Wikipedia says the U.S. Coast Guard Aviation Training Center and an Alabama Army National Guard aviation company are based here, so isMilitary is true. Passenger service is planned to move to Mobile International (BFM), with the new terminal now expected in spring 2027."
+  },
+  "KMSL": {
+    "icao": "KMSL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KMSL"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Muscle Shoals, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Colbert and Lauderdale counties public-use field with a 6,694 x 150 ft runway (12/30) and no tower. Contour's Pensacola route is seasonal (May to August in 2026), so no scheduled passenger service is operating in late December; AirNav lists ARFF index A and charter PPR notes."
+  },
+  "KMVC": {
+    "icao": "KMVC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KMVC"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Monroeville, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Monroe County public-use field with a 6,028 x 100 ft asphalt runway (3/21), listed in poor condition, and no tower. AirNav lists no scheduled service, and the field sits 3 miles S of Monroeville, a small town with thin demand, so eligibility is marginal; AirNav names it Monroe County Aeroplex."
+  },
+  "KMXF": {
+    "icao": "KMXF",
+    "curationStatus": "excluded",
+    "excludedReason": "Military: Maxwell Air Force Base, U.S. Air Force owned, civilian use only by prior permission. AirNav's 'private use' label does not change this.",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KMXF"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Montgomery, Alabama",
+    "startingAirportEligible": false,
+    "notes": "U.S. Air Force owned base with a control tower and an 8,008 x 150 ft runway. AirNav lists it as private use, requiring permission before landing, and it is excluded as a military base."
+  },
+  "KNBJ": {
+    "icao": "KNBJ",
+    "curationStatus": "excluded",
+    "excludedReason": "Military: Barin Naval Outlying Field, U.S. Navy owned, civilian use only by prior permission. AirNav's 'private use' label does not change this.",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KNBJ"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Foley, Alabama",
+    "startingAirportEligible": false,
+    "notes": "U.S. Navy owned outlying field with two 5,000 x 150 ft asphalt runways and no tower. AirNav lists it as private use, with PPR for all other aircraft, and it is excluded as a military base. The batch name Barin Nolf Airport refers to this field."
+  },
+  "KOZR": {
+    "icao": "KOZR",
+    "curationStatus": "excluded",
+    "excludedReason": "Military: Cairns Army Air Field at Fort Rucker, Army owned, private use with permission required. Civilian use only by prior permission.",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://airport-data.com/airport/OZR/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Ozark-Daleville, Alabama",
+    "startingAirportEligible": false,
+    "notes": "FAA-derived data lists an Army owned airfield with a control tower and runways of 5,025 x 150 ft (18/36) and 4,546 x 150 ft (6/24), listed as private use. It is excluded as a military base; AirNav was unavailable during review."
+  },
+  "KPLR": {
+    "icao": "KPLR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://airport-data.com/airport/PLR/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Pell City, Alabama",
+    "startingAirportEligible": true,
+    "notes": "St. Clair County Airport Authority public-use field with a 5,001 x 80 ft asphalt runway (3/21) and no tower. FAA-derived data lists fuel and FBO services and no scheduled airline service; the field sits 3 miles SE of Pell City. AirNav was unavailable during review."
+  },
+  "KSEM": {
+    "icao": "KSEM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://airport-data.com/airport/SEM/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Selma, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Craig Field Airport and Industrial Authority public-use field with a control tower and an 8,014 x 150 ft runway (15/33). FAA-derived data lists no military ownership; the former Craig AFB closed in 1977, and no scheduled service is listed. AirNav was unavailable during review."
+  },
+  "KTCL": {
+    "icao": "KTCL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://airport-data.com/airport/TCL/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Tuscaloosa, Alabama",
+    "startingAirportEligible": true,
+    "notes": "City of Tuscaloosa public-use field with a control tower and a 6,498 x 150 ft runway (4/22). FAA-derived data lists charter and cargo handling but no scheduled passenger service; Aerocorner's claim of 12 airlines conflicts with every other source and is not used. AirNav was unavailable during review."
+  },
+  "KTOI": {
+    "icao": "KTOI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://airport-data.com/airport/TOI/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Troy, Alabama",
+    "startingAirportEligible": true,
+    "notes": "City of Troy public-use field with a control tower and a 6,197 x 100 ft asphalt runway (7/25). FAA-derived data lists charter and instrument services and no scheduled service; the field sits 4 miles NW of Troy. AirNav was unavailable during review."
+  }
+}
