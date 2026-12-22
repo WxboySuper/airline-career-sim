@@ -1,0 +1,86 @@
+{
+  "KAIZ": {
+    "icao": "KAIZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lee_C._Fine_Memorial_Airport",
+      "https://ourairports.com/airports/KAIZ/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Lake of the Ozarks (Osage Beach)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the city of Osage Beach and open to the public, inside Lake of the Ozarks State Park, with a 6,497 ft asphalt runway (OurAirports runway data). OurAirports and Wikipedia show no scheduled airline service. Single-source for the runway length: OurAirports only."
+  },
+  "KBBG": {
+    "icao": "KBBG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Branson_Airport",
+      "https://ourairports.com/airports/KBBG/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Branson, Missouri",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by Taney County, with a 7,140 ft concrete runway. Wikipedia says no scheduled passenger service as of 2025, after Sun Country's 2009 start ended. Conflict: OurAirports flags airline service as yes (likely stale), so I chose Wikipedia's dated statement and recorded no commercial service."
+  },
+  "KBUM": {
+    "icao": "KBUM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Butler_Memorial_Airport",
+      "https://ourairports.com/airports/KBUM/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Butler, Missouri",
+    "startingAirportEligible": true,
+    "notes": "City-owned public-use airport two nautical miles from Butler, with a 3,999 ft asphalt runway (OurAirports). Wikipedia calls it city-owned and public-use, and OurAirports shows no airline service."
+  },
+  "KCGI": {
+    "icao": "KCGI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Cape_Girardeau_Regional_Airport",
+      "https://ourairports.com/airports/KCGI/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Cape Girardeau, Missouri",
+    "startingAirportEligible": false,
+    "notes": "City-owned public-use airport with scheduled Contour Airlines service under Essential Air Service to Chicago O'Hare and Dallas/Fort Worth, and a 6,500 ft concrete runway. Wikipedia says 1% of 2018 operations were military, but there is no joint-use tenant, so isMilitary stays false."
+  }
+}
