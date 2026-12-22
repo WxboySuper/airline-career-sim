@@ -1,0 +1,1322 @@
+{
+  "id": "save:legacy-kalo",
+  "userId": "user:legacy-fixture",
+  "founderProfile": {
+    "id": "founder:pat-founder",
+    "name": "Pat Founder",
+    "reputationModifier": 0,
+    "financeModifier": 0
+  },
+  "airline": {
+    "id": "airline:legacy-regional-air",
+    "name": "Legacy Regional Air",
+    "shortName": "Legacy Regional",
+    "callsign": "LEGACY REGIONAL",
+    "code": "LRA",
+    "founderName": "Pat Founder",
+    "foundedAt": "2026-01-01T00:00:00.000Z",
+    "homeAirportId": "airport:kalo",
+    "primaryMarketArea": "Iowa community airports",
+    "brandingSeed": "legacy-regional-air:pat-founder:airport:kalo",
+    "status": "active",
+    "currentPhase": "founder-operator",
+    "cash": 125000,
+    "reputation": 5,
+    "credibility": 4,
+    "reliability": 100,
+    "operationalTrust": 3,
+    "difficulty": "standard",
+    "simulationPaceId": "standard",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "lastSimulatedAt": "2026-01-01T00:00:00.000Z",
+    "featureUnlocks": [
+      "unlock:basic-dashboard",
+      "unlock:inbox",
+      "unlock:simplified-route-planning",
+      "unlock:simplified-schedule-board",
+      "unlock:pause-resume-controls"
+    ],
+    "activeTrackedObjectiveId": "objective:choose-first-route",
+    "aircraftIds": [
+      "aircraft:legacy-kalo"
+    ],
+    "routeIds": [],
+    "contractIds": [],
+    "objectiveProgressIds": [
+      "objective-progress:choose-first-route",
+      "objective-progress:build-first-schedule",
+      "objective-progress:run-first-operating-period",
+      "objective-progress:review-first-report",
+      "objective-progress:make-it-repeatable",
+      "objective-progress:let-schedule-run",
+      "objective-progress:take-work-where-you-can-get-it",
+      "objective-progress:watch-the-numbers",
+      "objective-progress:keep-aircraft-healthy",
+      "objective-progress:prove-scheduled-reliability",
+      "objective-progress:apply-for-scheduled-commuter-status"
+    ]
+  },
+  "simulationConfig": {
+    "simulationPaceId": "standard",
+    "difficulty": "standard",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "lastPlayedAt": "2026-01-01T00:00:00.000Z",
+    "currentGameTime": "2026-01-01T00:00:00.000Z",
+    "paused": true
+  },
+  "currentGameTime": "2026-01-01T00:00:00.000Z",
+  "lastSimulatedAt": "2026-01-01T00:00:00.000Z",
+  "simulationPace": {
+    "id": "standard",
+    "displayName": "Standard",
+    "realMinutesPerGameDay": 60,
+    "catchUpEnabled": true,
+    "catchUpCapGameDays": 7
+  },
+  "financeState": {
+    "currentCash": 125000,
+    "startingLoanBalance": 0,
+    "recurringObligations": [
+      {
+        "id": "obligation:maintenance-reserve",
+        "label": "Maintenance reserve",
+        "amount": 15000,
+        "cadence": "monthly"
+      },
+      {
+        "id": "obligation:overhead",
+        "label": "Operations overhead",
+        "amount": 5000,
+        "cadence": "monthly"
+      }
+    ],
+    "maintenanceReserve": 15000,
+    "transactionHistory": []
+  },
+  "knownAirportIds": [
+    "airport:kalo",
+    "airport:kmcw"
+  ],
+  "unlockedAirportIds": [
+    "airport:kalo",
+    "airport:kmcw"
+  ],
+  "airports": [
+    {
+      "icao": "KALO",
+      "iata": "ALO",
+      "name": "Waterloo Regional Airport",
+      "city": "Waterloo",
+      "state": "IA",
+      "country": "United States",
+      "elevationFeet": 873,
+      "latitude": 42.5571,
+      "longitude": -92.4003,
+      "timezone": "America/Chicago",
+      "id": "airport:kalo",
+      "airportClass": "community",
+      "startingAirportEligible": true,
+      "localDemandRating": 42,
+      "businessDemandRating": 32,
+      "leisureDemandRating": 28,
+      "hubPotential": 18,
+      "gateCapacity": 2,
+      "slotPressure": 10,
+      "feeLevel": 18,
+      "commercialViability": 44,
+      "runwayClass": "short",
+      "partnerPresence": 8,
+      "competitorPresence": 22,
+      "region": "Midwest",
+      "marketGroup": "Iowa community airports",
+      "notes": "Sample/stub curated airport: small enough for the founder story with nearby commuter markets.",
+      "manualOverrides": [
+        "starting-airport-eligible"
+      ]
+    },
+    {
+      "icao": "KMCW",
+      "iata": "MCW",
+      "name": "Mason City Municipal Airport",
+      "city": "Mason City",
+      "state": "IA",
+      "country": "United States",
+      "elevationFeet": 1214,
+      "latitude": 43.1578,
+      "longitude": -93.3313,
+      "timezone": "America/Chicago",
+      "id": "airport:kmcw",
+      "airportClass": "community",
+      "startingAirportEligible": true,
+      "localDemandRating": 34,
+      "businessDemandRating": 24,
+      "leisureDemandRating": 30,
+      "hubPotential": 12,
+      "gateCapacity": 1,
+      "slotPressure": 5,
+      "feeLevel": 16,
+      "commercialViability": 36,
+      "runwayClass": "short",
+      "partnerPresence": 4,
+      "competitorPresence": 16,
+      "region": "Midwest",
+      "marketGroup": "Iowa community airports",
+      "notes": "Sample/stub curated airport: thin early route target for simple founder operations.",
+      "manualOverrides": []
+    }
+  ],
+  "aircraftManufacturers": [
+    {
+      "id": "manufacturer:aster",
+      "name": "Aster Aviation",
+      "designPhilosophy": "Affordable, simple aircraft that help cash-starved founders get flying early.",
+      "strengthTags": [
+        "low-purchase-price",
+        "simple-systems",
+        "good-used-availability"
+      ],
+      "weaknessTags": [
+        "lower-comfort",
+        "higher-condition-risk",
+        "modest-support"
+      ],
+      "supportQuality": 58,
+      "typicalCostProfile": "budget",
+      "typicalReliabilityProfile": "fragile"
+    },
+    {
+      "id": "manufacturer:kestrel",
+      "name": "Kestrel Aircraft Works",
+      "designPhilosophy": "Rugged aircraft for small airports, conservative operators, and difficult early routes.",
+      "strengthTags": [
+        "rugged",
+        "short-field",
+        "strong-reliability"
+      ],
+      "weaknessTags": [
+        "slower",
+        "higher-upfront-cost",
+        "plain-cabins"
+      ],
+      "supportQuality": 72,
+      "typicalCostProfile": "balanced",
+      "typicalReliabilityProfile": "rugged"
+    },
+    {
+      "id": "manufacturer:hawthorne",
+      "name": "Hawthorne Aeronautics",
+      "designPhilosophy": "Polished regional aircraft with strong passenger appeal and partner-airline credibility.",
+      "strengthTags": [
+        "comfort",
+        "partner-ready",
+        "support-network"
+      ],
+      "weaknessTags": [
+        "premium-pricing",
+        "higher-lease-pressure"
+      ],
+      "supportQuality": 84,
+      "typicalCostProfile": "premium",
+      "typicalReliabilityProfile": "standard"
+    },
+    {
+      "id": "manufacturer:vela",
+      "name": "Vela Aerospace",
+      "designPhilosophy": "Modern efficient aircraft with good range and operating economics, but newer support risks.",
+      "strengthTags": [
+        "efficient",
+        "longer-range",
+        "modern-cabins"
+      ],
+      "weaknessTags": [
+        "delivery-waits",
+        "newer-support-network"
+      ],
+      "supportQuality": 68,
+      "typicalCostProfile": "balanced",
+      "typicalReliabilityProfile": "standard"
+    }
+  ],
+  "aircraftTypes": [
+    {
+      "id": "aircraft-type:aster-a8-courier",
+      "manufacturerId": "manufacturer:aster",
+      "name": "Aster A-8 Courier",
+      "modelCode": "A-8",
+      "category": "founder",
+      "family": "Aster light utility",
+      "capacity": 8,
+      "rangeNm": 320,
+      "cruiseSpeedKtas": 155,
+      "fuelBurnRating": 68,
+      "operatingCostRating": 78,
+      "maintenanceCostRating": 62,
+      "reliabilityRating": 55,
+      "comfortRating": 32,
+      "cargoStorageRating": 38,
+      "airportRunwayRequirement": "short",
+      "turnTimeMinutes": 25,
+      "purchasePrice": 420000,
+      "monthlyLeasePrice": 8500,
+      "deliveryTimeDays": 0,
+      "partnerCompatibility": "none",
+      "act1Allowed": true,
+      "starterAircraft": true,
+      "starterProfile": {
+        "ageYears": 12,
+        "flightHours": 3200,
+        "cycles": 1850,
+        "condition": 78,
+        "cabinCondition": 62,
+        "reliabilityModifier": -5
+      },
+      "notes": "Cheap starter aircraft with little room for mistakes."
+    },
+    {
+      "id": "aircraft-type:kestrel-k10-trail",
+      "manufacturerId": "manufacturer:kestrel",
+      "name": "Kestrel K-10 Trail",
+      "modelCode": "K-10",
+      "category": "founder",
+      "family": "Kestrel trail",
+      "capacity": 10,
+      "rangeNm": 360,
+      "cruiseSpeedKtas": 145,
+      "fuelBurnRating": 62,
+      "operatingCostRating": 70,
+      "maintenanceCostRating": 66,
+      "reliabilityRating": 70,
+      "comfortRating": 40,
+      "cargoStorageRating": 48,
+      "airportRunwayRequirement": "short",
+      "turnTimeMinutes": 30,
+      "purchasePrice": 560000,
+      "monthlyLeasePrice": 11200,
+      "deliveryTimeDays": 0,
+      "partnerCompatibility": "eligible",
+      "act1Allowed": true,
+      "starterAircraft": true,
+      "starterProfile": {
+        "ageYears": 8,
+        "flightHours": 2400,
+        "cycles": 1500,
+        "condition": 86,
+        "cabinCondition": 72,
+        "reliabilityModifier": 2
+      },
+      "notes": "More expensive starter aircraft with rugged airport performance."
+    },
+    {
+      "id": "aircraft-type:aster-a19-commuter",
+      "manufacturerId": "manufacturer:aster",
+      "name": "Aster A-19 Commuter",
+      "modelCode": "A-19",
+      "category": "commuter",
+      "family": "Aster commuter",
+      "capacity": 19,
+      "rangeNm": 430,
+      "cruiseSpeedKtas": 178,
+      "fuelBurnRating": 66,
+      "operatingCostRating": 74,
+      "maintenanceCostRating": 58,
+      "reliabilityRating": 58,
+      "comfortRating": 42,
+      "cargoStorageRating": 44,
+      "airportRunwayRequirement": "standard",
+      "turnTimeMinutes": 32,
+      "purchasePrice": 1280000,
+      "monthlyLeasePrice": 24500,
+      "deliveryTimeDays": 35,
+      "partnerCompatibility": "eligible",
+      "act1Allowed": true,
+      "starterAircraft": false,
+      "notes": "Low-cost step into scheduled commuter service."
+    },
+    {
+      "id": "aircraft-type:kestrel-k19-harbor",
+      "manufacturerId": "manufacturer:kestrel",
+      "name": "Kestrel K-19 Harbor",
+      "modelCode": "K-19",
+      "category": "commuter",
+      "family": "Kestrel harbor",
+      "capacity": 19,
+      "rangeNm": 390,
+      "cruiseSpeedKtas": 168,
+      "fuelBurnRating": 61,
+      "operatingCostRating": 68,
+      "maintenanceCostRating": 70,
+      "reliabilityRating": 74,
+      "comfortRating": 45,
+      "cargoStorageRating": 56,
+      "airportRunwayRequirement": "short",
+      "turnTimeMinutes": 34,
+      "purchasePrice": 1520000,
+      "monthlyLeasePrice": 28600,
+      "deliveryTimeDays": 42,
+      "partnerCompatibility": "eligible",
+      "act1Allowed": true,
+      "starterAircraft": false,
+      "notes": "Rugged commuter aircraft for thin routes and rougher airports."
+    },
+    {
+      "id": "aircraft-type:kestrel-k32-range",
+      "manufacturerId": "manufacturer:kestrel",
+      "name": "Kestrel K-32 Range",
+      "modelCode": "K-32",
+      "category": "small-regional-turboprop",
+      "family": "Kestrel range",
+      "capacity": 32,
+      "rangeNm": 610,
+      "cruiseSpeedKtas": 220,
+      "fuelBurnRating": 63,
+      "operatingCostRating": 66,
+      "maintenanceCostRating": 72,
+      "reliabilityRating": 76,
+      "comfortRating": 52,
+      "cargoStorageRating": 60,
+      "airportRunwayRequirement": "standard",
+      "turnTimeMinutes": 38,
+      "purchasePrice": 4200000,
+      "monthlyLeasePrice": 76000,
+      "deliveryTimeDays": 70,
+      "partnerCompatibility": "preferred",
+      "act1Allowed": false,
+      "starterAircraft": false,
+      "notes": "Dependable small turboprop with enough range for early regional growth."
+    },
+    {
+      "id": "aircraft-type:vela-v34-nova",
+      "manufacturerId": "manufacturer:vela",
+      "name": "Vela V-34 Nova",
+      "modelCode": "V-34",
+      "category": "small-regional-turboprop",
+      "family": "Vela Nova",
+      "capacity": 34,
+      "rangeNm": 690,
+      "cruiseSpeedKtas": 238,
+      "fuelBurnRating": 74,
+      "operatingCostRating": 72,
+      "maintenanceCostRating": 62,
+      "reliabilityRating": 68,
+      "comfortRating": 58,
+      "cargoStorageRating": 52,
+      "airportRunwayRequirement": "regional",
+      "turnTimeMinutes": 36,
+      "purchasePrice": 4650000,
+      "monthlyLeasePrice": 82000,
+      "deliveryTimeDays": 95,
+      "partnerCompatibility": "preferred",
+      "act1Allowed": false,
+      "starterAircraft": false,
+      "notes": "Efficient and modern, but less forgiving at constrained airports."
+    },
+    {
+      "id": "aircraft-type:kestrel-k52-mesa",
+      "manufacturerId": "manufacturer:kestrel",
+      "name": "Kestrel K-52 Mesa",
+      "modelCode": "K-52",
+      "category": "large-regional-turboprop",
+      "family": "Kestrel mesa",
+      "capacity": 52,
+      "rangeNm": 760,
+      "cruiseSpeedKtas": 252,
+      "fuelBurnRating": 64,
+      "operatingCostRating": 65,
+      "maintenanceCostRating": 73,
+      "reliabilityRating": 78,
+      "comfortRating": 56,
+      "cargoStorageRating": 66,
+      "airportRunwayRequirement": "regional",
+      "turnTimeMinutes": 42,
+      "purchasePrice": 8500000,
+      "monthlyLeasePrice": 142000,
+      "deliveryTimeDays": 110,
+      "partnerCompatibility": "preferred",
+      "act1Allowed": false,
+      "starterAircraft": false,
+      "notes": "Workhorse feeder turboprop with strong reliability and cargo room."
+    },
+    {
+      "id": "aircraft-type:hawthorne-h56-connector",
+      "manufacturerId": "manufacturer:hawthorne",
+      "name": "Hawthorne H-56 Connector",
+      "modelCode": "H-56",
+      "category": "large-regional-turboprop",
+      "family": "Hawthorne Connector",
+      "capacity": 56,
+      "rangeNm": 720,
+      "cruiseSpeedKtas": 266,
+      "fuelBurnRating": 58,
+      "operatingCostRating": 57,
+      "maintenanceCostRating": 68,
+      "reliabilityRating": 72,
+      "comfortRating": 70,
+      "cargoStorageRating": 54,
+      "airportRunwayRequirement": "regional",
+      "turnTimeMinutes": 40,
+      "purchasePrice": 9700000,
+      "monthlyLeasePrice": 166000,
+      "deliveryTimeDays": 125,
+      "partnerCompatibility": "preferred",
+      "act1Allowed": false,
+      "starterAircraft": false,
+      "notes": "More comfortable partner-facing turboprop with higher cost pressure."
+    },
+    {
+      "id": "aircraft-type:aster-aj44-swift",
+      "manufacturerId": "manufacturer:aster",
+      "name": "Aster AJ-44 Swift",
+      "modelCode": "AJ-44",
+      "category": "small-regional-jet",
+      "family": "Aster Swift",
+      "capacity": 44,
+      "rangeNm": 980,
+      "cruiseSpeedKtas": 420,
+      "fuelBurnRating": 46,
+      "operatingCostRating": 50,
+      "maintenanceCostRating": 52,
+      "reliabilityRating": 60,
+      "comfortRating": 60,
+      "cargoStorageRating": 40,
+      "airportRunwayRequirement": "regional",
+      "turnTimeMinutes": 44,
+      "purchasePrice": 12300000,
+      "monthlyLeasePrice": 214000,
+      "deliveryTimeDays": 150,
+      "partnerCompatibility": "eligible",
+      "act1Allowed": false,
+      "starterAircraft": false,
+      "notes": "Lower-cost regional jet that trades polish for earlier jet access."
+    },
+    {
+      "id": "aircraft-type:hawthorne-hj48-link",
+      "manufacturerId": "manufacturer:hawthorne",
+      "name": "Hawthorne HJ-48 Link",
+      "modelCode": "HJ-48",
+      "category": "small-regional-jet",
+      "family": "Hawthorne Link",
+      "capacity": 48,
+      "rangeNm": 1050,
+      "cruiseSpeedKtas": 438,
+      "fuelBurnRating": 52,
+      "operatingCostRating": 45,
+      "maintenanceCostRating": 66,
+      "reliabilityRating": 73,
+      "comfortRating": 78,
+      "cargoStorageRating": 45,
+      "airportRunwayRequirement": "mainline",
+      "turnTimeMinutes": 46,
+      "purchasePrice": 14800000,
+      "monthlyLeasePrice": 252000,
+      "deliveryTimeDays": 165,
+      "partnerCompatibility": "preferred",
+      "act1Allowed": false,
+      "starterAircraft": false,
+      "notes": "Partner-friendly small jet with comfort and reliability advantages."
+    },
+    {
+      "id": "aircraft-type:hawthorne-hj72-bridge",
+      "manufacturerId": "manufacturer:hawthorne",
+      "name": "Hawthorne HJ-72 Bridge",
+      "modelCode": "HJ-72",
+      "category": "large-regional-jet",
+      "family": "Hawthorne Bridge",
+      "capacity": 72,
+      "rangeNm": 1350,
+      "cruiseSpeedKtas": 446,
+      "fuelBurnRating": 50,
+      "operatingCostRating": 42,
+      "maintenanceCostRating": 68,
+      "reliabilityRating": 74,
+      "comfortRating": 80,
+      "cargoStorageRating": 58,
+      "airportRunwayRequirement": "mainline",
+      "turnTimeMinutes": 52,
+      "purchasePrice": 23500000,
+      "monthlyLeasePrice": 382000,
+      "deliveryTimeDays": 190,
+      "partnerCompatibility": "preferred",
+      "act1Allowed": false,
+      "starterAircraft": false,
+      "notes": "Large regional jet built for affiliate flying and business-heavy routes."
+    },
+    {
+      "id": "aircraft-type:vela-vj86-arc",
+      "manufacturerId": "manufacturer:vela",
+      "name": "Vela VJ-86 Arc",
+      "modelCode": "VJ-86",
+      "category": "large-regional-jet",
+      "family": "Vela Arc",
+      "capacity": 86,
+      "rangeNm": 1480,
+      "cruiseSpeedKtas": 452,
+      "fuelBurnRating": 62,
+      "operatingCostRating": 55,
+      "maintenanceCostRating": 58,
+      "reliabilityRating": 68,
+      "comfortRating": 72,
+      "cargoStorageRating": 62,
+      "airportRunwayRequirement": "mainline",
+      "turnTimeMinutes": 56,
+      "purchasePrice": 25800000,
+      "monthlyLeasePrice": 410000,
+      "deliveryTimeDays": 220,
+      "partnerCompatibility": "preferred",
+      "act1Allowed": false,
+      "starterAircraft": false,
+      "notes": "Efficient high-capacity regional jet with delivery and support tradeoffs."
+    }
+  ],
+  "aircraft": [
+    {
+      "id": "aircraft:legacy-kalo",
+      "aircraftTypeId": "aircraft-type:aster-a8-courier",
+      "registration": "LRA-A-8",
+      "ageYears": 12,
+      "flightHours": 3200,
+      "cycles": 1850,
+      "condition": 78,
+      "cabinCondition": 62,
+      "reliabilityModifier": -5,
+      "maintenanceStatus": "available",
+      "ownership": {
+        "acquisitionType": "starting-aircraft",
+        "legalOwner": "player-airline",
+        "paymentResponsibleParty": "player-airline",
+        "operationalControl": "player-airline",
+        "restrictedToContractIds": [],
+        "canBeRetainedAfterSeparation": true,
+        "mustReturnOnSeparation": false
+      },
+      "monthlyPayment": 0,
+      "residualValue": 231000,
+      "assignedBase": "airport:kalo",
+      "contractRestrictions": []
+    }
+  ],
+  "routes": [],
+  "schedules": [],
+  "contracts": [],
+  "objectives": [
+    {
+      "id": "objective:choose-first-route",
+      "title": "Choose the First Route",
+      "description": "Pick one short, practical route from the home airport.",
+      "actId": "act1",
+      "order": 1,
+      "objectiveType": "main-story",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "select-eligible-founder-route",
+          "type": "choose-route",
+          "targetValue": 1,
+          "description": "Select one eligible founder route from the starting airport."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [],
+        "nextObjectiveIds": [
+          "objective:build-first-schedule"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:simplified-route-planning"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-welcome-setup",
+        "message:maya-first-route-guidance"
+      ],
+      "trackable": true,
+      "completionSummary": "The airline has its first market to prove.",
+      "nextObjectiveId": "objective:build-first-schedule",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:build-first-schedule",
+      "title": "Build the First Schedule",
+      "description": "Turn the first route into a simple one-aircraft schedule.",
+      "actId": "act1",
+      "order": 2,
+      "objectiveType": "main-story",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "schedule-one-round-trip",
+          "type": "build-schedule",
+          "targetValue": 1,
+          "description": "Create at least one round trip with valid turn time."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [],
+        "nextObjectiveIds": [
+          "objective:run-first-operating-period"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:simplified-schedule-board"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-first-schedule-guidance"
+      ],
+      "trackable": true,
+      "completionSummary": "The first schedule is ready for the clock.",
+      "nextObjectiveId": "objective:run-first-operating-period",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:run-first-operating-period",
+      "title": "Run the First Operating Period",
+      "description": "Resume the clock and let the first scheduled operation complete.",
+      "actId": "act1",
+      "order": 3,
+      "objectiveType": "main-story",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "complete-first-operating-period",
+          "type": "run-operating-period",
+          "targetValue": 1,
+          "description": "Run the scheduled operation through its first completed period."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [
+          "unlock:operations-report"
+        ],
+        "nextObjectiveIds": [
+          "objective:review-first-report"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:pause-resume-controls",
+        "unlock:operations-report"
+      ],
+      "relatedInboxMessageIds": [
+        "message:dispatch-first-report-ready"
+      ],
+      "trackable": true,
+      "completionSummary": "The first operating period is complete.",
+      "nextObjectiveId": "objective:review-first-report",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:review-first-report",
+      "title": "Review the First Report",
+      "description": "Read the operations report before adding complexity.",
+      "actId": "act1",
+      "order": 4,
+      "objectiveType": "main-story",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "review-first-operations-report",
+          "type": "review-report",
+          "targetValue": 1,
+          "description": "Open and acknowledge the first operations report."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [
+          "unlock:reliability-tracking"
+        ],
+        "nextObjectiveIds": [
+          "objective:make-it-repeatable"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:operations-report",
+        "unlock:reliability-tracking"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-first-report-guidance"
+      ],
+      "trackable": true,
+      "completionSummary": "The airline can now measure reliability.",
+      "nextObjectiveId": "objective:make-it-repeatable",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:make-it-repeatable",
+      "title": "Make It Repeatable",
+      "description": "Operate the same small schedule for several days without cancellations.",
+      "actId": "act1",
+      "order": 5,
+      "objectiveType": "main-story",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "operate-clean-repeatable-days",
+          "type": "maintain-reliability",
+          "targetValue": 3,
+          "thresholdPercent": 100,
+          "description": "Operate three scheduled days with no canceled flights."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [
+          "unlock:operations-catch-up"
+        ],
+        "nextObjectiveIds": [
+          "objective:let-schedule-run"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:reliability-tracking",
+        "unlock:operations-catch-up"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-catch-up-unlock"
+      ],
+      "trackable": true,
+      "completionSummary": "The schedule is stable enough for catch-up.",
+      "nextObjectiveId": "objective:let-schedule-run",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:let-schedule-run",
+      "title": "Let the Schedule Run",
+      "description": "Use catch-up or continued simulation to prove stable operations while away.",
+      "actId": "act1",
+      "order": 6,
+      "objectiveType": "main-story",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "use-or-complete-catch-up-period",
+          "type": "use-catch-up",
+          "targetValue": 1,
+          "description": "Run a stable schedule across a catch-up or multi-day simulation period."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [
+          "unlock:private-contracts"
+        ],
+        "nextObjectiveIds": [
+          "objective:take-work-where-you-can-get-it"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:operations-catch-up",
+        "unlock:private-contracts"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-private-contracts-intro",
+        "message:contract-board-private-contracts-open"
+      ],
+      "trackable": true,
+      "completionSummary": "Private work is now available.",
+      "nextObjectiveId": "objective:take-work-where-you-can-get-it",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:take-work-where-you-can-get-it",
+      "title": "Take Work Where You Can Get It",
+      "description": "Accept and complete one small private contract.",
+      "actId": "act1",
+      "order": 7,
+      "objectiveType": "main-story",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "complete-one-private-contract",
+          "type": "complete-contract",
+          "targetValue": 1,
+          "description": "Complete one early private contract."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [
+          "unlock:business-finance-view"
+        ],
+        "nextObjectiveIds": [
+          "objective:watch-the-numbers"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:private-contracts",
+        "unlock:business-finance-view"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-finance-view-intro"
+      ],
+      "trackable": true,
+      "completionSummary": "The airline has earned outside work and needs to watch cash.",
+      "nextObjectiveId": "objective:watch-the-numbers",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:watch-the-numbers",
+      "title": "Watch the Numbers",
+      "description": "Review revenue, expenses, and cash pressure before expanding.",
+      "actId": "act1",
+      "order": 8,
+      "objectiveType": "finance",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "review-business-finance-view",
+          "type": "review-finance",
+          "targetValue": 1,
+          "description": "Open the business and finance view and acknowledge cash flow."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [
+          "unlock:maintenance-view"
+        ],
+        "nextObjectiveIds": [
+          "objective:keep-aircraft-healthy"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:business-finance-view",
+        "unlock:maintenance-view"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-maintenance-intro"
+      ],
+      "trackable": true,
+      "completionSummary": "The maintenance view is now relevant to survival.",
+      "nextObjectiveId": "objective:keep-aircraft-healthy",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:keep-aircraft-healthy",
+      "title": "Keep the Aircraft Healthy",
+      "description": "Review aircraft condition and acknowledge maintenance needs.",
+      "actId": "act1",
+      "order": 9,
+      "objectiveType": "maintenance",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "review-aircraft-condition",
+          "type": "review-maintenance",
+          "targetValue": 1,
+          "description": "Inspect the starter aircraft condition and maintenance state."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [
+          "unlock:expanded-route-planning",
+          "unlock:second-route-permission"
+        ],
+        "nextObjectiveIds": [
+          "objective:prove-scheduled-reliability"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:maintenance-view",
+        "unlock:expanded-route-planning",
+        "unlock:second-route-permission"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-reliability-certification"
+      ],
+      "trackable": true,
+      "completionSummary": "The airline may prepare for a second small route.",
+      "nextObjectiveId": "objective:prove-scheduled-reliability",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:prove-scheduled-reliability",
+      "title": "Prove Scheduled Reliability",
+      "description": "Operate a small one- or two-route schedule while meeting reliability and cash targets.",
+      "actId": "act1",
+      "order": 10,
+      "objectiveType": "main-story",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "operate-reliable-scheduled-service",
+          "type": "maintain-reliability",
+          "targetValue": 5,
+          "thresholdPercent": 85,
+          "description": "Operate five scheduled days at or above the reliability target."
+        },
+        {
+          "id": "retain-positive-cash",
+          "type": "reach-cash-reserve",
+          "targetValue": 1,
+          "description": "Keep enough cash on hand to qualify for commuter review."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [
+          "unlock:commuter-certification-path"
+        ],
+        "nextObjectiveIds": [
+          "objective:apply-for-scheduled-commuter-status"
+        ]
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:expanded-route-planning",
+        "unlock:second-route-permission",
+        "unlock:commuter-certification-path"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-reliability-certification",
+        "message:certification-office-path-open"
+      ],
+      "trackable": true,
+      "completionSummary": "Scheduled Commuter certification is available.",
+      "nextObjectiveId": "objective:apply-for-scheduled-commuter-status",
+      "milestoneIds": [],
+      "visible": true
+    },
+    {
+      "id": "objective:apply-for-scheduled-commuter-status",
+      "title": "Apply for Scheduled Commuter Status",
+      "description": "Choose whether to stay in Act 1 or apply for Scheduled Commuter status.",
+      "actId": "act1",
+      "order": 11,
+      "objectiveType": "certification",
+      "phase": "founder-operator",
+      "requirements": [
+        {
+          "id": "apply-for-scheduled-commuter-status",
+          "type": "apply-for-certification",
+          "targetValue": 1,
+          "description": "Open the certification path and choose when to apply."
+        }
+      ],
+      "rewards": {
+        "unlockIds": [],
+        "nextObjectiveIds": []
+      },
+      "relatedFeatureUnlockIds": [
+        "unlock:commuter-certification-path"
+      ],
+      "relatedInboxMessageIds": [
+        "message:maya-act2-application-guidance"
+      ],
+      "trackable": true,
+      "completionSummary": "The airline is ready to transition toward Scheduled Commuter operations.",
+      "milestoneIds": [],
+      "visible": true
+    }
+  ],
+  "objectiveProgress": [
+    {
+      "id": "objective-progress:choose-first-route",
+      "objectiveId": "objective:choose-first-route",
+      "status": "active",
+      "requirementProgress": {
+        "select-eligible-founder-route": 0
+      },
+      "startedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "objective-progress:build-first-schedule",
+      "objectiveId": "objective:build-first-schedule",
+      "status": "locked",
+      "requirementProgress": {
+        "schedule-one-round-trip": 0
+      }
+    },
+    {
+      "id": "objective-progress:run-first-operating-period",
+      "objectiveId": "objective:run-first-operating-period",
+      "status": "locked",
+      "requirementProgress": {
+        "complete-first-operating-period": 0
+      }
+    },
+    {
+      "id": "objective-progress:review-first-report",
+      "objectiveId": "objective:review-first-report",
+      "status": "locked",
+      "requirementProgress": {
+        "review-first-operations-report": 0
+      }
+    },
+    {
+      "id": "objective-progress:make-it-repeatable",
+      "objectiveId": "objective:make-it-repeatable",
+      "status": "locked",
+      "requirementProgress": {
+        "operate-clean-repeatable-days": 0
+      }
+    },
+    {
+      "id": "objective-progress:let-schedule-run",
+      "objectiveId": "objective:let-schedule-run",
+      "status": "locked",
+      "requirementProgress": {
+        "use-or-complete-catch-up-period": 0
+      }
+    },
+    {
+      "id": "objective-progress:take-work-where-you-can-get-it",
+      "objectiveId": "objective:take-work-where-you-can-get-it",
+      "status": "locked",
+      "requirementProgress": {
+        "complete-one-private-contract": 0
+      }
+    },
+    {
+      "id": "objective-progress:watch-the-numbers",
+      "objectiveId": "objective:watch-the-numbers",
+      "status": "locked",
+      "requirementProgress": {
+        "review-business-finance-view": 0
+      }
+    },
+    {
+      "id": "objective-progress:keep-aircraft-healthy",
+      "objectiveId": "objective:keep-aircraft-healthy",
+      "status": "locked",
+      "requirementProgress": {
+        "review-aircraft-condition": 0
+      }
+    },
+    {
+      "id": "objective-progress:prove-scheduled-reliability",
+      "objectiveId": "objective:prove-scheduled-reliability",
+      "status": "locked",
+      "requirementProgress": {
+        "operate-reliable-scheduled-service": 0,
+        "retain-positive-cash": 0
+      }
+    },
+    {
+      "id": "objective-progress:apply-for-scheduled-commuter-status",
+      "objectiveId": "objective:apply-for-scheduled-commuter-status",
+      "status": "locked",
+      "requirementProgress": {
+        "apply-for-scheduled-commuter-status": 0
+      }
+    }
+  ],
+  "milestones": [],
+  "inboxMessages": [
+    {
+      "id": "message:legacy-kalo-maya-welcome-setup",
+      "sender": "Maya Reyes",
+      "senderRole": "co-founder",
+      "subject": "We are open, but keep it simple",
+      "body": "The airline exists now. That is the good news.\n\nThe harder part is proving we can operate one aircraft without turning every day into a rescue mission. Start with the tools in front of us: one route, one schedule, and a close look at every report.\n\nKeep the first move boring enough to survive. We can get ambitious after the operation shows a pulse.",
+      "category": "story",
+      "createdAt": "2026-01-01T00:01:00.000Z",
+      "read": false,
+      "archived": false,
+      "trigger": "new-act1-save",
+      "relatedObjectiveId": "objective:choose-first-route",
+      "storyTags": [
+        "act1",
+        "setup",
+        "maya"
+      ],
+      "actionTarget": {
+        "type": "view-objective",
+        "targetId": "objective:choose-first-route"
+      }
+    },
+    {
+      "id": "message:legacy-kalo-maya-first-route-guidance",
+      "sender": "Maya Reyes",
+      "senderRole": "co-founder",
+      "subject": "Pick the route that lets us come home",
+      "body": "For the first route, distance is risk. A short market gives us more chances to recover if the airplane runs late or the bookings are softer than expected.\n\nChoose something close, repeatable, and useful to the community. We are not trying to impress anyone yet. We are trying to be there tomorrow.",
+      "category": "story",
+      "createdAt": "2026-01-01T00:04:00.000Z",
+      "read": false,
+      "archived": false,
+      "trigger": "objective:choose-first-route-active",
+      "relatedObjectiveId": "objective:choose-first-route",
+      "storyTags": [
+        "act1",
+        "route-planning",
+        "maya"
+      ],
+      "actionTarget": {
+        "type": "open-route-planning"
+      },
+      "rewardUnlockId": "unlock:simplified-route-planning"
+    }
+  ],
+  "inboxState": {
+    "messageIds": [
+      "message:legacy-kalo-maya-welcome-setup",
+      "message:legacy-kalo-maya-first-route-guidance"
+    ],
+    "unreadMessageIds": [
+      "message:legacy-kalo-maya-welcome-setup",
+      "message:legacy-kalo-maya-first-route-guidance"
+    ],
+    "lastInboxSyncAt": "2026-01-01T00:00:00.000Z"
+  },
+  "reports": [],
+  "featureUnlocks": [
+    {
+      "id": "unlock:basic-dashboard",
+      "name": "Basic Dashboard",
+      "description": "Shows the fragile operating picture for a new founder airline.",
+      "actId": "act1",
+      "category": "workspace",
+      "initiallyAvailable": true,
+      "unlockOrder": 0
+    },
+    {
+      "id": "unlock:inbox",
+      "name": "Inbox",
+      "description": "Receives co-founder guidance, operational notices, and early opportunities.",
+      "actId": "act1",
+      "category": "workspace",
+      "initiallyAvailable": true,
+      "unlockOrder": 1
+    },
+    {
+      "id": "unlock:simplified-route-planning",
+      "name": "Simplified Route Planning",
+      "description": "Allows one short founder route from the home airport.",
+      "actId": "act1",
+      "category": "operations",
+      "initiallyAvailable": true,
+      "unlockOrder": 2
+    },
+    {
+      "id": "unlock:simplified-schedule-board",
+      "name": "Simplified Schedule Board",
+      "description": "Builds a simple one-aircraft schedule before deeper schedule tools unlock.",
+      "actId": "act1",
+      "category": "operations",
+      "initiallyAvailable": true,
+      "unlockOrder": 3
+    },
+    {
+      "id": "unlock:pause-resume-controls",
+      "name": "Pause and Resume Controls",
+      "description": "Runs the clock at the selected save pace and pauses for player decisions.",
+      "actId": "act1",
+      "category": "operations",
+      "initiallyAvailable": true,
+      "unlockOrder": 4
+    },
+    {
+      "id": "unlock:operations-report",
+      "name": "Operations Report",
+      "description": "Reviews completed operating periods before the airline expands.",
+      "actId": "act1",
+      "category": "operations",
+      "unlockOrder": 5,
+      "sourceObjectiveId": "objective:run-first-operating-period"
+    },
+    {
+      "id": "unlock:reliability-tracking",
+      "name": "Reliability Tracking",
+      "description": "Tracks whether the schedule is dependable enough to earn credibility.",
+      "actId": "act1",
+      "category": "operations",
+      "unlockOrder": 6,
+      "sourceObjectiveId": "objective:review-first-report"
+    },
+    {
+      "id": "unlock:operations-catch-up",
+      "name": "Operations Catch-Up",
+      "description": "Runs stable scheduled operations while the player is away.",
+      "actId": "act1",
+      "category": "operations",
+      "unlockOrder": 7,
+      "sourceObjectiveId": "objective:make-it-repeatable"
+    },
+    {
+      "id": "unlock:private-contracts",
+      "name": "Private Contracts",
+      "description": "Adds small optional work that helps the founder airline survive.",
+      "actId": "act1",
+      "category": "contracts",
+      "unlockOrder": 8,
+      "sourceObjectiveId": "objective:let-schedule-run"
+    },
+    {
+      "id": "unlock:business-finance-view",
+      "name": "Business and Finance View",
+      "description": "Shows revenue, expenses, cash pressure, and short-term survival risk.",
+      "actId": "act1",
+      "category": "finance",
+      "unlockOrder": 9,
+      "sourceObjectiveId": "objective:take-work-where-you-can-get-it"
+    },
+    {
+      "id": "unlock:maintenance-view",
+      "name": "Aircraft Condition and Maintenance View",
+      "description": "Shows aircraft condition, reliability pressure, and maintenance needs.",
+      "actId": "act1",
+      "category": "maintenance",
+      "unlockOrder": 10,
+      "sourceObjectiveId": "objective:watch-the-numbers"
+    },
+    {
+      "id": "unlock:expanded-route-planning",
+      "name": "Expanded Route Planning",
+      "description": "Adds enough route detail to compare a second small scheduled market.",
+      "actId": "act1",
+      "category": "operations",
+      "unlockOrder": 11,
+      "sourceObjectiveId": "objective:keep-aircraft-healthy"
+    },
+    {
+      "id": "unlock:second-route-permission",
+      "name": "Second Route Permission",
+      "description": "Allows the founder airline to prove reliability across one or two routes.",
+      "actId": "act1",
+      "category": "progression",
+      "unlockOrder": 12,
+      "sourceObjectiveId": "objective:keep-aircraft-healthy"
+    },
+    {
+      "id": "unlock:commuter-certification-path",
+      "name": "Commuter Certification Path",
+      "description": "Opens the decision to apply for Scheduled Commuter status.",
+      "actId": "act1",
+      "category": "progression",
+      "unlockOrder": 13,
+      "sourceObjectiveId": "objective:prove-scheduled-reliability"
+    }
+  ],
+  "trackedObjectiveId": "objective:choose-first-route",
+  "objectiveState": {
+    "trackedObjectiveId": "objective:choose-first-route",
+    "activeObjectiveIds": [
+      "objective:choose-first-route"
+    ],
+    "completedObjectiveIds": [],
+    "objectiveProgressIds": [
+      "objective-progress:choose-first-route"
+    ],
+    "actId": "act1",
+    "chapterId": "founder-operator",
+    "storyFlags": [
+      "act1-started",
+      "objective:choose-first-route"
+    ]
+  },
+  "storyState": {
+    "currentAct": "act1",
+    "currentChapter": "founder-operator",
+    "flags": [
+      "act1-started",
+      "objective:choose-first-route"
+    ],
+    "majorDecisions": [],
+    "partnerRelationships": []
+  },
+  "settings": {
+    "difficulty": "standard",
+    "simulationPaceId": "standard",
+    "autosaveEnabled": true
+  }
+}
