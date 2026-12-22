@@ -1,0 +1,33 @@
+data/curated/reviewed/alaska-1.json
+  s_5a8f38e44301f6::t_b382594d1b802e 502,504-516,520-521,523-535
+data/curated/reviewed/alabama.json
+  s_5a8f38e44301f6::t_b382594d1b802e 94,96,105,107-108,112,114,119,122,126,148,150,161-162,311,313,325
+data/curated/reviewed/georgia.json
+  s_5a8f38e44301f6::t_b382594d1b802e 402,404,406,415-416,420,422,433-434,547,549,551,560-561
+data/curated/reviewed/colorado.json
+  s_5a8f38e44301f6::t_b382594d1b802e 354,356,365,367-368,576,578-579,589-590
+data/curated/reviewed/washington-1.json
+  s_5a8f38e44301f6::t_b382594d1b802e 4-5,7-10,17,19
+data/curated/reviewed/texas-1.json
+  s_5a8f38e44301f6::t_b382594d1b802e 88,90,101-102,131,144,165,212,214,225-226,251,253,264-265,389,542,544,554-556,560,562,573-574,614,684,686,695-698,702,704,713,715-716
+data/curated/reviewed/california-1.json
+  s_5a8f38e44301f6::t_b382594d1b802e 405,407-410,414,417-419
+data/curated/reviewed/pennsylvania.json
+  s_5a8f38e44301f6::t_b382594d1b802e 292,294-295,297,305-306,509,511,515-516,521,523
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "821d1f5c30694f17195fd03e98b302716c64085b",
+  "prompts": {},
+  "sessions": {
+    "s_5a8f38e44301f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eaac2ee9-da93-4864-b461-13e03b197fcc",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
