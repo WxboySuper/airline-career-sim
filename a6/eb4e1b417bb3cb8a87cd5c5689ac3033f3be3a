@@ -1,0 +1,21 @@
+data/curated/reviewed/iowa/KIOW-KTNU.json
+  s_12f9c1f5d36da8::t_d960088dc88f53 1-329
+data/curated/reviewed/kansas/KANY-KEQA.json
+  s_12f9c1f5d36da8::t_c70d59cfcf95c9 1-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a6eb4e1b417bb3cb8a87cd5c5689ac3033f3be3a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
