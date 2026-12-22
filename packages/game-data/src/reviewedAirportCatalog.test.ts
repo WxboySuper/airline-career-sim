@@ -154,7 +154,9 @@ describe("military airports without airline service", () => {
   });
 
   it("keeps military-only airports out of the game catalog and save records", () => {
-    const icaos = new Set([...reviewedAirports, ...reviewedSaveAirports].map((airport) => airport.icao));
+    const icaos = new Set(
+      [...reviewedAirports, ...reviewedSaveAirports].map((airport) => airport.icao)
+    );
 
     for (const record of militaryOnly) {
       expect(icaos.has(record.icao ?? ""), record.icao).toBe(false);
@@ -178,8 +180,12 @@ describe("military airports without airline service", () => {
 });
 
 describe("reviewed airport catalog", () => {
-  it("keeps every reviewed airport in the catalog", () => {
-    expect(reviewedAirports).toHaveLength(Object.keys(committedExport).length);
+  it("keeps every reviewed airport the game uses in the catalog", () => {
+    const expected = Object.values(committedExport).filter(
+      (record) => !(record.isMilitary === true && record.hasCommercialService !== true)
+    );
+
+    expect(reviewedAirports).toHaveLength(expected.length);
     expect(reviewedSaveAirports).toHaveLength(reviewedAirports.length);
   });
 

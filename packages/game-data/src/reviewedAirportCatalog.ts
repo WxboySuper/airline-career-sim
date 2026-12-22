@@ -287,8 +287,18 @@ export const reviewedAirportPipeline = buildAirportPipelineFromValidated(
   generatedReviewedCuratedAirports
 );
 
-/** Every reviewed airport, app-ready, from the generated reviewed export. */
-export const reviewedAirports: AppAirportRecord[] = reviewedAirportPipeline.airports;
+/**
+ * True when an airport is military and has no airline service. Such airports stay in the
+ * curated export but are not destinations or starting choices in the game.
+ */
+export function isMilitaryOnly(airport: AppAirportRecord): boolean {
+  return airport.curated.isMilitary === true && airport.curated.hasCommercialService !== true;
+}
+
+/** Every reviewed airport the game uses, app-ready, from the generated reviewed export. */
+export const reviewedAirports: AppAirportRecord[] = reviewedAirportPipeline.airports.filter(
+  (airport) => !isMilitaryOnly(airport)
+);
 
 /** Save records for every reviewed airport. Destinations come from here, starters from the filtered list. */
 export const reviewedSaveAirports: CuratedAirport[] = reviewedAirports.map(toSaveAirportRecord);
