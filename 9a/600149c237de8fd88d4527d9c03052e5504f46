@@ -1,0 +1,19 @@
+docs/Progression.md
+  s_315b1d3e7deae5::t_f6934398dbe52e 227-243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a600149c237de8fd88d4527d9c03052e5504f46",
+  "prompts": {},
+  "sessions": {
+    "s_315b1d3e7deae5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72efaadf-f654-4d95-ae43-cf7fcf536748",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
