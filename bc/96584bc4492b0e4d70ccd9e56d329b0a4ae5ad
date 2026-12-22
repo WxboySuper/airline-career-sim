@@ -1,0 +1,33 @@
+apps/game/src/game/browserRepository.ts
+  s_2f93a50c1d2c4f::t_cdb09668fc7932 1,18-20
+packages/game-core/src/index.ts
+  s_2f93a50c1d2c4f::t_4f920be041adac 915
+apps/server/src/app.ts
+  s_2f93a50c1d2c4f::t_cdb09668fc7932 5
+  s_2f93a50c1d2c4f::t_6fe06955f18a0c 201
+packages/game-core/src/saveStorage.test.ts
+  s_2f93a50c1d2c4f::t_357428c7728d10 158-190
+docs/AirportsAndRoutes.md
+  s_2f93a50c1d2c4f::t_3576b50f54b5b8 168
+packages/game-core/src/saveStorage.ts
+  s_2f93a50c1d2c4f::t_cd4255afa4b94e 1-10,30-32,35-39,41-71,73-74,76,79-106
+  s_2f93a50c1d2c4f::t_89c03d56e6be7b 72,75,77-78
+  s_2f93a50c1d2c4f::t_357428c7728d10 22
+  s_2f93a50c1d2c4f::t_976b09416ccb25 11-21,23-29,33-34,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bc96584bc4492b0e4d70ccd9e56d329b0a4ae5ad",
+  "prompts": {},
+  "sessions": {
+    "s_2f93a50c1d2c4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e62b42d-6346-4295-a80d-31332d225a0b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
