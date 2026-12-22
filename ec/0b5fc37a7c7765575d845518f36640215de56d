@@ -1,0 +1,26 @@
+scripts/airport-curation/cli.mjs
+  s_12f9c1f5d36da8::t_a057cc137b80ef 7
+  s_12f9c1f5d36da8::t_bb153e87179c38 1-6,8-70
+scripts/airport-curation/lib.mjs
+  s_12f9c1f5d36da8::t_bb153e87179c38 1-131
+vitest.config.ts
+  s_12f9c1f5d36da8::t_bb153e87179c38 12
+scripts/airport-curation/lib.test.mjs
+  s_12f9c1f5d36da8::t_bb153e87179c38 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ec0b5fc37a7c7765575d845518f36640215de56d",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
