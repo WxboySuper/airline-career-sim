@@ -1,0 +1,19 @@
+data/curated/reviewed/oklahoma-2.json
+  s_0ed64ca96e9da0::t_45c9370542e0e2 1-454
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "75ea717dbded0cedf1ce7e5ac43403d167003b17",
+  "prompts": {},
+  "sessions": {
+    "s_0ed64ca96e9da0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8ab50d93-800d-42fd-a114-9448400fa693",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
