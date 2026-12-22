@@ -1,0 +1,19 @@
+data/curated/reviewed/california-1.json
+  s_b5039f92ccd4ba::t_21a2fbce9f55a5 1-721
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d198c1f3b5a49d48fa6f66ed1c9965ebc72e69b",
+  "prompts": {},
+  "sessions": {
+    "s_b5039f92ccd4ba": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1a224043-0257-4fd8-9d27-2e2651fdec93",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
