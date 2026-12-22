@@ -1,0 +1,46 @@
+{
+  "PFYU": {
+    "icao": "PFYU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Fort_Yukon%2C_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "flat",
+    "remoteness": "remote",
+    "marketArea": "Fort Yukon",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists a public 5,000 ft gravel and dirt runway at Fort Yukon (428 residents). OurAirports flags scheduled service; carrier not named."
+  },
+  "PPIZ": {
+    "icao": "PPIZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Point_Lay%2C_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "marketArea": "Point Lay",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR (PIZ) lists a public 4,500 ft gravel runway at Point Lay. OurAirports flags scheduled service; carrier not named."
+  }
+}
