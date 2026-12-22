@@ -16,32 +16,13 @@ describe("game responsive styles", () => {
     expect(localImportIndex).toBeGreaterThan(baseImportIndex);
   });
 
-  it("defaults .game-shell to a single-column grid and reflows to two columns at min-width: 48rem (WCAG C32)", () => {
-    const [baseSection, mediaSection = ""] = stylesCss.split("@media (min-width: 48rem)");
-
-    expect(baseSection).toMatch(
-      /\.game-shell\s*\{[^}]*grid-template-columns:\s*minmax\(0,\s*1fr\);/
-    );
-    expect(baseSection).toMatch(/\.ops-header\s*\{[^}]*border-bottom:\s*1px solid #2d3847;/);
-    expect(baseSection).not.toMatch(/\.ops-header\s*\{[^}]*border-right:/);
-
-    expect(mediaSection).toMatch(
-      /\.game-shell\s*\{[^}]*grid-template-columns:\s*minmax\(220px,\s*320px\)\s+minmax\(0,\s*1fr\);/
-    );
-    expect(mediaSection).toMatch(/\.ops-header\s*\{[^}]*border-bottom:\s*0;/);
-    expect(mediaSection).toMatch(/\.ops-header\s*\{[^}]*border-right:\s*1px solid #2d3847;/);
+  it("uses the shared font-family token from @airline-career-sim/ui-base", () => {
+    expect(stylesCss).toContain("font-family: var(--font-sans);");
   });
 
-  it("uses shared fluid spacing and typography tokens instead of fixed padding and heading sizes", () => {
-    expect(stylesCss).toContain("padding: var(--space-header-padding);");
-    expect(stylesCss).toContain("padding: var(--space-panel-padding);");
-    expect(stylesCss).toContain("font-size: var(--text-heading-md);");
-    expect(stylesCss).toContain("font-size: var(--text-heading-lg);");
-    expect(stylesCss).toContain("font-size: var(--text-body);");
-  });
-
-  it("does not clip overflow or hide content across breakpoints (WCAG F102)", () => {
-    expect(stylesCss).not.toMatch(/overflow-x:\s*hidden/);
+  it("keeps the full-screen map shell layout without hiding content via CSS", () => {
+    expect(stylesCss).toMatch(/\.game-shell\s*\{[^}]*position:\s*fixed;/);
+    expect(stylesCss).toMatch(/\.ops-map\s*\{[^}]*width:\s*100%;/);
     expect(stylesCss).not.toMatch(/display:\s*none/);
     expect(stylesCss).not.toMatch(/visibility:\s*hidden/);
   });

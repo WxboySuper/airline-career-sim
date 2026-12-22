@@ -7,6 +7,7 @@
     "paths": {
       "@airline-career-sim/game-core": ["./packages/game-core/src/index.ts"],
       "@airline-career-sim/game-data": ["./packages/game-data/src/index.ts"],
+      "@airline-career-sim/game-data/map-starter": ["./packages/game-data/src/mapStarterData.ts"],
       "@airline-career-sim/shared": ["./packages/shared/src/index.ts"]
     },
     "resolveJsonModule": true,

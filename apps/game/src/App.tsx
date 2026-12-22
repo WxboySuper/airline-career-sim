@@ -1,27 +1,31 @@
 import "@airline-career-sim/ui-base/base.css";
 import "./styles.css";
 
-import { productName } from "@airline-career-sim/shared";
+import { OpsMap } from "./map/OpsMap";
+import { starterMapState } from "./map/starterState";
+import type { MapSelection } from "./map/types";
+
+/** Props accepted by the game application shell. */
+export interface AppProps {
+  /** Called when the player clicks an airport or route on the Ops Map. */
+  onSelect?: (selection: MapSelection) => void;
+}
 
 /**
  * The main component for the game application.
  *
- * @returns The rendered game application.
+ * @param props - Optional map selection callback for future HUD and drawer wiring.
+ * @returns The rendered game application with the full-screen Ops Map.
  */
-export function App() {
+export function App({ onSelect }: AppProps = {}) {
   return (
     <main className="game-shell">
-      <section className="ops-header">
-        <p>Founder Operations Desk</p>
-        <h1>{productName}</h1>
-      </section>
-      <section className="placeholder-panel">
-        <h2>Game client placeholder</h2>
-        <p>
-          Large-screen simulator UI will be added after the core trunk systems are designed and
-          tested.
-        </p>
-      </section>
+      <OpsMap
+        airports={starterMapState.airports}
+        routes={starterMapState.routes}
+        homeAirportId={starterMapState.homeAirportId}
+        onSelect={onSelect}
+      />
     </main>
   );
 }
