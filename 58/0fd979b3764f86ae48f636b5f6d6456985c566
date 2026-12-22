@@ -1,0 +1,23 @@
+data/curated/reviewed/florida/KTPA-KZPH.json
+  s_12f9c1f5d36da8::t_4cc4b3abecc81c 1-146
+data/curated/reviewed/kentucky/KBRY-KSME.json
+  s_12f9c1f5d36da8::t_a49756a65b0f05 1-378
+data/curated/reviewed/tennessee/KAPT-KAPT.json
+  s_12f9c1f5d36da8::t_e124ae0c41cfa4 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "580fd979b3764f86ae48f636b5f6d6456985c566",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
