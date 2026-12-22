@@ -1,0 +1,403 @@
+{
+  "82CL": {
+    "icao": "82CL",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "runwayClass": "tiny",
+    "marketArea": "Fort Bragg, California",
+    "notes": "FAA NASR 2026-11-26 lists Fort Bragg (82CL) as privately owned (PR) and private use (PR). Its longest paved runway is 1,850 ft asphalt/turf, so it is not a starting candidate even if it were public.",
+    "excludedReason": "Private-use only: FAA lists the field as privately owned and privately used, so it is not open to the public."
+  },
+  "K1O5": {
+    "icao": "K1O5",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Montague / Yreka, California",
+    "notes": "FAA lists Montague-Yreka Rohrer Field as publicly owned and public use, with no tower and a 3,360 ft asphalt runway (15/33). No scheduled service appears in the FAA data."
+  },
+  "K2O1": {
+    "icao": "K2O1",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Gansner_Field"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Quincy, California",
+    "notes": "Gansner Field is a public, municipally owned field with a 4,105 ft asphalt runway and a tower-free operation. Wikipedia describes it as serving Quincy in the Sierra foothills, with no scheduled airline service in the FAA data."
+  },
+  "KACV": {
+    "icao": "KACV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://flyacv.com/"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": true,
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Arcata-Eureka, California",
+    "notes": "Redwood Coast Humboldt County Airport is public with a 6,046 ft asphalt runway. The airport's site lists Alaska Airlines nonstops to Seattle from April 2026 and Breeze Airways service to Burbank and Las Vegas. Avelo ended its Burbank service early. Late-2026 operation of these routes is not separately confirmed."
+  },
+  "KAHC": {
+    "icao": "KAHC",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Amedee_Army_Airfield"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "hasCommercialService": false,
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "runwayClass": "tiny",
+    "marketArea": "Herlong, California",
+    "notes": "FAA lists Amedee Army Air Field as Army-owned (MR) with private use (PR). Its 10,000 ft runway is a perforated-matting surface, which counts as unpaved here, so runwayClass is tiny.",
+    "excludedReason": "Military base: civilian use only by prior permission."
+  },
+  "KAPC": {
+    "icao": "KAPC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Napa_County_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Napa, California",
+    "notes": "Napa County Airport is public, with a 5,930 ft asphalt runway and a tower. Wikipedia describes flight training tenants rather than airline service, so no scheduled passenger service is recorded."
+  },
+  "KAPV": {
+    "icao": "KAPV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "suburban",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Apple Valley / High Desert",
+    "notes": "Apple Valley Airport is publicly owned, with a 6,498 ft asphalt runway and no tower. The FAA data shows no scheduled service."
+  },
+  "KAUN": {
+    "icao": "KAUN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Auburn, California",
+    "notes": "Auburn Municipal Airport is publicly owned, with a 3,700 ft asphalt runway and no tower. The FAA data shows no scheduled service."
+  },
+  "KAVX": {
+    "icao": "KAVX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Catalina_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Avalon, Catalina Island",
+    "notes": "Catalina Airport is public-use, owned privately by the Catalina Island Conservancy, with a 3,000 ft concrete runway. Wikipedia and current route data show no scheduled passenger airline service."
+  },
+  "KBAB": {
+    "icao": "KBAB",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Beale_Air_Force_Base"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "hasCommercialService": false,
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "airportScale": "community",
+    "airportUseType": "military",
+    "runwayClass": "heavy",
+    "marketArea": "Marysville, California",
+    "notes": "Beale Air Force Base is an Air Force base (FAA ownership MA, private use PR) with a 12,001 ft concrete runway. AirNav's public-use label does not override the military rule.",
+    "excludedReason": "Military base: civilian use only by prior permission."
+  },
+  "KBFL": {
+    "icao": "KBFL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Meadows_Field_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": true,
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "startingAirportEligible": true,
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "runwayClass": "large",
+    "marketArea": "Bakersfield, California",
+    "notes": "Meadows Field is a public, primary commercial service airport with a 10,849 ft asphalt runway. United adds Los Angeles service from August 2026, and American serves the airport. Mexico service was only under discussion, so international service is false."
+  },
+  "KBIH": {
+    "icao": "KBIH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://www.inyocounty.us/bishop-airport",
+      "https://en.wikipedia.org/wiki/Eastern_Sierra_Regional_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": true,
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Bishop / Eastern Sierra",
+    "notes": "Eastern Sierra Regional Airport is public, with a 7,498 ft asphalt runway. United Express (SkyWest) flies to San Francisco and Denver, with year-round SFO service announced in September 2026. The FAA scheduled-service flag is set."
+  },
+  "KBLH": {
+    "icao": "KBLH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Blythe_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Blythe, California",
+    "notes": "Blythe Airport is publicly owned, with a 6,543 ft asphalt runway. Wikipedia describes past commuter service (Cochise, Air West) but no current scheduled service."
+  },
+  "KBLU": {
+    "icao": "KBLU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "startingAirportEligible": false,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Emigrant Gap, Sierra Nevada",
+    "notes": "Blue Canyon Nyack is public, with a 3,300 ft asphalt runway at 5,284 ft elevation. The FAA data shows no scheduled service, and the nearby community is too small to show demand for a starting air service."
+  },
+  "KBNG": {
+    "icao": "KBNG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Banning_Municipal_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Banning / Beaumont, California",
+    "notes": "Banning Municipal Airport is publicly owned, with a 4,955 ft asphalt runway. The FAA data shows no scheduled service."
+  },
+  "KBUR": {
+    "icao": "KBUR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://www.hollywoodburbankairport.com/",
+      "https://en.wikipedia.org/wiki/Hollywood_Burbank_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": true,
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "startingAirportEligible": false,
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Los Angeles (San Fernando Valley)",
+    "notes": "Hollywood Burbank Airport is public with a 6,886 ft asphalt runway. The airport's site shows roughly 500,000 passengers a month, with Southwest, Alaska, United, Breeze and Allegiant serving it. That is metro scale, so it is not a starting airport."
+  },
+  "KBWC": {
+    "icao": "KBWC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Brawley_Municipal_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Brawley, Imperial Valley",
+    "notes": "Brawley Municipal Airport is publicly owned, with a 4,166 ft asphalt runway. The FAA data and Wikipedia show no scheduled service."
+  },
+  "KBYS": {
+    "icao": "KBYS",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Bicycle_Lake_Army_Airfield"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "startingAirportEligible": false,
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "runwayClass": "tiny",
+    "marketArea": "Fort Irwin/Barstow, California",
+    "notes": "Bicycle Lake Army Air Field is Army-owned (MR) with private use (PR). Its runways are gravel, so runwayClass is tiny.",
+    "excludedReason": "Military base: civilian use only by prior permission."
+  },
+  "KCCB": {
+    "icao": "KCCB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Cable_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Upland / Inland Empire",
+    "notes": "Cable Airport is public-use, privately owned, with a 3,863 ft asphalt runway. The FAA data shows no scheduled service."
+  }
+}

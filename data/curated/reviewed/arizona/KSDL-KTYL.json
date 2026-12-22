@@ -1,0 +1,127 @@
+{
+  "KSDL": {
+    "icao": "KSDL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Scottsdale_Airport",
+      "https://ourairports.com/airports/KSDL/runways.html"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "suburban",
+    "marketArea": "Scottsdale / Phoenix metro",
+    "startingAirportEligible": false,
+    "notes": "City of Scottsdale-owned municipal airport. Runway 03/21 is 8,249 by 100 ft asphalt, so it is large. Wikipedia lists JSX as a scheduled operator, and the article says the field is one of three Phoenix-area airports with commercial flights. Phoenix metro competition means it is not a starting airport."
+  },
+  "KSEZ": {
+    "icao": "KSEZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Sedona_Airport",
+      "https://ourairports.com/airports/KSEZ/runways.html"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Sedona",
+    "startingAirportEligible": true,
+    "notes": "Yavapai County-owned public airport on a mesa, per Wikipedia's infobox. Runway 03/21 is 5,132 by 100 ft asphalt, so it is medium. Scheduled service ended with Scenic Airlines in April 1997 and no current scheduled carrier appears in either source. Sedona's tourist demand makes it a plausible starting market."
+  },
+  "KSJN": {
+    "icao": "KSJN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/St._Johns_Industrial_Air_Park",
+      "https://ourairports.com/airports/KSJN/runways.html"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "St. Johns / Apache County",
+    "startingAirportEligible": true,
+    "notes": "City of St. Johns-owned public-use airport. The longest runway is 14/32 at 5,322 by 75 ft asphalt, so it is medium; 03/21 is 3,400 ft. Wikipedia's 2010 operations count was 98% general aviation, and OurAirports lists no airline service. The market is small, so the starting-eligibility call is marginal."
+  },
+  "KSOW": {
+    "icao": "KSOW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Show_Low_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Show Low / Navajo County",
+    "startingAirportEligible": true,
+    "notes": "Public airport at 6,415 ft with two asphalt runways, 6/24 at 7,200 by 100 ft and 3/21 at 3,938 ft. The article lists only historical commuter service (Scenic, Arizona Pacific) and no current scheduled airline. A regional town of about 12,000 gives some demand."
+  },
+  "KTUS": {
+    "icao": "KTUS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Tucson_International_Airport",
+      "https://ourairports.com/airports/KTUS/runways.html"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "urban",
+    "marketArea": "Tucson",
+    "startingAirportEligible": false,
+    "notes": "City of Tucson-owned civil-military airport. The longest runway is 12/30 at 10,996 by 150 ft asphalt, so it is large. Wikipedia and OurAirports list scheduled airline service from American, United, Southwest, and Delta. Wikipedia names no scheduled international passenger route, so the flag is false, and no freight carrier is named, so cargo is false. Both are unverified."
+  },
+  "KTYL": {
+    "icao": "KTYL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Taylor_Airport_(Arizona)",
+      "https://ourairports.com/airports/KTYL/runways.html"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Taylor / Navajo County",
+    "startingAirportEligible": true,
+    "notes": "Town of Taylor-owned public airport at 5,823 ft. Runway 03/21 is 7,001 by 75 ft asphalt, so it is medium. OurAirports and Wikipedia report no scheduled service. Taylor is a small Navajo County town near Snowflake, so the demand is thin but real."
+  }
+}
