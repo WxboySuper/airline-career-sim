@@ -140,6 +140,43 @@ describe("deriving gameplay fields from reviewed facts", () => {
   });
 });
 
+describe("military airports without airline service", () => {
+  const records = Object.values(committedExport);
+  const militaryOnly = records.filter(
+    (record) => record.isMilitary === true && record.hasCommercialService !== true
+  );
+  const joint = records.filter(
+    (record) => record.isMilitary === true && record.hasCommercialService === true
+  );
+
+  it("has military-only airports in the committed export to test against", () => {
+    expect(militaryOnly.length).toBeGreaterThan(0);
+  });
+
+  it("keeps military-only airports out of the game catalog and save records", () => {
+    const icaos = new Set([...reviewedAirports, ...reviewedSaveAirports].map((airport) => airport.icao));
+
+    for (const record of militaryOnly) {
+      expect(icaos.has(record.icao ?? ""), record.icao).toBe(false);
+    }
+  });
+
+  it("keeps joint-use airports that have airline service in the catalog", () => {
+    const icaos = new Set(reviewedSaveAirports.map((airport) => airport.icao));
+
+    expect(joint.length).toBeGreaterThan(0);
+    for (const record of joint) {
+      expect(icaos.has(record.icao ?? ""), record.icao).toBe(true);
+    }
+  });
+
+  it("never offers a military-only airport as a starting choice", () => {
+    const icaos = new Set(militaryOnly.map((record) => record.icao));
+
+    expect(startingAirportChoices.some((airport) => icaos.has(airport.icao))).toBe(false);
+  });
+});
+
 describe("reviewed airport catalog", () => {
   it("keeps every reviewed airport in the catalog", () => {
     expect(reviewedAirports).toHaveLength(Object.keys(committedExport).length);
