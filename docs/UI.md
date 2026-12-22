@@ -662,6 +662,10 @@ Decision panels should show:
 
 Strategic decisions should never be hidden inside normal inbox messages without clear action.
 
+## Partner Offer Panel
+
+The Act 3 partner offer panel renders the real partner offer read model from game-core: partner identity, offer benefits and restrictions, every readiness gate with its reason, and the terms the design leaves unset, each marked "Not set". The Partner command and panel appear only when the offer is relevant: readiness is met, the offer is open or reviewed, or a decision is recorded. Early locked saves and saves without the Act 3 catalog stay hidden, and the panel never opens itself. The player can explicitly open the review with game-core's trigger action, then explicitly accept or decline. Each choice needs an in-panel confirm step and is final. Accepted and declined states show the recorded story decision, the recorded decision cannot be changed, and no action runs automatically.
+
 ## Schedule Board
 
 The Schedule Board is one of the most important simulator screens.
