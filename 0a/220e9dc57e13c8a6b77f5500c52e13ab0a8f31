@@ -1,0 +1,19 @@
+data/curated/reviewed/missouri.json
+  s_6dc4ced95e59f2::t_a767ccc49080bd 1-525
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0a220e9dc57e13c8a6b77f5500c52e13ab0a8f31",
+  "prompts": {},
+  "sessions": {
+    "s_6dc4ced95e59f2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7b5307d2-bdc2-4c8d-82a6-2b799e716099",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
