@@ -10,6 +10,7 @@ export * from "./mapStarterData";
 export * from "./airportPipeline";
 export * from "./reviewedAirportCatalog";
 export * from "./regionalPartner";
+export * from "./regionalPartnerOffer";
 
 export const sampleSimulationPaces = [
   {

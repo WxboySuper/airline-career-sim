@@ -12,6 +12,7 @@ import {
   objectiveRequirementSchema,
   productName,
   ownershipControlSchema,
+  regionalPartnerOfferSchema,
   simulationPaceSchema
 } from "./index";
 
@@ -638,6 +639,92 @@ describe("shared package", () => {
             conditionAfter: 100.01
           }
         ]
+      }).success
+    ).toBe(false);
+  });
+});
+
+describe("regional partner offer schema", () => {
+  /**
+   * Builds one benefit line for a test offer.
+   *
+   * @param kind - Benefit kind to set.
+   * @returns A benefit line with valid wording.
+   */
+  const benefit = (kind: string) => ({
+    kind,
+    label: "Partner funding",
+    detail: "The amounts and terms are not set yet, so the offer names no figure."
+  });
+
+  /**
+   * Builds one restriction line for a test offer.
+   *
+   * @param kind - Restriction kind to set.
+   * @returns A restriction line with valid wording.
+   */
+  const restriction = (kind: string) => ({
+    kind,
+    label: "Less route freedom",
+    detail: "Partner flying limits which routes the airline can open on its own."
+  });
+
+  const validOffer = {
+    id: "offer:prairie-crest-first",
+    partnerId: "partner:prairie-crest",
+    title: "Prairie Crest partnership offer",
+    summary: "The partner helps the airline grow, and the help comes with strings attached.",
+    benefits: [benefit("funding"), benefit("routes")],
+    restrictions: [restriction("route-freedom")],
+    openDesign: ["Funding amounts and payment timing are not set in the design docs yet."]
+  };
+
+  it("accepts a well-formed offer with distinct benefit and restriction kinds", () => {
+    expect(regionalPartnerOfferSchema.safeParse(validOffer).success).toBe(true);
+  });
+
+  it("rejects an offer that lists the same benefit or restriction kind twice", () => {
+    const repeatedBenefit = regionalPartnerOfferSchema.safeParse({
+      ...validOffer,
+      benefits: [benefit("funding"), benefit("funding")]
+    });
+    const repeatedRestriction = regionalPartnerOfferSchema.safeParse({
+      ...validOffer,
+      restrictions: [restriction("route-freedom"), restriction("route-freedom")]
+    });
+
+    expect(repeatedBenefit.success).toBe(false);
+    expect(repeatedRestriction.success).toBe(false);
+  });
+
+  it("rejects unknown kinds, sections with no lines, and an offer with no open design notes", () => {
+    expect(
+      regionalPartnerOfferSchema.safeParse({ ...validOffer, benefits: [benefit("free-money")] })
+        .success
+    ).toBe(false);
+    expect(regionalPartnerOfferSchema.safeParse({ ...validOffer, restrictions: [] }).success).toBe(
+      false
+    );
+    expect(regionalPartnerOfferSchema.safeParse({ ...validOffer, openDesign: [] }).success).toBe(
+      false
+    );
+  });
+
+  it("rejects acceptance fields, so offer data cannot accept the offer on its own", () => {
+    expect(regionalPartnerOfferSchema.safeParse({ ...validOffer, accepted: true }).success).toBe(
+      false
+    );
+  });
+
+  it("rejects an ID that is not a partner ID, and wording too short to explain a term", () => {
+    expect(
+      regionalPartnerOfferSchema.safeParse({ ...validOffer, partnerId: "airline:prairie-crest" })
+        .success
+    ).toBe(false);
+    expect(
+      regionalPartnerOfferSchema.safeParse({
+        ...validOffer,
+        benefits: [{ ...benefit("funding"), detail: "Short." }]
       }).success
     ).toBe(false);
   });
