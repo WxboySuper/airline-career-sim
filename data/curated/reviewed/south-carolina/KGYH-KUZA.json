@@ -1,0 +1,277 @@
+{
+  "KGYH": {
+    "icao": "KGYH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KGYH/",
+      "https://en.wikipedia.org/wiki/Donaldson_Center_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Greenville, South Carolina (Donaldson Center industrial park)",
+    "startingAirportEligible": false,
+    "notes": "City and County of Greenville own this public industrial airport on the former Donaldson AFB, with one 8,000 ft concrete runway 5/23 per Wikipedia. It hosts the South Carolina Army National Guard's 2-238th Aviation (CH-47 Chinooks), so isMilitary is true, and it is not a starting airport. Wikipedia says 7% of 2022 operations were military. Freight is limited to a small FBO operator. AirNav returned 503, and OurAirports gives the airport's name as Donaldson Field."
+  },
+  "KHVS": {
+    "icao": "KHVS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KHVS/",
+      "https://en.wikipedia.org/wiki/Hartsville_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Hartsville, South Carolina (Darlington County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport about 3 nm northwest of Hartsville, with a 5,000 ft asphalt runway 3/21 per Wikipedia citing FAA Form 5010. Neither source lists scheduled airline service, and the 6% military share in Wikipedia's 2021 FAA data is not a joint-use tenant. OurAirports was last updated in 2014, and AirNav returned 503."
+  },
+  "KHXD": {
+    "icao": "KHXD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KHXD/",
+      "https://en.wikipedia.org/wiki/Hilton_Head_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "island",
+    "remoteness": "small_city",
+    "marketArea": "Hilton Head Island, South Carolina (Beaufort County)",
+    "startingAirportEligible": false,
+    "notes": "Beaufort County-owned public airport serving Hilton Head Island, with one 5,000 ft asphalt runway 3/21 per Wikipedia citing FAA 5010. American Eagle flies year-round to Charlotte, and it has seasonal Delta Connection, United Express and American Eagle routes, so it is regional scale. Wikipedia lists only domestic routes, and no current cargo service is found. AirNav returned 503, and Wikipedia's airline table is from August 2025."
+  },
+  "KLQK": {
+    "icao": "KLQK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KLQK/",
+      "https://en.wikipedia.org/wiki/Pickens_County_Airport_(South_Carolina)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Pickens, South Carolina (Pickens County)",
+    "startingAirportEligible": true,
+    "notes": "County-owned public general aviation airport with one 5,002 ft asphalt runway 5/23 per Wikipedia citing FAA Form 5010. Wikipedia says 97% of operations are general aviation, and neither source lists scheduled airline service. Wikipedia's runway and traffic data dates from 2007, and the town is given as Pickens in one place and Liberty in another, so both are noted. AirNav returned 503."
+  },
+  "KMMT": {
+    "icao": "KMMT",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "excludedReason": "Military base: civilian use only by prior permission. McEntire Joint National Guard Base is an Air National Guard fighter base with the 169th Fighter Wing, plus Army Guard aviation units. No public civil use is stated.",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMMT/",
+      "https://en.wikipedia.org/wiki/McEntire_Joint_National_Guard_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Eastover, South Carolina (Columbia area)",
+    "startingAirportEligible": false,
+    "notes": "The South Carolina Air National Guard's 169th Fighter Wing flies F-16s from this base, which also has Army Guard aviation units, with a 9,010 ft porous-mix runway 14/32 per Wikipedia citing FAA. OurAirports tags it military, and neither source states any public civil use. Under the brief's military-base rule it is excluded and cannot be a starting airport, even though OurAirports lists it as a medium airport."
+  },
+  "KMYR": {
+    "icao": "KMYR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMYR/",
+      "https://en.wikipedia.org/wiki/Myrtle_Beach_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Myrtle Beach, South Carolina (Grand Strand)",
+    "startingAirportEligible": false,
+    "notes": "Horry County-owned public airport 3 miles southwest of downtown Myrtle Beach, with a 9,503 ft asphalt/concrete runway 18/36 per Wikipedia citing FAA. It handled 3.53 million passengers in 2025 with many carriers, including Allegiant, Breeze, Southwest, American and Delta, which makes it metro scale. Its former joint use with Myrtle Beach AFB ended in 1993, and no scheduled international or cargo service is listed. The airline table is partly model-summarized and dated December 2025. AirNav returned 503."
+  },
+  "KOGB": {
+    "icao": "KOGB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KOGB/",
+      "https://en.wikipedia.org/wiki/Orangeburg_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Orangeburg, South Carolina",
+    "startingAirportEligible": true,
+    "notes": "City-owned public general aviation airport about 2 nm south of Orangeburg, with a 5,399 ft asphalt runway 17/35 and a 4,508 ft runway 5/23 per Wikipedia citing FAA 5010 (2012). Neither source lists scheduled airline service, and no joint use is stated. Wikipedia's military share is under 1% and dates from 2011. AirNav returned 503, so runway data is not checked against it."
+  },
+  "KPHH": {
+    "icao": "KPHH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KPHH/",
+      "https://en.wikipedia.org/wiki/Robert_F._Swinnie_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Andrews, South Carolina (Georgetown County)",
+    "startingAirportEligible": true,
+    "notes": "Georgetown County-owned public airport about 2 miles east of Andrews, with one 3,001 ft asphalt runway 18/36 per Wikipedia citing FAA 5010. That clears the 3,000 ft minimum by one foot, so it is small class and a starting airport. Neither source lists scheduled airline service, and no military or joint use is stated. Wikipedia's operations figures conflict (4,000 vs 1,000), so traffic is not used. AirNav returned 503."
+  },
+  "KRBW": {
+    "icao": "KRBW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KRBW/",
+      "https://en.wikipedia.org/wiki/Lowcountry_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Walterboro, South Carolina (Colleton County)",
+    "startingAirportEligible": true,
+    "notes": "Walterboro and Colleton County own this public general aviation airport 2 nm northeast of Walterboro, with a 6,002 ft asphalt/concrete runway 5/23 per Wikipedia citing FAA Form 5010 (2023). Wikipedia says it has no scheduled commercial airline service, and no current joint use is stated. Its 4% military share is not a tenant. AirNav returned 503."
+  },
+  "KSMS": {
+    "icao": "KSMS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSMS/",
+      "https://en.wikipedia.org/wiki/Sumter_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Sumter, South Carolina (Sumter County)",
+    "startingAirportEligible": true,
+    "notes": "Sumter County-owned public airport about 4 nm north of Sumter, with a 5,501 ft asphalt runway 5/23 and a 3,081 ft turf runway 14/32 per Wikipedia citing FAA 5010. Only the asphalt runway counts for classing. Neither source lists scheduled airline service or joint use. Wikipedia's traffic data is from 2021, and AirNav returned 503."
+  },
+  "KSPA": {
+    "icao": "KSPA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSPA/",
+      "https://en.wikipedia.org/wiki/Spartanburg_Downtown_Memorial_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Spartanburg, South Carolina",
+    "startingAirportEligible": true,
+    "notes": "City of Spartanburg owns this public general aviation airport about 3 miles from downtown, with one 5,852 ft asphalt runway 5/23 per Wikipedia (an older OurAirports comment cites 5,200 ft, before the extension). Wikipedia says passenger service ended in 1962 when GSP opened, and neither source lists current airline service. AirNav returned 503."
+  },
+  "KSSC": {
+    "icao": "KSSC",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "excludedReason": "Military base: civilian use only by prior permission. Shaw Air Force Base hosts the 20th Fighter Wing (F-16CJ) and tenant headquarters, and no public civil use is stated in the sources read.",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSSC/",
+      "https://en.wikipedia.org/wiki/Shaw_Air_Force_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Sumter, South Carolina (Shaw AFB)",
+    "startingAirportEligible": false,
+    "notes": "Shaw AFB is an Air Combat Command base owned by DoD and operated by the USAF. Its host unit is the 20th Fighter Wing, and it has a 10,014 ft concrete runway 4L/22R per Wikipedia citing FAA. OurAirports tags it military and lists no airline service. The brief's military-base rule excludes it, and it cannot be a starting airport."
+  },
+  "KUZA": {
+    "icao": "KUZA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KUZA/runways.html",
+      "https://en.wikipedia.org/wiki/Rock_Hill/York_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Rock Hill, South Carolina (York County, Charlotte metro)",
+    "startingAirportEligible": true,
+    "notes": "City of Rock Hill owns and operates this public airport about 5 miles from downtown, with one 5,500 ft asphalt runway 2/20 per OurAirports and Wikipedia. Wikipedia calls it a general aviation and reliever airport for Charlotte-Douglas, and neither source states scheduled airline service. It is a starting-airport candidate by rule, though it sits in the Charlotte metro, which is a competition risk rather than a rule failure. AirNav returned 503."
+  }
+}

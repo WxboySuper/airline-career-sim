@@ -1,0 +1,252 @@
+{
+  "KPNS": {
+    "icao": "KPNS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KPNS/",
+      "https://en.wikipedia.org/wiki/Pensacola_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Pensacola",
+    "startingAirportEligible": false,
+    "notes": "Public airport with 7,000 ft and 7,004 ft runways and scheduled airline service per OurAirports and Wikipedia. Wikipedia describes it as the second-largest passenger airport in North Florida, and the sources read did not list scheduled international service."
+  },
+  "KRSW": {
+    "icao": "KRSW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KRSW/",
+      "https://en.wikipedia.org/wiki/Southwest_Florida_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Fort Myers / Cape Coral",
+    "startingAirportEligible": false,
+    "notes": "County-owned public airport with a 12,000 ft runway, heavy scheduled passenger service, and a U.S. Customs port of entry per Wikipedia and OurAirports. International service is set true on the basis of the port of entry and general knowledge of Canadian routes, which the Wikipedia text read did not list; this should be checked."
+  },
+  "KSEF": {
+    "icao": "KSEF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSEF/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Sebring / Highlands County",
+    "startingAirportEligible": true,
+    "notes": "Public airport with a 5,190 ft asphalt runway and a 4,990 ft concrete runway, with no scheduled airline service per OurAirports. Sebring is a small city of about 10,000 people with some demand."
+  },
+  "KSFB": {
+    "icao": "KSFB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSFB/",
+      "https://en.wikipedia.org/wiki/Orlando_Sanford_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Orlando (Sanford)",
+    "startingAirportEligible": false,
+    "notes": "Sanford is a commercial airport owned by the Sanford Airport Authority with an 11,002 ft runway. Allegiant Air carries most of its passengers, per Wikipedia, which says it began as a Navy master jet base; the sources read did not list scheduled international service."
+  },
+  "KSGJ": {
+    "icao": "KSGJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSGJ/",
+      "https://en.wikipedia.org/wiki/Northeast_Florida_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "St. Augustine / Jacksonville",
+    "startingAirportEligible": false,
+    "notes": "Public airport with an 8,001 ft runway and scheduled passenger service per OurAirports; Wikipedia says Frontier Airlines launched service there. It was a Navy auxiliary field in World War II, but it is now civil and not military."
+  },
+  "KSPG": {
+    "icao": "KSPG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSPG/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "marketArea": "St. Petersburg (downtown)",
+    "startingAirportEligible": true,
+    "notes": "City-owned general aviation airport in downtown St. Petersburg with a 3,676 ft asphalt runway and no scheduled service per OurAirports. It is an urban field with real demand but a short runway."
+  },
+  "KSRQ": {
+    "icao": "KSRQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSRQ/",
+      "https://en.wikipedia.org/wiki/Sarasota–Bradenton_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Sarasota / Bradenton",
+    "startingAirportEligible": false,
+    "notes": "Public-use airport with a 9,500 ft runway and scheduled airline service per OurAirports and Wikipedia, which lists Southwest and Delta among carriers. Wikipedia calls it a public-use international airport, but the international service is not verified from the sources read, so it is set false."
+  },
+  "KSUA": {
+    "icao": "KSUA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSUA/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Stuart / Martin County",
+    "startingAirportEligible": true,
+    "notes": "Witham Field is a Martin County public airport with a 5,828 ft asphalt runway and no scheduled service per OurAirports. It serves Stuart on the Treasure Coast."
+  },
+  "KTIX": {
+    "icao": "KTIX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTIX/",
+      "https://en.wikipedia.org/wiki/Space_Coast_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Titusville / Space Coast",
+    "startingAirportEligible": true,
+    "notes": "Space Coast Regional Airport is jointly owned by Titusville and Cocoa, per Wikipedia, with a 7,319 ft runway and no scheduled airline service per OurAirports. It is the closest general aviation field to the Kennedy Space Center."
+  },
+  "KTLH": {
+    "icao": "KTLH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTLH/",
+      "https://en.wikipedia.org/wiki/Tallahassee_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Tallahassee",
+    "startingAirportEligible": false,
+    "notes": "Public airport with an 8,000 ft runway and scheduled airline service per OurAirports and Wikipedia. Wikipedia says it has the international designation from a customs facility but no scheduled international passenger flights."
+  },
+  "KTMB": {
+    "icao": "KTMB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTMB/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Miami (Kendall)",
+    "startingAirportEligible": true,
+    "notes": "Miami-Dade County public general aviation airport with a 6,000 ft runway and no scheduled service per OurAirports. It sits in the Kendall suburbs of Miami, so demand is real."
+  },
+  "KTNT": {
+    "icao": "KTNT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "remote",
+    "marketArea": "Western Miami-Dade County, Florida",
+    "startingAirportEligible": false,
+    "notes": "NASR lists Dade-Collier Training and Transition as publicly owned, operational and open to public use, with a 10,499 ft asphalt runway 09/27 in fair condition. No Part 139 certificate or scheduled service is listed, and the field is a training airport far from any town, so it is not a starting airport. The earlier deferral cited a state detention use at the site, which NASR does not mention."
+  }
+}
