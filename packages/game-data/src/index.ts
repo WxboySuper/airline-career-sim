@@ -11,6 +11,7 @@ export * from "./airportPipeline";
 export * from "./reviewedAirportCatalog";
 export * from "./regionalPartner";
 export * from "./regionalPartnerOffer";
+export * from "./regionalPartnerContractTerms";
 
 export const sampleSimulationPaces = [
   {
