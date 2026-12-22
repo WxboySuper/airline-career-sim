@@ -1,0 +1,88 @@
+{
+  "KTOL": {
+    "icao": "KTOL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Toledo_Express_Airport",
+      "https://skyvector.com/airport/KTOL",
+      "https://www.flightaware.com/resources/airport/TOL/"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": true,
+    "hasCommercialService": false,
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Toledo, Ohio",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Toledo Lucas County Port Authority (FlightAware) and home to the 180th Fighter Wing of the Ohio Air National Guard (Wikipedia), so it is joint-use. Runway 07/25 is 10,600 x 150 ft asphalt (SkyVector). Wikipedia says American's last passenger flight ended in September 2022 and marks BX Solutions' ground cargo hub, a single source for cargo."
+  },
+  "KUNI": {
+    "icao": "KUNI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Gordon_K._Bush_Airport",
+      "https://skyvector.com/airport/KUNI",
+      "https://www.flightaware.com/resources/airport/ATO/"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Athens, Ohio",
+    "startingAirportEligible": true,
+    "notes": "Owned by Ohio University (Wikipedia, which names it Gordon K. Bush Airport, also called Snyder Field). Runway 7/25 is 5,600 x 100 ft asphalt (SkyVector). Wikipedia's 2021 operations are 99% general aviation with no scheduled airline."
+  },
+  "KYNG": {
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "hasCommercialService": false,
+    "icao": "KYNG",
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Youngstown/Warren, Ohio",
+    "startingAirportEligible": false,
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Youngstown-Warren_Regional_Airport"
+    ],
+    "notes": "Runway 14/32 is 9,003 ft asphalt and 5/23 is 5,002 ft. Runway 143/323 is military-use only, so the field is joint-use. Wikipedia says there has been no commercial service since 2018."
+  },
+  "KZZV": {
+    "icao": "KZZV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Zanesville_Municipal_Airport",
+      "https://skyvector.com/airport/KZZV",
+      "https://www.flightaware.com/resources/airport/ZZV/"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Zanesville, Ohio",
+    "startingAirportEligible": true,
+    "notes": "City-owned by Zanesville (Wikipedia, FlightAware). Runway 04/22 is 4,999 x 150 ft asphalt and 16/34 is 4,998 ft (SkyVector, FlightAware), and it meets the 3,000 ft starting minimum. Wikipedia's 2020 operations are 95% general aviation with no current scheduled airline."
+  }
+}
