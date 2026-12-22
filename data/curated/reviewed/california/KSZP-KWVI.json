@@ -1,0 +1,381 @@
+{
+  "KSZP": {
+    "icao": "KSZP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "marketArea": "Santa Paula and Ventura County",
+    "notes": "Privately owned, public-use field with a 2,665 ft runway 04/22 and no tower. Its runway is under 3,000 ft, so it is a general aviation strip with no scheduled service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Santa_Paula_Airport"
+    ]
+  },
+  "KTLR": {
+    "icao": "KTLR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "marketArea": "Tulare and the San Joaquin Valley",
+    "notes": "City-owned public airport with a 3,901 ft runway 13/31, no tower and fuel services. NASR lists no scheduled passenger carrier.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Mefford_Field_Airport"
+    ]
+  },
+  "KTNP": {
+    "icao": "KTNP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "marketArea": "Twentynine Palms and the Morongo Basin",
+    "notes": "County-owned public-use airport with a 5,531 ft runway 08/26 and no tower. Wikipedia reports 97% general aviation and 3% military operations, and the military use is not joint-use, so isMilitary is false.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Twentynine_Palms_Airport"
+    ]
+  },
+  "KTOA": {
+    "icao": "KTOA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "startingAirportEligible": true,
+    "marketArea": "Torrance and the South Bay",
+    "notes": "City-owned public airport with a 5,001 ft runway 11L/29R and a tower. NASR lists no scheduled passenger carrier, and it is a general aviation field inside the Los Angeles urban area.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Zamperini_Field"
+    ]
+  },
+  "KTRK": {
+    "icao": "KTRK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "marketArea": "Truckee and North Lake Tahoe",
+    "notes": "Public airport owned by the Truckee Tahoe Airport District, with a 7,001 ft runway 11/29 and a tower. Wikipedia says there is no scheduled commercial service at the field, and it is served from Reno-Tahoe International instead.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Truckee_Tahoe_Airport"
+    ]
+  },
+  "KTRM": {
+    "icao": "KTRM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "marketArea": "Palm Springs and the Coachella Valley",
+    "notes": "Public-use airport with an 8,500 ft runway 17/35 and no tower. Its passenger airline section is empty and NASR lists no scheduled passenger service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Jacqueline_Cochran_Regional_Airport"
+    ]
+  },
+  "KTSP": {
+    "icao": "KTSP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "marketArea": "Tehachapi and eastern Kern County",
+    "notes": "City-owned public airport with a 4,040 ft runway 11/29 and no tower. NASR lists no scheduled passenger carrier, and Wikipedia describes it as a general aviation field.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Tehachapi_Municipal_Airport"
+    ]
+  },
+  "KTVL": {
+    "icao": "KTVL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "marketArea": "South Lake Tahoe and Lake Tahoe",
+    "notes": "City-owned public airport with an 8,541 ft runway 18/36 and no tower. Wikipedia says its last scheduled service ended around 2000 (Allegiant), and NASR lists no current scheduled carrier.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Lake_Tahoe_Airport"
+    ]
+  },
+  "KUDD": {
+    "icao": "KUDD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "suburban",
+    "startingAirportEligible": true,
+    "marketArea": "Palm Springs and the Coachella Valley",
+    "notes": "Privately owned, public-use airport with a 5,002 ft runway 10/28 and no tower. Wikipedia's only scheduled passenger service listed is Air LA in 1989, and no current scheduled service is listed.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Bermuda_Dunes_Airport"
+    ]
+  },
+  "KUKI": {
+    "icao": "KUKI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "marketArea": "Ukiah and Mendocino County",
+    "notes": "City-owned public airport with a 4,423 ft runway 15/33 and no tower. Wikipedia lists FedEx Feeder to Sacramento as scheduled cargo service, and its last passenger service ended in the early 1960s.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Ukiah_Municipal_Airport"
+    ]
+  },
+  "KVBG": {
+    "icao": "KVBG",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "major",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Vandenberg_Space_Force_Base"
+    ],
+    "marketArea": "Lompoc and the Central Coast",
+    "excludedReason": "Space Force base: civilian use only by prior permission. NASR's ownership code MA and use code PR make this a military field.",
+    "notes": "Vandenberg Space Force Base has a 15,000 ft runway, with NASR ownership code MA. It is an active military launch base and is not open to general civilian airline service."
+  },
+  "KVCV": {
+    "icao": "KVCV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "marketArea": "Victorville and the High Desert",
+    "notes": "Public-use logistics airport with a 13,052 ft runway 17/35 and a tower, mostly used for aircraft storage and freight. Wikipedia says there are no commercial passenger services except FBO operations, and it names no scheduled cargo carrier, so it is not a starting airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Southern_California_Logistics_Airport"
+    ]
+  },
+  "KVIS": {
+    "icao": "KVIS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "marketArea": "Visalia and Tulare County",
+    "notes": "City-owned public airport with a 6,562 ft runway 12/30 and no tower. Wikipedia says its last scheduled service was suspended in January 2016, and it has no scheduled air service today.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Visalia_Municipal_Airport"
+    ]
+  },
+  "KVNY": {
+    "icao": "KVNY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "startingAirportEligible": true,
+    "marketArea": "Los Angeles San Fernando Valley",
+    "notes": "City of Los Angeles-owned public airport with an 8,001 ft runway 16R/34L and a tower. It is a busy general aviation field with no scheduled passenger airline service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Van_Nuys_Airport"
+    ]
+  },
+  "KWHP": {
+    "icao": "KWHP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "startingAirportEligible": true,
+    "marketArea": "Los Angeles (Sylmar and Pacoima)",
+    "notes": "Public-use general aviation airport with a 4,120 ft runway 12/30 and a tower. NASR says publicly owned, but Wikipedia calls it privately owned; the FAA ownership wins, and it has no scheduled passenger service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Whiteman_Airport"
+    ]
+  },
+  "KWJF": {
+    "icao": "KWJF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "marketArea": "Lancaster and the Antelope Valley",
+    "notes": "Publicly owned, public-use airfield with a 7,201 ft runway 06/24 and a tower. Wikipedia lists Ameriflight and FedEx Feeder scheduled cargo flights to Ontario, and it has no scheduled passenger service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/General_William_J._Fox_Airfield"
+    ]
+  },
+  "KWLW": {
+    "icao": "KWLW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "marketArea": "Willows and Glenn County",
+    "notes": "County-owned public airport with a 4,125 ft runway 16/34 and no tower, with fuel services. NASR lists no scheduled passenger carrier.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Willows-Glenn_County_Airport"
+    ]
+  },
+  "KWVI": {
+    "icao": "KWVI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "marketArea": "Watsonville and Santa Cruz County",
+    "notes": "City-owned public airport with a 4,502 ft runway 02/20 and no tower. NASR lists no scheduled passenger carrier,.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Watsonville_Municipal_Airport"
+    ]
+  }
+}

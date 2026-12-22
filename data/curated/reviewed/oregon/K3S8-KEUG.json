@@ -1,0 +1,154 @@
+{
+  "K3S8": {
+    "icao": "K3S8",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/K3S8/runways.html",
+      "https://en.wikipedia.org/wiki/Grants_Pass_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Grants Pass, Oregon",
+    "startingAirportEligible": true,
+    "notes": "Owned and operated by Josephine County Airports and open to the public, with one 13/31 asphalt runway at 3,999 x 75 ft, lighted. OurAirports and Wikipedia show no passenger airline service. Wikipedia lists Ameriflight cargo flights to Portland with no frequency stated, so cargo is marked false. AirNav was unavailable (503), and SkyVector returned only a generic search page."
+  },
+  "K6S2": {
+    "icao": "K6S2",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/K6S2/runways.html",
+      "https://en.wikipedia.org/wiki/Florence_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Florence, Oregon",
+    "startingAirportEligible": true,
+    "notes": "Owned and operated by the City of Florence and open to the public, with one 15/33 asphalt runway at 3,000 x 60 ft, lighted, and no tower. OurAirports shows no airline service, and Wikipedia says the field is mostly general aviation. Its 21% military operations figure is a statistic, not a use designation. The runway is exactly at the 3,000 ft starter minimum. AirNav was unavailable (503), and SkyVector returned only a generic search page."
+  },
+  "KAST": {
+    "icao": "KAST",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://skyvector.com/airport/KAST",
+      "https://en.wikipedia.org/wiki/Astoria_Regional_Airport",
+      "https://ourairports.com/airports/KAST/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Astoria, Oregon",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Port of Astoria and open to the public, with 08/26 asphalt at 5,794 x 100 ft and 14/32 at 4,467 ft, no tower. Wikipedia calls it a joint civil-military airport and home of Coast Guard Air Station Astoria, so isMilitary is true. Passenger service ended in spring 2010 (SeaPort Airlines). SkyVector lists air freight services with no carrier named. AirNav was unavailable (503)."
+  },
+  "KBKE": {
+    "icao": "KBKE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://skyvector.com/airport/KBKE",
+      "https://en.wikipedia.org/wiki/Baker_City_Municipal_Airport",
+      "https://ourairports.com/airports/KBKE/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Baker City, Oregon",
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Baker City and open to the public, with an asphalt 13/31 at 5,084 x 100 ft (Wikipedia says 5,085 ft). SkyVector says runway 08/26 is closed indefinitely. No control tower. Airline service ended in 1973 per Wikipedia, and SkyVector and OurAirports show none now. AirNav was unavailable (503)."
+  },
+  "KBNO": {
+    "icao": "KBNO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://skyvector.com/airport/KBNO",
+      "https://en.wikipedia.org/wiki/Burns_Municipal_Airport",
+      "https://ourairports.com/airports/KBNO/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Burns, Oregon",
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Burns and open to the public, with a 12/30 concrete runway at 5,101 x 75 ft and no tower. Wikipedia says the BLM operates a SEAT base for wildfire aircraft there, which is a civil fire role, not a military one. SkyVector and OurAirports show no airline or cargo service. Judgment call: a county-seat town in high desert with no service, so eligible. AirNav was unavailable (503)."
+  },
+  "KCVO": {
+    "icao": "KCVO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://skyvector.com/airport/KCVO",
+      "https://en.wikipedia.org/wiki/Corvallis_Municipal_Airport",
+      "https://ourairports.com/airports/KCVO/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Corvallis, Oregon",
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Corvallis and open to the public, with asphalt 17/35 at 5,900 x 150 ft and 10/28 at 3,100 ft, no tower. Passenger airline service ended in 1973 per Wikipedia, and SkyVector shows none. Wikipedia lists Ameriflight and FedEx Feeder cargo, but the FedEx entry cites a 2014 page and no frequency, so cargo is marked false and unverified. Corvallis Army Airfield history is not current use. AirNav was unavailable (503)."
+  },
+  "KEUG": {
+    "icao": "KEUG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://skyvector.com/airport/KEUG",
+      "https://ourairports.com/airports/KEUG/",
+      "https://en.wikipedia.org/wiki/Eugene_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Eugene, Oregon",
+    "startingAirportEligible": false,
+    "notes": "Owned and operated by the City of Eugene and open to the public, with a control tower and a 16R/34L asphalt runway at 8,009 x 150 ft. Wikipedia lists Alaska, Allegiant, American Eagle, Delta Connection, Southwest, United and United Express service to about eight US destinations, so it is not a starter. No international service or scheduled cargo is stated. AirNav was unavailable (503), and part of the Wikipedia article was summarized from a truncated page."
+  }
+}
