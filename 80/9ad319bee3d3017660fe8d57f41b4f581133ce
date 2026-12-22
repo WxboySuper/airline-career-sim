@@ -1,0 +1,21 @@
+data/curated/reviewed/michigan/KJXN-KYIP.json
+  s_12f9c1f5d36da8::t_6a19f741080572 1-439
+data/curated/reviewed/ohio/KAKR-KCAK.json
+  s_12f9c1f5d36da8::t_2042729cac420c 1-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "809ad319bee3d3017660fe8d57f41b4f581133ce",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
