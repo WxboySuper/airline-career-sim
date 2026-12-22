@@ -1,0 +1,66 @@
+{
+  "KVAY": {
+    "icao": "KVAY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Mount Holly, New Jersey (Burlington County)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists NJ Department of Transportation ownership, public use, and a 3,881 ft asphalt runway with no scheduled service. It serves the Burlington County pine barrens market."
+  },
+  "KWRI": {
+    "icao": "KWRI",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Wrightstown, New Jersey",
+    "startingAirportEligible": false,
+    "notes": "McGuire Field is a joint-use Air Force field at JB McGuire-Dix-Lakehurst. FAA NASR records it with military ownership and an 11,451 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KWWD": {
+    "icao": "KWWD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Wildwood, New Jersey (Cape May County)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Delaware River & Bay Authority ownership, public use, and a 5,252 ft asphalt runway with no scheduled service. The shore resort market draws seasonal demand."
+  }
+}
