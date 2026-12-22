@@ -41,10 +41,11 @@
   },
   "KFFZ": {
     "icao": "KFFZ",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Falcon_Field_Airport"
+      "https://en.wikipedia.org/wiki/Falcon_Field_(Arizona)",
+      "https://ourairports.com/airports/KFFZ/runways.html"
     ],
     "airportScale": "community",
     "airportUseType": "municipal",
@@ -57,15 +58,15 @@
     "remoteness": "urban",
     "marketArea": "Mesa / East Valley",
     "startingAirportEligible": false,
-    "notes": "City of Mesa-owned general aviation reliever. The opened Wikipedia page did not give runway dimensions. A search snippet gives runway 4L/22R at 3,799 ft and parallel 4R/22L at 5,100 ft, so the longest paved runway is medium, but that figure is not from an opened page.",
-    "deferReason": "Runway dimensions come from a search snippet, not an opened page."
+    "notes": "City of Mesa-owned general aviation field and flight-training hub. Runways are 4L/22R at 3,799 by 75 ft and 4R/22L at 5,100 by 100 ft asphalt, so the longest is medium. Wikipedia reports no scheduled airline service, and it sits about 10 miles from Phoenix-Mesa Gateway, so it is not a starting airport."
   },
   "KFHU": {
     "icao": "KFHU",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Libby_Army_Airfield"
+      "https://en.wikipedia.org/wiki/Sierra_Vista_Municipal_Airport",
+      "https://ourairports.com/airports/KFHU/runways.html"
     ],
     "airportScale": "community",
     "airportUseType": "mixed",
@@ -78,8 +79,7 @@
     "remoteness": "rural",
     "marketArea": "Sierra Vista / Fort Huachuca",
     "startingAirportEligible": false,
-    "notes": "Joint-use civil-military field on Fort Huachuca. Wikipedia gives runway 8/26 at 12,001 by 150 ft concrete, so it is heavy. Its passenger service data is from 2005-2006 (1,304 and 2,041 enplanements), and no current scheduled service is confirmed.",
-    "deferReason": "Current scheduled service not verified; only 2005-2006 enplanement data found."
+    "notes": "Joint-use civil-military airport on Fort Huachuca. Runway 8/26 is 12,001 by 150 ft concrete, so it is heavy. Wikipedia gives scheduled commuter service only from the 1960s through 2007, and the military dominates operations (74% in 2006)."
   },
   "KFLG": {
     "icao": "KFLG",
@@ -103,24 +103,24 @@
   },
   "KGCN": {
     "icao": "KGCN",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Grand_Canyon_National_Park_Airport"
+      "https://en.wikipedia.org/wiki/Grand_Canyon_National_Park_Airport",
+      "https://ourairports.com/airports/KGCN/runways.html"
     ],
-    "airportScale": "regional",
+    "airportScale": "community",
     "airportUseType": "public",
-    "hasCommercialService": false,
+    "hasCommercialService": true,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
-    "runwayClass": "medium",
+    "runwayClass": "large",
     "terrainContext": "mountain",
     "remoteness": "remote",
     "marketArea": "Tusayan / Grand Canyon",
     "startingAirportEligible": false,
-    "notes": "State-owned public airport near Grand Canyon National Park at 6,609 ft. Wikipedia gives 294,436 passenger boardings in 2008 but lists only historical airline service. Runway length was not captured from the opened page, so runwayClass medium is a placeholder until verified.",
-    "deferReason": "Runway length not captured; current scheduled service not verified."
+    "notes": "State-owned public airport. Runway 03/21 is 8,999 by 150 ft asphalt, so it is large. Wikipedia says Scenic Airlines restarted one daily scheduled flight to Las Vegas in 2023 with a Cessna Caravan, and about 85% of operations are air tours. That is thin commuter service, and the air-tour market is not a starting market."
   },
   "KGYR": {
     "icao": "KGYR",
@@ -144,10 +144,11 @@
   },
   "KHII": {
     "icao": "KHII",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Lake_Havasu_City_Airport"
+      "https://en.wikipedia.org/wiki/Lake_Havasu_City_Airport",
+      "https://ourairports.com/airports/KHII/runways.html"
     ],
     "airportScale": "community",
     "airportUseType": "public",
@@ -160,37 +161,36 @@
     "remoteness": "small_city",
     "marketArea": "Lake Havasu City",
     "startingAirportEligible": true,
-    "notes": "Lake Havasu City-owned public airport with one asphalt runway, 14/32 at 8,000 by 100 ft, so it is large. Sources conflict: the city page says no commercial airline service, while AirportOverview lists small Empire and AMF flights to Phoenix and Kingman. Commercial status is held until a schedule source settles it.",
-    "deferReason": "Sources conflict on whether small scheduled commuter flights operate."
+    "notes": "City-owned public airport. Runway 14/32 is 8,000 by 100 ft asphalt, so it is large. Wikipedia says scheduled Mesa service ended May 2007 and the airport is mostly general aviation. OurAirports flags airline service as yes, which conflicts. The city airport page returned 404 and I could not confirm current service, so I used Wikipedia and noted the conflict."
   },
   "KIFP": {
     "icao": "KIFP",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Laughlin/Bullhead_International_Airport"
+      "https://en.wikipedia.org/wiki/Laughlin/Bullhead_International_Airport",
+      "https://ourairports.com/airports/KIFP/runways.html"
     ],
-    "airportScale": "regional",
+    "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
-    "runwayClass": "medium",
+    "runwayClass": "large",
     "terrainContext": "desert",
     "remoteness": "small_city",
     "marketArea": "Bullhead City / Laughlin",
-    "startingAirportEligible": false,
-    "notes": "Public airport in Bullhead City. The opened page describes a long history of commuter service and a 2002 Sun Country jet launch, but current scheduled service and runway dimensions were not confirmed. runwayClass medium is a placeholder until verified.",
-    "deferReason": "Current scheduled service and runway dimensions not verified."
+    "startingAirportEligible": true,
+    "notes": "Mohave County-owned public airport. Runway 16/34 is 8,501 by 150 ft asphalt, so it is large. Wikipedia says scheduled service was last offered from February 2017 to February 2018 by American Eagle, with none since. OurAirports also lists no airline service. The airport was a past primary commercial service airport, so it is recorded as community today."
   },
   "KIGM": {
     "icao": "KIGM",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://ourairports.com/airports/KIGM/",
-      "https://en.wikipedia.org/wiki/Kingman_Airport_(Arizona)"
+      "https://en.wikipedia.org/wiki/Kingman_Airport_(Arizona)",
+      "https://ourairports.com/airports/KIGM/runways.html"
     ],
     "airportScale": "community",
     "airportUseType": "public",
@@ -203,8 +203,7 @@
     "remoteness": "small_city",
     "marketArea": "Kingman",
     "startingAirportEligible": true,
-    "notes": "OurAirports lists Airline service as no, at 3,449 ft elevation. The runway 3/21 length (about 6,827 ft) comes from a search snippet, not an opened page, and the Wikipedia link opened as a disambiguation-style article with no runway table. Public use is assumed from the city-run field, so this is held for re-check.",
-    "deferReason": "Runway length from a search snippet; public-use status not stated on an opened page."
+    "notes": "City of Kingman-owned public airport. Runway 03-21 is 6,827 by 150 ft asphalt, so it is medium. OurAirports reports no airline service. Wikipedia counts 4% of 2016 operations as scheduled commercial, which is not passenger airline service, and notes a DHL and Delta boneyard that is not freight service."
   },
   "KINW": {
     "icao": "KINW",
@@ -272,7 +271,8 @@
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Luke_Air_Force_Base"
+      "https://en.wikipedia.org/wiki/Luke_Air_Force_Base",
+      "https://ourairports.com/airports/KLUF/runways.html"
     ],
     "airportScale": "major",
     "airportUseType": "military",
@@ -280,23 +280,24 @@
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": true,
-    "runwayClass": "heavy",
+    "runwayClass": "large",
     "terrainContext": "desert",
     "remoteness": "suburban",
     "marketArea": "Glendale / West Valley",
     "startingAirportEligible": false,
-    "notes": "Air Force base in Glendale used for fighter training. The article describes military operations only, with no civilian service.",
+    "notes": "Air Force base in Glendale used for fighter training. Runways are 10,000 by 150 ft and 9,912 by 150 ft per OurAirports, so the longest is large. Wikipedia describes military operations only, with no civilian service. Runway length comes from OurAirports only, since the Wikipedia infobox gives none.",
     "excludedReason": "Air force base: civilian use only by prior permission."
   },
   "KMZJ": {
     "icao": "KMZJ",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Pinal_Airpark"
+      "https://en.wikipedia.org/wiki/Pinal_Airpark",
+      "https://ourairports.com/airports/KMZJ/runways.html"
     ],
     "airportScale": "community",
-    "airportUseType": "unknown",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
@@ -306,19 +307,19 @@
     "remoteness": "rural",
     "marketArea": "Marana / Pinal County",
     "startingAirportEligible": false,
-    "notes": "Wikipedia gives one asphalt runway, 12/30 at 6,849 by 150 ft, at 1,893 ft elevation, and no scheduled service. Whether the airpark is open to the public or private-use is not confirmed, so use type is unknown until a source states it.",
-    "deferReason": "Public versus private use is not stated in a source I opened."
+    "notes": "Pinal County-owned public-use airport. Runway 12/30 is 6,849 by 150 ft asphalt, so it is medium; 08/26 is closed. Wikipedia describes the field as an aircraft boneyard with no scheduled passenger service. An Army Guard heliport is on the same site, but the airport itself is public, so isMilitary is false."
   },
   "KNYL": {
     "icao": "KNYL",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Yuma_International_Airport"
+      "https://en.wikipedia.org/wiki/Yuma_International_Airport",
+      "https://ourairports.com/airports/KNYL/runways.html"
     ],
     "airportScale": "regional",
     "airportUseType": "mixed",
-    "hasCommercialService": false,
+    "hasCommercialService": true,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": true,
@@ -327,15 +328,15 @@
     "remoteness": "small_city",
     "marketArea": "Yuma",
     "startingAirportEligible": false,
-    "notes": "Joint-use civil and Marine Corps airport. Wikipedia gives runway 3L/21R at 13,300 by 200 ft, so it is heavy. Current scheduled airline service was not verified from a source I opened, so the commercial flag is unconfirmed.",
-    "deferReason": "Current scheduled service not verified from a source I could open."
+    "notes": "Joint-use civil and Marine Corps airport. Runway 3L/21R is 13,300 by 200 ft concrete, so it is heavy. Wikipedia's destinations list shows American Eagle service to Dallas/Fort Worth and Phoenix, so commercial is true. Wikipedia's infobox names the US Navy as owner, which conflicts with the city-run civil operation, and I left the owner out of the record."
   },
   "KOLS": {
     "icao": "KOLS",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://ourairports.com/airports/KOLS/"
+      "https://en.wikipedia.org/wiki/Nogales_International_Airport_(United_States)",
+      "https://ourairports.com/airports/KOLS/runways.html"
     ],
     "airportScale": "community",
     "airportUseType": "public",
@@ -347,9 +348,8 @@
     "terrainContext": "desert",
     "remoteness": "small_city",
     "marketArea": "Nogales",
-    "startingAirportEligible": false,
-    "notes": "OurAirports lists Airline service as no, and the county-owned field sits at 3,955 ft. The 7,200 ft runway length comes from a search snippet, not an opened page, and the Wikipedia link on the OurAirports page is a disambiguation page, so the runway is unverified.",
-    "deferReason": "Runway length and current service rest on a search snippet and a stale source."
+    "startingAirportEligible": true,
+    "notes": "Santa Cruz County-owned public airport. Runway 04/22 is 7,200 by 100 ft asphalt, so it is medium. OurAirports lists airline service as no, and Wikipedia's airline section names no scheduled carrier. A border city with Mexico-facing demand gives it a plausible starting market."
   },
   "KP04": {
     "icao": "KP04",
@@ -433,31 +433,33 @@
   },
   "KPGA": {
     "icao": "KPGA",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://www.airport-data.com/airport/KPGA/"
+      "https://www.airport-data.com/airport/KPGA/",
+      "https://en.wikipedia.org/wiki/Page_Municipal_Airport",
+      "https://ourairports.com/airports/KPGA/runways.html"
     ],
-    "airportScale": "community",
+    "airportScale": "regional",
     "airportUseType": "public",
-    "hasCommercialService": false,
+    "hasCommercialService": true,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
-    "runwayClass": "tiny",
+    "runwayClass": "medium",
     "terrainContext": "desert",
     "remoteness": "remote",
     "marketArea": "Page / Lake Powell",
-    "startingAirportEligible": false,
-    "notes": "airport-data.com says it is a publicly owned, public-use airport with two runways. Runway 7/25 is 2,201 by 75 ft asphalt, so the longest paved runway is tiny by the data I read, but runway 15/33 dimensions were not captured. Scheduled service was not verified.",
-    "deferReason": "Runway 15/33 dimensions and current scheduled service were not verified."
+    "startingAirportEligible": true,
+    "notes": "City of Page-owned public airport. Its longest paved runway is 15/33 at 5,950 by 150 ft asphalt, so it is medium; 07/25 is 2,201 ft. Wikipedia says Contour Airlines flies scheduled regional jets on passenger service, and OurAirports also flags airline service. A tourism and Glen Canyon town of about 7,500 gives it real demand."
   },
   "KPHX": {
     "icao": "KPHX",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Phoenix_Sky_Harbor_International_Airport"
+      "https://en.wikipedia.org/wiki/Phoenix_Sky_Harbor_International_Airport",
+      "https://ourairports.com/airports/KPHX/runways.html"
     ],
     "airportScale": "major",
     "airportUseType": "mixed",
@@ -470,8 +472,7 @@
     "remoteness": "urban",
     "marketArea": "Phoenix metro",
     "startingAirportEligible": false,
-    "notes": "Civil-military public international airport with three parallel concrete runways, which the article says is a major hub. The longest runway figure was not captured from the page I opened, so runwayClass heavy is a placeholder until verified. Commercial, international and cargo flags are standard for a major hub.",
-    "deferReason": "Longest runway dimension was not captured from the opened page."
+    "notes": "City of Phoenix-owned civil-military public international airport. The longest runway is 08/26 at 11,489 by 150 ft concrete, so it is heavy. Wikipedia lists American as the hub carrier, international service, and 358,426 tons of cargo and mail, which supports cargo relevance. Wikipedia lists its airport type as Public/Military."
   },
   "KPRC": {
     "icao": "KPRC",
