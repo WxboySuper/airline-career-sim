@@ -1,0 +1,319 @@
+{
+  "K47N": {
+    "icao": "K47N",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Somerset County, New Jersey",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists private ownership with public use and a 3,507 ft asphalt runway with no scheduled service. It sits in the Somerset County market."
+  },
+  "KACY": {
+    "icao": "KACY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Atlantic City, New Jersey",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists South Jersey Transportation Authority ownership, public use, scheduled air carrier service, and a 10,001 ft longest runway."
+  },
+  "KBLM": {
+    "icao": "KBLM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Belmar-Farmingdale, New Jersey (Monmouth County)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists private ownership with public use and a 7,345 ft asphalt runway with no scheduled service. Monmouth County is a suburban market near the shore."
+  },
+  "KCDW": {
+    "icao": "KCDW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Caldwell, New Jersey (Essex County)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Essex County Improvement Authority ownership, public use, and a 4,552 ft asphalt runway with no scheduled service. It sits in the Essex suburban market."
+  },
+  "KEWR": {
+    "icao": "KEWR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "global_gateway",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Newark, New Jersey",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Port Authority of NY & NJ ownership, public use, scheduled air carrier service, and an 11,000 ft longest runway. It is a major international gateway; scheduled cargo is marked true for its large freight operations, not verified in the sources used."
+  },
+  "KLDJ": {
+    "icao": "KLDJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Linden, New Jersey",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Linden ownership, public use, and a 4,140 ft asphalt runway with no scheduled service. It is an urban field inside the Newark metro."
+  },
+  "KMIV": {
+    "icao": "KMIV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Millville, New Jersey",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists DRBA and City of Millville ownership, public use, and a 6,003 ft asphalt runway with no scheduled service. Millville is a city of about 28,000."
+  },
+  "KMJX": {
+    "icao": "KMJX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Toms River, New Jersey (Ocean County)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Ocean County ownership, public use, and a 5,950 ft asphalt runway with no scheduled service. Ocean County is a suburban shore market of over 500,000 residents."
+  },
+  "KMMU": {
+    "icao": "KMMU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Morristown, New Jersey",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Town of Morristown ownership, public use, and a 5,998 ft asphalt runway with no scheduled service. The field is a busy business and general aviation airport in a suburban market."
+  },
+  "KNEL": {
+    "icao": "KNEL",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Lakehurst, New Jersey",
+    "startingAirportEligible": false,
+    "notes": "Naval Air Engineering Station Lakehurst is a military field at JB McGuire-Dix-Lakehurst. FAA NASR records military ownership with a 5,002 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KTEB": {
+    "icao": "KTEB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Teterboro, New Jersey (New York metro)",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Port Authority of NY & NJ ownership, public use, and a 6,997 ft asphalt runway. It is a business-aviation field with no scheduled airline passenger service; OurAirports' scheduled flag is treated as a data error here."
+  },
+  "KTTN": {
+    "icao": "KTTN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Trenton, New Jersey (Mercer County)",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Mercer County ownership, public use, scheduled air carrier service, and a 6,006 ft asphalt runway. Frontier, Allegiant, and Breeze operate scheduled flights per 2026 reporting."
+  },
+  "KVAY": {
+    "icao": "KVAY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Mount Holly, New Jersey (Burlington County)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists NJ Department of Transportation ownership, public use, and a 3,881 ft asphalt runway with no scheduled service. It serves the Burlington County pine barrens market."
+  },
+  "KWRI": {
+    "icao": "KWRI",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Wrightstown, New Jersey",
+    "startingAirportEligible": false,
+    "notes": "McGuire Field is a joint-use Air Force field at JB McGuire-Dix-Lakehurst. FAA NASR records it with military ownership and an 11,451 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KWWD": {
+    "icao": "KWWD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Wildwood, New Jersey (Cape May County)",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Delaware River & Bay Authority ownership, public use, and a 5,252 ft asphalt runway with no scheduled service. The shore resort market draws seasonal demand."
+  }
+}
