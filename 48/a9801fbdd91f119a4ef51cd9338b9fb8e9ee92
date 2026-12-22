@@ -1,0 +1,19 @@
+data/curated/reviewed/washington-2.json
+  s_fd80281db92a86::t_569e3721158ba3 1-442
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "48a9801fbdd91f119a4ef51cd9338b9fb8e9ee92",
+  "prompts": {},
+  "sessions": {
+    "s_fd80281db92a86": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "86ab88ed-65be-45c0-8a87-d0d2789f1633",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
