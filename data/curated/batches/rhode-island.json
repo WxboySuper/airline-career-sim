@@ -1,0 +1,78 @@
+{
+  "id": "rhode-island",
+  "state": "Rhode Island",
+  "airports": [
+    {
+      "icao": "KBID",
+      "iata": "BID",
+      "name": "Block Island State Airport",
+      "city": "Block Island",
+      "state": "Rhode Island",
+      "country": "US",
+      "elevation": 108,
+      "lat": 41.1680984497,
+      "lon": -71.577796936,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KOQU",
+      "iata": "NCO",
+      "name": "Quonset State Airport",
+      "city": "North Kingstown",
+      "state": "Rhode Island",
+      "country": "US",
+      "elevation": 18,
+      "lat": 41.5970993042,
+      "lon": -71.4121017456,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KPVD",
+      "iata": "PVD",
+      "name": "Rhode Island TF Green International Airport",
+      "city": "Providence",
+      "state": "Rhode Island",
+      "country": "US",
+      "elevation": 55,
+      "lat": 41.7326011658,
+      "lon": -71.4204025269,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KSFZ",
+      "iata": "SFZ",
+      "name": "North Central State Airport",
+      "city": "Pawtucket",
+      "state": "Rhode Island",
+      "country": "US",
+      "elevation": 441,
+      "lat": 41.9207992554,
+      "lon": -71.4914016724,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KUUU",
+      "iata": "NPT",
+      "name": "Newport State Airport",
+      "city": "Newport",
+      "state": "Rhode Island",
+      "country": "US",
+      "elevation": 172,
+      "lat": 41.5323982239,
+      "lon": -71.28150177,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KWST",
+      "iata": "WST",
+      "name": "Westerly State Airport",
+      "city": "Westerly",
+      "state": "Rhode Island",
+      "country": "US",
+      "elevation": 81,
+      "lat": 41.3496017456,
+      "lon": -71.8033981323,
+      "tz": "America/New_York"
+    }
+  ]
+}

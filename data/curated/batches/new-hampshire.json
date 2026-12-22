@@ -1,0 +1,150 @@
+{
+  "id": "new-hampshire",
+  "state": "New Hampshire",
+  "airports": [
+    {
+      "icao": "KAFN",
+      "iata": "AFN",
+      "name": "Jaffrey Airport Silver Ranch Airport",
+      "city": "Jaffrey",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 1040,
+      "lat": 42.8050994873,
+      "lon": -72.0029983521,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KASH",
+      "iata": "ASH",
+      "name": "Boire Field",
+      "city": "Nashua",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 199,
+      "lat": 42.7817001343,
+      "lon": -71.5148010254,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KBML",
+      "iata": "BML",
+      "name": "Berlin Regional Airport",
+      "city": "Berlin",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 1161,
+      "lat": 44.57540131,
+      "lon": -71.17590332,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KCNH",
+      "iata": "CNH",
+      "name": "Claremont Municipal Airport",
+      "city": "Claremont",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 545,
+      "lat": 43.3703994751,
+      "lon": -72.3686981201,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KCON",
+      "iata": "CON",
+      "name": "Concord Municipal Airport",
+      "city": "Concord",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 342,
+      "lat": 43.20270157,
+      "lon": -71.50229645,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KEEN",
+      "iata": "EEN",
+      "name": "Dillant Hopkins Airport",
+      "city": "Keene",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 488,
+      "lat": 42.898399353,
+      "lon": -72.2707977295,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KERR",
+      "iata": "ERR",
+      "name": "Errol Airport",
+      "city": "Errol",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 1245,
+      "lat": 44.7924995422,
+      "lon": -71.1641998291,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KHIE",
+      "iata": "HIE",
+      "name": "Mount Washington Regional Airport",
+      "city": "Whitefield",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 1074,
+      "lat": 44.3675994873,
+      "lon": -71.5445022583,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KLCI",
+      "iata": "LCI",
+      "name": "Laconia Municipal Airport",
+      "city": "Laconia",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 545,
+      "lat": 43.5727005005,
+      "lon": -71.4188995361,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KLEB",
+      "iata": "LEB",
+      "name": "Lebanon Municipal Airport",
+      "city": "Lebanon",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 603,
+      "lat": 43.6260986328,
+      "lon": -72.3041992188,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KMHT",
+      "iata": "MHT",
+      "name": "Manchester Boston Regional Airport",
+      "city": "Manchester",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 266,
+      "lat": 42.932598114,
+      "lon": -71.4356994629,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KPSM",
+      "iata": "PSM",
+      "name": "Portsmouth International at Pease Airport",
+      "city": "Portsmouth",
+      "state": "New Hampshire",
+      "country": "US",
+      "elevation": 100,
+      "lat": 43.0778999329,
+      "lon": -70.8233032227,
+      "tz": "America/New_York"
+    }
+  ]
+}

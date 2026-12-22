@@ -1,0 +1,90 @@
+{
+  "id": "connecticut",
+  "state": "Connecticut",
+  "airports": [
+    {
+      "icao": "KBDL",
+      "iata": "BDL",
+      "name": "Bradley International Airport",
+      "city": "Hartford",
+      "state": "Connecticut",
+      "country": "US",
+      "elevation": 173,
+      "lat": 41.9388999939,
+      "lon": -72.6831970215,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KBDR",
+      "iata": "BDR",
+      "name": "Igor I Sikorsky Memorial Airport",
+      "city": "Bridgeport",
+      "state": "Connecticut",
+      "country": "US",
+      "elevation": 9,
+      "lat": 41.1635017395,
+      "lon": -73.1261978149,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KDXR",
+      "iata": "DXR",
+      "name": "Danbury Municipal Airport",
+      "city": "Danbury",
+      "state": "Connecticut",
+      "country": "US",
+      "elevation": 458,
+      "lat": 41.3714981079,
+      "lon": -73.4822006226,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KGON",
+      "iata": "GON",
+      "name": "Groton New London Airport",
+      "city": "Groton (New London)",
+      "state": "Connecticut",
+      "country": "US",
+      "elevation": 9,
+      "lat": 41.3301010132,
+      "lon": -72.0450973511,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KHFD",
+      "iata": "HFD",
+      "name": "Hartford Brainard Airport",
+      "city": "Hartford",
+      "state": "Connecticut",
+      "country": "US",
+      "elevation": 18,
+      "lat": 41.7366981506,
+      "lon": -72.6493988037,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KHVN",
+      "iata": "HVN",
+      "name": "Tweed New Haven Airport",
+      "city": "New Haven",
+      "state": "Connecticut",
+      "country": "US",
+      "elevation": 12,
+      "lat": 41.26369858,
+      "lon": -72.88680267,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KOXC",
+      "iata": "OXC",
+      "name": "Waterbury Oxford Airport",
+      "city": "Oxford",
+      "state": "Connecticut",
+      "country": "US",
+      "elevation": 726,
+      "lat": 41.4785995483,
+      "lon": -73.1352005005,
+      "tz": "America/New_York"
+    }
+  ]
+}
