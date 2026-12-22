@@ -3,7 +3,10 @@
     "icao": "KAGO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KAGO"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KAGO"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -21,7 +24,11 @@
     "icao": "KARG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KARG", "https://en.wikipedia.org/wiki/Walnut_Ridge_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KARG",
+      "https://en.wikipedia.org/wiki/Walnut_Ridge_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -39,7 +46,10 @@
     "icao": "KASG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KASG"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KASG"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -57,7 +67,10 @@
     "icao": "KAWM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KAWM"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KAWM"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -75,7 +88,10 @@
     "icao": "KBPK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KBPK"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KBPK"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -93,7 +109,10 @@
     "icao": "KBVX",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KBVX"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KBVX"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -111,7 +130,11 @@
     "icao": "KBYH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KBYH", "https://en.wikipedia.org/wiki/Arkansas_International_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KBYH",
+      "https://en.wikipedia.org/wiki/Arkansas_International_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -129,7 +152,10 @@
     "icao": "KCDH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KCDH"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KCDH"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -147,7 +173,10 @@
     "icao": "KCRT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KCRT"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KCRT"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -165,7 +194,10 @@
     "icao": "KCVK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KCVK"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KCVK"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -183,7 +215,11 @@
     "icao": "KELD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KELD", "https://en.wikipedia.org/wiki/South_Arkansas_Regional_Airport_at_Goodwin_Field"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KELD",
+      "https://en.wikipedia.org/wiki/South_Arkansas_Regional_Airport_at_Goodwin_Field"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -194,14 +230,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "El Dorado, Arkansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records and AirNav show a city-owned public-use field with a 6,601 ft asphalt runway and a 5,100 ft secondary runway. Wikipedia says Contour Airlines began its first scheduled flight there on March 16-17, 2026, under Essential Air Service, as the first scheduled jet service, so it is a regional field."
   },
   "KFCY": {
     "icao": "KFCY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KFCY"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KFCY"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -219,7 +258,10 @@
     "icao": "KFLP",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KFLP"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KFLP"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -237,7 +279,11 @@
     "icao": "KFSM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KFSM", "https://en.wikipedia.org/wiki/Fort_Smith_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KFSM",
+      "https://en.wikipedia.org/wiki/Fort_Smith_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -255,7 +301,11 @@
     "icao": "KFYV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KFYV", "https://en.wikipedia.org/wiki/Drake_Field"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KFYV",
+      "https://en.wikipedia.org/wiki/Drake_Field"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -273,7 +323,10 @@
     "icao": "KHEE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KHEE"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KHEE"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -291,7 +344,10 @@
     "icao": "KHKA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KHKA"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KHKA"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -309,7 +365,12 @@
     "icao": "KHOT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://www.airnav.com/airport/KHOT", "https://en.wikipedia.org/wiki/Memorial_Field_Airport", "https://fly.arkansas.gov/hot-springs.html"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KHOT",
+      "https://en.wikipedia.org/wiki/Memorial_Field_Airport",
+      "https://fly.arkansas.gov/hot-springs.html"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -320,14 +381,18 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Hot Springs, Arkansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records show a city-owned public-use field with a 6,595 ft asphalt runway and a Part 139 class II scheduled-service certificate. Wikipedia lists Southern Airways Express under Essential Air Service with single-engine Cessna 208 Caravan flights to Dallas/Fort Worth and Memphis, a thin commuter service, but the current schedule was not checked with the airline."
   },
   "KHRO": {
     "icao": "KHRO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://en.wikipedia.org/wiki/Boone_County_Regional_Airport", "https://fly.arkansas.gov/harrison.html"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Boone_County_Regional_Airport",
+      "https://fly.arkansas.gov/harrison.html"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -338,14 +403,18 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Harrison, Arkansas (Boone County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records show a county-owned public-use field with a 6,161 ft asphalt runway and no tower. Wikipedia lists Southern Airways Express under Essential Air Service, and the state aviation page calls it a commercial service airport, so it is a thin commuter field; the current schedule is not confirmed by an airline source."
   },
   "KJBR": {
     "icao": "KJBR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://en.wikipedia.org/wiki/Jonesboro_Municipal_Airport", "https://fly.arkansas.gov/jonesboro.html"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Jonesboro_Municipal_Airport",
+      "https://fly.arkansas.gov/jonesboro.html"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -356,14 +425,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Jonesboro, Arkansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records show a city-owned public-use field with a 6,200 ft asphalt runway. Wikipedia names Southern Airways Express under Essential Air Service, so it is very thin commuter service; the destinations and frequency were not confirmed with an airline source."
   },
   "KLIT": {
     "icao": "KLIT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://en.wikipedia.org/wiki/Clinton_National_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Clinton_National_Airport"
+    ],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -544,7 +616,10 @@
     "icao": "KTXK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://en.wikipedia.org/wiki/Texarkana_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Texarkana_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -555,14 +630,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Texarkana, Arkansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records show a public-use field with a control tower, a 6,602 ft asphalt runway and a Part 139 class I scheduled-service certificate. Wikipedia says American Eagle flies to Dallas/Fort Worth, and it lists no international service."
   },
   "KXNA": {
     "icao": "KXNA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://en.wikipedia.org/wiki/Northwest_Arkansas_National_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Northwest_Arkansas_National_Airport"
+    ],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,

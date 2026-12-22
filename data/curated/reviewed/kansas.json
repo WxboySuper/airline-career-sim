@@ -174,7 +174,7 @@
     "runwayClass": "medium",
     "remoteness": "small_city",
     "marketArea": "Dodge City, Kansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Wikipedia says one scheduled airline serves it under the federal Essential Air Service program. The longest paved runway is 6,899 ft asphalt (OurAirports). Service is subsidized, so the airport is community scale."
   },
   "KEMP": {
@@ -373,7 +373,7 @@
     "runwayClass": "medium",
     "remoteness": "small_city",
     "marketArea": "Garden City, Kansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Wikipedia says one scheduled airline serves it under the Essential Air Service program. The longest paved runway is 7,299 ft (OurAirports)."
   },
   "KGLD": {
@@ -461,7 +461,7 @@
     "runwayClass": "medium",
     "remoteness": "small_city",
     "marketArea": "Hays, Kansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Wikipedia says it is home to one airline, United Express, with regular service. The longest paved runway is 6,501 ft asphalt (OurAirports), and OurAirports lists scheduled service."
   },
   "KIAB": {
@@ -572,7 +572,7 @@
     "runwayClass": "medium",
     "remoteness": "small_city",
     "marketArea": "Liberal, Kansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Wikipedia says it is subsidized by the Essential Air Service program, two miles west of Liberal. The longest paved runway is 7,105 ft asphalt (OurAirports), and OurAirports lists scheduled service. Both sources are used for the service flag."
   },
   "KLWC": {
@@ -637,7 +637,7 @@
     "runwayClass": "medium",
     "remoteness": "small_city",
     "marketArea": "Manhattan, Kansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Wikipedia says American Airlines through American Eagle serves it with five daily regional jet flights, to Chicago O'Hare and Dallas/Fort Worth. It is owned by the City of Manhattan. The longest paved runway is 7,400 ft concrete (OurAirports)."
   },
   "KMPR": {
@@ -753,10 +753,7 @@
     "icao": "KRSL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.airnav.com/airport/KRSL",
-      "https://skyvector.com/airport/KRSL"
-    ],
+    "researchUrls": ["https://www.airnav.com/airport/KRSL", "https://skyvector.com/airport/KRSL"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -789,7 +786,7 @@
     "runwayClass": "heavy",
     "remoteness": "small_city",
     "marketArea": "Salina, Kansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Wikipedia says the Salina Airport Authority owns it and SkyWest Airlines serves it under the Essential Air Service program. The longest paved runway is 12,301 ft asphalt (OurAirports), and OurAirports lists scheduled service."
   },
   "KTOP": {

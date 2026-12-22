@@ -3,9 +3,7 @@
     "icao": "K40J",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Perry-Foley_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Perry-Foley_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -23,9 +21,7 @@
     "icao": "KAAF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Apalachicola_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Apalachicola_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -43,9 +39,7 @@
     "icao": "KAPF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Naples_Airport_(Florida)"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Naples_Airport_(Florida)"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -56,16 +50,14 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Naples, Florida (Collier County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport run by the Naples Airport Authority with a 6,600 ft asphalt runway. Wikipedia lists JSX and American Eagle passenger service as current, so it is regional. It is about 2 nmi NE of downtown Naples."
   },
   "KAVO": {
     "icao": "KAVO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Avon_Park_Executive_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Avon_Park_Executive_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -83,9 +75,7 @@
     "icao": "KBCT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Boca_Raton_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Boca_Raton_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -103,9 +93,7 @@
     "icao": "KBOW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Bartow_Executive_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Bartow_Executive_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -123,9 +111,7 @@
     "icao": "KCDK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/George_T._Lewis_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/George_T._Lewis_Airport"],
     "airportScale": "airstrip",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -143,9 +129,7 @@
     "icao": "KCEW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Bob_Sikes_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Bob_Sikes_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -163,9 +147,7 @@
     "icao": "KCLW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Clearwater_Executive_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Clearwater_Executive_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -183,9 +165,7 @@
     "icao": "KCOF",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Patrick_Space_Force_Base"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Patrick_Space_Force_Base"],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -204,9 +184,7 @@
     "icao": "KCOI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Merritt_Island_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Merritt_Island_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -224,9 +202,7 @@
     "icao": "KCRG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Jacksonville_Executive_at_Craig_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Jacksonville_Executive_at_Craig_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -244,9 +220,7 @@
     "icao": "KCTY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Cross_City_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Cross_City_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -264,9 +238,7 @@
     "icao": "KDAB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Daytona_Beach_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Daytona_Beach_International_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -277,16 +249,14 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Daytona Beach, Florida (Volusia County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-owned airport with a 10,500 ft runway and about 332,000 operations. Wikipedia lists Avelo (seasonal), Breeze and American Eagle as scheduled passenger carriers. It has no scheduled international service listed, despite an international terminal."
   },
   "KDTS": {
     "icao": "KDTS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Destin_Executive_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Destin_Executive_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -297,7 +267,7 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Destin, Florida (Okaloosa County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport owned by Okaloosa County with a 5,001 ft asphalt runway (14/32). Wikipedia lists JSX as seasonal scheduled service from Dallas Love Field, which makes it thin commuter service. The batch name 'Destin Fort Walton Beach' is wrong: that is VPS on Eglin, a different airport. KDTS is Destin Executive (DSI)."
   },
   "KECP": {
@@ -317,16 +287,14 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Panama City Beach, Florida (Bay County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport owned by the Panama City-Bay County Airport and Industrial District with a 10,000 ft concrete runway (16/34) and about 98,556 operations. Wikipedia lists scheduled passenger service and says there are currently no scheduled international flights."
   },
   "KEGI": {
     "icao": "KEGI",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Duke_Field"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Duke_Field"],
     "airportScale": "airstrip",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -345,9 +313,7 @@
     "icao": "KEYW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Key_West_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Key_West_International_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -358,16 +324,14 @@
     "terrainContext": "island",
     "remoteness": "small_city",
     "marketArea": "Key West, Florida (Monroe County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Municipal airport with a 5,076 ft asphalt runway (09/27) that limits aircraft size. Wikipedia lists scheduled passenger service from Allegiant and Breeze. No scheduled international service appears in the sources read."
   },
   "KFHB": {
     "icao": "KFHB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Fernandina_Beach_Municipal_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Fernandina_Beach_Municipal_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -405,9 +369,7 @@
     "icao": "KFMY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Page_Field"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Page_Field"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -425,9 +387,7 @@
     "icao": "KFPR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Treasure_Coast_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Treasure_Coast_International_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -445,9 +405,7 @@
     "icao": "KFXE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Fort_Lauderdale_Executive_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Fort_Lauderdale_Executive_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -465,9 +423,7 @@
     "icao": "KGIF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Winter_Haven's_Gilbert_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Winter_Haven's_Gilbert_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -485,9 +441,7 @@
     "icao": "KGNV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Gainesville_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Gainesville_Regional_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -498,16 +452,14 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Gainesville, Florida (Alachua County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned airport with a 7,504 ft asphalt runway (11/29) and a 4,158 ft crosswind runway. Wikipedia lists American Eagle and Delta passenger service, and Silver Airways stopped in 2024. Wikipedia reports about 558,000 passengers in 2019."
   },
   "KHST": {
     "icao": "KHST",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Homestead_Air_Reserve_Base"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Homestead_Air_Reserve_Base"],
     "airportScale": "airstrip",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -526,9 +478,7 @@
     "icao": "KHWO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/North_Perry_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/North_Perry_Airport"],
     "airportScale": "community",
     "airportUseType": "mixed",
     "hasCommercialService": false,
@@ -546,9 +496,7 @@
     "icao": "KIMM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Immokalee_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Immokalee_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -566,9 +514,7 @@
     "icao": "KISM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Kissimmee_Gateway_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Kissimmee_Gateway_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -586,9 +532,7 @@
     "icao": "KJAX",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Jacksonville_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Jacksonville_International_Airport"],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -606,9 +550,7 @@
     "icao": "KLAL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Lakeland_Linder_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Lakeland_Linder_International_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -619,16 +561,14 @@
     "terrainContext": "flat",
     "remoteness": "suburban",
     "marketArea": "Lakeland, Florida (Polk County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned airport with 8,500 and 5,000 ft asphalt runways. Wikipedia lists Avelo as the operating base with scheduled passenger service, and Amazon Air's southeast regional cargo hub makes cargo relevant. No scheduled international service is listed."
   },
   "KLCQ": {
     "icao": "KLCQ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Lake_City_Gateway_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Lake_City_Gateway_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -646,9 +586,7 @@
     "icao": "KLEE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Leesburg_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Leesburg_International_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -666,9 +604,7 @@
     "icao": "KLNA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Palm_Beach_County_Park_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Palm_Beach_County_Park_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -686,9 +622,7 @@
     "icao": "KMCF",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/MacDill_Air_Force_Base"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/MacDill_Air_Force_Base"],
     "airportScale": "airstrip",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -707,9 +641,7 @@
     "icao": "KMCO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Orlando_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Orlando_International_Airport"],
     "airportScale": "major",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -727,9 +659,7 @@
     "icao": "KMIA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Miami_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Miami_International_Airport"],
     "airportScale": "global_gateway",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -747,9 +677,7 @@
     "icao": "KMKY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Marco_Island_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Marco_Island_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -767,9 +695,7 @@
     "icao": "KMLB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Melbourne_Orlando_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Melbourne_Orlando_International_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -780,7 +706,7 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Melbourne, Florida (Brevard County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned public airport with a 10,181 ft asphalt runway (09R/27L). Wikipedia lists Delta, PSA and TUI Airways as main carriers, with TUI seasonal flights from the UK, so international service is true. It has scheduled airline service since 1953."
   }
 }

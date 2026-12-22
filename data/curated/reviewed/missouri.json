@@ -3,7 +3,10 @@
     "icao": "KAIZ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Lee_C._Fine_Memorial_Airport", "https://ourairports.com/airports/KAIZ/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lee_C._Fine_Memorial_Airport",
+      "https://ourairports.com/airports/KAIZ/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -21,7 +24,10 @@
     "icao": "KBBG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Branson_Airport", "https://ourairports.com/airports/KBBG/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Branson_Airport",
+      "https://ourairports.com/airports/KBBG/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -39,7 +45,10 @@
     "icao": "KBUM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Butler_Memorial_Airport", "https://ourairports.com/airports/KBUM/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Butler_Memorial_Airport",
+      "https://ourairports.com/airports/KBUM/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -57,7 +66,10 @@
     "icao": "KCGI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Cape_Girardeau_Regional_Airport", "https://ourairports.com/airports/KCGI/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Cape_Girardeau_Regional_Airport",
+      "https://ourairports.com/airports/KCGI/"
+    ],
     "airportScale": "regional",
     "airportUseType": "municipal",
     "hasCommercialService": true,
@@ -68,14 +80,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Cape Girardeau, Missouri",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned public-use airport with scheduled Contour Airlines service under Essential Air Service to Chicago O'Hare and Dallas/Fort Worth, and a 6,500 ft concrete runway. Wikipedia says 1% of 2018 operations were military, but there is no joint-use tenant, so isMilitary stays false."
   },
   "KCOU": {
     "icao": "KCOU",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Columbia_Regional_Airport", "https://ourairports.com/airports/KCOU/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Columbia_Regional_Airport",
+      "https://ourairports.com/airports/KCOU/"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -86,14 +101,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Columbia, Missouri",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport with scheduled passenger service from American Eagle and United Express (SkyWest), which Wikipedia states as current. Its longest runway is 7,401 ft concrete, so runwayClass is medium. OurAirports also flags airline service as yes."
   },
   "KDMO": {
     "icao": "KDMO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Sedalia_Memorial_Airport", "https://ourairports.com/airports/KDMO/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Sedalia_Memorial_Airport",
+      "https://ourairports.com/airports/KDMO/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -111,7 +129,10 @@
     "icao": "KEOS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Neosho_Hugh_Robinson_Airport", "https://ourairports.com/airports/KEOS/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Neosho_Hugh_Robinson_Airport",
+      "https://ourairports.com/airports/KEOS/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -129,7 +150,10 @@
     "icao": "KFAM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Farmington_Regional_Airport", "https://ourairports.com/airports/KFAM/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Farmington_Regional_Airport",
+      "https://ourairports.com/airports/KFAM/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -147,7 +171,10 @@
     "icao": "KIRK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Kirksville_Regional_Airport", "https://ourairports.com/airports/KIRK/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Kirksville_Regional_Airport",
+      "https://ourairports.com/airports/KIRK/"
+    ],
     "airportScale": "regional",
     "airportUseType": "municipal",
     "hasCommercialService": true,
@@ -158,14 +185,17 @@
     "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Kirksville, Missouri",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned public-use airport with Contour Airlines scheduled service under Essential Air Service: seven weekly flights to Chicago O'Hare and five to Dallas/Fort Worth. Its longest runway is 6,005 ft concrete."
   },
   "KJEF": {
     "icao": "KJEF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Jefferson_City_Memorial_Airport", "https://ourairports.com/airports/KJEF/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Jefferson_City_Memorial_Airport",
+      "https://ourairports.com/airports/KJEF/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -183,7 +213,10 @@
     "icao": "KJLN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Joplin_Regional_Airport", "https://ourairports.com/airports/KJLN/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Joplin_Regional_Airport",
+      "https://ourairports.com/airports/KJLN/"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -194,14 +227,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Joplin, Missouri",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport with airline service that Wikipedia says is subsidized under Essential Air Service, with American Eagle as the carrier. Its longest runway is 6,502 ft asphalt, and OurAirports also flags airline service as yes. Owner is not confirmed in the sources I read."
   },
   "KMAW": {
     "icao": "KMAW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Malden_Regional_Airport", "https://ourairports.com/airports/KMAW/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Malden_Regional_Airport",
+      "https://ourairports.com/airports/KMAW/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -219,7 +255,10 @@
     "icao": "KMBY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Omar_N._Bradley_Airport", "https://ourairports.com/airports/KMBY/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Omar_N._Bradley_Airport",
+      "https://ourairports.com/airports/KMBY/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -237,7 +276,11 @@
     "icao": "KMCI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Kansas_City_International_Airport", "https://ourairports.com/airports/KMCI/", "https://www.kctv5.com/2025/08/14/airline-announces-new-nonstop-service-kansas-city-top-caribbean-destination/?outputType=amp"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Kansas_City_International_Airport",
+      "https://ourairports.com/airports/KMCI/",
+      "https://www.kctv5.com/2025/08/14/airline-announces-new-nonstop-service-kansas-city-top-caribbean-destination/?outputType=amp"
+    ],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -255,7 +298,10 @@
     "icao": "KMHL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Marshall_Memorial_Municipal_Airport", "https://ourairports.com/airports/KMHL/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Marshall_Memorial_Municipal_Airport",
+      "https://ourairports.com/airports/KMHL/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -273,7 +319,10 @@
     "icao": "KMKC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Charles_B._Wheeler_Downtown_Airport", "https://ourairports.com/airports/KMKC/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Charles_B._Wheeler_Downtown_Airport",
+      "https://ourairports.com/airports/KMKC/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -291,7 +340,10 @@
     "icao": "KNVD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Nevada_Municipal_Airport", "https://ourairports.com/airports/KNVD/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Nevada_Municipal_Airport",
+      "https://ourairports.com/airports/KNVD/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -309,7 +361,10 @@
     "icao": "KPLK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/M._Graham_Clark-Taney_County_Airport", "https://ourairports.com/airports/KPLK/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/M._Graham_Clark-Taney_County_Airport",
+      "https://ourairports.com/airports/KPLK/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -327,7 +382,10 @@
     "icao": "KPOF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Poplar_Bluff_Regional_Airport", "https://ourairports.com/airports/KPOF/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Poplar_Bluff_Regional_Airport",
+      "https://ourairports.com/airports/KPOF/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -345,7 +403,11 @@
     "icao": "KSGF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Springfield-Branson_National_Airport", "https://ourairports.com/airports/KSGF/", "https://www.ky3.com/2026/05/22/springfield-branson-national-airport-launches-2-new-direct-flights/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Springfield-Branson_National_Airport",
+      "https://ourairports.com/airports/KSGF/",
+      "https://www.ky3.com/2026/05/22/springfield-branson-national-airport-launches-2-new-direct-flights/"
+    ],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -363,7 +425,10 @@
     "icao": "KSIK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Sikeston_Memorial_Municipal_Airport", "https://ourairports.com/airports/KSIK/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Sikeston_Memorial_Municipal_Airport",
+      "https://ourairports.com/airports/KSIK/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -381,7 +446,10 @@
     "icao": "KSTJ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Rosecrans_Memorial_Airport", "https://ourairports.com/airports/KSTJ/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Rosecrans_Memorial_Airport",
+      "https://ourairports.com/airports/KSTJ/"
+    ],
     "airportScale": "community",
     "airportUseType": "mixed",
     "hasCommercialService": false,
@@ -399,7 +467,11 @@
     "icao": "KSTL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport", "https://ourairports.com/airports/KSTL/", "https://www.flystl.com/wp-content/uploads/2025/07/STL-Fact-Sheet-for-2025-4-2025.pdf"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport",
+      "https://ourairports.com/airports/KSTL/",
+      "https://www.flystl.com/wp-content/uploads/2025/07/STL-Fact-Sheet-for-2025-4-2025.pdf"
+    ],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -417,7 +489,10 @@
     "icao": "KSUS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Spirit_of_St._Louis_Airport", "https://ourairports.com/airports/KSUS/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Spirit_of_St._Louis_Airport",
+      "https://ourairports.com/airports/KSUS/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -436,7 +511,10 @@
     "curationStatus": "excluded",
     "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'public use' label does not override this.",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Whiteman_Air_Force_Base", "https://ourairports.com/airports/KSZL/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Whiteman_Air_Force_Base",
+      "https://ourairports.com/airports/KSZL/"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -454,7 +532,10 @@
     "icao": "KTBN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Waynesville-St._Robert_Regional_Airport_Forney_Field", "https://ourairports.com/airports/KTBN/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Waynesville-St._Robert_Regional_Airport_Forney_Field",
+      "https://ourairports.com/airports/KTBN/"
+    ],
     "airportScale": "regional",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -472,7 +553,10 @@
     "icao": "KTKX",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Kennett_Memorial_Airport", "https://ourairports.com/airports/KTKX/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Kennett_Memorial_Airport",
+      "https://ourairports.com/airports/KTKX/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -490,7 +574,10 @@
     "icao": "KTRX",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Trenton_Municipal_Airport", "https://ourairports.com/airports/KTRX/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Trenton_Municipal_Airport",
+      "https://ourairports.com/airports/KTRX/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -508,7 +595,10 @@
     "icao": "KVIH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Rolla_National_Airport", "https://ourairports.com/airports/KVIH/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Rolla_National_Airport",
+      "https://ourairports.com/airports/KVIH/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,

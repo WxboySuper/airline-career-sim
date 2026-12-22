@@ -3,9 +3,7 @@
     "icao": "7NC2",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Pine_Island_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Pine_Island_Airport"],
     "airportScale": "airstrip",
     "airportUseType": "private",
     "hasCommercialService": false,
@@ -24,9 +22,7 @@
     "icao": "KAVL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Asheville_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Asheville_Regional_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -44,9 +40,7 @@
     "icao": "KCLT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Charlotte_Douglas_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Charlotte_Douglas_International_Airport"],
     "airportScale": "major",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -64,9 +58,7 @@
     "icao": "KCTZ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Clinton%E2%80%93Sampson_County_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Clinton%E2%80%93Sampson_County_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -84,9 +76,7 @@
     "icao": "KECG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Elizabeth_City_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Elizabeth_City_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "mixed",
     "hasCommercialService": false,
@@ -104,9 +94,7 @@
     "icao": "KEDE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Northeastern_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Northeastern_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -124,9 +112,7 @@
     "icao": "KEWN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Coastal_Carolina_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Coastal_Carolina_Regional_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -144,9 +130,7 @@
     "icao": "KFAY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Fayetteville_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Fayetteville_Regional_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -164,9 +148,7 @@
     "icao": "KFBG",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Simmons_Army_Airfield"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Simmons_Army_Airfield"],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -185,9 +167,7 @@
     "icao": "KFFA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/First_Flight_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/First_Flight_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -205,9 +185,7 @@
     "icao": "KGSB",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Seymour_Johnson_Air_Force_Base"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Seymour_Johnson_Air_Force_Base"],
     "airportScale": "regional",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -225,9 +203,7 @@
     "icao": "KGSO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Piedmont_Triad_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Piedmont_Triad_International_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -245,9 +221,7 @@
     "icao": "KHFF",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Camp_Mackall"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Camp_Mackall"],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -266,9 +240,7 @@
     "icao": "KHKY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Hickory_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Hickory_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -286,9 +258,7 @@
     "icao": "KHSE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Billy_Mitchell_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Billy_Mitchell_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -306,9 +276,7 @@
     "icao": "KILM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Wilmington_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Wilmington_International_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -326,9 +294,7 @@
     "icao": "KINT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Smith_Reynolds_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Smith_Reynolds_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -346,9 +312,7 @@
     "icao": "KISO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Kinston_Regional_Jetport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Kinston_Regional_Jetport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -366,9 +330,7 @@
     "icao": "KJQF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Concord%E2%80%93Padgett_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Concord%E2%80%93Padgett_Regional_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -386,9 +348,7 @@
     "icao": "KLBT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Lumberton_Municipal_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Lumberton_Municipal_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -406,9 +366,7 @@
     "icao": "KLHZ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Triangle_North_Executive_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Triangle_North_Executive_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -426,9 +384,7 @@
     "icao": "KMEB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Laurinburg%E2%80%93Maxton_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Laurinburg%E2%80%93Maxton_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -446,9 +402,7 @@
     "icao": "KMQI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Dare_County_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Dare_County_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -466,9 +420,7 @@
     "icao": "KMRN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Foothills_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Foothills_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -486,9 +438,7 @@
     "icao": "KOAJ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Albert_J._Ellis_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Albert_J._Ellis_Airport"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -506,9 +456,7 @@
     "icao": "KOCW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Washington%E2%80%93Warren_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Washington%E2%80%93Warren_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -540,16 +488,14 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Greenville, NC",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "AirNav's FAA data (effective 2026-11-26) lists the field as publicly owned by Pitt County and the City of Greenville, open to the public. The longest paved runway is 7,175 ft asphalt (Runway 2/20); the 4,997 ft runway 8/26 is in poor condition and restricted for large aircraft. Wikipedia's current passenger table lists American Eagle service to Charlotte (about 35,090 passengers in the Oct 2025 to Sep 2026 period), so scheduled service exists, but the airport's FlyPGV flights page returned 404 and AirNav names no carrier. Carrier identity is confirmed only by Wikipedia's table, and the single route makes this a regional field rather than a hub."
   },
   "KPOB": {
     "icao": "KPOB",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Pope_Field"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Pope_Field"],
     "airportScale": "regional",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -567,9 +513,7 @@
     "icao": "KRDU",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Raleigh%E2%80%93Durham_International_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Raleigh%E2%80%93Durham_International_Airport"],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -587,9 +531,7 @@
     "icao": "KRUQ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Mid-Carolina_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Mid-Carolina_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -607,9 +549,7 @@
     "icao": "KRWI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Rocky_Mount%E2%80%93Wilson_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Rocky_Mount%E2%80%93Wilson_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -627,9 +567,7 @@
     "icao": "KRZZ",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Halifax_County_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Halifax_County_Airport"],
     "airportScale": "airstrip",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -648,9 +586,7 @@
     "icao": "KSOP",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Moore_County_Airport_(North_Carolina)"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Moore_County_Airport_(North_Carolina)"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -668,9 +604,7 @@
     "icao": "KSVH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Statesville_Regional_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Statesville_Regional_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -688,9 +622,7 @@
     "icao": "KUKF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Wilkes_County_Airport"
-    ],
+    "researchUrls": ["https://en.wikipedia.org/wiki/Wilkes_County_Airport"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,

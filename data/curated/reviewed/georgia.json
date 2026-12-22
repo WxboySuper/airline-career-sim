@@ -3,7 +3,10 @@
     "icao": "KABY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KABY/runways.html", "https://en.wikipedia.org/wiki/Southwest_Georgia_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KABY/runways.html",
+      "https://en.wikipedia.org/wiki/Southwest_Georgia_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -14,14 +17,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Albany, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned public airport with a 6,601 ft asphalt runway 05/23 and a 5,200 ft second runway. Delta Connection flies to Atlanta, and UPS Airlines runs scheduled cargo; the Wikipedia airline section is marked unreferenced (dated 2022), so the carrier list is not fully current. AirNav was down, so runway data comes from OurAirports."
   },
   "KAGS": {
     "icao": "KAGS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KAGS/runways.html", "https://en.wikipedia.org/wiki/Augusta_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KAGS/runways.html",
+      "https://en.wikipedia.org/wiki/Augusta_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -32,7 +38,7 @@
     "terrainContext": "flat",
     "remoteness": "urban",
     "marketArea": "Augusta, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned public airport with an 8,001 ft asphalt runway 17/35. American Eagle flies to Charlotte and Dallas/Fort Worth and Delta Connection flies to Atlanta, per Wikipedia. Fort Gordon drives a military share of operations (16% in the year ending July 2022) and periodic military charters, but the field is not a joint-use military base."
   },
   "KAHN": {
@@ -57,7 +63,10 @@
     "icao": "KATL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KATL/runways.html", "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KATL/runways.html",
+      "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport"
+    ],
     "airportScale": "global_gateway",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -75,7 +84,10 @@
     "icao": "KAYS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KAYS/runways.html", "https://en.wikipedia.org/wiki/Waycross-Ware_County_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KAYS/runways.html",
+      "https://en.wikipedia.org/wiki/Waycross-Ware_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -93,7 +105,10 @@
     "icao": "KBGE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KBGE/runways.html", "https://en.wikipedia.org/wiki/Decatur_County_Industrial_Air_Park"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KBGE/runways.html",
+      "https://en.wikipedia.org/wiki/Decatur_County_Industrial_Air_Park"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -111,7 +126,10 @@
     "icao": "KBQK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KBQK/runways.html", "https://en.wikipedia.org/wiki/Brunswick_Golden_Isles_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KBQK/runways.html",
+      "https://en.wikipedia.org/wiki/Brunswick_Golden_Isles_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -122,14 +140,18 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Brunswick, Georgia (Golden Isles)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-owned public airport with an 8,001 ft runway 07/25. Wikipedia says it is served by one commercial airline, Delta, with regional jet service to Atlanta. Aggregator airline lists conflict and look unreliable, so the carrier list is not confirmed against an airline schedule. AirNav was down."
   },
   "KCSG": {
     "icao": "KCSG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KCSG/runways.html", "https://flycolumbusga.com", "https://www.choosecolumbusga.com/news/p/item/68409/what-airport-access-is-available-in-columbus-ga"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KCSG/runways.html",
+      "https://flycolumbusga.com",
+      "https://www.choosecolumbusga.com/news/p/item/68409/what-airport-access-is-available-in-columbus-ga"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -140,14 +162,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Columbus, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport with a 6,997 ft asphalt runway 06/24 and a 3,997 ft runway 13/31. Delta Connection is the sole scheduled carrier, with two to three daily flights to Atlanta. The 2026 sources are mixed, and Wikipedia's airline list is undated. Fort Benning is nearby, but this field is civil and not joint-use."
   },
   "KDBN": {
     "icao": "KDBN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KDBN/runways.html", "https://en.wikipedia.org/wiki/W._H._%27Bud%27_Barron_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KDBN/runways.html",
+      "https://en.wikipedia.org/wiki/W._H._%27Bud%27_Barron_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -165,7 +190,10 @@
     "icao": "KDNL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KDNL/runways.html", "https://en.wikipedia.org/wiki/Daniel_Field"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KDNL/runways.html",
+      "https://en.wikipedia.org/wiki/Daniel_Field"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -183,7 +211,10 @@
     "icao": "KDNN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KDNN/runways.html", "https://en.wikipedia.org/wiki/Dalton_Municipal_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KDNN/runways.html",
+      "https://en.wikipedia.org/wiki/Dalton_Municipal_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -201,7 +232,10 @@
     "icao": "KFTY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KFTY/runways.html", "https://en.wikipedia.org/wiki/Fulton_County_Airport_(Georgia)"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KFTY/runways.html",
+      "https://en.wikipedia.org/wiki/Fulton_County_Airport_(Georgia)"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -219,7 +253,10 @@
     "icao": "KGVL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KGVL/runways.html", "https://en.wikipedia.org/wiki/Lee_Gilmer_Memorial_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KGVL/runways.html",
+      "https://en.wikipedia.org/wiki/Lee_Gilmer_Memorial_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -237,7 +274,10 @@
     "icao": "KLGC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLGC/runways.html", "https://en.wikipedia.org/wiki/LaGrange_Callaway_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLGC/runways.html",
+      "https://en.wikipedia.org/wiki/LaGrange_Callaway_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -255,7 +295,10 @@
     "icao": "KLHW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLHW/runways.html", "https://www.army.mil/article/266482"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLHW/runways.html",
+      "https://www.army.mil/article/266482"
+    ],
     "airportScale": "community",
     "airportUseType": "mixed",
     "hasCommercialService": false,
@@ -273,7 +316,10 @@
     "icao": "KLSF",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLSF/runways.html", "https://en.wikipedia.org/wiki/Lawson_Army_Airfield"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLSF/runways.html",
+      "https://en.wikipedia.org/wiki/Lawson_Army_Airfield"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -292,7 +338,10 @@
     "icao": "KLZU",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLZU/runways.html", "https://en.wikipedia.org/wiki/Gwinnett_County_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLZU/runways.html",
+      "https://en.wikipedia.org/wiki/Gwinnett_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -310,7 +359,10 @@
     "icao": "KMAC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KMAC/runways.html", "https://en.wikipedia.org/wiki/Macon_Downtown_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KMAC/runways.html",
+      "https://en.wikipedia.org/wiki/Macon_Downtown_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -328,7 +380,11 @@
     "icao": "KMCN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KMCN/runways.html", "https://www.maconbibb.us/?p=78734", "https://airlinegeeks.com/2026/04/09/contour-to-resume-former-route-launch-another/"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KMCN/runways.html",
+      "https://www.maconbibb.us/?p=78734",
+      "https://airlinegeeks.com/2026/04/09/contour-to-resume-former-route-launch-another/"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -339,14 +395,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Macon, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Macon-Bibb County public airport with a 7,101 ft runway 05/23 (threshold displaced 600 ft) and a 5,000 ft runway 14/32. Contour Airlines flies 30-seat regional jets to Baltimore and Fort Lauderdale in 2026, per the county release. The Fort Lauderdale route is credited to Spirit in some sources, so the carrier attribution is not fully reconciled."
   },
   "KMGE": {
     "icao": "KMGE",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KMGE/runways.html", "https://en.wikipedia.org/wiki/Dobbins_Air_Reserve_Base"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KMGE/runways.html",
+      "https://en.wikipedia.org/wiki/Dobbins_Air_Reserve_Base"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -383,7 +442,10 @@
     "icao": "KMLJ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KMLJ/runways.html", "https://www.baldwincountyairport.com/"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KMLJ/runways.html",
+      "https://www.baldwincountyairport.com/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -401,7 +463,11 @@
     "icao": "KMQW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KMQW", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Telfair-Wheeler_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KMQW",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Telfair-Wheeler_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -419,7 +485,10 @@
     "icao": "KMUL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KMUL", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KMUL",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -437,7 +506,11 @@
     "icao": "KPDK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KPDK/runways.html", "https://en.wikipedia.org/wiki/DeKalb-Peachtree_Airport", "https://www.ajc.com/business/small-airline-sees-niche-pdk/3vmiwLtUucCn5n3stpbfCM/"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KPDK/runways.html",
+      "https://en.wikipedia.org/wiki/DeKalb-Peachtree_Airport",
+      "https://www.ajc.com/business/small-airline-sees-niche-pdk/3vmiwLtUucCn5n3stpbfCM/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -455,7 +528,10 @@
     "icao": "KPIM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KPIM/runways.html", "https://en.wikipedia.org/wiki/Harris_County_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KPIM/runways.html",
+      "https://en.wikipedia.org/wiki/Harris_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -473,7 +549,10 @@
     "icao": "KRMG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KRMG/runways.html", "https://en.wikipedia.org/wiki/Richard_B._Russell_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KRMG/runways.html",
+      "https://en.wikipedia.org/wiki/Richard_B._Russell_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -491,7 +570,12 @@
     "icao": "KSAV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KSAV/runways.html", "https://en.wikipedia.org/wiki/Savannah/Hilton_Head_International_Airport", "https://ga.ng.mil/About-Us/The-Air-National-Guard/165th-Air-Lift-Wing/", "https://savannahairport.com/2024-annual-report/"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KSAV/runways.html",
+      "https://en.wikipedia.org/wiki/Savannah/Hilton_Head_International_Airport",
+      "https://ga.ng.mil/About-Us/The-Air-National-Guard/165th-Air-Lift-Wing/",
+      "https://savannahairport.com/2024-annual-report/"
+    ],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -509,7 +593,10 @@
     "icao": "KSSI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KSSI/runways.html", "https://en.wikipedia.org/wiki/Malcolm_McKinnon_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KSSI/runways.html",
+      "https://en.wikipedia.org/wiki/Malcolm_McKinnon_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -527,7 +614,10 @@
     "icao": "KSVN",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KSVN/runways.html", "https://en.wikipedia.org/wiki/Hunter_Army_Airfield"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KSVN/runways.html",
+      "https://en.wikipedia.org/wiki/Hunter_Army_Airfield"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -546,7 +636,10 @@
     "icao": "KSYV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KSYV", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KSYV",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -564,7 +657,10 @@
     "icao": "KTBR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KTBR/runways.html", "https://en.wikipedia.org/wiki/Statesboro%E2%80%93Bulloch_County_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KTBR/runways.html",
+      "https://en.wikipedia.org/wiki/Statesboro%E2%80%93Bulloch_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -582,7 +678,10 @@
     "icao": "KTMA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KTMA/runways.html", "https://en.wikipedia.org/wiki/Henry_Tift_Myers_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KTMA/runways.html",
+      "https://en.wikipedia.org/wiki/Henry_Tift_Myers_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -600,7 +699,10 @@
     "icao": "KTOC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KTOC/runways.html", "https://en.wikipedia.org/wiki/Toccoa_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KTOC/runways.html",
+      "https://en.wikipedia.org/wiki/Toccoa_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -618,7 +720,10 @@
     "icao": "KTVI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KTVI/runways.html", "https://en.wikipedia.org/wiki/Thomasville_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KTVI/runways.html",
+      "https://en.wikipedia.org/wiki/Thomasville_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -636,7 +741,10 @@
     "icao": "KVAD",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KVAD/runways.html", "https://en.wikipedia.org/wiki/Moody_Air_Force_Base"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KVAD/runways.html",
+      "https://en.wikipedia.org/wiki/Moody_Air_Force_Base"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -655,7 +763,10 @@
     "icao": "KVDI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KVDI/runways.html", "https://en.wikipedia.org/wiki/Vidalia_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KVDI/runways.html",
+      "https://en.wikipedia.org/wiki/Vidalia_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -673,7 +784,10 @@
     "icao": "KVLD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KVLD/runways.html", "https://en.Wikipedia.org/wiki/Valdosta_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KVLD/runways.html",
+      "https://en.Wikipedia.org/wiki/Valdosta_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -684,14 +798,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Valdosta, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport with a 5,598 ft asphalt runway 04/22; runway 13/31 is closed. Wikipedia says Delta flies to Atlanta, and a 2026 aggregator shows a single Atlanta nonstop operated by a Delta partner. The operating airline is not confirmed against a live schedule."
   },
   "KWDR": {
     "icao": "KWDR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KWDR/runways.html", "https://en.wikipedia.org/wiki/Barrow_County_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KWDR/runways.html",
+      "https://en.wikipedia.org/wiki/Barrow_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -709,7 +826,10 @@
     "icao": "KWRB",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KWRB/runways.html", "https://en.wikipedia.org/wiki/Robins_Air_Force_Base"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KWRB/runways.html",
+      "https://en.wikipedia.org/wiki/Robins_Air_Force_Base"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,

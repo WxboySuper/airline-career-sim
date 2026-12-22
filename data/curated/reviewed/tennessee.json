@@ -3,7 +3,11 @@
     "icao": "KAPT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -21,7 +25,11 @@
     "icao": "KBNA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -39,7 +47,12 @@
     "icao": "KCHA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Chattanooga_Metropolitan_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Chattanooga_Metropolitan_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -50,14 +63,19 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Chattanooga, Tennessee",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA Part 139 class I (scheduled passenger service) and an owned-and-operated public airport with a 7,400 ft runway. Wikipedia says United Express serves it, and the Tennessee Air National Guard unit left in 2010, so isMilitary is false. Eligibility follows the rule for a public regional airport with a paved runway of at least 3,000 ft; it is a question for the design whether a regional airport should start a founder's career."
   },
   "KCKV": {
     "icao": "KCKV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Clarksville%E2%80%93Montgomery_County_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Clarksville%E2%80%93Montgomery_County_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -75,7 +93,11 @@
     "icao": "KCSV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -93,7 +115,11 @@
     "icao": "KFYM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -111,7 +137,11 @@
     "icao": "KGCY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -129,7 +159,11 @@
     "icao": "KGHM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -147,7 +181,11 @@
     "icao": "KGKT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -165,7 +203,11 @@
     "icao": "KMEM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "major",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -183,7 +225,11 @@
     "icao": "KMKL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "regional",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -201,7 +247,11 @@
     "icao": "KMMI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -219,7 +269,12 @@
     "icao": "KMOR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Morristown_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Morristown_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -237,7 +292,11 @@
     "icao": "KMQY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "mixed",
     "hasCommercialService": false,
@@ -255,7 +314,12 @@
     "icao": "KMRC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Maury_County_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Maury_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -273,7 +337,11 @@
     "icao": "KNQA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "mixed",
     "hasCommercialService": false,
@@ -291,7 +359,11 @@
     "icao": "KPHT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -309,7 +381,12 @@
     "icao": "KRKW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Rockwood_Municipal_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Rockwood_Municipal_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -327,7 +404,12 @@
     "icao": "KRNC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Warren_County_Memorial_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Warren_County_Memorial_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -345,7 +427,11 @@
     "icao": "KSYI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -363,7 +449,12 @@
     "icao": "KTHA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Tullahoma_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Tullahoma_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -381,7 +472,12 @@
     "icao": "KTRI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Tri-Cities_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Tri-Cities_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -392,14 +488,19 @@
     "terrainContext": "mixed",
     "remoteness": "suburban",
     "marketArea": "Tri-Cities (Kingsport, Johnson City, Bristol)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA Part 139 class I (scheduled passenger service) and a public airport with an 8,000 ft runway and a tower. Wikipedia says the Tri-Cities Airport Authority governs it, and the Tri-Cities market covers Tennessee and Virginia. No military tenant was found in the sources read. Eligibility follows the rule for a public regional airport with a paved runway of at least 3,000 ft."
   },
   "KTYS": {
     "icao": "KTYS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/McGhee_Tyson_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/McGhee_Tyson_Airport"
+    ],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -417,7 +518,12 @@
     "icao": "KUCY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Everett%E2%80%93Stewart_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Everett%E2%80%93Stewart_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -435,7 +541,11 @@
     "icao": "KUOS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip", "https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,

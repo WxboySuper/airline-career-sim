@@ -140,7 +140,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Evansville, Indiana",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport run by the Evansville-Vanderburgh Airport Authority District, with an 8,021 ft asphalt runway 4/22 as the longest paved runway. Scheduled service is Allegiant, American Eagle, Breeze and Delta Connection, all domestic. Wikipedia says the Breeze Orlando route was temporarily canceled after an FAA order, so its current status is unclear. The cargo table had no rows, so isCargoRelevant is false. Single source (Wikipedia)."
   },
   "KFRH": {
@@ -176,14 +176,17 @@
     "terrainContext": "flat",
     "remoteness": "suburban",
     "marketArea": "Fort Wayne, Indiana",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Airport owned and operated by the Fort Wayne-Allen County Airport Authority, with an 11,981 ft runway 5/23 as the longest paved runway. Scheduled service is Allegiant, American Eagle, Delta Connection and United Express, all domestic. Wikipedia's summarized text says FedEx and UPS use the former Kitty Hawk cargo hub, but scheduled cargo flights were not verified, so isCargoRelevant is false. Single source (Wikipedia)."
   },
   "KGFD": {
     "icao": "KGFD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Pope_Field_(Indiana)", "https://skyvector.com/airport/GFD/Pope-Field-Airport"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Pope_Field_(Indiana)",
+      "https://skyvector.com/airport/GFD/Pope-Field-Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -357,7 +360,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Lafayette-West Lafayette, Indiana",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport owned by Purdue University, with a 6,600 ft asphalt runway 10/28 as the longest paved runway. United Express (SkyWest) flies daily to Chicago O'Hare, service Wikipedia says resumed in May 2024. No cargo or international service was found. Single source (Wikipedia, partly summarized)."
   },
   "KMGC": {
@@ -382,7 +385,10 @@
     "icao": "KMIE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Delaware_County_Regional_Airport", "https://www.skyvector.com/airport/MIE"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Delaware_County_Regional_Airport",
+      "https://www.skyvector.com/airport/MIE"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -519,7 +525,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "South Bend-Elkhart, Indiana",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport owned by the St. Joseph County Airport Authority, with an 8,414 ft asphalt runway 9R/27L as the longest paved runway. Scheduled service is Allegiant, American Eagle, Breeze, Delta Connection and United Express, all domestic. Scheduled FedEx Express and FedEx Feeder (CSA Air) operations are listed, although Wikipedia marks the list as incomplete. The page was truncated, but the facts above come from the verbatim part. Single source (Wikipedia)."
   },
   "KSER": {

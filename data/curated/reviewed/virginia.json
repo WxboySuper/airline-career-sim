@@ -3,7 +3,10 @@
     "icao": "KAPH",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KAPH/", "https://en.wikipedia.org/wiki/A.P._Hill_Army_Airfield"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KAPH/",
+      "https://en.wikipedia.org/wiki/A.P._Hill_Army_Airfield"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -22,7 +25,10 @@
     "icao": "KBCB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KBCB/", "https://en.wikipedia.org/wiki/Virginia_Tech_Montgomery_Executive_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KBCB/",
+      "https://en.wikipedia.org/wiki/Virginia_Tech_Montgomery_Executive_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -40,7 +46,10 @@
     "icao": "KBKT",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KBKT/", "https://en.wikipedia.org/wiki/Blackstone_Army_Airfield"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KBKT/",
+      "https://en.wikipedia.org/wiki/Blackstone_Army_Airfield"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -59,7 +68,11 @@
     "icao": "KCHO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KCHO/", "https://ourairports.com/airports/KCHO/runways.html", "https://en.wikipedia.org/wiki/Charlottesville-Albemarle_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KCHO/",
+      "https://ourairports.com/airports/KCHO/runways.html",
+      "https://en.wikipedia.org/wiki/Charlottesville-Albemarle_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "municipal",
     "hasCommercialService": true,
@@ -70,14 +83,18 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Charlottesville, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Owned by the Charlottesville-Albemarle Airport Authority, with one 6,801 ft asphalt runway (3/21) per Wikipedia and OurAirports. Served by three airlines' regional subsidiaries and 720,856 passengers in FY2025 (Wikipedia). It has no international or scheduled cargo service, and it is eligible under the literal rule even with regional service."
   },
   "KDAA": {
     "icao": "KDAA",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KDAA/", "https://ourairports.com/airports/KDAA/runways.html", "https://en.wikipedia.org/wiki/Davison_Army_Airfield"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KDAA/",
+      "https://ourairports.com/airports/KDAA/runways.html",
+      "https://en.wikipedia.org/wiki/Davison_Army_Airfield"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -96,7 +113,10 @@
     "icao": "KDAN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KDAN/", "https://en.wikipedia.org/wiki/Danville_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KDAN/",
+      "https://en.wikipedia.org/wiki/Danville_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -114,7 +134,11 @@
     "icao": "KDCA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KDCA/", "https://ourairports.com/airports/KDCA/runways.html", "https://en.wikipedia.org/wiki/Ronald_Reagan_Washington_National_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KDCA/",
+      "https://ourairports.com/airports/KDCA/runways.html",
+      "https://en.wikipedia.org/wiki/Ronald_Reagan_Washington_National_Airport"
+    ],
     "airportScale": "major",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -132,7 +156,11 @@
     "icao": "KFAF",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KFAF/", "https://ourairports.com/airports/KFAF/runways.html", "https://en.wikipedia.org/wiki/Felker_Army_Airfield"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KFAF/",
+      "https://ourairports.com/airports/KFAF/runways.html",
+      "https://en.wikipedia.org/wiki/Felker_Army_Airfield"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -151,7 +179,10 @@
     "icao": "KFKN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KFKN/", "https://en.wikipedia.org/wiki/Franklin_Municipal%E2%80%93John_Beverly_Rose_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KFKN/",
+      "https://en.wikipedia.org/wiki/Franklin_Municipal%E2%80%93John_Beverly_Rose_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -169,7 +200,10 @@
     "icao": "KFRR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KFRR/", "https://en.wikipedia.org/wiki/Front_Royal%E2%80%93Warren_County_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KFRR/",
+      "https://en.wikipedia.org/wiki/Front_Royal%E2%80%93Warren_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -187,7 +221,10 @@
     "icao": "KGDY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KGDY/", "https://en.wikipedia.org/wiki/Grundy_Municipal_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KGDY/",
+      "https://en.wikipedia.org/wiki/Grundy_Municipal_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -205,7 +242,11 @@
     "icao": "KGVE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KGVE/", "https://ourairports.com/airports/KGVE/runways.html", "https://www.flightaware.com/resources/airport/KGVE"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KGVE/",
+      "https://ourairports.com/airports/KGVE/runways.html",
+      "https://www.flightaware.com/resources/airport/KGVE"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -223,7 +264,10 @@
     "icao": "KHEF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KHEF/", "https://en.wikipedia.org/wiki/Manassas_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KHEF/",
+      "https://en.wikipedia.org/wiki/Manassas_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -241,7 +285,11 @@
     "icao": "KHSP",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KHSP/", "https://ourairports.com/airports/KHSP/runways.html", "https://www.flightaware.com/resources/airport/KHSP"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KHSP/",
+      "https://ourairports.com/airports/KHSP/runways.html",
+      "https://www.flightaware.com/resources/airport/KHSP"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -259,7 +307,11 @@
     "icao": "KIAD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KIAD/", "https://ourairports.com/airports/KIAD/runways.html", "https://en.wikipedia.org/wiki/Washington_Dulles_International_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KIAD/",
+      "https://ourairports.com/airports/KIAD/runways.html",
+      "https://en.wikipedia.org/wiki/Washington_Dulles_International_Airport"
+    ],
     "airportScale": "major",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -277,7 +329,10 @@
     "icao": "KLFI",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLFI/", "https://en.wikipedia.org/wiki/Langley_Field"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLFI/",
+      "https://en.wikipedia.org/wiki/Langley_Field"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -296,7 +351,10 @@
     "icao": "KLKU",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLKU/", "https://en.wikipedia.org/wiki/Louisa_County_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLKU/",
+      "https://en.wikipedia.org/wiki/Louisa_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -314,7 +372,11 @@
     "icao": "KLNP",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLNP/", "https://ourairports.com/airports/KLNP/runways.html", "https://en.wikipedia.org/wiki/Lonesome_Pine_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLNP/",
+      "https://ourairports.com/airports/KLNP/runways.html",
+      "https://en.wikipedia.org/wiki/Lonesome_Pine_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -332,7 +394,11 @@
     "icao": "KLVL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLVL/", "https://ourairports.com/airports/KLVL/runways.html", "https://www.flightaware.com/resources/airport/KLVL"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLVL/",
+      "https://ourairports.com/airports/KLVL/runways.html",
+      "https://www.flightaware.com/resources/airport/KLVL"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -350,7 +416,10 @@
     "icao": "KLYH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KLYH/", "https://en.wikipedia.org/wiki/Lynchburg_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KLYH/",
+      "https://en.wikipedia.org/wiki/Lynchburg_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "municipal",
     "hasCommercialService": true,
@@ -361,14 +430,18 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Lynchburg, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned (City of Lynchburg) with a 7,100 ft asphalt runway 4/22 and a 3,386 ft runway 17/35 per Wikipedia. American Eagle flies to Charlotte, and United Express flies to Chicago O'Hare and Washington Dulles (Wikipedia). No international or scheduled cargo service is listed."
   },
   "KMFV": {
     "icao": "KMFV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KMFV/", "https://ourairports.com/airports/KMFV/runways.html", "https://en.wikipedia.org/wiki/Accomack_County_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KMFV/",
+      "https://ourairports.com/airports/KMFV/runways.html",
+      "https://en.wikipedia.org/wiki/Accomack_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -386,7 +459,10 @@
     "icao": "KNDY",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KNDY/", "https://en.wikipedia.org/wiki/Naval_Surface_Warfare_Center_Dahlgren_Division"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KNDY/",
+      "https://en.wikipedia.org/wiki/Naval_Surface_Warfare_Center_Dahlgren_Division"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -405,7 +481,11 @@
     "icao": "KNGU",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KNGU/", "https://ourairports.com/airports/KNGU/runways.html", "https://en.wikipedia.org/wiki/Naval_Station_Norfolk"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KNGU/",
+      "https://ourairports.com/airports/KNGU/runways.html",
+      "https://en.wikipedia.org/wiki/Naval_Station_Norfolk"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -424,7 +504,10 @@
     "icao": "KNTU",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KNTU/", "https://en.wikipedia.org/wiki/Naval_Air_Station_Oceana"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KNTU/",
+      "https://en.wikipedia.org/wiki/Naval_Air_Station_Oceana"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -443,7 +526,10 @@
     "icao": "KNYG",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KNYG/", "https://en.wikipedia.org/wiki/Marine_Corps_Air_Facility_Quantico"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KNYG/",
+      "https://en.wikipedia.org/wiki/Marine_Corps_Air_Facility_Quantico"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -462,7 +548,11 @@
     "icao": "KOKV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KOKV/", "https://ourairports.com/airports/KOKV/runways.html", "https://en.wikipedia.org/wiki/Winchester_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KOKV/",
+      "https://ourairports.com/airports/KOKV/runways.html",
+      "https://en.wikipedia.org/wiki/Winchester_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -480,7 +570,11 @@
     "icao": "KORF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KORF/", "https://ourairports.com/airports/KORF/runways.html", "https://en.wikipedia.org/wiki/Norfolk_International_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KORF/",
+      "https://ourairports.com/airports/KORF/runways.html",
+      "https://en.wikipedia.org/wiki/Norfolk_International_Airport"
+    ],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -498,7 +592,10 @@
     "icao": "KPHF",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KPHF/", "https://en.wikipedia.org/wiki/Newport_News/Williamsburg_International_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KPHF/",
+      "https://en.wikipedia.org/wiki/Newport_News/Williamsburg_International_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -509,14 +606,18 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Newport News / Williamsburg, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Owned by the Peninsula Airport Commission, with an 8,003 ft asphalt runway 7/25 and a 6,526 ft concrete runway 2/20 per Wikipedia. American Eagle flies to Charlotte on behalf of American (Wikipedia). It is eligible under the literal rule even though it already has regional service; that reading is a judgment call the user should confirm. OurAirports' runway page was in outage, so runway data rests on Wikipedia alone."
   },
   "KPSK": {
     "icao": "KPSK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KPSK/", "https://ourairports.com/airports/KPSK/runways.html", "https://en.wikipedia.org/wiki/New_River_Valley_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KPSK/",
+      "https://ourairports.com/airports/KPSK/runways.html",
+      "https://en.wikipedia.org/wiki/New_River_Valley_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -534,7 +635,11 @@
     "icao": "KPTB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KPTB/", "https://ourairports.com/airports/KPTB/runways.html", "https://www.flightaware.com/resources/airport/KPTB"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KPTB/",
+      "https://ourairports.com/airports/KPTB/runways.html",
+      "https://www.flightaware.com/resources/airport/KPTB"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -552,7 +657,11 @@
     "icao": "KRIC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KRIC/", "https://ourairports.com/airports/KRIC/runways.html", "https://en.wikipedia.org/wiki/Richmond_International_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KRIC/",
+      "https://ourairports.com/airports/KRIC/runways.html",
+      "https://en.wikipedia.org/wiki/Richmond_International_Airport"
+    ],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -570,7 +679,10 @@
     "icao": "KROA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KROA/", "https://en.wikipedia.org/wiki/Roanoke%E2%80%93Blacksburg_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KROA/",
+      "https://en.wikipedia.org/wiki/Roanoke%E2%80%93Blacksburg_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -581,14 +693,18 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Roanoke, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport with a 6,800 ft asphalt runway 6/24 and a 5,810 ft runway 16/34 per Wikipedia. Regional airline service is listed by both Wikipedia and OurAirports. No international service or scheduled cargo carrier was found in the sources. It is eligible under the literal rule even with regional service."
   },
   "KSHD": {
     "icao": "KSHD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KSHD/", "https://ourairports.com/airports/KSHD/runways.html", "https://en.wikipedia.org/wiki/Shenandoah_Valley_Regional_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KSHD/",
+      "https://ourairports.com/airports/KSHD/runways.html",
+      "https://en.wikipedia.org/wiki/Shenandoah_Valley_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -599,14 +715,17 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Staunton, Waynesboro and Harrisonburg, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Owned by the Shenandoah Valley Regional Airport Commission, with a 6,002 ft asphalt runway 5/23 (Wikipedia and OurAirports agree). OurAirports lists scheduled airline service, which is the basis for the regional scale. No international or scheduled cargo service is listed."
   },
   "KVJI": {
     "icao": "KVJI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KVJI/", "https://en.wikipedia.org/wiki/Virginia_Highlands_Airport"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KVJI/",
+      "https://en.wikipedia.org/wiki/Virginia_Highlands_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -624,7 +743,11 @@
     "icao": "KWAL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KWAL/", "https://ourairports.com/airports/KWAL/runways.html", "https://en.wikipedia.org/wiki/Wallops_Flight_Facility"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KWAL/",
+      "https://ourairports.com/airports/KWAL/runways.html",
+      "https://en.wikipedia.org/wiki/Wallops_Flight_Facility"
+    ],
     "airportScale": "community",
     "airportUseType": "mixed",
     "hasCommercialService": false,

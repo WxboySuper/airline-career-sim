@@ -441,14 +441,14 @@
   },
   "OK03": {
     "icao": "OK03",
-    "curationStatus": "deferred",
+    "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://skyvector.com/airport/OK03",
-      "https://skyvector.com/airport/DWN"
+      "https://www.retrometrookc.org/downtown-airpark",
+      "https://ourairports.com/airports/US-12019/weather.html"
     ],
     "startingAirportEligible": false,
-    "notes": "The batch lists OK03 as Downtown Airpark, Oklahoma City (IATA DWN, 35.449 N, 97.533 W). The SkyVector OK03 page describes Elgin's Stony Field, a private strip near Elgin, not this airport. OurAirports OK03 returns 404, and SkyVector's DWN page is a generic browse page. No source read here confirms Downtown Airpark's owner, use or runways, so no other fields are filled in. AirNav was unavailable (503).",
-    "deferReason": "Identifier conflict: OK03 on SkyVector is Elgin's Stony Field, and no readable source confirms Downtown Airpark (DWN) owner, use or runways. Deferred until the correct identifier and the airport's FAA NASR record are checked."
+    "notes": "Closed airport; redeveloped area. Earlier identifier conflict is moot.",
+    "excludedReason": "Closed: Downtown Airpark (DWN), Oklahoma City, stopped operating as an airpark around June 2005."
   }
 }

@@ -4,7 +4,10 @@
     "curationStatus": "excluded",
     "excludedReason": "Private use only: FAA NASR lists Blakely Island as privately owned with private use (PR), so it is not open to the public.",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Blakely_Island_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Blakely_Island_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "private",
     "hasCommercialService": false,
@@ -22,7 +25,11 @@
     "icao": "K3W7",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Electric_City,_Washington"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Electric_City,_Washington"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -40,7 +47,11 @@
     "icao": "KALW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Walla_Walla_Regional_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Walla_Walla_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -51,14 +62,18 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Walla Walla, Washington",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Port of Walla Walla owns this public airport, with a 6,527 ft asphalt runway (OurAirports). Its only scheduled service is Alaska Airlines to Seattle, a single route, so it is community-scale. No military tenant today; the Army Air Base ended in 1947."
   },
   "KBFI": {
     "icao": "KBFI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Boeing_Field"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Boeing_Field"
+    ],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -76,7 +91,11 @@
     "icao": "KBLI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Bellingham_International_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Bellingham_International_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -87,14 +106,18 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Bellingham, Washington",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "The Port of Bellingham runs this public airport with a 6,700 ft asphalt runway (OurAirports). Alaska Airlines and SkyWest flights to Portland, Las Vegas and Phoenix/Mesa serve it; Wikipedia's infobox says Allegiant's base ends November 2026. Wikipedia lists no international scheduled service."
   },
   "KBVS": {
     "icao": "KBVS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Skagit_Regional_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Skagit_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -112,7 +135,11 @@
     "icao": "KCLM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/William_R._Fairchild_International_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/William_R._Fairchild_International_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -130,7 +157,11 @@
     "icao": "KCLS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Chehalis%E2%80%93Centralia_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Chehalis%E2%80%93Centralia_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -148,7 +179,11 @@
     "icao": "KDLS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Columbia_Gorge_Regional_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Columbia_Gorge_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -166,7 +201,11 @@
     "icao": "KEAT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Pangborn_Memorial_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Pangborn_Memorial_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -177,14 +216,18 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Wenatchee, Washington",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "The Ports of Chelan and Douglas counties own this public airport, which has a 7,000 ft asphalt runway (OurAirports). Alaska Airlines flies to Seattle, and Wikipedia says Alaska/Horizon Portland service starts October 3, 2026. No international service is listed."
   },
   "KELN": {
     "icao": "KELN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Bowers_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Bowers_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -202,7 +245,11 @@
     "icao": "KEPH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Ephrata_Municipal_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Ephrata_Municipal_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -220,7 +267,11 @@
     "icao": "KESW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Easton_State_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Easton_State_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -238,7 +289,11 @@
     "icao": "KFHR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Friday_Harbor_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Friday_Harbor_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -249,14 +304,18 @@
     "terrainContext": "island",
     "remoteness": "remote",
     "marketArea": "San Juan Islands (Friday Harbor), Washington",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "The Port of Friday Harbor owns this public airport, with a 3,402 ft asphalt runway (OurAirports). Kenmore Air and San Juan Airlines run thin commuter service, and Kenmore's list includes Victoria, B.C. (international). Wikipedia lists FedEx Feeder to Seattle-Tacoma as cargo. The island setting limits demand."
   },
   "KGEG": {
     "icao": "KGEG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Spokane_International_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Spokane_International_Airport"
+    ],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -275,7 +334,11 @@
     "curationStatus": "excluded",
     "excludedReason": "Army airfield on Joint Base Lewis-McChord: civilian use only by prior permission. AirNav's 'public use' label does not override this.",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Gray_Army_Airfield"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Gray_Army_Airfield"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -293,7 +356,11 @@
     "icao": "KHQM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Bowerman_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Bowerman_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -311,7 +378,11 @@
     "icao": "KKLS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Southwest_Washington_Regional_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Southwest_Washington_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -329,7 +400,11 @@
     "icao": "KMWH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Grant_County_International_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Grant_County_International_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -348,7 +423,11 @@
     "curationStatus": "excluded",
     "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'public use' label does not override this.",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/Naval_Air_Station_Whidbey_Island"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/Naval_Air_Station_Whidbey_Island"
+    ],
     "airportScale": "community",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -366,7 +445,11 @@
     "icao": "KOKH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://davidmegginson.github.io/ourairports-data/airports.csv", "https://davidmegginson.github.io/ourairports-data/runways.csv", "https://en.wikipedia.org/wiki/DeLaurentis_Airport"],
+    "researchUrls": [
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv",
+      "https://en.wikipedia.org/wiki/DeLaurentis_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,

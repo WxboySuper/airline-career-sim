@@ -17,7 +17,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Abilene, Texas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR lists a public field with 7,208 ft and 7,198 ft asphalt runways and military landing rights only (not joint use). Wikipedia says American Eagle serves DFW and PHX; its text says United Express ended in Oct 2021 but its carrier table still lists Denver and Houston, so the United entries are treated as stale."
   },
   "KACT": {
@@ -38,7 +38,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Waco, Texas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 7,107 ft asphalt longest runway, military landing rights only. Wikipedia: Envoy Air (American Eagle) and SkyWest run scheduled service to DFW."
   },
   "KADS": {
@@ -87,7 +87,10 @@
     "icao": "KALI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Alice_International_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Alice_International_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -119,7 +122,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Amarillo, Texas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 13,502 ft concrete runway, military landing rights only. Wikipedia: American (seasonal DFW), American Eagle (DFW), Southwest (Austin, Dallas Love, Las Vegas; seasonal Houston Hobby) and United Express (Denver, Houston IAH). No scheduled cargo carrier was read."
   },
   "KAUS": {
@@ -211,7 +214,10 @@
     "icao": "KBKD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Stephens_County_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Stephens_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -250,7 +256,10 @@
     "icao": "KBPG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Big_Spring_McMahon-Wrinkle_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Big_Spring_McMahon-Wrinkle_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -282,7 +291,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Beaumont/Port Arthur, Texas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 6,751 ft concrete longest runway, military landing rights only. Wikipedia: American Eagle has served DFW since Feb 2013 after losing all service in 2012; that section is flagged as needing updates."
   },
   "KBRO": {
@@ -303,7 +312,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Brownsville, Texas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 7,399 ft asphalt longest runway, customs station present. Wikipedia: nonstop passenger flights to DFW, IAH and Monterrey, with American Eagle, United Express, Breeze and Aerus carriers. The article says no current cargo carrier serves the field."
   },
   "KBWD": {
@@ -408,7 +417,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "College Station, Texas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 7,000 ft asphalt-concrete longest runway (17/35), military landing rights only. Wikipedia: American Airlines to DFW is the only scheduled carrier as of 2022; the route page cites a 2024 flight list."
   },
   "KCNW": {
@@ -492,7 +501,7 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Corpus Christi, Texas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 7,510 ft asphalt longest runway, military landing rights only. Wikipedia: American Eagle to DFW, Southwest to Houston Hobby, United Express to IAH; Ameriflight is the only cargo operator listed."
   },
   "KCRS": {
@@ -541,7 +550,10 @@
     "icao": "KCXO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Lone_Star_Executive_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Lone_Star_Executive_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -559,7 +571,10 @@
     "icao": "KCZT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Dimmit_County_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Dimmit_County_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -633,7 +648,7 @@
     "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Dalhart, Texas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 5,440 ft asphalt longest runway, military landing rights only. Wikipedia says the airport sees no airlines."
   },
   "KDLF": {
@@ -683,7 +698,10 @@
     "icao": "KDWH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/David_Wayne_Hooks_Memorial_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/David_Wayne_Hooks_Memorial_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -701,7 +719,10 @@
     "icao": "KARM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Wharton_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Wharton_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,

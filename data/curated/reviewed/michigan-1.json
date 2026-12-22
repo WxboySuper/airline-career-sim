@@ -3,7 +3,12 @@
     "icao": "KACB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Antrim_County_Airport", "https://ourairports.com/airports/KACB/", "https://skyvector.com/airport/KACB", "https://www.flightaware.com/resources/airport/KACB"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Antrim_County_Airport",
+      "https://ourairports.com/airports/KACB/",
+      "https://skyvector.com/airport/KACB",
+      "https://www.flightaware.com/resources/airport/KACB"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -21,7 +26,12 @@
     "icao": "KADG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Lenawee_County_Airport", "https://ourairports.com/airports/KADG/", "https://skyvector.com/airport/KADG", "https://www.flightaware.com/resources/airport/KADG"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lenawee_County_Airport",
+      "https://ourairports.com/airports/KADG/",
+      "https://skyvector.com/airport/KADG",
+      "https://www.flightaware.com/resources/airport/KADG"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -39,7 +49,12 @@
     "icao": "KAMN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Gratiot_Community_Airport", "https://ourairports.com/airports/KAMN/", "https://skyvector.com/airport/KAMN", "https://www.flightaware.com/resources/airport/KAMN"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Gratiot_Community_Airport",
+      "https://ourairports.com/airports/KAMN/",
+      "https://skyvector.com/airport/KAMN",
+      "https://www.flightaware.com/resources/airport/KAMN"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -57,7 +72,12 @@
     "icao": "KAPN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Alpena_County_Regional_Airport", "https://ourairports.com/airports/KAPN/", "https://skyvector.com/airport/KAPN", "https://www.flightaware.com/resources/airport/KAPN"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Alpena_County_Regional_Airport",
+      "https://ourairports.com/airports/KAPN/",
+      "https://skyvector.com/airport/KAPN",
+      "https://www.flightaware.com/resources/airport/KAPN"
+    ],
     "airportScale": "regional",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -75,7 +95,12 @@
     "icao": "KARB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Ann_Arbor_Municipal_Airport", "https://ourairports.com/airports/KARB/", "https://skyvector.com/airport/KARB", "https://www.flightaware.com/resources/airport/KARB"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Ann_Arbor_Municipal_Airport",
+      "https://ourairports.com/airports/KARB/",
+      "https://skyvector.com/airport/KARB",
+      "https://www.flightaware.com/resources/airport/KARB"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -93,7 +118,12 @@
     "icao": "KAZO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Kalamazoo/Battle_Creek_International_Airport", "https://ourairports.com/airports/KAZO/", "https://skyvector.com/airport/KAZO", "https://www.flightaware.com/resources/airport/KAZO"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Kalamazoo/Battle_Creek_International_Airport",
+      "https://ourairports.com/airports/KAZO/",
+      "https://skyvector.com/airport/KAZO",
+      "https://www.flightaware.com/resources/airport/KAZO"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -104,14 +134,17 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Kalamazoo / Battle Creek, Michigan",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-owned public airport 3 to 4 miles SE of Kalamazoo with regular regional service: American Eagle to Chicago O'Hare and Delta Connection to Detroit (Wikipedia destinations table). The 17/35 runway is 6,952 ft on SkyVector and OurAirports and 6,502 ft on Wikipedia and FlightAware. Both values are medium, and SkyVector is taken as the FAA-based value. A United return was announced but is not counted. The customs landing rights entry is SkyVector only and does not mean scheduled international service."
   },
   "KBEH": {
     "icao": "KBEH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Southwest_Michigan_Regional_Airport", "https://ourairports.com/airports/KBEH/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Southwest_Michigan_Regional_Airport",
+      "https://ourairports.com/airports/KBEH/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -129,7 +162,12 @@
     "icao": "KBTL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/W._K._Kellogg_Airport", "https://skyvector.com/airport/KBTL", "https://www.flightaware.com/resources/airport/BTL", "https://ourairports.com/airports/KBTL/runways.html"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/W._K._Kellogg_Airport",
+      "https://skyvector.com/airport/KBTL",
+      "https://www.flightaware.com/resources/airport/BTL",
+      "https://ourairports.com/airports/KBTL/runways.html"
+    ],
     "airportScale": "community",
     "airportUseType": "mixed",
     "hasCommercialService": false,
@@ -147,7 +185,10 @@
     "icao": "KCAD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Wexford_County_Airport", "https://ourairports.com/airports/KCAD/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Wexford_County_Airport",
+      "https://ourairports.com/airports/KCAD/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -165,7 +206,10 @@
     "icao": "KCFS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Tuscola_Area_Airport", "https://ourairports.com/airports/KCFS/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Tuscola_Area_Airport",
+      "https://ourairports.com/airports/KCFS/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -183,7 +227,10 @@
     "icao": "KCIU",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Chippewa_County_International_Airport", "https://ourairports.com/airports/KCIU/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Chippewa_County_International_Airport",
+      "https://ourairports.com/airports/KCIU/"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -194,14 +241,17 @@
     "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Sault Ste. Marie, Michigan (Chippewa County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-EDC-owned public airport 15 nautical miles S of Sault Ste. Marie with scheduled regional service: Delta Connection to Minneapolis/St. Paul and United Express seasonal to Chicago O'Hare (Wikipedia; the Chicago service is flagged citation needed). The name says International but no international destination is listed. Runway 10/28 is 5,001 ft asphalt, which is the longest usable paved runway (Wikipedia says about 4,800 ft of 16/34 is no longer suitable for landings). It has no tower; UNICOM is the CTAF. Single source for the carrier list and runway data."
   },
   "KCMX": {
     "icao": "KCMX",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Houghton_County_Memorial_Airport", "https://ourairports.com/airports/KCMX/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Houghton_County_Memorial_Airport",
+      "https://ourairports.com/airports/KCMX/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -212,14 +262,17 @@
     "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Hancock / Houghton, Michigan (Houghton County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-owned public-use airport with a single subsidized Essential Air Service route: United Express (SkyWest) to Chicago O'Hare (Wikipedia; OurAirports 'Airline service? yes' names no carrier). The 13/31 runway is 6,500 ft asphalt (Wikipedia only, citing FAA Form 5010). Wikipedia places the airport near Oneco and Calumet, while OurAirports lists Hancock, so the location is taken from Wikipedia. Cargo volume is listed but no carrier is named, so cargo is not counted."
   },
   "KDET": {
     "icao": "KDET",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Coleman_A._Young_International_Airport", "https://ourairports.com/airports/KDET/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Coleman_A._Young_International_Airport",
+      "https://ourairports.com/airports/KDET/"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -237,7 +290,11 @@
     "icao": "KDRM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Drummond_Island_Airport", "https://skyvector.com/airport/DRM/Drummond-Island-Airport", "https://ourairports.com/airports/KDRM/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Drummond_Island_Airport",
+      "https://skyvector.com/airport/DRM/Drummond-Island-Airport",
+      "https://ourairports.com/airports/KDRM/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -255,7 +312,11 @@
     "icao": "KDTW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Detroit_Metropolitan_Airport", "https://skyvector.com/airport/DTW/Detroit-Metropolitan-Wayne-County-Airport", "https://ourairports.com/airports/KDTW/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Detroit_Metropolitan_Airport",
+      "https://skyvector.com/airport/DTW/Detroit-Metropolitan-Wayne-County-Airport",
+      "https://ourairports.com/airports/KDTW/"
+    ],
     "airportScale": "major",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -273,7 +334,11 @@
     "icao": "KESC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Delta_County_Airport", "https://ourairports.com/airports/KESC/", "https://skyvector.com/airport/ESC/Delta-County-Airport"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Delta_County_Airport",
+      "https://ourairports.com/airports/KESC/",
+      "https://skyvector.com/airport/ESC/Delta-County-Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -284,14 +349,18 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Escanaba, Michigan (Delta County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-owned public-use airport 2 nautical miles SW of Escanaba with daily Delta Connection (SkyWest) service to Detroit and Minneapolis/St. Paul (Wikipedia; OurAirports 'Airline service? yes'). The 10/28 runway is 6,498 ft asphalt, confirmed by SkyVector. Cargo volume is listed but no carrier is named, and there is no tower (SkyVector). The carrier data is cited to 2022 and 2023 sources, and the Essential Air Service status is unconfirmed."
   },
   "KFNT": {
     "icao": "KFNT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Bishop_International_Airport", "https://skyvector.com/airport/FNT/Bishop-International-Airport", "https://ourairports.com/airports/KFNT/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Bishop_International_Airport",
+      "https://skyvector.com/airport/FNT/Bishop-International-Airport",
+      "https://ourairports.com/airports/KFNT/"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -302,14 +371,18 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Flint, Michigan (Genesee County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public authority-run airport in southwestern Flint with scheduled service from Allegiant, American Eagle and United Express (Wikipedia destinations table, read verbatim). It has a Class C control tower (SkyVector; OurAirports tag). A FedEx Express freight terminal operates here (Wikipedia). The 18/36 runway is 7,852 ft on SkyVector and 7,849 ft on Wikipedia, which does not change the class. No international destinations are listed."
   },
   "KGDW": {
     "icao": "KGDW",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Gladwin_Zettel_Memorial_Airport", "https://skyvector.com/airport/GDW/Gladwin-Zettel-Memorial-Airport", "https://ourairports.com/airports/KGDW/"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Gladwin_Zettel_Memorial_Airport",
+      "https://skyvector.com/airport/GDW/Gladwin-Zettel-Memorial-Airport",
+      "https://ourairports.com/airports/KGDW/"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -327,7 +400,12 @@
     "icao": "KGLR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Gaylord_Regional_Airport", "https://skyvector.com/airport/KGLR", "https://ourairports.com/airports/KGLR/", "https://www.flightaware.com/resources/airport/KGLR"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Gaylord_Regional_Airport",
+      "https://skyvector.com/airport/KGLR",
+      "https://ourairports.com/airports/KGLR/",
+      "https://www.flightaware.com/resources/airport/KGLR"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -345,7 +423,12 @@
     "icao": "KGRR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Gerald_R._Ford_International_Airport", "https://skyvector.com/airport/KGRR", "https://ourairports.com/airports/KGRR/", "https://www.flightaware.com/resources/airport/KGRR"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Gerald_R._Ford_International_Airport",
+      "https://skyvector.com/airport/KGRR",
+      "https://ourairports.com/airports/KGRR/",
+      "https://www.flightaware.com/resources/airport/KGRR"
+    ],
     "airportScale": "metro",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -363,7 +446,11 @@
     "icao": "KHAI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://ourairports.com/airports/KHAI/", "https://skyvector.com/airport/KHAI", "https://www.flightaware.com/resources/airport/HAI"],
+    "researchUrls": [
+      "https://ourairports.com/airports/KHAI/",
+      "https://skyvector.com/airport/KHAI",
+      "https://www.flightaware.com/resources/airport/HAI"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -400,7 +487,12 @@
     "icao": "KHTL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://en.wikipedia.org/wiki/Roscommon_County%E2%80%93Blodgett_Memorial_Airport", "https://skyvector.com/airport/KHTL", "https://ourairports.com/airports/KHTL/", "https://www.flightaware.com/resources/airport/HTL"],
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Roscommon_County%E2%80%93Blodgett_Memorial_Airport",
+      "https://skyvector.com/airport/KHTL",
+      "https://ourairports.com/airports/KHTL/",
+      "https://www.flightaware.com/resources/airport/HTL"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,

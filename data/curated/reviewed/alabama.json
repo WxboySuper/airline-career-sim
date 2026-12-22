@@ -3,7 +3,10 @@
     "icao": "KAIV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KAIV", "https://en.wikipedia.org/wiki/George_Downer_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KAIV",
+      "https://en.wikipedia.org/wiki/George_Downer_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -39,7 +42,10 @@
     "icao": "KANB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KANB", "https://en.wikipedia.org/wiki/Anniston_Regional_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KANB",
+      "https://en.wikipedia.org/wiki/Anniston_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -75,7 +81,10 @@
     "icao": "KAUO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KAUO", "https://en.wikipedia.org/wiki/Auburn_University_Regional_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KAUO",
+      "https://en.wikipedia.org/wiki/Auburn_University_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -93,7 +102,11 @@
     "icao": "KBFM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KBFM", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Mobile_Downtown_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KBFM",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Mobile_Downtown_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -111,7 +124,10 @@
     "icao": "KBHM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Birmingham%E2%80%93Shuttlesworth_International_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Birmingham%E2%80%93Shuttlesworth_International_Airport"
+    ],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
@@ -129,7 +145,10 @@
     "icao": "KDCU",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KDCU", "https://en.wikipedia.org/wiki/Pryor_Field_Regional_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KDCU",
+      "https://en.wikipedia.org/wiki/Pryor_Field_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -147,7 +166,10 @@
     "icao": "KDHN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Dothan_Regional_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Dothan_Regional_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -158,7 +180,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Dothan, Alabama",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 8,500 x 150 ft runway (14/32), tower and ARFF index A. Wikipedia says the only scheduled airline service is Delta Connection flights to Atlanta. The 2026 aggregator schedules found were stale, so the carrier is unconfirmed. NASR shows military landing rights only, not joint use, so isMilitary is false."
   },
   "KEDN": {
@@ -285,7 +307,7 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Gulf Shores-Orange Beach, Alabama",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Gulf Shores Airport Authority public-use field with a control tower, ARFF index A, and a 6,962 x 100 ft runway (9/27). Allegiant operates scheduled nonstop service, and search results report 13 routes in summer 2026. It is eligible under the literal rule despite existing ULCC service, and schedules vary by season."
   },
   "KMGM": {
@@ -310,7 +332,11 @@
     "icao": "KMOB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Mobile_Regional_Airport", "https://taketravelinfo.com/airline-options-for-mobile-alabama-delta-american-united-southwest/"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Mobile_Regional_Airport",
+      "https://taketravelinfo.com/airline-options-for-mobile-alabama-delta-american-united-southwest/"
+    ],
     "airportScale": "regional",
     "airportUseType": "mixed",
     "hasCommercialService": true,

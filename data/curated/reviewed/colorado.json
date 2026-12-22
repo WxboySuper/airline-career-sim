@@ -67,9 +67,7 @@
     "icao": "KALS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KALS/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KALS/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -80,16 +78,14 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Alamosa, Colorado (San Luis Valley)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City and County of Alamosa owns this public airport 2 miles south of town, with an 8,521 x 100 ft asphalt runway (FlightAware). Scheduled Essential Air Service flights run to Denver, but sources disagree on the carrier name, so it is not recorded here."
   },
   "KANK": {
     "icao": "KANK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KANK/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KANK/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -107,9 +103,7 @@
     "icao": "KAPA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KAPA/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KAPA/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -127,9 +121,7 @@
     "icao": "KASE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KASE/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KASE/"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -140,16 +132,14 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Aspen, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Pitkin County airport with an 8,006 x 100 ft asphalt runway (FlightAware). The airport's April 2026 fact sheet names United, American and Delta, flying through SkyWest, Envoy and Aero. International routes in aggregator data are not confirmed, so international service is false."
   },
   "KBDU": {
     "icao": "KBDU",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KBDU/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KBDU/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -210,9 +200,7 @@
     "icao": "KCAG",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KCAG/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KCAG/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -244,7 +232,7 @@
     "terrainContext": "desert",
     "remoteness": "small_city",
     "marketArea": "Cortez, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Municipal airport in Montezuma County with a 7,205 x 100 ft asphalt runway (FlightAware). Wikipedia says it has passenger service from one airline, Key Lime Air dba Denver Air Connection, so it is a thin commuter field."
   },
   "KCOS": {
@@ -272,9 +260,7 @@
     "icao": "KDEN",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KDEN/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KDEN/"],
     "airportScale": "major",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -292,9 +278,7 @@
     "icao": "KDRO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KDRO/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KDRO/"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -305,16 +289,14 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Durango, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-owned airport with a 9,201 x 150 ft asphalt runway (FlightAware). American and United run scheduled service (Durango guide). Frontier and Delta status is unclear in the sources, so they are not recorded."
   },
   "KEGE": {
     "icao": "KEGE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KEGE/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KEGE/"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -325,16 +307,14 @@
     "terrainContext": "mountain",
     "remoteness": "rural",
     "marketArea": "Vail / Eagle County, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Eagle County Regional Airport has a 9,000 x 150 ft asphalt runway (FlightAware). American, Delta, United and Alaska fly scheduled service, mostly seasonal (airport and Vail Daily sources). No international service was confirmed."
   },
   "KFCS": {
     "icao": "KFCS",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KFCS/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KFCS/"],
     "airportScale": "airstrip",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -353,7 +333,11 @@
     "icao": "KFNL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KFNL", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Northern_Colorado_Regional_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KFNL",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Northern_Colorado_Regional_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -385,16 +369,14 @@
     "terrainContext": "desert",
     "remoteness": "small_city",
     "marketArea": "Grand Junction, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Grand Junction Regional Airport has a 9,339 x 150 ft asphalt runway (FlightAware). It is a non-hub primary commercial service airport (FAA NPIAS, per Wikipedia), with 482,773 passengers in 2023. No international or scheduled cargo service was confirmed."
   },
   "KGUC": {
     "icao": "KGUC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KGUC/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KGUC/"],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -405,16 +387,14 @@
     "terrainContext": "mountain",
     "remoteness": "rural",
     "marketArea": "Gunnison-Crested Butte, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Gunnison County's airport has a 9,400 x 150 ft asphalt runway (FlightAware). The county says United Express, United and American fly scheduled service (search summary of the county page, not a page read). No international service was confirmed."
   },
   "KGWS": {
     "icao": "KGWS",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KGWS/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KGWS/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -432,9 +412,7 @@
     "icao": "KGXY",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KGXY/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KGXY/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -466,7 +444,7 @@
     "terrainContext": "mountain",
     "remoteness": "rural",
     "marketArea": "Steamboat Springs / Hayden, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Yampa Valley Airport is the only scheduled passenger airport in northwest Colorado (Wikipedia), with a 10,000 x 150 ft asphalt runway (FlightAware). United Express and Southwest serve it year-round, and it is a primary commercial service airport. No international service was confirmed."
   },
   "KLAA": {
@@ -494,9 +472,7 @@
     "icao": "KLIC",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KLIC/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KLIC/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -514,9 +490,7 @@
     "icao": "KLXV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KLXV/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KLXV/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -548,16 +522,14 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Montrose, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Non-towered public airport on the northwest side of Montrose (Wikipedia), with a 10,000 x 150 ft asphalt runway (FlightAware). United operates nonstop Denver service, with seasonal United flights from Chicago, Houston and Los Angeles. Other carriers in the sources conflict, so only United is recorded here."
   },
   "KPSO": {
     "icao": "KPSO",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": [
-      "https://www.flightaware.com/resources/airport/KPSO/"
-    ],
+    "researchUrls": ["https://www.flightaware.com/resources/airport/KPSO/"],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -575,7 +547,11 @@
     "icao": "KPUB",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/KPUB", "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Pueblo_Memorial_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/KPUB",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Pueblo_Memorial_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": false,
@@ -691,7 +667,7 @@
     "terrainContext": "mountain",
     "remoteness": "remote",
     "marketArea": "Telluride, Colorado",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Telluride Regional Airport at 9,078 ft has a 7,111 x 100 ft asphalt runway (FlightAware). Denver Air Connection is the only scheduled passenger airline, with daily flights to Denver and Phoenix (Wikipedia). It is a thin commuter field."
   }
 }

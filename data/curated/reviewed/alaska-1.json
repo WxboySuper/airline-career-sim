@@ -136,7 +136,10 @@
     "icao": "PAAK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/PAAK", "https://en.wikipedia.org/wiki/Atka_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAAK",
+      "https://en.wikipedia.org/wiki/Atka_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -154,7 +157,10 @@
     "icao": "PAAL",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/PAAL", "https://en.wikipedia.org/wiki/Port_Moller_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAAL",
+      "https://en.wikipedia.org/wiki/Port_Moller_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "private",
     "hasCommercialService": false,
@@ -173,7 +179,10 @@
     "icao": "PAAQ",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/PAAQ", "https://en.wikipedia.org/wiki/Palmer_Municipal_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAAQ",
+      "https://en.wikipedia.org/wiki/Palmer_Municipal_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": false,
@@ -191,7 +200,10 @@
     "icao": "PABA",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/PABA", "https://en.wikipedia.org/wiki/Barter_Island_LRRS_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/PABA",
+      "https://en.wikipedia.org/wiki/Barter_Island_LRRS_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "municipal",
     "hasCommercialService": true,
@@ -209,7 +221,10 @@
     "icao": "PABE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/PABE", "https://en.wikipedia.org/wiki/Bethel_Airport"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/PABE",
+      "https://en.wikipedia.org/wiki/Bethel_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -220,7 +235,7 @@
     "terrainContext": "flat",
     "remoteness": "remote",
     "marketArea": "Bethel, Alaska",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "AirNav shows a DOT&PF-owned, open-to-public field with a control tower, a 6,400 x 150 ft asphalt runway and FBO fuel. Wikipedia lists Grant Aviation, Ryan Air and Yute Commuter, and the town has about 6,300 residents. Cargo carriers are listed, but scheduled cargo was not confirmed, so cargo is set false."
   },
   "PABG": {
@@ -265,7 +280,10 @@
     "icao": "PABL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PABL/", "https://en.wikipedia.org/wiki/Buckland_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PABL/",
+      "https://en.wikipedia.org/wiki/Buckland_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -283,7 +301,10 @@
     "icao": "PABM",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PABM/", "https://en.wikipedia.org/wiki/Big_Mountain_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PABM/",
+      "https://en.wikipedia.org/wiki/Big_Mountain_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -302,7 +323,10 @@
     "icao": "PABR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PABR/", "https://en.wikipedia.org/wiki/Utqiagvik_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PABR/",
+      "https://en.wikipedia.org/wiki/Utqiagvik_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -313,14 +337,17 @@
     "terrainContext": "coastal",
     "remoteness": "isolated",
     "marketArea": "Utqiagvik, Alaska (North Slope)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA-derived record (airport-data.com) lists a DOT&PF-owned, open-to-public field with a 7,100 x 150 ft asphalt runway and no control tower. Wikipedia lists Alaska Airlines service, and the North Slope seat has several thousand residents."
   },
   "PABT": {
     "icao": "PABT",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PABT/", "https://en.wikipedia.org/wiki/Bettles_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PABT/",
+      "https://en.wikipedia.org/wiki/Bettles_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -338,7 +365,10 @@
     "icao": "PACD",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACD/", "https://en.wikipedia.org/wiki/Cold_Bay_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACD/",
+      "https://en.wikipedia.org/wiki/Cold_Bay_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -356,7 +386,10 @@
     "icao": "PACE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACE/", "https://en.wikipedia.org/wiki/Central_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACE/",
+      "https://en.wikipedia.org/wiki/Central_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -374,7 +407,10 @@
     "icao": "PACH",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACH/", "https://en.wikipedia.org/wiki/Chuathbaluk_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACH/",
+      "https://en.wikipedia.org/wiki/Chuathbaluk_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -392,7 +428,10 @@
     "icao": "PACI",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACI/", "https://en.wikipedia.org/wiki/Chalkyitsik_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACI/",
+      "https://en.wikipedia.org/wiki/Chalkyitsik_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -410,7 +449,10 @@
     "icao": "PACK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACK/", "https://en.wikipedia.org/wiki/Chefornak_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACK/",
+      "https://en.wikipedia.org/wiki/Chefornak_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -428,7 +470,10 @@
     "icao": "PACM",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACM/", "https://en.wikipedia.org/wiki/Scammon_Bay_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACM/",
+      "https://en.wikipedia.org/wiki/Scammon_Bay_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -446,7 +491,10 @@
     "icao": "PACR",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACR/", "https://en.wikipedia.org/wiki/Circle_City_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACR/",
+      "https://en.wikipedia.org/wiki/Circle_City_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -464,7 +512,10 @@
     "icao": "PACS",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACS/", "https://en.wikipedia.org/wiki/Cape_Sarichef_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACS/",
+      "https://en.wikipedia.org/wiki/Cape_Sarichef_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "private",
     "hasCommercialService": false,
@@ -483,7 +534,10 @@
     "icao": "PACV",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACV/", "https://en.wikipedia.org/wiki/Merle_K._(Mudhole)_Smith_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACV/",
+      "https://en.wikipedia.org/wiki/Merle_K._(Mudhole)_Smith_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -494,14 +548,17 @@
     "terrainContext": "coastal",
     "remoteness": "isolated",
     "marketArea": "Cordova, Alaska",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA-derived record (airport-data.com) lists a DOT&PF-owned, open-to-public field 11 nm SE of Cordova, with a 7,500 x 150 ft asphalt runway and a 1,934 ft gravel crosswind runway. Wikipedia says scheduled service is subsidized by Essential Air Service, and Cordova has about 2,600 residents, so the airport is a community field with thin service."
   },
   "PACX": {
     "icao": "PACX",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Coldfoot_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Coldfoot_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -520,7 +577,10 @@
     "curationStatus": "excluded",
     "excludedReason": "Private use only: FAA NASR lists Yakataga with public ownership and private use (PR). Wikipedia calls it public-use, but the FAA record wins.",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip", "https://en.wikipedia.org/wiki/Yakataga_Airport"],
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Yakataga_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "private",
     "hasCommercialService": false,
@@ -538,7 +598,10 @@
     "icao": "PADE",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PADE/", "https://en.wikipedia.org/wiki/Deering_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PADE/",
+      "https://en.wikipedia.org/wiki/Deering_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -556,7 +619,10 @@
     "icao": "PADG",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PADG/", "https://en.wikipedia.org/wiki/Red_Dog_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PADG/",
+      "https://en.wikipedia.org/wiki/Red_Dog_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "private",
     "hasCommercialService": false,
@@ -575,7 +641,10 @@
     "icao": "PADK",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PADK/", "https://en.wikipedia.org/wiki/Adak_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PADK/",
+      "https://en.wikipedia.org/wiki/Adak_Airport"
+    ],
     "airportScale": "community",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -593,7 +662,10 @@
     "icao": "PADL",
     "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PADL/", "https://en.wikipedia.org/wiki/Dillingham_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PADL/",
+      "https://en.wikipedia.org/wiki/Dillingham_Airport"
+    ],
     "airportScale": "regional",
     "airportUseType": "public",
     "hasCommercialService": true,
@@ -604,14 +676,17 @@
     "terrainContext": "coastal",
     "remoteness": "remote",
     "marketArea": "Dillingham, Alaska (Bristol Bay)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA-derived record (airport-data.com) lists a DOT&PF-owned, open-to-public field with a 6,400 x 150 ft asphalt runway and no control tower. Wikipedia says scheduled passenger service is available, including Alaska Airlines to Anchorage, and the city has about 2,250 residents."
   },
   "PACZ": {
     "icao": "PACZ",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airport-data.com/airport/PACZ/", "https://en.wikipedia.org/wiki/Cape_Romanzof_LRRS_Airport"],
+    "researchUrls": [
+      "https://www.airport-data.com/airport/PACZ/",
+      "https://en.wikipedia.org/wiki/Cape_Romanzof_LRRS_Airport"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "military",
     "hasCommercialService": false,
@@ -630,7 +705,10 @@
     "icao": "PAAT",
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
-    "researchUrls": ["https://www.airnav.com/airport/PAAT", "https://en.wikipedia.org/wiki/Casco_Cove_Coast_Guard_Station"],
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAAT",
+      "https://en.wikipedia.org/wiki/Casco_Cove_Coast_Guard_Station"
+    ],
     "airportScale": "airstrip",
     "airportUseType": "military",
     "hasCommercialService": false,
