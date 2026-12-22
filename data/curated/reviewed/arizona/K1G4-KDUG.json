@@ -1,0 +1,165 @@
+{
+  "K1G4": {
+    "icao": "K1G4",
+    "curationStatus": "needs_research",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Grand_Canyon_West_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Grand Canyon West / Hualapai Nation",
+    "startingAirportEligible": false,
+    "notes": "Hualapai Tribe-owned public airport with runway 17/35 at 5,000 by 75 ft asphalt, so it is medium. Wikipedia cites 137,771 commercial passenger boardings in 2017, but a 2026 aggregator lists Scenic Airlines as the only carrier. The two conflict and neither is an official schedule, so the commercial flag is held.",
+    "deferReason": "Sources conflict on current scheduled service (2017 boardings vs 2026 aggregator)."
+  },
+  "KAVQ": {
+    "icao": "KAVQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Marana_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "suburban",
+    "marketArea": "Marana / Tucson",
+    "startingAirportEligible": false,
+    "notes": "Town of Marana-owned public general aviation airport with two asphalt runways, the longest 12/30 at 6,901 ft. The article says it is not served by any commercial airline, and Tucson International is about 15 miles away, so it is treated as a metro reliever and not a starting airport."
+  },
+  "KBXK": {
+    "icao": "KBXK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Buckeye_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Buckeye / West Valley Phoenix",
+    "startingAirportEligible": true,
+    "notes": "City of Buckeye-owned public-use field with one asphalt runway, 17/35 at 5,500 by 75 ft, at 1,033 ft elevation. The article describes no scheduled airline service, and the city is a growing market about 40 miles west of Phoenix Sky Harbor."
+  },
+  "KCFT": {
+    "icao": "KCFT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Greenlee_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Clifton / Morenci",
+    "startingAirportEligible": true,
+    "notes": "Public county airport with one asphalt runway, 7/25 at 4,978 by 75 ft, at 3,798 ft elevation. The article describes no scheduled airline service. It serves the Clifton and Morenci mining towns, a thin but real market."
+  },
+  "KCGZ": {
+    "icao": "KCGZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Casa_Grande_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Casa Grande / Pinal County",
+    "startingAirportEligible": true,
+    "notes": "Municipal airport with one asphalt runway, 5/23 at 5,200 by 100 ft, at 1,464 ft elevation. The article describes no scheduled airline service. Casa Grande is a city of about 55,000 roughly 45 miles south of Phoenix, so it has regional demand without a major airport next door."
+  },
+  "KDGL": {
+    "icao": "KDGL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Douglas_Municipal_Airport_(Arizona)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Douglas, Arizona",
+    "startingAirportEligible": true,
+    "notes": "Public airport 2 miles east of Douglas, with an asphalt runway 3/21 at 5,760 by 75 ft and a dirt runway 18/36 at 4,095 ft, at 4,173 ft elevation. The article describes no scheduled airline service. Douglas is a border city of about 15,000 people with a Mexico-facing market."
+  },
+  "KDMA": {
+    "icao": "KDMA",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Davis-Monthan_Air_Force_Base"
+    ],
+    "airportScale": "major",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "urban",
+    "marketArea": "Tucson",
+    "startingAirportEligible": false,
+    "notes": "US Air Force base in Tucson, operated by the Air Force, and the source does not describe civilian scheduled service. Civilian use is only by prior permission.",
+    "excludedReason": "Air force base: civilian use only by prior permission."
+  },
+  "KDUG": {
+    "icao": "KDUG",
+    "curationStatus": "needs_research",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Bisbee_Douglas_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Bisbee / Douglas",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia gives two asphalt runways, 17/35 at 7,311 by 100 ft and 8/26 at about 5,000 ft, but its page does not settle current scheduled service. Current service status is unverified because AirNav was down and airport-data.com rate-limited, so the commercial flag is not confirmed.",
+    "deferReason": "Current scheduled service not verified from a source I could open."
+  }
+}
