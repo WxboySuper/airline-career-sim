@@ -1,0 +1,21 @@
+data/curated/reviewed/colorado/KCOS-KTEX.json
+  s_12f9c1f5d36da8::t_9996b217d21428 1-457
+data/curated/reviewed/idaho/KBOI-KCOE.json
+  s_12f9c1f5d36da8::t_93fe36a2ed5779 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dd9d9a6ca67af1ff37a585681cf8e70bc6010cef",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
