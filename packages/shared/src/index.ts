@@ -1124,3 +1124,85 @@ export const regionalPartnerSchema = z
 
 /** A validated fictional regional partner airline. */
 export type RegionalPartner = z.infer<typeof regionalPartnerSchema>;
+
+/** Kinds of benefit a regional partner offer can name. Each one comes from docs/CareerStoryline.md. */
+export const regionalPartnerOfferBenefitKindSchema = z.enum([
+  "funding",
+  "reputation",
+  "routes",
+  "aircraft-access",
+  "airport-access",
+  "passenger-feed"
+]);
+/** Machine-readable kind of one partner offer benefit. */
+export type RegionalPartnerOfferBenefitKind = z.infer<typeof regionalPartnerOfferBenefitKindSchema>;
+
+/** Kinds of restriction a regional partner offer can name. Each one comes from the Act 3 restriction mechanics. */
+export const regionalPartnerOfferRestrictionKindSchema = z.enum([
+  "route-freedom",
+  "reliability-requirements",
+  "contract-penalties",
+  "partner-controlled-opportunities",
+  "aircraft-control",
+  "aircraft-at-risk"
+]);
+/** Machine-readable kind of one partner offer restriction. */
+export type RegionalPartnerOfferRestrictionKind = z.infer<
+  typeof regionalPartnerOfferRestrictionKindSchema
+>;
+
+/** Shared wording fields for one benefit or restriction line. */
+const regionalPartnerOfferTermFields = {
+  label: z.string().min(3),
+  detail: z.string().min(20)
+};
+
+/** One benefit the partner offers, with player-facing wording. */
+export const regionalPartnerOfferBenefitSchema = z
+  .object({ kind: regionalPartnerOfferBenefitKindSchema, ...regionalPartnerOfferTermFields })
+  .strict();
+/** A validated partner offer benefit. */
+export type RegionalPartnerOfferBenefit = z.infer<typeof regionalPartnerOfferBenefitSchema>;
+
+/** One restriction the partner offer places on the airline, with player-facing wording. */
+export const regionalPartnerOfferRestrictionSchema = z
+  .object({ kind: regionalPartnerOfferRestrictionKindSchema, ...regionalPartnerOfferTermFields })
+  .strict();
+/** A validated partner offer restriction. */
+export type RegionalPartnerOfferRestriction = z.infer<typeof regionalPartnerOfferRestrictionSchema>;
+
+/**
+ * Checks that no benefit or restriction kind is listed twice in one offer.
+ *
+ * @param terms - Benefit or restriction lines to check.
+ * @returns True when every line has a different kind.
+ */
+const hasUniqueKinds = (terms: ReadonlyArray<{ kind: string }>): boolean =>
+  new Set(terms.map((term) => term.kind)).size === terms.length;
+
+/**
+ * The terms of a regional partner's offer that the player reviews. Terms the design has not set
+ * are listed in `openDesign`, not invented. Nothing in this schema accepts the offer.
+ */
+export const regionalPartnerOfferSchema = z
+  .object({
+    id: brandedIdSchema<"PartnerOfferId">("offer"),
+    partnerId: brandedIdSchema<"PartnerId">("partner"),
+    title: z.string().min(5),
+    summary: z.string().min(20),
+    benefits: z.array(regionalPartnerOfferBenefitSchema).min(1),
+    restrictions: z.array(regionalPartnerOfferRestrictionSchema).min(1),
+    openDesign: z.array(z.string().min(20)).min(1)
+  })
+  .strict()
+  .refine((offer) => hasUniqueKinds(offer.benefits), {
+    message: "Each benefit kind may appear only once.",
+    path: ["benefits"]
+  })
+  .refine((offer) => hasUniqueKinds(offer.restrictions), {
+    message: "Each restriction kind may appear only once.",
+    path: ["restrictions"]
+  });
+
+/** A validated regional partner offer. */
+export type RegionalPartnerOffer = z.infer<typeof regionalPartnerOfferSchema>;
