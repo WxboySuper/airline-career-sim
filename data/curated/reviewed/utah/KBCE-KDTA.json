@@ -1,0 +1,179 @@
+{
+  "KBCE": {
+    "icao": "KBCE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Bryce_Canyon_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Bryce Canyon, Utah",
+    "startingAirportEligible": true,
+    "notes": "County-owned public-use airport (FAA PU/PU) with a 7,395 ft asphalt runway near Bryce Canyon National Park. Wikipedia lists only charter and historical flights, so it has no scheduled airline service; the park gives it steady tourist demand."
+  },
+  "KBDG": {
+    "icao": "KBDG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Blanding_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Blanding, Utah",
+    "startingAirportEligible": true,
+    "notes": "City-owned public-use airport (FAA PU/PU) with a 5,781 ft asphalt runway serving Blanding. Wikipedia says commuter service ran in the 1970s to 1990s but none operates now, and no current service appears in the FAA or OurAirports records."
+  },
+  "KBMC": {
+    "icao": "KBMC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Brigham_City_Airport#References"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Brigham City, Utah",
+    "startingAirportEligible": false,
+    "notes": "City-owned public-use airport (FAA PU/PU) with an 8,900 ft asphalt runway. Wikipedia says there is no commercial passenger service, and Ogden-Hinckley about 24 miles south serves the same market, so it is not a starting airport."
+  },
+  "KBTF": {
+    "icao": "KBTF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Skypark_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Bountiful, Utah (Salt Lake metro)",
+    "startingAirportEligible": false,
+    "notes": "Privately owned public-use airport (FAA owner PR, use PU) with a 4,634 ft asphalt runway, per Wikipedia owned by Skypark Airport Assoc. It sits about 15 miles from Salt Lake City International in the same metro, so it is a metro reliever and not a starting airport."
+  },
+  "KCDC": {
+    "icao": "KCDC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Cedar_City_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Cedar City, Utah",
+    "startingAirportEligible": false,
+    "notes": "Public Cedar City Regional Airport (FAA PU/PU) with an 8,653 ft asphalt runway. Wikipedia lists Delta Connection scheduled flights to Salt Lake City, an Essential Air Service route, so it has commercial service."
+  },
+  "KCNY": {
+    "icao": "KCNY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Canyonlands_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Moab, Utah",
+    "startingAirportEligible": false,
+    "notes": "Public Canyonlands Field (FAA PU/PU) with a 7,360 ft asphalt runway near Moab. Wikipedia lists Delta Connection flights to Salt Lake City and United Express flights to Denver, so it has commercial service."
+  },
+  "KDPG": {
+    "icao": "KDPG",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Michael_Army_Airfield"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Dugway Proving Ground, Utah",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists the Army as owner (MR) with private use (PR) and a 10,999 ft asphalt runway. Wikipedia describes Michael Army Airfield as a military airport at the proving ground owned by the US Army.",
+    "excludedReason": "Military base: Army airfield at Dugway Proving Ground. Civilian use only by prior permission. AirNav's public-use label does not override this."
+  },
+  "KDTA": {
+    "icao": "KDTA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Delta_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Delta, Utah",
+    "startingAirportEligible": true,
+    "notes": "Public Delta Municipal Airport (FAA PU/PU) with a single 6,065 ft asphalt runway 17/35. Wikipedia calls it a general aviation airport, and no scheduled service appears in the FAA or OurAirports records."
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "KGUP": {
+    "icao": "KGUP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Gallup, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Gallup ownership, public use, and a 7,312 ft asphalt runway. Advanced Air operates subsidized daily service to Phoenix per 2026 search results."
+  },
+  "KHMN": {
+    "icao": "KHMN",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Alamogordo, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "Holloman Air Force Base is an active USAF base. FAA NASR records it with military ownership and a 12,922 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KHOB": {
+    "icao": "KHOB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Hobbs, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Lea County ownership, public use, and an 8,000 ft asphalt runway. SkyWest (United Express) operates scheduled flights to Denver, per the 2024 airport-manager interview and aggregator data."
+  },
+  "KLAM": {
+    "icao": "KLAM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Los Alamos, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Los Alamos County ownership, public use, and a 6,000 ft asphalt runway with no scheduled service. Los Alamos is a county of about 18,000."
+  },
+  "KLRU": {
+    "icao": "KLRU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Las Cruces, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Las Cruces ownership, public use, and a 7,501 ft asphalt runway. The city says its subsidized Advanced Air flights to Albuquerque end June 30, 2026 and service is not confirmed, so it is marked false."
+  },
+  "KLSB": {
+    "icao": "KLSB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Lordsburg, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Lordsburg ownership, public use, and a 5,224 ft asphalt runway with no scheduled service. Lordsburg is a town of about 2,300 on I-10."
+  },
+  "KLVS": {
+    "icao": "KLVS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Las Vegas, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Las Vegas ownership, public use, and an 8,199 ft asphalt runway with no scheduled service. The city has about 14,000 residents."
+  },
+  "KONM": {
+    "icao": "KONM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Socorro, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Socorro ownership, public use, and a 5,841 ft asphalt runway with no scheduled service. Socorro is a city of about 9,000 with New Mexico Tech."
+  },
+  "KROW": {
+    "icao": "KROW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Roswell, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Roswell ownership, public use, and a 13,000 ft concrete runway. American serves Dallas-Fort Worth, and United (SkyWest) added Roswell service in 2026 per search results."
+  },
+  "KRTN": {
+    "icao": "KRTN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Raton, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Raton ownership, public use, and a 7,615 ft asphalt runway with no scheduled service. Raton is a town of about 6,000 at the Colorado border."
+  },
+  "KSAF": {
+    "icao": "KSAF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Santa Fe, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Santa Fe ownership, public use, and an 8,366 ft asphalt runway. United Express operates scheduled regional jet flights to Denver per search results."
+  },
+  "KSKX": {
+    "icao": "KSKX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Taos, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Town of Taos ownership, public use, and an 8,600 ft concrete runway. Contour Airlines has flown nonstop to Denver since June 2025 per the Taos Chamber."
+  },
+  "KSRR": {
+    "icao": "KSRR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Ruidoso, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Village of Ruidoso ownership, public use, and an 8,120 ft asphalt runway with no scheduled service. Ruidoso is a resort town of about 8,000."
+  },
+  "KSVC": {
+    "icao": "KSVC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Silver City, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Grant County ownership, public use, and a 6,803 ft asphalt runway with no scheduled service. Silver City is a town of about 9,000 in Grant County."
+  },
+  "KTCC": {
+    "icao": "KTCC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Tucumcari, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Tucumcari ownership, public use, and a 7,104 ft asphalt runway with no scheduled service. Tucumcari is a town of about 5,000 on I-40."
+  },
+  "KTCS": {
+    "icao": "KTCS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Truth or Consequences, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Truth or Consequences ownership, public use, and a 7,202 ft asphalt runway with no scheduled service. The city has about 6,000 residents."
+  },
+  "KWSD": {
+    "icao": "KWSD",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "tiny",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "White Sands Missile Range, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "Condron Army Air Field is an Army field on White Sands Missile Range. No record was found in the FAA NASR APT file, so runwayClass is set to tiny for lack of paved civil runway data.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  }
+}
