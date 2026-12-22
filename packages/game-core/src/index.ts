@@ -912,6 +912,7 @@ export type { CatchUpDuration } from "./catchup/duration";
 export { runOperatingDay } from "./simulation/operatingDay";
 export type { OperatingDayResult } from "./simulation/operatingDay";
 export { runOperationsCatchUp } from "./catchup/run";
+export { compactSaveForStorage, createCompactSaveRepository, rehydrateSave } from "./saveStorage";
 export type { OperationsCatchUpValue, RunOperationsCatchUpInput } from "./catchup/run";
 export {
   CATCH_UP_CRITICAL_CONDITION,

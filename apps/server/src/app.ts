@@ -2,6 +2,7 @@ import Fastify, { type FastifyInstance } from "fastify";
 import { z } from "zod";
 
 import {
+  createCompactSaveRepository,
   createNewAirlineSave,
   type CreateNewAirlineSaveOptions
 } from "@airline-career-sim/game-core";
@@ -197,7 +198,7 @@ export function createServer(
   }));
 
   if (options.enableDevRoutes === true && process.env.NODE_ENV !== "production") {
-    registerDevSaveRoutes(server, repository);
+    registerDevSaveRoutes(server, createCompactSaveRepository(repository));
   }
 
   return server;

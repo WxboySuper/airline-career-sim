@@ -1,3 +1,4 @@
+import { createCompactSaveRepository } from "@airline-career-sim/game-core";
 import { createIndexedDbSaveRepository } from "@airline-career-sim/save-browser";
 import type { SaveRepository } from "@airline-career-sim/shared";
 
@@ -14,7 +15,9 @@ export function createBrowserSaveRepository(): SaveRepository {
       if (typeof indexedDB === "undefined") {
         throw new Error("Browser save storage is not available in this environment.");
       }
-      repository = createIndexedDbSaveRepository({ factory: indexedDB });
+      repository = createCompactSaveRepository(
+        createIndexedDbSaveRepository({ factory: indexedDB })
+      );
     }
     return repository;
   };

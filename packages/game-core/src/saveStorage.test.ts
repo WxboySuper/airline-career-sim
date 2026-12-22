@@ -155,3 +155,36 @@ describe("careers saved with embedded airports", () => {
     );
   });
 });
+
+describe("passing repository results through", () => {
+  it("reports a career that was never stored as not found", async () => {
+    const repository = createCompactSaveRepository(createInMemorySaveRepository());
+
+    expect(await repository.getById(newCareer().id)).toEqual({ ok: false, error: "not-found" });
+  });
+
+  it("refuses to create a career twice and keeps the first one", async () => {
+    const repository = createCompactSaveRepository(createInMemorySaveRepository());
+    const save = newCareer();
+    await repository.create(save);
+
+    expect(await repository.create(save)).toEqual({ ok: false, error: "duplicate-id" });
+  });
+
+  it("refuses to replace a career that was never stored", async () => {
+    const repository = createCompactSaveRepository(createInMemorySaveRepository());
+
+    expect(await repository.replace(newCareer())).toEqual({ ok: false, error: "not-found" });
+  });
+
+  it("lists and deletes careers through the wrapper", async () => {
+    const repository = createCompactSaveRepository(createInMemorySaveRepository());
+    const save = newCareer();
+    await repository.create(save);
+
+    expect((await repository.list()).map((metadata) => metadata.id)).toEqual([save.id]);
+    expect(await repository.delete(save.id)).toEqual({ ok: true });
+    expect(await repository.delete(save.id)).toEqual({ ok: false, error: "not-found" });
+    expect(await repository.getById(save.id)).toEqual({ ok: false, error: "not-found" });
+  });
+});

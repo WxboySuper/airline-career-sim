@@ -165,7 +165,7 @@ Every score is rounded and kept between 0 and 100. Scale sets the largest step b
 ### Starting choices and destinations
 
 - **Starting choices** are reviewed airports with `startingAirportEligible` true (881 at the time of writing). A new career starts at the first of them in ICAO order when none is named. Naming any other airport is refused.
-- **Destinations** are every reviewed airport except military airports with no commercial service (40 at the time of writing, so 1563 destinations). Joint-use military airports with airline service are destinations. A new save embeds all of them, so routes and schedules can reference any of them.
+- **Destinations** are every reviewed airport except military airports with no commercial service (40 at the time of writing, so 1563 destinations). Joint-use military airports with airline service are destinations. A career holds all of them in memory, so routes and schedules can reference any of them. Stored careers keep only the airport records that differ from the catalog. The rest are rebuilt from the catalog when a career loads (`packages/game-core/src/saveStorage.ts`). A new stored career is about 76 KB (75,721 bytes), against about 1.43 MB for the full save. The save format version does not change: saves that embed their airports still load.
 - **Unlocked** airports are the Act 1 classes: airstrip, community and regional. Metro, major and global gateway airports stay known but locked until progression unlocks them.
 - KALO and KMCW are reviewed but not starting-eligible. They are destinations. Saves created with them as the home base still load.
 
