@@ -1,0 +1,46 @@
+{
+  "K80F": {
+    "icao": "K80F",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Antlers_Municipal_Airport",
+      "https://ourairports.com/airports/K80F/runways.html",
+      "https://skyvector.com/airport/K80F"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Antlers, Oklahoma",
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Antlers and public, with an asphalt runway 18/36 that OurAirports lists at 3,299 x 60 ft and Wikipedia lists as 17/35 at 4,001 x 60 ft. Both are paved and at least 3,000 ft, so runway class is small either way. OurAirports says no airline service. AirNav was unavailable (503). Judgment call: the runway length conflict is not decided by a FAA source here, and the town is small, so eligibility is a weak call."
+  },
+  "KADH": {
+    "icao": "KADH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://skyvector.com/airport/KADH",
+      "https://ourairports.com/airports/KADH/",
+      "https://en.wikipedia.org/wiki/Ada_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Ada, Oklahoma",
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Ada and open to the public, with an 18/36 asphalt runway at 6,203 x 100 ft. SkyVector says the 13/31 runway is permanently closed. No control tower. SkyVector and OurAirports show no airline service, and Wikipedia's scheduled service ended in 1963. AirNav was unavailable (503). SkyVector names it Ada Regional, the batch name is Ada Municipal."
+  }
+}
