@@ -1,0 +1,150 @@
+{
+  "PHNL": {
+    "icao": "PHNL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "global_gateway",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "startingAirportEligible": false,
+    "marketArea": "Honolulu and Oahu",
+    "notes": "State-owned public airport with a 12,360 ft runway 08L/26R and a tower. Wikipedia lists scheduled international service to Japan, Korea, Canada and New Zealand, and names UPS Airlines and Aloha Air Cargo cargo operations.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Daniel_K._Inouye_International_Airport"
+    ]
+  },
+  "PHNY": {
+    "icao": "PHNY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "island",
+    "remoteness": "remote",
+    "startingAirportEligible": false,
+    "marketArea": "Lanai City, Lanai",
+    "notes": "State-owned public-use airport with a 5,001 ft runway 03/21 and no tower. Wikipedia says Lanai Airlines and Mokulele serve Honolulu and Kahului, a thin commuter service, so it is not a starting airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Lanai_Airport"
+    ]
+  },
+  "PHOG": {
+    "icao": "PHOG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "island",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "marketArea": "Kahului and Maui",
+    "notes": "State-owned public airport with a 6,998 ft runway 02/20 and a tower. Wikipedia lists many domestic carriers plus seasonal Air Canada service to Vancouver, and it is a medium-hub airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Kahului_Airport"
+    ]
+  },
+  "PHPA": {
+    "icao": "PHPA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "island",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "marketArea": "Hanapepe, Kauai",
+    "notes": "Public-use airport with a 2,450 ft runway 09/27 and no tower. Wikipedia says its flights come from unscheduled air taxis and general aviation, so there is no scheduled airline service, and the runway is under 3,000 ft.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Port_Allen_Airport"
+    ]
+  },
+  "PHSF": {
+    "icao": "PHSF",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "isolated",
+    "startingAirportEligible": false,
+    "marketArea": "Camp Pohakuloa, Hawaii Island",
+    "excludedReason": "Army airfield: civilian use only by prior permission. NASR ownership code MR and use code PR make this a military field.",
+    "notes": "Bradshaw Army Airfield at Pohakuloa Training Area has a 3,696 ft runway 09/27 and a tower, with NASR ownership code MR. It is a training base with no civilian airline service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Pohakuloa_Training_Area"
+    ]
+  },
+  "PHTO": {
+    "icao": "PHTO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "island",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "marketArea": "Hilo and east Hawaii Island",
+    "notes": "State-owned public airport with a 9,803 ft runway 08/26 and a tower. Wikipedia lists scheduled domestic carriers including Hawaiian and Southwest, and calls it a small-hub airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Hilo_International_Airport"
+    ]
+  },
+  "PHUP": {
+    "icao": "PHUP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "island",
+    "remoteness": "remote",
+    "startingAirportEligible": true,
+    "marketArea": "Hawi and North Kohala",
+    "notes": "State-owned public-use airport with a 3,807 ft runway 07/25 and no tower. Wikipedia says it has no control tower or fire-rescue service and no scheduled airline. Demand is small, so this eligibility is a judgment call.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/ʻUpolu_Airport"
+    ]
+  }
+}
