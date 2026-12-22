@@ -1,0 +1,19 @@
+data/curated/reviewed/alaska/PAIK-PALN.json
+  s_12f9c1f5d36da8::t_8fd85c8d36fa5c 1-551
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "15543d1ebe1c2741daf7df6515f2d48dd02b031a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
