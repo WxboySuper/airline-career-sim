@@ -3,6 +3,7 @@ import { useState, type CSSProperties, type FormEvent } from "react";
 import {
   aircraftTypes,
   difficultyPresets,
+  pickAirlineName,
   sampleSimulationPaces,
   starterAirports
 } from "@airline-career-sim/game-data";
@@ -92,6 +93,7 @@ const BACKDROP_ROUTES: MapRoute[] = STARTER_AIRPORTS.slice(1).map((airport) => (
 export function StartScreen({ store, state }: StartScreenProps) {
   const [airlineName, setAirlineName] = useState("");
   const [founderName, setFounderName] = useState("");
+  const [callsign, setCallsign] = useState("");
   const [starterAirportId, setStarterAirportId] = useState<AirportId>(DEFAULT_AIRPORT_ID);
   const [starterAircraftTypeId, setStarterAircraftTypeId] =
     useState<AircraftTypeId>(DEFAULT_AIRCRAFT_TYPE_ID);
@@ -126,6 +128,7 @@ export function StartScreen({ store, state }: StartScreenProps) {
       await store.createCareer({
         airlineName,
         founderName,
+        callsign,
         starterAirportId,
         starterAircraftTypeId,
         simulationPaceId,
@@ -225,6 +228,17 @@ export function StartScreen({ store, state }: StartScreenProps) {
           <h2>{STEPS[step]}</h2>
 
           <div className="step" hidden={step !== 0}>
+            <button
+              type="button"
+              className="secondary-button generate-button"
+              onClick={() => {
+                const suggestion = pickAirlineName(callsign);
+                setAirlineName(suggestion.airlineName);
+                setCallsign(suggestion.callsign.toUpperCase());
+              }}
+            >
+              Auto-generate name and call sign
+            </button>
             <div className="form-grid">
               <label className="field">
                 <span className="field__label">Airline name</span>
@@ -248,6 +262,22 @@ export function StartScreen({ store, state }: StartScreenProps) {
                   required
                 />
               </label>
+              <div className="field callsign-field">
+                <label className="field__label" htmlFor="callsign">
+                  Call sign
+                </label>
+                <input
+                  id="callsign"
+                  className="field__input"
+                  name="callsign"
+                  value={callsign}
+                  onChange={(event) => setCallsign(event.target.value)}
+                  maxLength={24}
+                />
+                <span className="field__hint">
+                  What controllers call your flights. Blank uses your airline name.
+                </span>
+              </div>
             </div>
           </div>
 

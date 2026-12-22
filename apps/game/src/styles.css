@@ -1694,3 +1694,13 @@ select.field__input {
   color: #06202c;
   font-weight: 700;
 }
+.callsign-field {
+  grid-column: 1 / -1;
+}
+.callsign-field .field__input {
+  text-transform: uppercase;
+}
+.generate-button {
+  margin-bottom: 20px;
+  padding: 10px 24px;
+}

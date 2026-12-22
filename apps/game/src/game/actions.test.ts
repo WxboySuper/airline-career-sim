@@ -422,3 +422,13 @@ describe("pause, resume, and live operations ticks", () => {
     });
   });
 });
+
+describe("airline call sign", () => {
+  it("saves the chosen call sign in radio capitals", () => {
+    expect(createSave({ callsign: "  Meadowlark " }).airline.callsign).toBe("MEADOWLARK");
+  });
+
+  it("falls back to the airline name when left blank", () => {
+    expect(createSave({ callsign: "   " }).airline.callsign).toBe(createSave().airline.callsign);
+  });
+});

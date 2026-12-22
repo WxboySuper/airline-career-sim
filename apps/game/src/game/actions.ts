@@ -38,6 +38,8 @@ import {
 export interface NewCareerInput {
   airlineName: string;
   founderName: string;
+  /** Radio call sign; blank falls back to one built from the airline name. */
+  callsign?: string;
   starterAirportId: AirportId;
   starterAircraftTypeId: AircraftTypeId;
   simulationPaceId: SimulationPace["id"];
@@ -121,6 +123,7 @@ export function createCareerSave(input: NewCareerInput, nowIso: string): CreateC
       userId: "user:local-founder" as UserId,
       airlineName,
       founderName,
+      ...(input.callsign?.trim() ? { airlineCallsign: input.callsign.trim().toUpperCase() } : {}),
       airlineCode: deriveAirlineCode(airlineName),
       starterAirportId: input.starterAirportId,
       starterAircraftTypeId: input.starterAircraftTypeId,
