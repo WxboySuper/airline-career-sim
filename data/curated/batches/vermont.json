@@ -1,0 +1,90 @@
+{
+  "id": "vermont",
+  "state": "Vermont",
+  "airports": [
+    {
+      "icao": "KBTV",
+      "iata": "BTV",
+      "name": "Patrick Leahy Burlington International Airport",
+      "city": "Burlington",
+      "state": "Vermont",
+      "country": "US",
+      "elevation": 335,
+      "lat": 44.4719009399,
+      "lon": -73.1532974243,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KCDA",
+      "iata": "LLX",
+      "name": "Caledonia County Airport",
+      "city": "Lyndonville",
+      "state": "Vermont",
+      "country": "US",
+      "elevation": 1188,
+      "lat": 44.5690994263,
+      "lon": -72.0179977417,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KEFK",
+      "iata": "EFK",
+      "name": "Northeast Kingdom International Airport",
+      "city": "Newport",
+      "state": "Vermont",
+      "country": "US",
+      "elevation": 930,
+      "lat": 44.8888015747,
+      "lon": -72.2292022705,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KMPV",
+      "iata": "MPV",
+      "name": "Edward F Knapp State Airport",
+      "city": "Barre/Montpelier",
+      "state": "Vermont",
+      "country": "US",
+      "elevation": 1166,
+      "lat": 44.20349884,
+      "lon": -72.56230164,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KMVL",
+      "iata": "MVL",
+      "name": "Morrisville Stowe State Airport",
+      "city": "Morrisville",
+      "state": "Vermont",
+      "country": "US",
+      "elevation": 732,
+      "lat": 44.5345993042,
+      "lon": -72.6139984131,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KRUT",
+      "iata": "RUT",
+      "name": "Rutland - Southern Vermont Regional Airport",
+      "city": "Rutland",
+      "state": "Vermont",
+      "country": "US",
+      "elevation": 787,
+      "lat": 43.52939987,
+      "lon": -72.94960022,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KVSF",
+      "iata": "VSF",
+      "name": "Hartness State (Springfield) Airport",
+      "city": "Springfield",
+      "state": "Vermont",
+      "country": "US",
+      "elevation": 577,
+      "lat": 43.34360123,
+      "lon": -72.51730347,
+      "tz": "America/New_York"
+    }
+  ]
+}

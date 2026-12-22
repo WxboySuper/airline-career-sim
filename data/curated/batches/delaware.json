@@ -1,0 +1,42 @@
+{
+  "id": "delaware",
+  "state": "Delaware",
+  "airports": [
+    {
+      "icao": "KDOV",
+      "iata": "DOV",
+      "name": "Dover Air Force Base",
+      "city": "Dover",
+      "state": "Delaware",
+      "country": "US",
+      "elevation": 24,
+      "lat": 39.12950134,
+      "lon": -75.46600342,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KGED",
+      "iata": "GED",
+      "name": "Delaware Coastal Airport",
+      "city": "Georgetown",
+      "state": "Delaware",
+      "country": "US",
+      "elevation": 53,
+      "lat": 38.68920135,
+      "lon": -75.35890198,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KILG",
+      "iata": "ILG",
+      "name": "New Castle Airport",
+      "city": "Wilmington",
+      "state": "Delaware",
+      "country": "US",
+      "elevation": 80,
+      "lat": 39.67869949,
+      "lon": -75.60649872,
+      "tz": "America/New_York"
+    }
+  ]
+}
