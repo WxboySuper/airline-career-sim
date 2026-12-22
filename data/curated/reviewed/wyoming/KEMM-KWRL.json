@@ -1,0 +1,380 @@
+{
+  "KEMM": {
+    "icao": "KEMM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Kemmerer_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Kemmerer, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with an 8,203 ft asphalt runway, a 2,671 ft concrete runway and a turf-dirt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says 98% of operations are general aviation. Demand in a town of about 2,700 is thin."
+  },
+  "KEVW": {
+    "icao": "KEVW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airport-data.com/airport/EVW/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Evanston, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 7,300 ft asphalt runway and no tower. FAA NASR shows no Part 139 scheduled carrier. Wikipedia had no page under the tried titles, so Airport-Data is cited."
+  },
+  "KFBR": {
+    "icao": "KFBR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Fort_Bridger_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Fort Bridger, Wyoming (Evanston area)",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned, open to the public, with a 6,404 ft asphalt runway and a turf-dirt secondary. FAA NASR shows no Part 139 scheduled carrier. The town is tiny and Evanston, about 25 miles away, already serves the area, so starting eligibility is false."
+  },
+  "KGCC": {
+    "icao": "KGCC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Northeast_Wyoming_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Gillette, Wyoming",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with a 7,501 ft concrete runway and no tower. FAA NASR lists Part 139 class I scheduled service with carrier code A/S, and Wikipedia cites 30,810 enplanements for the year to May 2025 with United Airlines service."
+  },
+  "KGEY": {
+    "icao": "KGEY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/South_Big_Horn_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Greybull, Wyoming (Big Horn Basin)",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 7,003 ft asphalt runway and a 3,953 ft secondary. FAA NASR shows no Part 139 scheduled carrier. The town is small, so demand is thin; the eligibility call is marginal."
+  },
+  "KJAC": {
+    "icao": "KJAC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Jackson_Hole_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Jackson Hole, Wyoming",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with an ATCT and a 6,300 ft asphalt runway. FAA NASR lists Part 139 class I scheduled service, and Wikipedia says four airlines serve it year-round with seasonal Sun Country service, with nonstop flights to up to 15 destinations in peak seasons."
+  },
+  "KLAR": {
+    "icao": "KLAR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Laramie_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Laramie, Wyoming",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with an 8,503 ft asphalt runway and no tower. FAA NASR lists Part 139 class I scheduled service with carrier code A/S, and Wikipedia says the Denver service is subsidized by Essential Air Service, with 17,850 enplanements in 2025. Thin commuter service keeps it at community scale."
+  },
+  "KLND": {
+    "icao": "KLND",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Hunt_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Lander, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 5,000 ft asphalt runway and no tower. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says 99% of operations are general aviation."
+  },
+  "KLSK": {
+    "icao": "KLSK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airport-data.com/airport/LSK/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Lusk, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Municipal public airport with a 5,058 ft asphalt runway and no tower. FAA NASR shows no Part 139 scheduled carrier. Wikipedia had no page under the tried titles, so Airport-Data is cited. The town is small, so demand is thin; the eligibility call is marginal."
+  },
+  "KPNA": {
+    "icao": "KPNA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Ralph_Wenz_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Pinedale, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with an 8,900 ft asphalt runway and no tower. FAA NASR shows no Part 139 scheduled carrier. Wikipedia says about 67% of operations are general aviation and 33% air taxi, with no scheduled service."
+  },
+  "KPOY": {
+    "icao": "KPOY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Powell_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Powell, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with a 6,200 ft asphalt runway and turf secondaries. FAA NASR shows no Part 139 scheduled carrier, and FAA service codes list agricultural only."
+  },
+  "KRIW": {
+    "icao": "KRIW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Central_Wyoming_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Riverton, Wyoming",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with an 8,204 ft asphalt runway. FAA NASR lists Part 139 class I scheduled service with carrier code A/S, and Wikipedia says one passenger airline serves it after Essential Air Service subsidy ended in 2006. Thin scheduled service keeps it at community scale."
+  },
+  "KRKS": {
+    "icao": "KRKS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Southwest_Wyoming_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Rock Springs, Wyoming",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with a 10,002 ft asphalt runway. FAA NASR lists Part 139 class I scheduled service with carrier code A/S, and Wikipedia says one scheduled United Express airline flies to Denver, with Essential Air Service documents cited. Scheduled cargo was not verified."
+  },
+  "KRWL": {
+    "icao": "KRWL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Rawlins_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Rawlins, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Municipal public airport with a 7,008 ft asphalt runway and a 4,322 ft secondary. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says 100% general aviation in recent reports."
+  },
+  "KSAA": {
+    "icao": "KSAA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Shively_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Saratoga, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, open to the public, with an 8,801 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says commercial service proposals would need major runway upgrades. Demand in a town of about 1,700 is thin, so this is a marginal eligibility call."
+  },
+  "KSHR": {
+    "icao": "KSHR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Sheridan_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Sheridan, Wyoming",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned with a 8,301 ft asphalt runway. FAA NASR lists Part 139 class I scheduled service with carrier code A/S, and Wikipedia says nonstop Denver service has returned after Great Lakes service ended in 2015. Scheduled cargo was not verified."
+  },
+  "KTOR": {
+    "icao": "KTOR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Torrington_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Torrington, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Municipal public airport with a 5,703 ft asphalt runway and a 3,401 ft secondary. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says about 94% of operations are general aviation."
+  },
+  "KWRL": {
+    "icao": "KWRL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Worland_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Worland, Wyoming",
+    "startingAirportEligible": true,
+    "notes": "Municipal public airport with a 7,000 ft asphalt runway and turf secondaries. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says it has no scheduled airline service since Great Lakes Airlines pulled out."
+  }
+}
