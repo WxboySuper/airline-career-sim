@@ -9,6 +9,7 @@ import {
   DEFAULT_AIRPORT_RADIUS,
   getAirportCode,
   getAirportLabelMinZoom,
+  getAirportMapCenter,
   getAirportRadius,
   MAP_SELECTION_LAYER_IDS,
   shouldShowAirportLabel,
@@ -103,6 +104,16 @@ describe("airport sizing and label rules", () => {
     expect(getAirportCode({ iata: "", icao: "KORD" })).toBe("KORD");
     expect(getAirportCode({ icao: "KMKE" })).toBe("KMKE");
   });
+
+  it("resolves home map centers from valid airport coordinates", () => {
+    expect(getAirportMapCenter([ord, mke], mke.id)).toEqual({
+      longitude: mke.longitude,
+      latitude: mke.latitude
+    });
+    expect(getAirportMapCenter([ord, mke], "airport:missing")).toBeNull();
+    const invalid: MapAirport = { ...mke, latitude: Number.NaN };
+    expect(getAirportMapCenter([invalid], mke.id)).toBeNull();
+  });
 });
 
 describe("airport and route feature collections", () => {
@@ -148,8 +159,8 @@ describe("airport and route feature collections", () => {
     expect(collection.features[0]?.properties.name).toBe(mke.name);
   });
 
-  it("draws routes as great-circle LineStrings with endpoint codes", () => {
-    const collection = toRouteFeatureCollection([route], [ord, mke]);
+  it("draws routes as great-circle LineStrings with endpoint codes and livery color", () => {
+    const collection = toRouteFeatureCollection([route], [ord, mke], "#0F9F9A");
 
     expect(collection.features).toHaveLength(1);
     const feature = collection.features[0];
@@ -167,7 +178,8 @@ describe("airport and route feature collections", () => {
       originAirportId: "airport:kord",
       destinationAirportId: "airport:kmke",
       originCode: "ORD",
-      destinationCode: "MKE"
+      destinationCode: "MKE",
+      color: "#0F9F9A"
     });
   });
 
@@ -225,36 +237,53 @@ describe("offline map style", () => {
     expect(style.sources?.["base-state-borders"]).toMatchObject({ data: assetUrls.stateBorders });
   });
 
-  it("styles locked and unlocked airports differently and includes hit layers", () => {
+  it("uses a neutral graphite map with clearly different land and water tones", () => {
     const style = buildMapStyle(assetUrls);
     const layersById = new Map(style.layers.map((layer) => [layer.id, layer]));
-    const locked = layersById.get("airport-locked");
-    const unlocked = layersById.get("airport-unlocked");
-    const homeRing = layersById.get("airport-home-ring");
+    const background = layersById.get("background");
+    const land = layersById.get("land");
+    const lakes = layersById.get("lakes");
+    const routeLine = layersById.get("route-line");
 
-    expect(locked).toMatchObject({
-      type: "circle",
-      filter: ["==", ["get", "unlocked"], false]
-    });
-    expect(unlocked).toMatchObject({
-      type: "circle",
-      filter: ["==", ["get", "unlocked"], true]
-    });
-    expect(locked?.paint).not.toEqual(unlocked?.paint);
-    if (locked?.type === "circle" && unlocked?.type === "circle") {
-      expect(locked.paint?.["circle-opacity"]).toBeLessThan(
-        Number(unlocked.paint?.["circle-opacity"])
-      );
-      expect(locked.paint?.["circle-stroke-width"]).not.toBe(
-        unlocked.paint?.["circle-stroke-width"]
-      );
+    expect(background?.type).toBe("background");
+    expect(land?.type).toBe("fill");
+    expect(lakes?.type).toBe("fill");
+    if (background?.type !== "background" || land?.type !== "fill" || lakes?.type !== "fill") {
+      return;
     }
-    expect(homeRing?.type).toBe("circle");
+    const waterColor = String(background.paint?.["background-color"]);
+    const landColor = String(land.paint?.["fill-color"]);
+    expect(landColor).not.toBe(waterColor);
+    expect(String(lakes.paint?.["fill-color"])).toBe(waterColor);
+    expect(routeLine?.type).toBe("line");
+    if (routeLine?.type === "line") {
+      expect(routeLine.paint?.["line-color"]).toBe("#3D6BFF");
+    }
+
+    const themed = buildMapStyle(assetUrls, { liveryColor: "#B24BC4" });
+    const themedRoute = themed.layers.find((layer) => layer.id === "route-line");
+    expect(themedRoute?.type).toBe("line");
+    if (themedRoute?.type === "line") {
+      expect(themedRoute.paint?.["line-color"]).toBe("#B24BC4");
+    }
+  });
+
+  it("keeps only hit layers in the map canvas and exposes route hit areas", () => {
+    const style = buildMapStyle(assetUrls);
+    const layersById = new Map(style.layers.map((layer) => [layer.id, layer]));
+
+    expect(layersById.has("airport-locked")).toBe(false);
+    expect(layersById.has("airport-unlocked")).toBe(false);
+    expect(layersById.has("route-glow")).toBe(false);
     expect(MAP_SELECTION_LAYER_IDS).toEqual(["airport-hit", "route-hit"]);
     for (const layerId of MAP_SELECTION_LAYER_IDS) {
       expect(layersById.has(layerId)).toBe(true);
     }
     expect(layersById.get("route-hit")?.type).toBe("line");
-    expect(layersById.get("airport-hit")?.type).toBe("circle");
+    const airportHit = layersById.get("airport-hit");
+    expect(airportHit?.type).toBe("circle");
+    if (airportHit?.type === "circle") {
+      expect(airportHit.paint?.["circle-opacity"]).toBe(0);
+    }
   });
 });

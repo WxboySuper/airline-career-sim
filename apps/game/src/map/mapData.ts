@@ -40,6 +40,9 @@ export const DEFAULT_MAP_CENTER: LonLat = { longitude: -88.8, latitude: 41.6 };
 /** Initial zoom level for the full-screen Midwest view. */
 export const DEFAULT_MAP_ZOOM = 5.4;
 
+/** Zoom level used when focusing on a save's home airport. */
+export const HOME_MAP_ZOOM = 6.6;
+
 /** Layer IDs that respond to pointer clicks and hover. */
 export const MAP_SELECTION_LAYER_IDS = ["airport-hit", "route-hit"] as const;
 
@@ -72,7 +75,11 @@ type RouteFeatureProperties = {
   destinationAirportId: string;
   originCode: string;
   destinationCode: string;
+  color: string;
 };
+
+/** Default route color used before an airline livery is applied. */
+export const DEFAULT_ROUTE_COLOR = "#3D6BFF";
 
 /** Typed airport FeatureCollection rendered by the Ops Map. */
 export type AirportFeatureCollection = FeatureCollection<Point, AirportFeatureProperties>;
@@ -132,6 +139,23 @@ const hasFiniteCoordinates = (point: LonLat): boolean =>
   Number.isFinite(point.latitude) && Number.isFinite(point.longitude);
 
 /**
+ * Resolves the map center for an airport with valid coordinates.
+ *
+ * @param airports - Airports available to the map.
+ * @param airportId - Airport to center on.
+ * @returns Coordinate usable as a MapLibre center, or null when unavailable.
+ */
+export function getAirportMapCenter(
+  airports: readonly Pick<MapAirport, "id" | "latitude" | "longitude">[],
+  airportId: string
+): LonLat | null {
+  const airport = airports.find((candidate) => candidate.id === airportId);
+  if (!airport) return null;
+  const center: LonLat = { longitude: airport.longitude, latitude: airport.latitude };
+  return hasFiniteCoordinates(center) ? center : null;
+}
+
+/**
  * Converts airports and home state into a typed GeoJSON FeatureCollection.
  *
  * @param airports - Airports to draw.
@@ -179,11 +203,13 @@ export function toAirportFeatureCollection(
  *
  * @param routes - Routes to draw.
  * @param airports - Airport lookup records.
+ * @param routeColor - Livery color applied to drawn route lines.
  * @returns LineString features for MapLibre.
  */
 export function toRouteFeatureCollection(
   routes: readonly MapRoute[],
-  airports: readonly MapAirport[]
+  airports: readonly MapAirport[],
+  routeColor: string = DEFAULT_ROUTE_COLOR
 ): RouteFeatureCollection {
   const airportsById = new Map(airports.map((airport) => [airport.id, airport]));
   const features: Feature<LineString, RouteFeatureProperties>[] = [];
@@ -209,7 +235,8 @@ export function toRouteFeatureCollection(
         originAirportId: route.originAirportId,
         destinationAirportId: route.destinationAirportId,
         originCode: getAirportCode(origin),
-        destinationCode: getAirportCode(destination)
+        destinationCode: getAirportCode(destination),
+        color: routeColor
       }
     });
   }
@@ -220,31 +247,49 @@ export function toRouteFeatureCollection(
 const EMPTY_AIRPORTS: AirportFeatureCollection = { type: "FeatureCollection", features: [] };
 const EMPTY_ROUTES: RouteFeatureCollection = { type: "FeatureCollection", features: [] };
 
+/** Options applied when building the offline map style. */
+export interface MapStyleOptions {
+  /** Airline livery color used for owned route lines. */
+  liveryColor?: string;
+}
+
+const MAP_WATER = "#04101a";
+const MAP_LAND = "#10283a";
+const MAP_LAND_OUTLINE = "#2d5268";
+const MAP_RIVER = "#2f6480";
+const MAP_STATE_BORDER = "#37617a";
+const MAP_COUNTRY_BORDER = "#6ea7c4";
+
 /**
  * Builds the fully offline MapLibre style for the Ops Map.
  *
  * The style has no glyphs, sprites, or remote tile sources. Natural Earth layers read from
- * bundled local GeoJSON URLs, and airport labels are rendered as DOM markers instead of
- * symbol layers.
+ * bundled local GeoJSON URLs, airport markers are original DOM SVGs, and route lines use the
+ * airline livery color.
  *
  * @param assetUrls - Local URLs for bundled Natural Earth GeoJSON files.
+ * @param options - Optional livery color for owned route lines.
  * @returns Complete MapLibre style specification.
  */
-export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecification {
+export function buildMapStyle(
+  assetUrls: NaturalEarthAssetUrls,
+  options: MapStyleOptions = {}
+): StyleSpecification {
+  const routeColor = options.liveryColor ?? DEFAULT_ROUTE_COLOR;
   const layers: LayerSpecification[] = [
     {
       id: "background",
       type: "background",
-      paint: { "background-color": "#04101a" }
+      paint: { "background-color": MAP_WATER }
     },
     {
       id: "land",
       type: "fill",
       source: "base-land",
       paint: {
-        "fill-color": "#10283a",
+        "fill-color": MAP_LAND,
         "fill-opacity": 1,
-        "fill-outline-color": "#2d5268"
+        "fill-outline-color": MAP_LAND_OUTLINE
       }
     },
     {
@@ -252,9 +297,9 @@ export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecificat
       type: "line",
       source: "base-land",
       paint: {
-        "line-color": "#3a647d",
-        "line-width": 0.75,
-        "line-opacity": 0.55
+        "line-color": MAP_LAND_OUTLINE,
+        "line-width": 0.8,
+        "line-opacity": 0.7
       }
     },
     {
@@ -262,9 +307,9 @@ export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecificat
       type: "fill",
       source: "base-lakes",
       paint: {
-        "fill-color": "#04101a",
+        "fill-color": MAP_WATER,
         "fill-opacity": 1,
-        "fill-outline-color": "#3b6a84"
+        "fill-outline-color": MAP_LAND_OUTLINE
       }
     },
     {
@@ -273,9 +318,9 @@ export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecificat
       source: "base-rivers",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: {
-        "line-color": "#2f6480",
-        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.35, 8, 1.5],
-        "line-opacity": 0.8
+        "line-color": MAP_RIVER,
+        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.4, 8, 1.6],
+        "line-opacity": 0.85
       }
     },
     {
@@ -284,8 +329,8 @@ export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecificat
       source: "base-state-borders",
       layout: { "line-join": "round" },
       paint: {
-        "line-color": "#37617a",
-        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.5, 8, 1.3],
+        "line-color": MAP_STATE_BORDER,
+        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.55, 8, 1.4],
         "line-opacity": 0.9
       }
     },
@@ -295,21 +340,20 @@ export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecificat
       source: "base-country-borders",
       layout: { "line-join": "round" },
       paint: {
-        "line-color": "#6ea7c4",
-        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 0.9, 8, 2],
-        "line-opacity": 0.85
+        "line-color": MAP_COUNTRY_BORDER,
+        "line-width": ["interpolate", ["linear"], ["zoom"], 3, 1, 8, 2.1],
+        "line-opacity": 0.9
       }
     },
     {
-      id: "route-glow",
+      id: "route-casing",
       type: "line",
       source: "routes",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: {
-        "line-color": "#39c4ff",
-        "line-width": ["interpolate", ["linear"], ["zoom"], 4, 8, 8, 14],
-        "line-opacity": 0.18,
-        "line-blur": 3
+        "line-color": "#0B1115",
+        "line-width": ["interpolate", ["linear"], ["zoom"], 4, 6.5, 8, 9],
+        "line-opacity": 0.9
       }
     },
     {
@@ -318,9 +362,9 @@ export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecificat
       source: "routes",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: {
-        "line-color": "#7fe8ff",
-        "line-width": ["interpolate", ["linear"], ["zoom"], 4, 2, 8, 3.4],
-        "line-opacity": 0.95
+        "line-color": routeColor,
+        "line-width": ["interpolate", ["linear"], ["zoom"], 4, 2.6, 8, 4.2],
+        "line-opacity": 1
       }
     },
     {
@@ -329,66 +373,9 @@ export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecificat
       source: "routes",
       layout: { "line-cap": "round", "line-join": "round" },
       paint: {
-        "line-color": "#7fe8ff",
+        "line-color": routeColor,
         "line-width": 18,
         "line-opacity": 0
-      }
-    },
-    {
-      id: "airport-locked",
-      type: "circle",
-      source: "airports",
-      filter: ["==", ["get", "unlocked"], false],
-      paint: {
-        "circle-radius": ["*", ["get", "radius"], 0.85],
-        "circle-color": "#0a1a26",
-        "circle-opacity": 0.55,
-        "circle-stroke-color": "#6b8fa6",
-        "circle-stroke-width": 1.1,
-        "circle-stroke-opacity": 0.65
-      }
-    },
-    {
-      id: "airport-unlocked",
-      type: "circle",
-      source: "airports",
-      filter: ["==", ["get", "unlocked"], true],
-      paint: {
-        "circle-radius": ["get", "radius"],
-        "circle-color": [
-          "match",
-          ["get", "airportClass"],
-          "airstrip",
-          "#81b6cf",
-          "community",
-          "#8bcbe6",
-          "regional",
-          "#9ee3ff",
-          "commercial",
-          "#b4edff",
-          "major",
-          "#d2f7ff",
-          "global-gateway",
-          "#effdff",
-          "#9ee3ff"
-        ],
-        "circle-opacity": 1,
-        "circle-stroke-color": "#04111b",
-        "circle-stroke-width": 1.6
-      }
-    },
-    {
-      id: "airport-home-ring",
-      type: "circle",
-      source: "airports",
-      filter: ["all", ["==", ["get", "isHome"], true], ["==", ["get", "unlocked"], true]],
-      paint: {
-        "circle-radius": ["+", ["get", "radius"], 4.5],
-        "circle-color": "#000000",
-        "circle-opacity": 0,
-        "circle-stroke-color": "#c8f8ff",
-        "circle-stroke-width": 1.5,
-        "circle-stroke-opacity": 0.9
       }
     },
     {
@@ -396,7 +383,7 @@ export function buildMapStyle(assetUrls: NaturalEarthAssetUrls): StyleSpecificat
       type: "circle",
       source: "airports",
       paint: {
-        "circle-radius": ["+", ["get", "radius"], 6],
+        "circle-radius": ["+", ["get", "radius"], 7],
         "circle-color": "#000000",
         "circle-opacity": 0,
         "circle-stroke-width": 0

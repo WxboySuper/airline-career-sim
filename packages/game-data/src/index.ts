@@ -2,6 +2,7 @@ import { buildAirportPipelineFromValidated, validateCuratedAirportExport } from 
 import { curatedAirportStubs, rawAirportSourceStub } from "./starterAirportData";
 
 export * from "./actOneContent";
+export * from "./callsigns";
 export { curatedAirportStubs, rawAirportSourceStub };
 export * from "./mapStarterData";
 export type DataModuleStatus = "foundation-ready";
