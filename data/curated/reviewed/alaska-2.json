@@ -1,0 +1,716 @@
+{
+  "PADM": {
+    "icao": "PADM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PADM"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Marshall, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 3,200 x 100 ft gravel strip at Marshall with no scheduled airline service. Unpaved, so it cannot be a starting airport."
+  },
+  "PADQ": {
+    "icao": "PADQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PADQ",
+      "https://en.wikipedia.org/wiki/Kodiak_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "island",
+    "remoteness": "small_city",
+    "marketArea": "Kodiak, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav and Wikipedia show a 7,534 ft asphalt runway with Alaska Airlines and Island Air service. Coast Guard Air Station Kodiak shares the field, so it is joint-use military."
+  },
+  "PADU": {
+    "icao": "PADU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PADU",
+      "https://en.wikipedia.org/wiki/Unalaska_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "island",
+    "remoteness": "remote",
+    "marketArea": "Unalaska / Dutch Harbor, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a 4,500 x 100 ft asphalt runway and customs landing rights. Wikipedia's carrier table lists Aleutian Airways, Grant and Alaska Central Express; its Ravn sentence conflicts with that table, so the table was used."
+  },
+  "PADY": {
+    "icao": "PADY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PADY"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Kongiganak, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 2,400 x 75 ft gravel strip at Kongiganak with no airline service. Unpaved, so it is not a starting airport."
+  },
+  "PAED": {
+    "icao": "PAED",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAED"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "marketArea": "Anchorage, Alaska",
+    "startingAirportEligible": false,
+    "notes": "Elmendorf is an Air Force base beside Anchorage International. AirNav lists it as owned by the USAF with private use and permission required prior to landing.",
+    "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'public use' label does not override this."
+  },
+  "PAEE": {
+    "icao": "PAEE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAEE"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Eek, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 3,242 x 60 ft gravel strip at Eek with no airline service. Unpaved, so it is not a starting airport."
+  },
+  "PAEG": {
+    "icao": "PAEG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAEG"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Eagle, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 3,600 x 75 ft gravel strip at Eagle with no scheduled service and customs unavailable. Unpaved, so it is not a starting airport."
+  },
+  "PAEH": {
+    "icao": "PAEH",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAEH"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "tiny",
+    "terrainContext": "mountain",
+    "remoteness": "isolated",
+    "marketArea": "Cape Newenham, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists an Air Force-owned radar site with a 3,945 ft gravel runway, 'private use, official business only, closed to public'. Mountains rise on both sides.",
+    "excludedReason": "Air Force radar site closed to the public; official business only, with arrival by prior permission."
+  },
+  "PAEI": {
+    "icao": "PAEI",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAEI"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Fairbanks, Alaska",
+    "startingAirportEligible": false,
+    "notes": "Eielson is a 14,530 ft Air Force base. AirNav lists private use, permission required prior to landing, and customs arrival by prior request.",
+    "excludedReason": "Air Force base: civilian use only by prior permission. AirNav's private-use label confirms permission is required."
+  },
+  "PAEM": {
+    "icao": "PAEM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAEM"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Emmonak, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 4,601 x 100 ft gravel strip at Emmonak with no airline service. Unpaved, so it is not a starting airport."
+  },
+  "PAEN": {
+    "icao": "PAEN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAEN",
+      "https://en.wikipedia.org/wiki/Kenai_Municipal_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Kenai / Soldotna, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a City of Kenai-owned 7,855 x 150 ft asphalt runway. Wikipedia lists Grant Aviation and Fox Air scheduled service and says Aleutian Airways left in May 2026; the airport site's certificate failed, so Wikipedia is the only carrier source."
+  },
+  "PAEW": {
+    "icao": "PAEW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAEW"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Mertarvik, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 3,300 x 75 ft gravel strip at Mertarvik with no airline service. Unpaved, so it is not a starting airport."
+  },
+  "PAFA": {
+    "icao": "PAFA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://dot.alaska.gov/faiiap/airline_info.shtml",
+      "https://skyvector.com/airport/PAFA",
+      "https://en.wikipedia.org/wiki/Fairbanks_International_Airport",
+      "https://ourairports.com/airports/PAFA/"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Fairbanks, Alaska",
+    "startingAirportEligible": false,
+    "notes": "SkyVector (FAA data effective 2026-11-26) lists an 11,800 x 150 ft asphalt runway owned by the State of Alaska. Alaska, Delta and United (seasonal) serve it, and Amazon and FedEx Feeder run scheduled cargo per Wikipedia. Eielson and Fort Wainwright are separate military fields. AirNav returned 503."
+  },
+  "PAFB": {
+    "icao": "PAFB",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAFB"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Fairbanks / Fort Wainwright, Alaska",
+    "startingAirportEligible": false,
+    "notes": "Ladd Army Airfield is an Army airfield at Fort Wainwright with an 8,575 ft asphalt runway. AirNav lists private use, 24-hour prior permission for tactical use.",
+    "excludedReason": "Army airfield on Fort Wainwright: civilian use only by prior permission. AirNav's public wording does not override this."
+  },
+  "PAFE": {
+    "icao": "PAFE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAFE",
+      "https://en.wikipedia.org/wiki/Kake,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Kake, Alaska",
+    "startingAirportEligible": true,
+    "notes": "AirNav lists a public 4,000 x 100 ft asphalt runway at Kake, with high terrain to the north, east and south. Kake had 543 residents in 2020 and the sources name no scheduled airline, so it qualifies as a starting airport; confirm service before relying on it."
+  },
+  "PAFM": {
+    "icao": "PAFM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAFM",
+      "https://en.wikipedia.org/wiki/Ambler,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Ambler, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 4,000 x 75 ft gravel strip at Ambler (274 residents, 2020). Wikipedia says Bering Air, Hageland and Ambler Air offer passenger service, but the text is undated, so service is a judgment call. Wikipedia's runway figure (3,000 ft) conflicts with AirNav."
+  },
+  "PAFR": {
+    "icao": "PAFR",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAFR"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "urban",
+    "marketArea": "Fort Richardson / Anchorage, Alaska",
+    "startingAirportEligible": false,
+    "notes": "Bryant Army Airfield sits on Fort Richardson with a 4,088 x 100 ft asphalt runway. AirNav lists it as US Army-owned with private use and permission required prior to landing.",
+    "excludedReason": "Army airfield on Fort Richardson: civilian use only by prior permission."
+  },
+  "PAFS": {
+    "icao": "PAFS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAFS",
+      "https://en.wikipedia.org/wiki/Nikolai,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "rural",
+    "marketArea": "Nikolai, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 4,001 x 75 ft gravel strip at Nikolai (89 residents, 2020) with no airline service. Unpaved, so it is not a starting airport."
+  },
+  "PAFV": {
+    "icao": "PAFV",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Five_Mile_Airport"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "isolated",
+    "marketArea": "Five Mile Camp, Alaska",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia lists a private 2,700 ft gravel strip (11/29) at Five Mile Camp, serving the Alyeska pipeline area under BLM ownership, with no scheduled service. AirNav and SkyVector have no data under this ICAO.",
+    "excludedReason": "Private pipeline-support strip with no scheduled service (Wikipedia; AirNav and SkyVector have no record under PAFV)."
+  },
+  "PAFW": {
+    "icao": "PAFW",
+    "curationStatus": "deferred",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/List_of_airports_in_Alaska",
+      "https://www.airnav.com/airport/PAFW"
+    ],
+    "deferReason": "No record under ICAO PAFW: AirNav gave only a blank search page and OurAirports returned 404. The Alaska airport list shows Farewell Airport (IATA FWL) as a private-use field, unverified.",
+    "notes": "Farewell Airport (IATA FWL) appears in Wikipedia's Alaska list as private use. No FAA-derived runway, use or service record was found, so it waits until a source can confirm the ICAO."
+  },
+  "PAGA": {
+    "icao": "PAGA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGA",
+      "https://en.wikipedia.org/wiki/Galena,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Galena, Alaska",
+    "startingAirportEligible": true,
+    "notes": "AirNav lists a public 6,000 x 100 ft asphalt runway at Galena. Wikipedia gives over 8,000 ft and says the former air station shares it; AirNav's figure is used. No scheduled airline is named and the town (472 residents, 2020) is a regional hub, so it qualifies as a starting airport."
+  },
+  "PAGB": {
+    "icao": "PAGB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGB"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "mountain",
+    "remoteness": "isolated",
+    "marketArea": "Galbraith Lake, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 5,182 x 150 ft gravel strip two miles north of Galbraith Lake, with no population or airline service. Unpaved, so it is not a starting airport."
+  },
+  "PAGG": {
+    "icao": "PAGG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGG",
+      "https://en.wikipedia.org/wiki/Kwigillingok,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "marketArea": "Kwigillingok, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 1,835 x 40 ft gravel strip at Kwigillingok (380 residents). Wikipedia says the airport is the village's only outside link, but no airline is named. Unpaved and short, so not a starting airport."
+  },
+  "PAGH": {
+    "icao": "PAGH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGH",
+      "https://en.wikipedia.org/wiki/Shungnak,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "remote",
+    "marketArea": "Shungnak, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 4,001 x 60 ft gravel strip at Shungnak (272 residents, 2020). No airline is named; unpaved, so not a starting airport."
+  },
+  "PAGK": {
+    "icao": "PAGK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGK",
+      "https://en.wikipedia.org/wiki/Gulkana,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Gulkana / Glennallen, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 5,001 x 100 ft asphalt runway at Gulkana (110 residents, 2020). No scheduled airline is named, and the local demand is small, so it is not a starting airport on judgment."
+  },
+  "PAGL": {
+    "icao": "PAGL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGL",
+      "https://en.wikipedia.org/wiki/Golovin,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Golovin, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 4,000 x 75 ft gravel strip at Golovin (175 residents, 2020). No airline service is named; unpaved, so not a starting airport."
+  },
+  "PAGM": {
+    "icao": "PAGM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGM",
+      "https://en.wikipedia.org/wiki/Gambell,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "island",
+    "remoteness": "rural",
+    "marketArea": "Gambell, Alaska",
+    "startingAirportEligible": true,
+    "notes": "AirNav lists a public 4,500 x 100 ft asphalt/concrete runway at Gambell on St. Lawrence Island (640 residents, 2020). Sources name no scheduled airline, so it is a starting airport candidate; verify commuter service before relying on it."
+  },
+  "PAGN": {
+    "icao": "PAGN",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGN",
+      "https://en.wikipedia.org/wiki/Angoon,_Alaska"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "seaplane",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "island",
+    "remoteness": "rural",
+    "marketArea": "Angoon, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists only a 10,000 x 900 ft water area at Angoon, with no land runway.",
+    "excludedReason": "Seaplane-only base: water landing area only, no land runway."
+  },
+  "PAGQ": {
+    "icao": "PAGQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGQ",
+      "https://en.wikipedia.org/wiki/Big_Lake,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Big Lake / Mat-Su, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 2,450 x 70 ft gravel strip at Big Lake (CDP, 3,833 residents, 2020). No airline is named; unpaved and under 3,000 ft, so not a starting airport."
+  },
+  "PAGS": {
+    "icao": "PAGS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGS",
+      "https://en.wikipedia.org/wiki/Gustavus,_Alaska",
+      "https://en.wikipedia.org/wiki/Juneau_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "marketArea": "Gustavus / Glacier Bay, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 6,720 x 150 ft asphalt runway with scheduled operations and ARFF cover. Wikipedia's Juneau article lists seasonal Alaska Airlines service to Gustavus, so it is not a starting airport."
+  },
+  "PAGT": {
+    "icao": "PAGT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGT",
+      "https://en.wikipedia.org/wiki/Nightmute,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "marketArea": "Nightmute, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 3,200 x 75 ft gravel strip at Nightmute (306 residents, 2020). No airline service is named; unpaved, so not a starting airport."
+  },
+  "PAGY": {
+    "icao": "PAGY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAGY",
+      "https://en.wikipedia.org/wiki/Skagway,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Skagway, Alaska",
+    "startingAirportEligible": true,
+    "notes": "AirNav lists a public 3,550 x 75 ft asphalt runway at Skagway (about 1,100 to 1,240 residents) with high terrain on the approach. Wikipedia's undated text ties Alaska Seaplanes to the harbor, not this runway, so it qualifies as a starting airport on judgment."
+  },
+  "PAGZ": {
+    "icao": "PAGZ",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/PAGZ/",
+      "https://skyvector.com/airport/PAGZ",
+      "https://en.wikipedia.org/wiki/Granite_Mountain_Air_Station"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "tiny",
+    "terrainContext": "mountain",
+    "remoteness": "isolated",
+    "marketArea": "Granite Mountain, Alaska",
+    "startingAirportEligible": false,
+    "notes": "OurAirports tags this as a military field and SkyVector lists private use, closed to the public. It is Air Force-owned (611th Air Support Group) with a 3,873 ft gravel runway, unattended, and civil landing needs 30-day prior permission.",
+    "excludedReason": "Air Force station closed to the public; civil landing needs 30-day prior permission."
+  },
+  "PAHC": {
+    "icao": "PAHC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAHC",
+      "https://en.wikipedia.org/wiki/Holy_Cross,_Alaska"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "rural",
+    "marketArea": "Holy Cross, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a public 4,000 x 100 ft gravel strip at Holy Cross (176 residents, 2020). No airline is named; unpaved, so not a starting airport."
+  },
+  "PAHE": {
+    "icao": "PAHE",
+    "curationStatus": "deferred",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/PAHE/",
+      "https://en.wikipedia.org/wiki/List_of_airports_in_Alaska"
+    ],
+    "deferReason": "Identity conflict: OurAirports names PAHE 'Healy Airport' at 65.09, -150.87, while the curated row is Tahneta Pass (IATA HNE) at 61.90, -147.30. The list page calls Tahneta Pass a closed former airport, unverified. Wait for an FAA-confirmed record.",
+    "notes": "OurAirports lists PAHE as a small airport with no airline service. Tahneta Pass and Healy cannot both be right for these coordinates, so the record is deferred."
+  }
+}
