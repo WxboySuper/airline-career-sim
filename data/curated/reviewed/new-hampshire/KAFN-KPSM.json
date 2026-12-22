@@ -1,0 +1,254 @@
+{
+  "KAFN": {
+    "icao": "KAFN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Jaffrey, New Hampshire",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists private ownership with public use and a 2,982 ft asphalt and turf runway with no scheduled service. The runway is under the 3,000 ft threshold."
+  },
+  "KASH": {
+    "icao": "KASH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Nashua, New Hampshire",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Nashua Airport Authority ownership, public use, and a 6,000 ft asphalt runway with no scheduled service. Nashua is a suburb of the Boston and Manchester corridor with a market of roughly 90,000."
+  },
+  "KBML": {
+    "icao": "KBML",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Berlin, New Hampshire",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Berlin ownership, public use, and a 5,200 ft asphalt runway with no scheduled service. Berlin is a city of about 9,000 in the White Mountains."
+  },
+  "KCNH": {
+    "icao": "KCNH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Claremont, New Hampshire",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Claremont ownership, public use, and a 3,098 ft asphalt runway with no scheduled service. The runway just clears the 3,000 ft paved minimum."
+  },
+  "KCON": {
+    "icao": "KCON",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Concord, New Hampshire",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Concord ownership, public use, and a 6,005 ft asphalt runway with no scheduled service. Concord is the state capital with a market of roughly 43,000."
+  },
+  "KEEN": {
+    "icao": "KEEN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Keene, New Hampshire",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Keene ownership, public use, and a 6,201 ft asphalt runway with no scheduled service. Keene is a city of about 23,000 in Cheshire County."
+  },
+  "KERR": {
+    "icao": "KERR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "mixed",
+    "remoteness": "remote",
+    "marketArea": "Errol, New Hampshire",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists private ownership with public use and a 3,600 ft gravel runway, so no paved runway meets the minimum. Errol is a village of a few hundred residents."
+  },
+  "KHIE": {
+    "icao": "KHIE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Whitefield, New Hampshire",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Town of Whitefield ownership, public use, and a 4,001 ft asphalt runway with no scheduled service. Whitefield has about 1,000 residents, below the town-demand threshold, though it serves White Mountains tourism."
+  },
+  "KLCI": {
+    "icao": "KLCI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Laconia, New Hampshire",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Laconia Airport Authority ownership, public use, and a 5,890 ft asphalt runway with no scheduled service. Laconia is a city of about 16,000 at the Lakes Region hub."
+  },
+  "KLEB": {
+    "icao": "KLEB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Lebanon, New Hampshire",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Lebanon ownership, public use, and a 5,496 ft asphalt runway. Essential Air Service carrier Cape Air is the only scheduled airline, per NH DOT."
+  },
+  "KMHT": {
+    "icao": "KMHT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Manchester, New Hampshire",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Manchester ownership, public use, scheduled air carrier service, and a 9,250 ft longest runway. The airport serves the Manchester metro of about 115,000."
+  },
+  "KPSM": {
+    "icao": "KPSM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Portsmouth, New Hampshire",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Pease Development Authority ownership, public use, scheduled air carrier service, and an 11,322 ft longest runway at the former Pease AFB."
+  }
+}
