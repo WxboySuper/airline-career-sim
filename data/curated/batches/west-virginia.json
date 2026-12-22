@@ -1,0 +1,162 @@
+{
+  "id": "west-virginia",
+  "state": "West Virginia",
+  "airports": [
+    {
+      "icao": "KBKW",
+      "iata": "BKW",
+      "name": "Raleigh County Memorial Airport",
+      "city": "Beckley",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 2504,
+      "lat": 37.7873001099,
+      "lon": -81.1241989136,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KBLF",
+      "iata": "BLF",
+      "name": "Mercer County Airport",
+      "city": "Bluefield",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 2857,
+      "lat": 37.2957992554,
+      "lon": -81.2077026367,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KCBE",
+      "iata": "CBE",
+      "name": "Greater Cumberland Regional Airport",
+      "city": "Cumberland",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 775,
+      "lat": 39.615398407,
+      "lon": -78.7609024048,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KCKB",
+      "iata": "CKB",
+      "name": "North Central West Virginia Airport",
+      "city": "Clarksburg",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 1217,
+      "lat": 39.2966003418,
+      "lon": -80.2281036377,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KCRW",
+      "iata": "CRW",
+      "name": "Yeager Airport",
+      "city": "Charleston",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 981,
+      "lat": 38.3731002808,
+      "lon": -81.5932006836,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KEKN",
+      "iata": "EKN",
+      "name": "Elkins-Randolph Co-Jennings Randolph Field",
+      "city": "Elkins",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 1987,
+      "lat": 38.88940048,
+      "lon": -79.85710144,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KHLG",
+      "iata": "HLG",
+      "name": "Wheeling Ohio County Airport",
+      "city": "Wheeling",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 1195,
+      "lat": 40.1749992371,
+      "lon": -80.6463012695,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KHTS",
+      "iata": "HTS",
+      "name": "Tri-State/Milton J. Ferguson Field",
+      "city": "Huntington",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 828,
+      "lat": 38.36669922,
+      "lon": -82.55799866,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KLWB",
+      "iata": "LWB",
+      "name": "Greenbrier Valley Airport",
+      "city": "Lewisburg",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 2302,
+      "lat": 37.8582992554,
+      "lon": -80.3994979858,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KMGW",
+      "iata": "MGW",
+      "name": "Morgantown Municipal Walter L. Bill Hart Field",
+      "city": "Morgantown",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 1248,
+      "lat": 39.64289856,
+      "lon": -79.91629791,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KMRB",
+      "iata": "MRB",
+      "name": "Eastern Wv Regional Shepherd Field",
+      "city": "Martinsburg",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 565,
+      "lat": 39.40190125,
+      "lon": -77.98459625,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KPKB",
+      "iata": "PKB",
+      "name": "Mid Ohio Valley Regional Airport",
+      "city": "Parkersburg",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 858,
+      "lat": 39.3451004028,
+      "lon": -81.439201355,
+      "tz": "America/New_York"
+    },
+    {
+      "icao": "KW99",
+      "iata": "PGC",
+      "name": "Grant County Airport",
+      "city": "Petersburg",
+      "state": "West Virginia",
+      "country": "US",
+      "elevation": 963,
+      "lat": 38.99494444,
+      "lon": -79.14586111,
+      "tz": "America/New_York"
+    }
+  ]
+}
