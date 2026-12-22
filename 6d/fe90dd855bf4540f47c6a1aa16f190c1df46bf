@@ -1,0 +1,23 @@
+data/curated/reviewed/florida-2.json
+  s_cc441c362e12fd::t_c70e3ca2b7997f 1-798
+data/curated/reviewed/idaho.json
+  s_cc441c362e12fd::t_73480f50c3787d 1-351
+data/curated/reviewed/illinois-2.json
+  s_cc441c362e12fd::t_eb0473eeecad4c 1-411
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6dfe90dd855bf4540f47c6a1aa16f190c1df46bf",
+  "prompts": {},
+  "sessions": {
+    "s_cc441c362e12fd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dd999847-d9c2-48ef-af8e-08a65ac1de85",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
