@@ -240,4 +240,16 @@ The offer's terms are data. The panel that renders them is not built yet, and no
   - Failure `partner-offer-closed`: the trigger objective has failed.
 - `acceptance` is always `{ available: false }` with a reason. Nothing in this slice accepts the offer.
 
-Not built yet: the partner contract requirement model (#111), eligibility checks (#112), and the acceptance flow. The 85 reliability target is still a placeholder.
+### Act 3 Partner Contract Terms (game-data, game-core, shared)
+
+A partner contract's terms are data. The model is in place, and no save contains a partner contract yet.
+
+- Requirements stay on `Contract.requirements`. A partner's reliability demand is a `maintain-reliability` requirement, so the existing progress engine tracks it. No second copy is kept.
+- `Contract.partnerTerms` is optional. It holds the restrictions and penalties that the requirement list cannot express. It names the partner and the offer it came from. Non-partner contracts and saves written before this change have no `partnerTerms`, and they still load.
+- Restriction kinds: route freedom, aircraft control, aircraft at risk, and partner-controlled opportunities. Each restriction is wording only, with no figures.
+- Penalties: the type and the size are optional. An unset field means "not set", never zero. The contract's own `penalties` list (charged on failure) is unchanged. Partner penalties are not charged by `failContract` yet.
+- `firstRegionalPartnerContractTerms` in `packages/game-data/src/regionalPartnerContractTerms.ts` is the first template. It sets no penalty type or size, and it sets no reliability target.
+- `checkPartnerContractTerms(contract)` fails when a `partner` contract has no terms, or when terms sit on a non-partner contract.
+- `listPartnerTermGaps(contract)` lists the figures the design has not set: a reliability target, a penalty type, and a penalty size. The UI shows these. A missing reliability target never moves progress, because the engine does not invent a number.
+
+Not built yet: eligibility checks (#112) and the acceptance flow. The 85 reliability target is still a placeholder.
