@@ -1,0 +1,146 @@
+{
+  "KTPA": {
+    "icao": "KTPA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTPA/",
+      "https://en.wikipedia.org/wiki/Tampa_International_Airport"
+    ],
+    "airportScale": "major",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Tampa",
+    "startingAirportEligible": false,
+    "notes": "County-owned international airport with an 11,002 ft runway, scheduled service to North America, South America, the Caribbean and Europe, per Wikipedia and OurAirports. It is a major hub, so it cannot start the career."
+  },
+  "KTPF": {
+    "icao": "KTPF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTPF/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "marketArea": "Tampa (Davis Islands)",
+    "startingAirportEligible": true,
+    "notes": "Public general aviation airport in Tampa with a 3,583 ft asphalt runway and no scheduled service per OurAirports. The runway is near the minimum for a starting field, and it has urban demand."
+  },
+  "KVNC": {
+    "icao": "KVNC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVNC/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Venice",
+    "startingAirportEligible": true,
+    "notes": "Venice Municipal is a city-owned public airport with a 5,640 ft asphalt runway and no scheduled service per OurAirports. It serves the city of Venice on the Gulf coast."
+  },
+  "KVPS": {
+    "icao": "KVPS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVPS/",
+      "https://en.wikipedia.org/wiki/Destin–Fort_Walton_Beach_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Destin / Fort Walton Beach",
+    "startingAirportEligible": false,
+    "notes": "Destin-Fort Walton Beach Airport is inside Eglin Air Force Base, per Wikipedia, with 10,012 ft and 12,004 ft runways. It has scheduled airline service and military tenancy, so it is joint-use and cannot start the career."
+  },
+  "KVQQ": {
+    "icao": "KVQQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVQQ/",
+      "https://en.wikipedia.org/wiki/Cecil_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Jacksonville (Cecil)",
+    "startingAirportEligible": false,
+    "notes": "Cecil Airport is a Jacksonville Aviation Authority public airport with a 12,504 ft runway. Wikipedia says it also hosts an Army National Guard aviation facility and some air cargo, so it is joint-use and not eligible to start."
+  },
+  "KVRB": {
+    "icao": "KVRB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVRB/",
+      "https://en.wikipedia.org/wiki/Vero_Beach_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Vero Beach / Treasure Coast",
+    "startingAirportEligible": false,
+    "notes": "Public airport with a 7,314 ft runway and scheduled service per OurAirports, with Wikipedia noting a Navy history. OurAirports' scheduled-service flag was not checked against an airline list, so this is a flagged judgment."
+  },
+  "KZPH": {
+    "icao": "KZPH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KZPH/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Zephyrhills / Pasco County",
+    "startingAirportEligible": true,
+    "notes": "Zephyrhills Municipal is a city-owned public airport with a 6,201 ft asphalt runway and no scheduled service per OurAirports. It serves Zephyrhills, a town of about 15,000 people in the Tampa Bay area."
+  }
+}
