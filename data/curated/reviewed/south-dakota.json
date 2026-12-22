@@ -1,0 +1,361 @@
+{
+  "KABR": {
+    "icao": "KABR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KABR/",
+      "https://en.wikipedia.org/wiki/Aberdeen_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Aberdeen, South Dakota (Brown County)",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport about 2 nm east of Aberdeen, with a 6,901 ft concrete runway 13/31 per Wikipedia citing FAA 5010. SkyWest flies one daily Delta Connection route to Minneapolis/St. Paul, which makes it regional scale and rules out a starting airport. FedEx Feeder and Alpine Air are small feeder operations and not meaningful cargo. AirNav returned 503."
+  },
+  "KATY": {
+    "icao": "KATY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KATY/",
+      "https://en.wikipedia.org/wiki/Watertown_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Watertown, South Dakota (Codington County)",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport 2 mi northwest of Watertown, with two 6,900-ft concrete runways (12/30 at 6,898 ft is longest) per Wikipedia citing FAA 5010. SkyWest runs daily Delta Connection service to Minneapolis/St. Paul and United Express service to Denver, which makes it regional scale. OurAirports data is from 2010, so Wikipedia's service history is used. AirNav returned 503."
+  },
+  "KBKX": {
+    "icao": "KBKX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBKX/",
+      "https://en.wikipedia.org/wiki/Brookings_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Brookings, South Dakota",
+    "startingAirportEligible": true,
+    "notes": "City-owned public general aviation airport in Brookings, with a 6,000 ft asphalt/concrete runway 12/30 per Wikipedia citing FAA 5010. Wikipedia says no airline service is scheduled, and the last airline service ended in 2009 with the Essential Air Service subsidy. Wikipedia's 2020 operations figures show 32,025 operations, and no military or joint use is stated. AirNav returned 503."
+  },
+  "KBTN": {
+    "icao": "KBTN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBTN/",
+      "https://en.wikipedia.org/wiki/Britton_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Britton, South Dakota (Marshall County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public general aviation airport about 2 nm northeast of Britton, with a 4,210 ft asphalt runway 13/31 and a 2,034 ft turf runway per Wikipedia citing FAA 5010. The longest paved runway is 4,210 ft, which is small class. Neither source lists scheduled airline service, and no military or joint use is reported. AirNav returned 503, and Wikipedia's operations data is from 2022."
+  },
+  "KFSD": {
+    "icao": "KFSD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KFSD/",
+      "https://en.wikipedia.org/wiki/Sioux_Falls_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Sioux Falls, South Dakota (southwest Minnesota)",
+    "startingAirportEligible": false,
+    "notes": "Joe Foss Field is a joint civil-military airport owned by the City of Sioux Falls, hosting the South Dakota Air National Guard's 114th Fighter Wing on its west side. The longest runway is 3/21 at 9,000 ft concrete per Wikipedia. Passenger service is Allegiant, American, American Eagle, Delta, Frontier and United. Wikipedia lists UPS, FedEx and Alpine Air cargo flights, so isCargoRelevant is true. No scheduled international passenger service is listed, and Wikipedia's fleet and service tables are not fully verified. AirNav returned 503."
+  },
+  "KHON": {
+    "icao": "KHON",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KHON/",
+      "https://en.wikipedia.org/wiki/Huron_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Huron, South Dakota (Beadle County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public general aviation airport serving Huron, with a 7,201 ft concrete runway 12/30 and a 5,000 ft runway 17/35 per Wikipedia citing FAA 5010. Wikipedia says it currently has no scheduled passenger airline service, and only charter is flown through the FBO. Its 2% military operations are not a joint-use tenant. AirNav returned 503."
+  },
+  "KIEN": {
+    "icao": "KIEN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KIEN/",
+      "https://en.wikipedia.org/wiki/Pine_Ridge_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "remote",
+    "marketArea": "Pine Ridge, South Dakota (Oglala Lakota County)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Oglala Sioux Tribe and listed as public use by Wikipedia, with a 5,000 ft asphalt runway 12/30 and a 3,003 ft runway 6/24 per Wikipedia citing FAA 5010 from 2010. OurAirports tags it as a business field, which Wikipedia does not contradict. Neither source lists scheduled airline service. It meets the rules, but local demand is thin, which is a game-balance note rather than a rule failure. AirNav returned 503."
+  },
+  "KLEM": {
+    "icao": "KLEM",
+    "curationStatus": "deferred",
+    "lastReviewedAt": "2026-12-21",
+    "deferReason": "Runway, ownership and use are not verified. AirNav returned 503 twice, Airport-Data returned 403, Wikipedia has no article, and OurAirports has no runway or owner data. Defer until AirNav or another FAA-based source can be read.",
+    "researchUrls": [
+      "https://ourairports.com/airports/KLEM/"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "unknown",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "rural",
+    "marketArea": "Lemmon, South Dakota",
+    "startingAirportEligible": false,
+    "notes": "Field elevation 2,571 ft at Lemmon, South Dakota, per OurAirports, with the alias Ray Kolb Field. Runway length, surface and ownership are unknown and not guessed, so the runway class above is a placeholder and must be re-checked. OurAirports lists no airline service, and the record was last updated in 2015."
+  },
+  "KMBG": {
+    "icao": "KMBG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMBG/",
+      "https://en.wikipedia.org/wiki/Mobridge_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Mobridge, South Dakota (Walworth County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public general aviation airport about 1 nm northeast of Mobridge, with a 4,410 ft asphalt runway 12/30 and a 2,399 ft turf runway per Wikipedia citing FAA 5010 (2010-era data). Neither source lists scheduled airline service, and its under-1% military operations are not a joint-use tenant. AirNav returned 503, and OurAirports was last updated in 2015."
+  },
+  "KMDS": {
+    "icao": "KMDS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMDS/",
+      "https://en.wikipedia.org/wiki/Madison_Municipal_Airport_(South_Dakota)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Madison, South Dakota (Lake County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public general aviation airport 1 nm northeast of Madison, with a 5,000 ft asphalt/concrete runway 15/33 and a 2,380 ft turf runway per Wikipedia citing FAA 5010 (2023). Wikipedia says 100% of its 2023 operations are general aviation, and neither source lists scheduled airline service. No military or joint use is mentioned. AirNav returned 503."
+  },
+  "KMHE": {
+    "icao": "KMHE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMHE/",
+      "https://en.wikipedia.org/wiki/Mitchell_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Mitchell, South Dakota (Davison County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport about 3 miles north of Mitchell, with a 6,700 ft asphalt runway 12/30 and a 5,513 ft runway 17/35 per Wikipedia citing FAA 5010 (2012). The last airline, Northwest Airlink, left in 1991, and no carriers are listed now. Wikipedia's 1% military share is not a joint-use tenant. AirNav returned 503, so runway data is from 2012."
+  },
+  "KPHP": {
+    "icao": "KPHP",
+    "curationStatus": "deferred",
+    "lastReviewedAt": "2026-12-21",
+    "deferReason": "Ownership and public use are not verified. AirNav returned 503 twice, and the Wikipedia guess returned 404. OurAirports gives the runway data but no owner or use field, so starting eligibility cannot be judged yet.",
+    "researchUrls": [
+      "https://ourairports.com/airports/KPHP/",
+      "https://ourairports.com/airports/KPHP/runways.html"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "unknown",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "remote",
+    "remoteness": "rural",
+    "marketArea": "Philip, South Dakota",
+    "startingAirportEligible": false,
+    "notes": "OurAirports lists a 3,998 ft asphalt runway 12/30, lighted, plus a 3,588 ft grass runway 05/23, at 2,207 ft elevation near Philip. Ownership and use are not in any source read, and OurAirports lists no airline service. The runway class is from OurAirports, but eligibility is held until AirNav or an official source confirms public use and ownership."
+  },
+  "KPIR": {
+    "icao": "KPIR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KPIR/",
+      "https://en.wikipedia.org/wiki/Pierre_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Pierre, South Dakota (Hughes County)",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport 3 miles east of Pierre, with a 6,900 ft asphalt runway 13/31 per Wikipedia citing FAA 5010. United Express flies to Denver, which Wikipedia says replaced Denver Air Connection in May 2025, so it has one regular regional route. The 2026 operating status is not directly verified. The FedEx Feeder to Sioux Falls is small and not meaningful cargo. AirNav returned 503."
+  },
+  "KRAP": {
+    "icao": "KRAP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KRAP/",
+      "https://en.wikipedia.org/wiki/Rapid_City_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Rapid City, South Dakota (Black Hills gateway)",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport operated by the Rapid City Regional Airport Board, with a 8,701 ft concrete runway 14/32 per Wikipedia citing FAA. Allegiant, American Eagle, Delta Connection, United and United Express fly scheduled routes, with about 700,000 passengers a year, which makes it regional scale. Alpine Air and FedEx Feeder are small feeder operations and not meaningful cargo. Wikipedia's route table is partly dated, and AirNav returned 503."
+  },
+  "KRCA": {
+    "icao": "KRCA",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "excludedReason": "Military base: civilian use only by prior permission. Ellsworth Air Force Base is a USAF base hosting the 28th Bomb Wing (B-1B Lancer), and no public civil use is stated in the sources read.",
+    "researchUrls": [
+      "https://ourairports.com/airports/KRCA/",
+      "https://en.wikipedia.org/wiki/Ellsworth_Air_Force_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Rapid City, South Dakota (Ellsworth AFB)",
+    "startingAirportEligible": false,
+    "notes": "Ellsworth AFB is a USAF base owned by DoD and controlled by AFGSC, with a 13,497 ft concrete runway 13/31 per Wikipedia citing FAA. OurAirports tags it military and lists no airline service. The brief's military-base rule excludes it, and AirNav, which would have stated any civil-use status, returned 503."
+  },
+  "KSPF": {
+    "icao": "KSPF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSPF/",
+      "https://en.wikipedia.org/wiki/Black_Hills_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Spearfish, South Dakota (Lawrence County)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Lawrence County Airport Board and listed as public use, with a 6,401 ft asphalt runway 13/31 per Wikipedia citing FAA 5010 (2022 data). Neither source lists scheduled airline service, and Wikipedia's only airline history is from the 1950s. The 5% military operations in Wikipedia's data are not a joint-use tenant. AirNav returned 503."
+  },
+  "KYKN": {
+    "icao": "KYKN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KYKN/",
+      "https://en.wikipedia.org/wiki/Chan_Gurney_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Yankton, South Dakota (Yankton County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport 3 miles north of Yankton, with a 6,095 ft concrete runway 13/31 and a 3,380 ft asphalt runway 1/19 per Wikipedia citing a 2012 Federal Register entry. Neither source lists current airline service, and the last carrier, United Express, left in 2001. AirNav returned 503, and OurAirports was last updated in 2015."
+  }
+}
