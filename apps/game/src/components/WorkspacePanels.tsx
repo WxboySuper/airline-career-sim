@@ -1,10 +1,18 @@
 import { useState } from "react";
 
-import { isFeatureUnlocked, type CatchUpReport } from "@airline-career-sim/game-core";
-import type { SaveGame } from "@airline-career-sim/shared";
+import {
+  calculateAircraftEffectiveReliability,
+  evaluateAircraftReadiness,
+  isAircraftMaintenanceBlocked,
+  isFeatureUnlocked,
+  type AircraftReadinessStatus,
+  type CatchUpReport
+} from "@airline-career-sim/game-core";
+import type { AircraftInstance, AircraftInstanceId, SaveGame } from "@airline-career-sim/shared";
 
 import {
   formatDate,
+  formatMaintenanceStatus,
   formatMoney,
   formatOperatingDate,
   formatPercent,
@@ -184,6 +192,201 @@ export function FinancePanel({ save }: WorkspacePanelProps) {
           </section>
         </div>
       </div>
+    </section>
+  );
+}
+
+const READINESS_STATUS_LABELS: Record<AircraftReadinessStatus, string> = {
+  ready: "Ready",
+  "ready-with-warning": "Ready with warning",
+  blocked: "Blocked"
+};
+
+interface FleetAircraftRowProps {
+  save: SaveGame;
+  aircraft: AircraftInstance;
+  maintenanceUnlocked: boolean;
+  onInspect: (aircraftId: AircraftInstanceId) => void;
+}
+
+/**
+ * Renders one aircraft's ledger row from live save and game-core readiness data.
+ *
+ * @param props - Current save, aircraft record, maintenance visibility, and inspect handler.
+ * @returns Ledger table row.
+ */
+function FleetAircraftRow({
+  save,
+  aircraft,
+  maintenanceUnlocked,
+  onInspect
+}: FleetAircraftRowProps) {
+  const aircraftType = save.aircraftTypes.find(
+    (candidate) => candidate.id === aircraft.aircraftTypeId
+  );
+  const manufacturer = aircraftType
+    ? save.aircraftManufacturers.find((candidate) => candidate.id === aircraftType.manufacturerId)
+    : undefined;
+  const base = save.airports.find((candidate) => candidate.id === aircraft.assignedBase);
+  const schedule = save.schedules.find((candidate) => candidate.id === aircraft.assignedScheduleId);
+  const readiness =
+    maintenanceUnlocked && aircraftType ? evaluateAircraftReadiness(aircraft, aircraftType) : null;
+  const effectiveReliability =
+    maintenanceUnlocked && aircraftType
+      ? calculateAircraftEffectiveReliability(aircraft, aircraftType)
+      : null;
+  const maintenanceBlocked = isAircraftMaintenanceBlocked(aircraft.maintenanceStatus);
+  const readinessTagClass =
+    readiness?.status === "blocked"
+      ? " tag--danger"
+      : readiness?.status === "ready-with-warning"
+        ? " tag--accent"
+        : " tag--ok";
+
+  return (
+    <tr>
+      <td>{aircraft.registration}</td>
+      <td>{aircraftType?.name ?? aircraft.aircraftTypeId}</td>
+      <td>{manufacturer?.name ?? "—"}</td>
+      <td>{aircraftType?.category ?? "—"}</td>
+      <td className="num">{aircraftType ? `${aircraftType.capacity} seats` : "—"}</td>
+      <td className="num">{aircraftType ? `${aircraftType.rangeNm} nm` : "—"}</td>
+      {maintenanceUnlocked ? (
+        <>
+          <td className="num">{`${aircraft.condition} / 100`}</td>
+          <td className="num">{`${aircraft.cabinCondition} / 100`}</td>
+          <td className="num">
+            {effectiveReliability !== null ? formatPercent(effectiveReliability) : "—"}
+          </td>
+          <td>
+            <span className={`tag${maintenanceBlocked ? " tag--danger" : " tag--ok"}`}>
+              {formatMaintenanceStatus(aircraft.maintenanceStatus)}
+            </span>
+          </td>
+          <td>
+            {readiness ? (
+              <span className={`tag${readinessTagClass}`} title={readiness.reason ?? undefined}>
+                {READINESS_STATUS_LABELS[readiness.status]}
+              </span>
+            ) : (
+              "—"
+            )}
+          </td>
+        </>
+      ) : null}
+      <td>{`${aircraft.ownership.acquisitionType} · ${aircraft.ownership.legalOwner}`}</td>
+      <td className="num">{formatMoney(aircraft.monthlyPayment)}</td>
+      <td>{base ? `${base.iata || base.icao} · ${base.name}` : aircraft.assignedBase}</td>
+      <td>
+        {schedule
+          ? `${schedule.id} · ${schedule.status} · ${schedule.flights.length} flights`
+          : "Unassigned"}
+      </td>
+      <td className="fleet-ledger__action">
+        <button className="secondary-button" type="button" onClick={() => onInspect(aircraft.id)}>
+          Inspect
+        </button>
+      </td>
+    </tr>
+  );
+}
+
+/**
+ * Fleet workspace ledger of owned and assigned aircraft, hiding condition and maintenance
+ * readiness until the maintenance view unlocks.
+ *
+ * @param props - Current save and store API.
+ * @returns Fleet ledger panel.
+ */
+export function FleetPanel({ save, store }: WorkspacePanelProps) {
+  const maintenanceUnlocked = isFeatureUnlocked(save, FEATURE_UNLOCK_IDS.maintenance);
+  const inspectAircraft = (aircraftId: AircraftInstanceId): void => {
+    void (async () => {
+      await store.setMode("map");
+      await store.select({ kind: "aircraft", aircraftId });
+    })();
+  };
+
+  return (
+    <section className="workspace-panel" aria-label="Fleet ledger">
+      <div className="workspace-panel__header">
+        <div>
+          <p className="eyebrow">Fleet workspace</p>
+          <h2>Fleet Ledger</h2>
+        </div>
+        <span className="status-label">{save.aircraft.length} aircraft</span>
+      </div>
+
+      {save.aircraft.length === 0 ? (
+        <p className="empty-copy">
+          No aircraft in the fleet yet. Aircraft records appear here once an airframe is assigned to
+          the airline.
+        </p>
+      ) : (
+        <>
+          {maintenanceUnlocked ? null : (
+            <LockedFeatureNotice save={save} unlockId={FEATURE_UNLOCK_IDS.maintenance} />
+          )}
+          <div className="table-scroll fleet-ledger">
+            <table className="ledger-table">
+              <caption className="sr-only">Fleet aircraft ledger</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Registration</th>
+                  <th scope="col">Type</th>
+                  <th scope="col">Manufacturer</th>
+                  <th scope="col">Category</th>
+                  <th scope="col" className="num">
+                    Capacity
+                  </th>
+                  <th scope="col" className="num">
+                    Range
+                  </th>
+                  {maintenanceUnlocked ? (
+                    <>
+                      <th scope="col" className="num">
+                        Condition
+                      </th>
+                      <th scope="col" className="num">
+                        Cabin condition
+                      </th>
+                      <th scope="col" className="num">
+                        Reliability
+                      </th>
+                      <th scope="col">Maintenance</th>
+                      <th scope="col">Readiness</th>
+                    </>
+                  ) : null}
+                  <th scope="col">Ownership</th>
+                  <th scope="col" className="num">
+                    Monthly payment
+                  </th>
+                  <th scope="col">Base</th>
+                  <th scope="col">Schedule</th>
+                  <th scope="col">
+                    <span className="sr-only">Aircraft details</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {save.aircraft.map((aircraft) => (
+                  <FleetAircraftRow
+                    key={aircraft.id}
+                    save={save}
+                    aircraft={aircraft}
+                    maintenanceUnlocked={maintenanceUnlocked}
+                    onInspect={inspectAircraft}
+                  />
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="drawer-note fleet-ledger__note">
+            Fleet buying, selling, and maintenance actions are not available in this shell. Inspect
+            opens the aircraft details drawer.
+          </p>
+        </>
+      )}
     </section>
   );
 }

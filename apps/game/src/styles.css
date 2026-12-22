@@ -1129,6 +1129,19 @@ button:disabled {
   white-space: nowrap;
 }
 
+.fleet-ledger {
+  margin-top: 12px;
+}
+
+.fleet-ledger__action {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.fleet-ledger__note {
+  margin-top: 10px;
+}
+
 .report-list {
   display: grid;
   gap: 12px;

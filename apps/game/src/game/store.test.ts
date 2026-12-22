@@ -124,6 +124,8 @@ describe("game store", () => {
     expect(store.getState().mode).toBe("finance");
     await store.setMode("reports");
     expect(store.getState().mode).toBe("reports");
+    await store.setMode("fleet");
+    expect(store.getState().mode).toBe("fleet");
     await store.setMode("map");
     await store.select({
       kind: "aircraft",
