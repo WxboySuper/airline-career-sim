@@ -1,0 +1,21 @@
+data/curated/reviewed/oklahoma/KOKC-OK03.json
+  s_12f9c1f5d36da8::t_5c0064d8ebc73f 1-344
+data/curated/reviewed/texas/KABI-KAUS.json
+  s_12f9c1f5d36da8::t_767070da418719 1-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f07e770e8d3b3942d5e390305bb2bc9447e5285a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
