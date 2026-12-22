@@ -1,0 +1,21 @@
+data/curated/reviewed/kansas/KSLN-KWLD.json
+  s_12f9c1f5d36da8::t_0c11e35d302c13 1-68
+data/curated/reviewed/minnesota/KAEL-KINL.json
+  s_12f9c1f5d36da8::t_dc51d46c9e73e9 1-502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2f51d5c504ca5b2fe595b971148753348153420d",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
