@@ -1,0 +1,19 @@
+data/curated/reviewed/kentucky.json
+  s_88044ccfade223::t_2b2e0bcd0d7066 1-378
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "307dd06b688a88a6576cacb956cfad6cc4e1ecdc",
+  "prompts": {},
+  "sessions": {
+    "s_88044ccfade223": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "198ff577-ac33-44fe-bfa6-7db41c9e73e1",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
