@@ -1,0 +1,21 @@
+data/curated/reviewed/florida-1.json
+  s_c20deba34c2e01::t_ece09f35325ca9 40,100,140,261,274,502,563,603,683
+  s_c20deba34c2e01::t_d16c9eeb2ecfd8 1-39,41-79,81-99,101-139,141-260,262-273,275-501,503-562,564-602,604-682,684-763,765-786
+  s_c20deba34c2e01::t_6719625e455288 80,764
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8a7e151b2fb6292675bd88995c28ce022ffa3e71",
+  "prompts": {},
+  "sessions": {
+    "s_c20deba34c2e01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73b0ebb7-56c0-4c09-9f30-c912d3d2cc99",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
