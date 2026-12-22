@@ -1,0 +1,23 @@
+packages/game-data/src/regionalPartnerOffer.test.ts
+  s_315b1d3e7deae5::t_b560c53aa2cdc1 1-92
+packages/game-data/src/index.ts
+  s_315b1d3e7deae5::t_210b36fec81aef 13
+packages/game-data/src/regionalPartnerOffer.ts
+  s_315b1d3e7deae5::t_490803f0031571 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a59c5800ede0a3ffbefe54d928d7a70fdccd6045",
+  "prompts": {},
+  "sessions": {
+    "s_315b1d3e7deae5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72efaadf-f654-4d95-ae43-cf7fcf536748",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
