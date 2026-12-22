@@ -1,0 +1,21 @@
+data/curated/reviewed/kansas.json
+  s_62ade2426c78ef::t_5e2843966db140 602,605-606,609,611-612,615,617-619,645,648-649,652,654-655,658-662,754,757-758,761,763-764,767,769-771,839
+data/curated/reviewed/north-carolina.json
+  s_62ade2426c78ef::t_5e2843966db140 527,531,535-538,543-544
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6be2ab1472bbda7dd60392081f87d7b03c5344b2",
+  "prompts": {},
+  "sessions": {
+    "s_62ade2426c78ef": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5a5b5c38-3848-45f1-ac27-cabdb7ee7c3d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
