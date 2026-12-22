@@ -1,0 +1,23 @@
+data/curated/reviewed/nebraska/KOLU-KVTN.json
+  s_12f9c1f5d36da8::t_494742cfc8f600 1-123
+data/curated/reviewed/north-dakota/KASY-KXWA.json
+  s_12f9c1f5d36da8::t_8bafa0ed6ceb44 1-319
+data/curated/reviewed/south-dakota/KABR-KBTN.json
+  s_12f9c1f5d36da8::t_b084a0b572ed0e 1-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "59e7ad46593a36d0fd2429c549c1599ab6209420",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
