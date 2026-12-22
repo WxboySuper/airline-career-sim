@@ -1,0 +1,19 @@
+data/curated/reviewed/arizona/KDVT-KSAD.json
+  s_0c0f9d3b891062::t_2be7d1c9c08ffa 1-516
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b7e5e7987bf0288af12be6bf7fac7b57518336f2",
+  "prompts": {},
+  "sessions": {
+    "s_0c0f9d3b891062": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0fdd5d14-a2cf-4a39-8179-eb6fdc36d106",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
