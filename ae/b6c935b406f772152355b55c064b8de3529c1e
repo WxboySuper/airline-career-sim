@@ -1,0 +1,19 @@
+data/curated/reviewed/south-dakota.json
+  s_614ece76a944a2::t_6866d9d2ae6868 1-361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aeb6c935b406f772152355b55c064b8de3529c1e",
+  "prompts": {},
+  "sessions": {
+    "s_614ece76a944a2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1a44ae9-4231-4c55-bccf-05cd19b24cd0",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
