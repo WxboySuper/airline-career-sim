@@ -1,0 +1,19 @@
+data/curated/reviewed/tennessee.json
+  s_37665642b55251::t_8c3d7bed4e3784 1-452
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "96bf507bbc1d054c0cce85c1c405e6db0179e75a",
+  "prompts": {},
+  "sessions": {
+    "s_37665642b55251": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4428213c-2c5c-4fc5-ae14-0c1cd661910d",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
