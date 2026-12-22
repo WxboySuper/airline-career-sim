@@ -1,0 +1,128 @@
+{
+  "KAKR": {
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "icao": "KAKR",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Akron, Ohio",
+    "startingAirportEligible": false,
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Akron_Fulton_International_Airport"
+    ],
+    "notes": "Owned by the City of Akron; Wikipedia describes general aviation only, with one asphalt runway 7/25 at 6,337 ft. ICE facilities exist but no scheduled international service is described. CAK is about 11 miles away and covers the market."
+  },
+  "KAOH": {
+    "icao": "KAOH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lima_Allen_County_Airport",
+      "https://skyvector.com/airport/KAOH",
+      "https://www.flightaware.com/resources/airport/AOH/"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Lima, Ohio",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Allen County Regional Airport Authority (FlightAware and Wikipedia agree). Runway 10/28 is 6,000 x 150 ft asphalt (SkyVector, FlightAware). Wikipedia's 2022 operations are 80% general aviation and 18% air taxi with no scheduled airline described; the airline status comes from one source only."
+  },
+  "KAXV": {
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "icao": "KAXV",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Wapakoneta, Ohio",
+    "startingAirportEligible": false,
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Neil_Armstrong_Airport"
+    ],
+    "notes": "Owned by the Auglaize County Airport Authority; one asphalt runway 08/26 at 5,500 ft; 85% general aviation with no scheduled service described. Lima (AOH) is about 20 miles away."
+  },
+  "KBJJ": {
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "icao": "KBJJ",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Wooster, Ohio",
+    "startingAirportEligible": true,
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Wayne_County_Airport_(Ohio)"
+    ],
+    "notes": "Owned by Wayne County; one asphalt runway 10/28 at 5,190 ft; 98% general aviation, no scheduled airline service described. Wooster is a small city with no nearby commercial field in the sources read."
+  },
+  "KBKL": {
+    "icao": "KBKL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Burke_Lakefront_Airport",
+      "https://skyvector.com/airport/KBKL",
+      "https://www.flightaware.com/resources/airport/BKL/"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "marketArea": "Cleveland, Ohio (downtown)",
+    "startingAirportEligible": false,
+    "notes": "City-owned by Cleveland (FlightAware, Wikipedia). Longest runway is 06L/24R at 6,604 x 150 ft asphalt (SkyVector, FlightAware), so the placeholder is replaced. Wikipedia's 2019 operations are 74% general aviation, 23% air taxi and 2% commercial, with the last scheduled service (Ultimate Air, 2015-2021) ended, and it is a reliever for CLE."
+  },
+  "KCAK": {
+    "icao": "KCAK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Akron-Canton_Airport",
+      "https://skyvector.com/airport/KCAK",
+      "https://www.flightaware.com/resources/airport/CAK/"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": true,
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Akron–Canton, Ohio",
+    "startingAirportEligible": false,
+    "notes": "Jointly operated by Summit and Stark counties (Wikipedia); the FlightAware owner is the Akron Canton Regional Airport Authority. Runways 05/23 at 8,204 ft and 01/19 at 7,601 ft asphalt (SkyVector, FlightAware). Wikipedia lists Breeze and Allegiant nonstops; international routes and cargo are not listed in the sources read."
+  }
+}
