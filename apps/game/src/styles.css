@@ -1187,6 +1187,57 @@ button:disabled {
   line-height: 1.5;
 }
 
+.shell-state {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(440px, calc(100vw - 32px));
+  padding: 22px 24px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--airline);
+  border-radius: 6px;
+  background: var(--panel);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  transform: translate(-50%, -50%);
+}
+
+.shell-state h1 {
+  margin: 6px 0 8px;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+
+.shell-state .empty-copy {
+  margin-bottom: 14px;
+}
+
+.locked-feature {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 12px 13px;
+  border: 1px dashed var(--line);
+  border-radius: 5px;
+  background: #071824;
+}
+
+.locked-feature .empty-copy {
+  margin: 0;
+}
+
+.locked-feature__title {
+  margin: 0;
+  font-size: 14px;
+}
+
+.locked-feature__requirement {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
 /* ---------- Error toast ---------- */
 
 .error-toast {

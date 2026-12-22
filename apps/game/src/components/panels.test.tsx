@@ -1,10 +1,13 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
+import { applyObjectiveUnlocks } from "@airline-career-sim/game-core";
 import {
   createInMemorySaveRepository,
   type AircraftTypeId,
-  type AirportId
+  type AirportId,
+  type ObjectiveId,
+  type SaveGame
 } from "@airline-career-sim/shared";
 
 import { createGameStore } from "../game/store";
@@ -33,6 +36,14 @@ const createStore = async () => {
   const save = store.getState().save;
   if (!save) throw new Error("Expected created save.");
   return { store, save };
+};
+
+const unlockFeature = (save: SaveGame, objectiveId: ObjectiveId): SaveGame => {
+  const objective = save.objectives.find((candidate) => candidate.id === objectiveId);
+  if (!objective) throw new Error(`Missing objective ${objectiveId}.`);
+  const unlocked = applyObjectiveUnlocks(save, objective);
+  if (!unlocked.ok) throw new Error(`Could not apply unlocks for ${objectiveId}.`);
+  return unlocked.value;
 };
 
 describe("contextual drawer and workspace rendering", () => {
@@ -91,34 +102,72 @@ describe("contextual drawer and workspace rendering", () => {
     expect(markup).toContain("08:00");
   });
 
-  it("renders aircraft condition, readiness, and missing-entity fallbacks", async () => {
+  it("renders aircraft condition, readiness, and missing-entity fallbacks once maintenance view is unlocked", async () => {
     const { store, save } = await createStore();
     const aircraft = save.aircraft[0];
     if (!aircraft) throw new Error("Expected aircraft.");
+    const selection = { kind: "aircraft" as const, aircraftId: aircraft.id };
+
+    const locked = renderToStaticMarkup(
+      <ContextDrawer save={save} selection={selection} store={store} />
+    );
+    expect(locked).toContain("Aircraft Condition and Maintenance View");
+    expect(locked).toContain("Watch the Numbers");
+    expect(locked).not.toContain("Airframe condition");
+
+    const maintenanceSave = unlockFeature(save, "objective:watch-the-numbers" as ObjectiveId);
     const markup = renderToStaticMarkup(
-      <ContextDrawer
-        save={save}
-        selection={{ kind: "aircraft", aircraftId: aircraft.id }}
-        store={store}
-      />
+      <ContextDrawer save={maintenanceSave} selection={selection} store={store} />
     );
     expect(markup).toContain("Aster A-8 Courier");
     expect(markup).toContain("Airframe condition");
     expect(markup).toContain("Effective reliability");
     expect(markup).toContain("Registration");
-    expect(markup).toContain("aircraft-portrait__art");
-    expect(markup).toContain('viewBox="0 0 240 96"');
-    expect(markup).toContain("Cedar Valley Air Aster A-8 Courier side profile");
+    expect(markup).toContain("aircraft-portrait__mark");
+    expect(markup).not.toContain("side profile");
     expect(markup).toContain("#3D6BFF");
 
     const missing = renderToStaticMarkup(
       <ContextDrawer
-        save={save}
+        save={maintenanceSave}
         selection={{ kind: "airport", airportId: "airport:missing" as AirportId }}
         store={store}
       />
     );
     expect(missing).toContain("not part of the current save");
+  });
+
+  it("shows locked workspace panels until their game-core unlocks are present", async () => {
+    const { store, save } = await createStore();
+
+    const lockedFinance = renderToStaticMarkup(<FinancePanel save={save} store={store} />);
+    expect(lockedFinance).toContain("Locked");
+    expect(lockedFinance).toContain("Business and Finance View");
+    expect(lockedFinance).toContain("Take Work Where You Can Get It");
+    expect(lockedFinance).not.toContain("Recorded income");
+
+    const lockedReports = renderToStaticMarkup(<ReportsPanel save={save} store={store} />);
+    expect(lockedReports).toContain("Locked");
+    expect(lockedReports).toContain("Operations Report");
+    expect(lockedReports).toContain("Run the First Operating Period");
+    expect(lockedReports).not.toContain("Mark report reviewed");
+  });
+
+  it("shows empty workspace states after their unlocks are present but no data exists yet", async () => {
+    const { store, save } = await createStore();
+    const financeSave = unlockFeature(
+      save,
+      "objective:take-work-where-you-can-get-it" as ObjectiveId
+    );
+    const reportsSave = unlockFeature(save, "objective:run-first-operating-period" as ObjectiveId);
+
+    const financeMarkup = renderToStaticMarkup(<FinancePanel save={financeSave} store={store} />);
+    expect(financeMarkup).toContain("No transactions recorded yet");
+    expect(financeMarkup).toContain("No categories recorded yet");
+    expect(financeMarkup).toContain("Recurring obligations");
+
+    const reportsMarkup = renderToStaticMarkup(<ReportsPanel save={reportsSave} store={store} />);
+    expect(reportsMarkup).toContain("No operations reports stored yet");
   });
 
   it("renders finance and report workspaces from a real simulated day", async () => {
@@ -137,22 +186,27 @@ describe("contextual drawer and workspace rendering", () => {
     if (!afterDay) throw new Error("Expected save after day.");
     expect(afterDay.reports).toHaveLength(1);
 
-    const financeMarkup = renderToStaticMarkup(<FinancePanel save={afterDay} store={store} />);
+    const financeSave = unlockFeature(
+      afterDay,
+      "objective:take-work-where-you-can-get-it" as ObjectiveId
+    );
+    const financeMarkup = renderToStaticMarkup(<FinancePanel save={financeSave} store={store} />);
     expect(financeMarkup).toContain("Cash &amp; Operating Ledger");
     expect(financeMarkup).toContain("Current cash");
     expect(financeMarkup).toContain("Recurring obligations");
     expect(financeMarkup).toContain("Recorded income");
 
-    const reportsMarkup = renderToStaticMarkup(<ReportsPanel save={afterDay} store={store} />);
+    const reportsSave = unlockFeature(afterDay, "objective:run-first-operating-period" as ObjectiveId);
+    const reportsMarkup = renderToStaticMarkup(<ReportsPanel save={reportsSave} store={store} />);
     expect(reportsMarkup).toContain("Daily Operations Reports");
     expect(reportsMarkup).toContain("Mark report reviewed");
     expect(reportsMarkup).toContain("May 4, 2026");
     expect(reportsMarkup).toContain("Aircraft condition changes");
 
     const emptyFinance = renderToStaticMarkup(<FinancePanel save={save} store={store} />);
-    expect(emptyFinance).toContain("No transactions recorded yet");
+    expect(emptyFinance).toContain("Business and Finance View");
     const emptyReports = renderToStaticMarkup(<ReportsPanel save={save} store={store} />);
-    expect(emptyReports).toContain("No operations reports stored yet");
+    expect(emptyReports).toContain("Operations Report");
   });
 });
 

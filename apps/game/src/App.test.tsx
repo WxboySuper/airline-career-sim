@@ -6,6 +6,7 @@ import {
   type AircraftTypeId,
   type AirlineLivery,
   type AirportId,
+  type SaveLoadResult,
   type SaveRepository
 } from "@airline-career-sim/shared";
 
@@ -48,7 +49,8 @@ describe("game app", () => {
     expect(markup).toContain("Continue Career");
     expect(markup).toContain("Aster A-8 Courier");
     expect(markup).toContain("Standard: 60 minutes per day");
-    expect(markup).toContain("Found the Airline");
+    expect(markup).toContain("Name your airline");
+    expect(markup).toContain("Next");
     expect(markup).toContain("Auto-generate");
   });
 
@@ -92,6 +94,72 @@ describe("game app", () => {
     expect(markup).toContain("Resume");
     expect(markup).toContain("Standard · 60 real min / game day");
     expect(markup).toContain("No active scheduled flight");
+  });
+
+  it("renders a loading shell while a saved career loads and then shows the populated shell", async () => {
+    const repository = createInMemorySaveRepository();
+    const seedStore = createGameStore({ repository, now: () => NOW, seed: 5 });
+    await seedStore.init();
+    await seedStore.createCareer({
+      airlineName: "Cedar Valley Air",
+      founderName: "Jordan Vale",
+      starterAirportId: "airport:kccy" as AirportId,
+      starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
+      simulationPaceId: "standard",
+      difficulty: "standard"
+    });
+    const saveId = seedStore.getState().save?.id;
+    if (!saveId) throw new Error("Expected created save.");
+    const stored = await repository.getById(saveId);
+    if (!stored.ok) throw new Error("Expected stored save.");
+
+    let resolveLoad: (value: SaveLoadResult) => void = () => undefined;
+    const pending = new Promise<SaveLoadResult>((resolve) => {
+      resolveLoad = resolve;
+    });
+    const loadingStore = createGameStore({
+      repository: {
+        ...repository,
+        getById: () => pending
+      },
+      now: () => NOW,
+      seed: 5
+    });
+    await loadingStore.init();
+    const continuing = loadingStore.continueCareer(saveId);
+
+    expect(loadingStore.getState().screen).toBe("game");
+    expect(loadingStore.getState().loading).toBe(true);
+    expect(loadingStore.getState().save).toBeNull();
+
+    const loadingMarkup = renderToStaticMarkup(<App store={loadingStore} />);
+    expect(loadingMarkup).toContain('class="shell-state"');
+    expect(loadingMarkup).toContain("Loading saved career");
+    expect(loadingMarkup).toContain("Opening saved operations");
+    expect(loadingMarkup).not.toContain('class="ops-map"');
+
+    resolveLoad(stored);
+    expect(await continuing).toBe(true);
+    expect(loadingStore.getState().loading).toBe(false);
+    expect(loadingStore.getState().save?.id).toBe(saveId);
+
+    const readyMarkup = renderToStaticMarkup(<App store={loadingStore} />);
+    expect(readyMarkup).toContain('class="game-shell"');
+    expect(readyMarkup).toContain("Cedar Valley Air");
+    expect(readyMarkup).not.toContain("Loading saved career");
+  });
+
+  it("renders locked workspace panel state in the shell before unlocks exist", async () => {
+    const store = await readyStore();
+    const state = { ...store.getState(), mode: "finance" as const };
+
+    const markup = renderToStaticMarkup(<GameScreen state={state} store={store} nowIso={NOW} />);
+
+    expect(markup).toContain("Cash &amp; Operating Ledger");
+    expect(markup).toContain("Locked");
+    expect(markup).toContain("Business and Finance View");
+    expect(markup).toContain("Take Work Where You Can Get It");
+    expect(markup).not.toContain("Recorded income");
   });
 
   it("shows unsaved save failure state and retry action instead of hiding it", async () => {

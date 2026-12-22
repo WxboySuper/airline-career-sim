@@ -27,7 +27,35 @@ export interface GameScreenProps {
  */
 export function GameScreen({ state, store, nowIso }: GameScreenProps) {
   const save = state.save;
-  if (!save) return null;
+  if (!save) {
+    return (
+      <main className="game-shell" aria-busy={state.loading}>
+        <section
+          className="shell-state"
+          role="status"
+          aria-live="polite"
+          aria-label={state.loading ? "Loading saved career" : "No career loaded"}
+        >
+          <p className="eyebrow">Airline operations desk</p>
+          <h1>{state.loading ? "Loading saved career…" : "No career loaded"}</h1>
+          <p className="empty-copy">
+            {state.loading
+              ? "Opening saved operations and schedule data from browser storage."
+              : "Return to the title screen to found a new career or continue a saved one."}
+          </p>
+          {state.loading ? null : (
+            <button
+              className="secondary-button"
+              type="button"
+              onClick={() => void store.leaveToTitle()}
+            >
+              Return to title
+            </button>
+          )}
+        </section>
+      </main>
+    );
+  }
   const mapState = mapStateFromSave(save);
   const livery = resolveLivery(save.airline.livery);
   const primaryAircraft = save.aircraft[0];

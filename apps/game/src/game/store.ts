@@ -44,6 +44,7 @@ export interface GameStoreState {
   saves: SaveMetadata[];
   save: SaveGame | null;
   revision: number | null;
+  loading: boolean;
   mode: WorkspaceMode;
   selection: DrawerSelection | null;
   events: string[];
@@ -92,6 +93,7 @@ const initialGameState = (): GameStoreState => ({
   saves: [],
   save: null,
   revision: null,
+  loading: false,
   mode: "map",
   selection: null,
   events: [],
@@ -257,6 +259,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
           screen: "game",
           save: stored.value,
           revision: 1,
+          loading: false,
           mode: "map",
           selection: null,
           error: null,
@@ -276,10 +279,28 @@ export function createGameStore(options: GameStoreOptions): GameStore {
     },
 
     async continueCareer(saveId) {
+      setState({
+        screen: "game",
+        save: null,
+        revision: null,
+        loading: true,
+        mode: "map",
+        selection: null,
+        error: null,
+        unsavedChanges: false,
+        events: []
+      });
       try {
         const loaded = await options.repository.getById(saveId);
         if (!loaded.ok) {
-          setState({ error: "That saved career was not found in browser storage." });
+          knownRevision = null;
+          setState({
+            screen: "start",
+            save: null,
+            revision: null,
+            loading: false,
+            error: "That saved career was not found in browser storage."
+          });
           await refreshSaves();
           return false;
         }
@@ -291,6 +312,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
           save: loaded.value,
           revision: knownRevision,
           saves: metadata,
+          loading: false,
           mode: "map",
           selection: null,
           error: null,
@@ -302,7 +324,12 @@ export function createGameStore(options: GameStoreOptions): GameStore {
         }
         return true;
       } catch (error) {
+        knownRevision = null;
         setState({
+          screen: "start",
+          save: null,
+          revision: null,
+          loading: false,
           error:
             error instanceof Error
               ? `The saved career could not be opened: ${error.message}`
@@ -331,6 +358,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
         screen: "start",
         save: null,
         revision: null,
+        loading: false,
         mode: "map",
         selection: null,
         error: null,

@@ -6,6 +6,7 @@ import {
   type AirportId,
   type SaveGame,
   type SaveId,
+  type SaveLoadResult,
   type SaveRepository
 } from "@airline-career-sim/shared";
 
@@ -171,6 +172,41 @@ describe("game store", () => {
     }
   });
 
+  it("exposes a loading state while continuing a saved career and clears it after load", async () => {
+    const repository = createInMemorySaveRepository();
+    const seedStore = createGameStore({ repository, now: () => NOW, seed: 5 });
+    await seedStore.createCareer(newCareerInput);
+    const saveId = seedStore.getState().save?.id;
+    if (!saveId) throw new Error("Expected created save.");
+    const stored = await repository.getById(saveId);
+    if (!stored.ok) throw new Error("Expected stored save.");
+
+    let resolveLoad: (value: SaveLoadResult) => void = () => undefined;
+    const pending = new Promise<SaveLoadResult>((resolve) => {
+      resolveLoad = resolve;
+    });
+    const store = createGameStore({
+      repository: {
+        ...repository,
+        getById: () => pending
+      },
+      now: () => NOW,
+      seed: 5
+    });
+    await store.init();
+
+    const continuing = store.continueCareer(saveId);
+    expect(store.getState().screen).toBe("game");
+    expect(store.getState().loading).toBe(true);
+    expect(store.getState().save).toBeNull();
+
+    resolveLoad(stored);
+    expect(await continuing).toBe(true);
+    expect(store.getState().loading).toBe(false);
+    expect(store.getState().save?.airline.name).toBe("Cedar Valley Air");
+    expect(store.getState().events[0]).toContain("Loaded Cedar Valley Air");
+  });
+
   it("runs catch-up when continuing a running save and pauses on exit", async () => {
     const repository = createInMemorySaveRepository();
     const seedStore = createGameStore({ repository, now: () => NOW, seed: 3 });
@@ -225,6 +261,8 @@ describe("game store", () => {
     expect(createStore.getState().error).toContain("already exists");
 
     expect(await store.continueCareer("save:missing" as SaveId)).toBe(false);
+    expect(store.getState().loading).toBe(false);
+    expect(store.getState().screen).toBe("start");
     expect(store.getState().error).toContain("database blocked");
 
     const workingStore = createGameStore({ repository: base, now: () => NOW });
