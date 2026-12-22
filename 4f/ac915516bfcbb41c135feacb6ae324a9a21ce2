@@ -1,0 +1,54 @@
+data/curated/reviewed/virginia/KGDY-KWAL.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 215,391,478,500
+data/curated/reviewed/arkansas/KAGO-KFYV.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 233
+data/curated/reviewed/virginia/KAPH-KFRR.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 86
+data/curated/reviewed/california/82CL-KCCB.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 79,226,248
+data/curated/reviewed/california/KCCR-KEKA.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 167
+data/curated/reviewed/alaska/PAAT-PADL.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 63
+  s_12f9c1f5d36da8::t_16f27fe4e0abf1 169,380,530
+data/curated/reviewed/georgia/KABY-KBQK.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 20,41
+  s_12f9c1f5d36da8::t_7ee6c238c5096a 145
+data/curated/reviewed/georgia/KCSG-KTBR.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 21,254
+data/curated/reviewed/arkansas/KHEE-KXNA.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 64,86,108
+  s_12f9c1f5d36da8::t_20f3fb9dca0abf 331
+data/curated/reviewed/georgia/KTMA-KWRB.json
+  s_12f9c1f5d36da8::t_d37089e50c3a09 126
+data/curated/reviewed/alabama/KAIV-KMGM.json
+  s_12f9c1f5d36da8::t_b317a16a0342d1 187,328
+data/curated/reviewed/arizona/KDVT-KSAD.json
+  s_12f9c1f5d36da8::t_88a65da138509b 101,453,494
+data/curated/reviewed/florida/K40J-KCEW.json
+  s_12f9c1f5d36da8::t_b468097f357790 59
+data/curated/reviewed/florida/KCLW-KLEE.json
+  s_12f9c1f5d36da8::t_539ef4d751f375 120,140,160,201,341,462
+data/curated/reviewed/florida/KLNA-KPMP.json
+  s_12f9c1f5d36da8::t_7c35585e77493b 120
+data/curated/reviewed/north-carolina/KJQF-KUKF.json
+  s_12f9c1f5d36da8::t_10a1144a3f8b28 180
+data/curated/reviewed/pennsylvania/KABE-KMQS.json
+  s_12f9c1f5d36da8::t_f7a5a230c38ca1 79,119,199,342
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4fac915516bfcbb41c135feacb6ae324a9a21ce2",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
