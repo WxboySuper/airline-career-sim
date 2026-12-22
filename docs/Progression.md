@@ -227,18 +227,19 @@ Current behavior:
 
 ### Act 3 Partner Offer Panel Data (game-data, game-core)
 
-The offer's terms are data. The panel that renders them is not built yet, and no UI reads this data.
+The offer's terms are data. The partner offer panel in `apps/game` renders this data and wires the explicit review, accept, and decline actions.
 
 - `packages/game-data/src/regionalPartnerOffer.ts` holds `firstRegionalPartnerOffer`, validated by `regionalPartnerOfferSchema` in `packages/shared`. It lists six benefit kinds (funding, reputation, routes, aircraft access, airport access, passenger feed) and six restriction kinds (route freedom, reliability requirements, contract penalties, partner-controlled opportunities, aircraft control, aircraft at risk). Each kind appears once.
 - `openDesign` lists every term the design docs do not set. The docs give no money amounts, reputation boost size, feed volume, route set, reliability level, penalty size, or offer expiry. The offer names no figure, and a test fails if any player-facing text contains a digit or currency symbol.
-- `getRegionalPartnerOfferPanel(save)` is pure. It returns the partner, the offer, a status, the readiness gates, and `canOpenReview`. It never changes the save.
+- `getRegionalPartnerOfferPanel(save)` is pure. It returns the partner, the offer, a status, the readiness gates, `canOpenReview`, the recorded `decision`, and the real `acceptance` state. It never changes the save.
   - `locked`: the trigger is locked. `canOpenReview` is true only when every readiness gate is met. It is a flag for the UI, and the UI must call `makeRegionalPartnerTriggerAvailable` as an explicit player action to open the review.
   - `open`: the trigger is `available` or `active`.
-  - `reviewed`: the trigger objective is `complete`. This slice records no decision.
+  - `reviewed`: the trigger objective is `complete`. The offer can still be decided.
   - Failure `partner-offer-objective-missing`: the save predates the Act 3 catalog. The failure still carries the readiness gates and a reason, and the save still loads.
   - Failure `partner-offer-progress-missing`: the trigger objective exists without a progress record.
   - Failure `partner-offer-closed`: the trigger objective has failed.
-- `acceptance` is always `{ available: false }` with a reason. Nothing in this slice accepts the offer.
+- `decision` is the accept or decline story record already in `storyState.majorDecisions`, or null when the player has not decided.
+- `acceptance.available` is true only when the offer is `open` or `reviewed`, no decision is recorded, and the first partner contract is not already on the save. Otherwise it is false with a player-facing reason, matching the accept and decline refusal order.
 
 ### Act 3 Partner Contract Terms (game-data, game-core, shared)
 
@@ -279,4 +280,4 @@ The player accepts or declines the partner offer through two pure actions in `pa
   - `partner-contract-exists`: the partner contract is already on the save without a recorded decision.
 - Accepting does not change the trigger objective, open or link routes, or assign aircraft. Routes stay unlinked until a route list is set, so `checkPartnerRouteEligibility` passes only for a partner route that names the contract in `relatedContractIds`.
 - Left unset, because the design does not set them: reliability target, penalty type and size, cash and reputation rewards, deadline, route set, and partner aircraft requirements. The contract's `penalties` list stays empty.
-- `getRegionalPartnerOfferPanel` still reports acceptance as unavailable with its original reason. The panel is not wired to these actions yet.
+- `getRegionalPartnerOfferPanel` reports the real acceptance state and recorded decision. The partner offer panel in `apps/game` opens the review with `makeRegionalPartnerTriggerAvailable` and calls these actions only after an explicit in-panel confirmation. Nothing calls them automatically.

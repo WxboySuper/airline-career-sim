@@ -4,7 +4,6 @@ import {
   firstRegionalPartnerContractTerms
 } from "@airline-career-sim/game-data";
 import {
-  contractIdSchema,
   contractSchema,
   type Contract,
   type ContractId,
@@ -12,27 +11,21 @@ import {
 } from "@airline-career-sim/shared";
 
 import {
+  FIRST_REGIONAL_PARTNER_CONTRACT_ID,
   getRegionalPartnerOfferPanel,
+  REGIONAL_PARTNER_ACCEPT_DECISION_ID,
+  REGIONAL_PARTNER_DECLINE_DECISION_ID,
+  type RegionalPartnerDecision,
   type RegionalPartnerOfferError,
   type RegionalPartnerOfferStatus
 } from "./regionalPartnerOffer";
 
-/** Player decision on the Act 3 partner offer. */
-export type RegionalPartnerDecision = "accept" | "decline";
-
-/** Story decision ID recorded when the player accepts the partner offer. */
-export const REGIONAL_PARTNER_ACCEPT_DECISION_ID = "decision:accept-prairie-crest-offer";
-
-/** Story decision ID recorded when the player declines the partner offer. */
-export const REGIONAL_PARTNER_DECLINE_DECISION_ID = "decision:decline-prairie-crest-offer";
-
-/**
- * ID of the active partner contract created when the player accepts the offer. Routes name this
- * ID in `relatedContractIds` to pass `checkPartnerRouteEligibility`.
- */
-export const FIRST_REGIONAL_PARTNER_CONTRACT_ID: ContractId = contractIdSchema.parse(
-  "contract:prairie-crest-first-partner"
-);
+export {
+  FIRST_REGIONAL_PARTNER_CONTRACT_ID,
+  REGIONAL_PARTNER_ACCEPT_DECISION_ID,
+  REGIONAL_PARTNER_DECLINE_DECISION_ID
+} from "./regionalPartnerOffer";
+export type { RegionalPartnerDecision } from "./regionalPartnerOffer";
 
 /**
  * Stable reasons the player cannot accept or decline the partner offer.
@@ -150,12 +143,11 @@ const recordDecision = (
 const findRefusal = (save: SaveGame): RegionalPartnerDecisionError | undefined => {
   const panel = getRegionalPartnerOfferPanel(save);
   if (!panel.ok) return panelRefusal(panel.error);
-  const { status } = panel.value;
+  const { status, decision } = panel.value;
   if (!DECIDABLE_STATUSES.includes(status)) {
     return { code: "offer-not-open", status };
   }
-  const decided = findEarlierDecision(save);
-  if (decided) return { code: "offer-already-decided", decision: decided };
+  if (decision) return { code: "offer-already-decided", decision: decision.decision };
   if (save.contracts.some((contract) => contract.id === FIRST_REGIONAL_PARTNER_CONTRACT_ID)) {
     return { code: "partner-contract-exists", contractId: FIRST_REGIONAL_PARTNER_CONTRACT_ID };
   }
@@ -172,19 +164,6 @@ const panelRefusal = (error: RegionalPartnerOfferError): RegionalPartnerDecision
   if (error === "partner-offer-objective-missing") return { code: "catalog-missing" };
   if (error === "partner-offer-progress-missing") return { code: "offer-progress-missing" };
   return { code: "offer-closed" };
-};
-
-/**
- * Finds a decision the player already recorded for this offer.
- *
- * @param save - Save state to inspect.
- * @returns The recorded decision, or undefined when the player has not decided.
- */
-const findEarlierDecision = (save: SaveGame): RegionalPartnerDecision | undefined => {
-  const ids = new Set(save.storyState.majorDecisions.map((decision) => decision.id));
-  if (ids.has(REGIONAL_PARTNER_ACCEPT_DECISION_ID)) return "accept";
-  if (ids.has(REGIONAL_PARTNER_DECLINE_DECISION_ID)) return "decline";
-  return undefined;
 };
 
 /**

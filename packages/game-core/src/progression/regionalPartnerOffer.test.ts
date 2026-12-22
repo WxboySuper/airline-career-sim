@@ -21,9 +21,15 @@ import { createNewAirlineSave } from "../index.js";
 import { applyObjectiveUnlocks } from "./unlocks";
 import {
   getRegionalPartnerOfferPanel,
-  REGIONAL_PARTNER_ACCEPTANCE_UNAVAILABLE_REASON,
   type RegionalPartnerOfferStatus
 } from "./regionalPartnerOffer";
+import {
+  acceptRegionalPartnerOffer,
+  buildFirstRegionalPartnerContract,
+  declineRegionalPartnerOffer,
+  REGIONAL_PARTNER_ACCEPT_DECISION_ID,
+  REGIONAL_PARTNER_DECLINE_DECISION_ID
+} from "./regionalPartnerDecision";
 import {
   makeRegionalPartnerTriggerAvailable,
   REGIONAL_PARTNER_RELIABILITY_TARGET
@@ -134,12 +140,13 @@ describe("getRegionalPartnerOfferPanel on a new save", () => {
     expect(result.value.offer.restrictions.length).toBeGreaterThan(0);
   });
 
-  it("reports acceptance as unavailable with the reason, because acceptance is not built", () => {
+  it("reports acceptance as unavailable while locked, with no recorded decision", () => {
     const result = getRegionalPartnerOfferPanel(newSave);
     if (!result.ok) throw new Error(result.error);
 
     expect(result.value.acceptance.available).toBe(false);
-    expect(result.value.acceptance.reason).toBe(REGIONAL_PARTNER_ACCEPTANCE_UNAVAILABLE_REASON);
+    expect(result.value.acceptance.reason).toMatch(/locked/);
+    expect(result.value.decision).toBeNull();
   });
 
   it("does not change the save it reads", () => {
@@ -161,6 +168,9 @@ describe("getRegionalPartnerOfferPanel review gate", () => {
 
     expect(result.value.canOpenReview).toBe(true);
     expect(result.value.status).toBe("locked");
+    expect(result.value.acceptance.available).toBe(false);
+    expect(result.value.acceptance.reason).toMatch(/Open the offer review/);
+    expect(result.value.decision).toBeNull();
     expect(ready.objectiveProgress.find((item) => item.objectiveId === TRIGGER)?.status).toBe(
       "locked"
     );
@@ -201,13 +211,81 @@ describe("getRegionalPartnerOfferPanel status and acceptance", () => {
     );
   });
 
-  it("keeps acceptance unavailable in every status, so nothing accepts the offer on its own", () => {
-    const statuses: ObjectiveProgress["status"][] = ["locked", "available", "active", "complete"];
-    for (const status of statuses) {
-      const result = getRegionalPartnerOfferPanel(patchProgress(readySave(), TRIGGER, { status }));
-      if (!result.ok) throw new Error(`expected a panel for ${status}`);
-      expect(result.value.acceptance.available).toBe(false);
+  it("allows acceptance when the offer is open or reviewed and nothing blocks it", () => {
+    const opened = makeRegionalPartnerTriggerAvailable(readySave());
+    if (!opened.ok) throw new Error(opened.error);
+    const reviewed = patchProgress(opened.value.save, TRIGGER, { status: "complete" });
+
+    for (const save of [opened.value.save, reviewed]) {
+      const result = getRegionalPartnerOfferPanel(save);
+      if (!result.ok) throw new Error(result.error);
+      expect(result.value.acceptance).toEqual({ available: true, reason: null });
+      expect(result.value.decision).toBeNull();
     }
+  });
+
+  it("keeps acceptance unavailable while the trigger is still locked", () => {
+    const result = getRegionalPartnerOfferPanel(
+      patchProgress(readySave(), TRIGGER, { status: "locked" })
+    );
+    if (!result.ok) throw new Error(result.error);
+
+    expect(result.value.acceptance.available).toBe(false);
+    expect(result.value.acceptance.reason).toMatch(/Open the offer review/);
+  });
+
+  it("reports the recorded decline decision and keeps acceptance final", () => {
+    const opened = makeRegionalPartnerTriggerAvailable(readySave());
+    if (!opened.ok) throw new Error(opened.error);
+    const declined = declineRegionalPartnerOffer(opened.value.save);
+    if (!declined.ok) throw new Error(declined.error.code);
+
+    const result = getRegionalPartnerOfferPanel(declined.value);
+    if (!result.ok) throw new Error(result.error);
+
+    expect(result.value.decision).toMatchObject({
+      decision: "decline",
+      id: REGIONAL_PARTNER_DECLINE_DECISION_ID,
+      label: "Declined the Prairie Crest Regional partner offer",
+      decidedAt: declined.value.storyState.majorDecisions[0]?.decidedAt
+    });
+    expect(result.value.acceptance.available).toBe(false);
+    expect(result.value.acceptance.reason).toMatch(/already declined/);
+  });
+
+  it("reports the recorded accept decision and keeps acceptance final", () => {
+    const opened = makeRegionalPartnerTriggerAvailable(readySave());
+    if (!opened.ok) throw new Error(opened.error);
+    const accepted = acceptRegionalPartnerOffer(opened.value.save);
+    if (!accepted.ok) throw new Error(accepted.error.code);
+
+    const result = getRegionalPartnerOfferPanel(accepted.value);
+    if (!result.ok) throw new Error(result.error);
+
+    expect(result.value.decision).toMatchObject({
+      decision: "accept",
+      id: REGIONAL_PARTNER_ACCEPT_DECISION_ID,
+      label: "Accepted the Prairie Crest Regional partner offer"
+    });
+    expect(result.value.decision?.decidedAt).toBeDefined();
+    expect(result.value.acceptance.available).toBe(false);
+    expect(result.value.acceptance.reason).toMatch(/already accepted/);
+  });
+
+  it("keeps acceptance unavailable when the partner contract already exists without a decision", () => {
+    const opened = makeRegionalPartnerTriggerAvailable(readySave());
+    if (!opened.ok) throw new Error(opened.error);
+    const orphaned = {
+      ...opened.value.save,
+      contracts: [buildFirstRegionalPartnerContract()]
+    };
+
+    const result = getRegionalPartnerOfferPanel(orphaned);
+    if (!result.ok) throw new Error(result.error);
+
+    expect(result.value.acceptance.available).toBe(false);
+    expect(result.value.acceptance.reason).toMatch(/already on this save/);
+    expect(result.value.decision).toBeNull();
   });
 });
 

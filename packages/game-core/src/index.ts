@@ -139,10 +139,7 @@ export type {
   RegionalPartnerTriggerResult,
   RegionalPartnerTriggerSuccess
 } from "./progression/regionalPartnerTrigger";
-export {
-  REGIONAL_PARTNER_ACCEPTANCE_UNAVAILABLE_REASON,
-  getRegionalPartnerOfferPanel
-} from "./progression/regionalPartnerOffer";
+export { getRegionalPartnerOfferPanel } from "./progression/regionalPartnerOffer";
 export type {
   RegionalPartnerAcceptanceState,
   RegionalPartnerOfferError,
@@ -150,7 +147,8 @@ export type {
   RegionalPartnerOfferPanelFailure,
   RegionalPartnerOfferPanelResult,
   RegionalPartnerOfferPanelSuccess,
-  RegionalPartnerOfferStatus
+  RegionalPartnerOfferStatus,
+  RegionalPartnerRecordedDecision
 } from "./progression/regionalPartnerOffer";
 export {
   FIRST_REGIONAL_PARTNER_CONTRACT_ID,

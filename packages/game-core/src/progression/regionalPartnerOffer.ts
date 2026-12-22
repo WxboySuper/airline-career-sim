@@ -1,9 +1,11 @@
 import { firstRegionalPartner, firstRegionalPartnerOffer } from "@airline-career-sim/game-data";
-import type {
-  ObjectiveProgress,
-  RegionalPartner,
-  RegionalPartnerOffer,
-  SaveGame
+import {
+  contractIdSchema,
+  type ContractId,
+  type ObjectiveProgress,
+  type RegionalPartner,
+  type RegionalPartnerOffer,
+  type SaveGame
 } from "@airline-career-sim/shared";
 
 import {
@@ -17,20 +19,45 @@ import {
  *
  * - `locked`: the trigger has not been made available. Readiness shows what remains.
  * - `open`: the trigger is available, so the player can review the offer.
- * - `reviewed`: the trigger objective is complete. No decision is recorded by this slice.
+ * - `reviewed`: the trigger objective is complete, and the offer may still be decided.
  */
 export type RegionalPartnerOfferStatus = "locked" | "open" | "reviewed";
 
-/** Player-facing reason that acceptance is unavailable. Kept as text so the UI can show it as is. */
-export const REGIONAL_PARTNER_ACCEPTANCE_UNAVAILABLE_REASON =
-  "Accepting the offer is not built yet. Reviewing the offer records no decision.";
+/** Player decision on the Act 3 partner offer. */
+export type RegionalPartnerDecision = "accept" | "decline";
 
-/** Whether the player can accept the offer. Acceptance is not built, so it is never available. */
+/** Story decision ID recorded when the player accepts the partner offer. */
+export const REGIONAL_PARTNER_ACCEPT_DECISION_ID = "decision:accept-prairie-crest-offer";
+
+/** Story decision ID recorded when the player declines the partner offer. */
+export const REGIONAL_PARTNER_DECLINE_DECISION_ID = "decision:decline-prairie-crest-offer";
+
+/**
+ * ID of the active partner contract created when the player accepts the offer. Routes name this
+ * ID in `relatedContractIds` to pass `checkPartnerRouteEligibility`.
+ */
+export const FIRST_REGIONAL_PARTNER_CONTRACT_ID: ContractId = contractIdSchema.parse(
+  "contract:prairie-crest-first-partner"
+);
+
+/** A recorded accept or decline story decision on the partner offer. */
+export interface RegionalPartnerRecordedDecision {
+  /** Which choice the player made. */
+  decision: RegionalPartnerDecision;
+  /** Story decision ID recorded in `storyState.majorDecisions`. */
+  id: string;
+  /** Player-facing label stored with the story decision. */
+  label: string;
+  /** Timestamp stored with the story decision, when present. */
+  decidedAt?: string;
+}
+
+/** Whether the player can accept or decline the offer now, or why not. */
 export interface RegionalPartnerAcceptanceState {
-  /** Always false until acceptance is built as a player decision. */
-  available: false;
-  /** Player-facing reason acceptance is unavailable. */
-  reason: string;
+  /** True when the offer is open or reviewed, undecided, and has no partner contract yet. */
+  available: boolean;
+  /** Player-facing reason the offer cannot be decided, or null when it can be. */
+  reason: string | null;
 }
 
 /** Everything the partner offer panel needs to render, derived from the save and game data. */
@@ -49,7 +76,9 @@ export interface RegionalPartnerOfferPanel {
    * opens the review by itself.
    */
   canOpenReview: boolean;
-  /** Acceptance state. Always unavailable in this slice. */
+  /** The accept or decline decision already recorded on the save, or null before one is made. */
+  decision: RegionalPartnerRecordedDecision | null;
+  /** Real acceptance state: whether the player may decide now, or why not. */
   acceptance: RegionalPartnerAcceptanceState;
 }
 
@@ -93,6 +122,21 @@ const PROGRESS_MISSING_REASON =
 const OFFER_CLOSED_REASON =
   "The partner offer objective has failed, so this offer can no longer be reviewed.";
 
+/** Player-facing reason the offer cannot be decided while the trigger is still locked. */
+const OFFER_LOCKED_REASON = "The partner offer is locked until every readiness requirement is met.";
+
+/** Player-facing reason the offer must be reviewed before it can be decided. */
+const OFFER_REVIEW_FIRST_REASON = "Open the offer review before accepting or declining.";
+
+/** Player-facing reason the accepted decision is final. */
+const OFFER_ALREADY_ACCEPTED_REASON = `The ${firstRegionalPartner.shortName} partnership offer was already accepted. The decision is final.`;
+
+/** Player-facing reason the declined decision is final. */
+const OFFER_ALREADY_DECLINED_REASON = `The ${firstRegionalPartner.shortName} partnership offer was already declined. The decision is final.`;
+
+/** Player-facing reason the partner contract blocks another decision. */
+const PARTNER_CONTRACT_EXISTS_REASON = `The ${firstRegionalPartner.shortName} partnership contract is already on this save, so the offer cannot be decided again.`;
+
 /** Maps each trigger progress status to an offer status. A failed trigger has no offer status. */
 const OFFER_STATUS_BY_PROGRESS: Partial<
   Record<ObjectiveProgress["status"], RegionalPartnerOfferStatus>
@@ -105,8 +149,8 @@ const OFFER_STATUS_BY_PROGRESS: Partial<
 
 /**
  * Builds the data for the Act 3 partner offer panel: the partner, the offer terms, where the offer
- * stands, and the readiness gates. The function is pure. It never changes the save, makes the
- * trigger available, or records a decision. Acceptance is never available in this slice.
+ * stands, the readiness gates, and any recorded decision. The function is pure. It never changes
+ * the save, makes the trigger available, or records a decision.
  *
  * Saves that predate the Act 3 catalog still load. They return a failure with the readiness gates
  * and a reason, not an error that stops the game.
@@ -131,9 +175,49 @@ export const getRegionalPartnerOfferPanel = (save: SaveGame): RegionalPartnerOff
   if (!status) {
     return failure("partner-offer-closed", OFFER_CLOSED_REASON, readiness);
   }
+  const decision = findRegionalPartnerDecision(save);
+  const contractExists = save.contracts.some(
+    (contract) => contract.id === FIRST_REGIONAL_PARTNER_CONTRACT_ID
+  );
   return {
     ok: true,
-    value: buildPanel(status, readiness)
+    value: buildPanel(status, readiness, decision, contractExists)
+  };
+};
+
+/**
+ * Finds the accept or decline decision the player already recorded for the partner offer. Accept
+ * wins if a save somehow contains both, matching the decision refusal order.
+ *
+ * @param save - Save state to inspect.
+ * @returns The recorded decision with its story record, or null when the player has not decided.
+ */
+export const findRegionalPartnerDecision = (
+  save: SaveGame
+): RegionalPartnerRecordedDecision | null =>
+  findRecordedDecision(save, "accept", REGIONAL_PARTNER_ACCEPT_DECISION_ID) ??
+  findRecordedDecision(save, "decline", REGIONAL_PARTNER_DECLINE_DECISION_ID);
+
+/**
+ * Looks up one offer decision in the story record.
+ *
+ * @param save - Save state to inspect.
+ * @param decision - Decision represented by the story decision ID.
+ * @param decisionId - Story decision ID to find.
+ * @returns The recorded decision when present, or null.
+ */
+const findRecordedDecision = (
+  save: SaveGame,
+  decision: RegionalPartnerDecision,
+  decisionId: string
+): RegionalPartnerRecordedDecision | null => {
+  const record = save.storyState.majorDecisions.find((item) => item.id === decisionId);
+  if (!record) return null;
+  return {
+    decision,
+    id: record.id,
+    label: record.label,
+    ...(record.decidedAt ? { decidedAt: record.decidedAt } : {})
   };
 };
 
@@ -152,23 +236,65 @@ const failure = (
 ): RegionalPartnerOfferPanelFailure => ({ ok: false, error, reason, readiness });
 
 /**
- * Assembles the panel data from the offer status and readiness gates.
+ * Assembles the panel data from the offer status, readiness gates, and recorded decision.
  *
  * @param status - Offer status read from the trigger progress.
  * @param readiness - Readiness gates for the save.
+ * @param decision - Recorded accept or decline decision, or null.
+ * @param contractExists - Whether the first partner contract is already on the save.
  * @returns The panel data.
  */
 const buildPanel = (
   status: RegionalPartnerOfferStatus,
-  readiness: RegionalPartnerReadiness
+  readiness: RegionalPartnerReadiness,
+  decision: RegionalPartnerRecordedDecision | null,
+  contractExists: boolean
 ): RegionalPartnerOfferPanel => ({
   partner: firstRegionalPartner,
   offer: firstRegionalPartnerOffer,
   status,
   readiness,
   canOpenReview: status === "locked" && readiness.ready,
-  acceptance: { available: false, reason: REGIONAL_PARTNER_ACCEPTANCE_UNAVAILABLE_REASON }
+  decision,
+  acceptance: buildAcceptance(status, readiness, decision, contractExists)
 });
+
+/**
+ * Derives the real acceptance state from the status, readiness, decision, and partner contract.
+ * The order matches the accept and decline refusal checks.
+ *
+ * @param status - Offer status read from the trigger progress.
+ * @param readiness - Readiness gates for the save.
+ * @param decision - Recorded accept or decline decision, or null.
+ * @param contractExists - Whether the first partner contract is already on the save.
+ * @returns Acceptance availability and the reason it is unavailable.
+ */
+const buildAcceptance = (
+  status: RegionalPartnerOfferStatus,
+  readiness: RegionalPartnerReadiness,
+  decision: RegionalPartnerRecordedDecision | null,
+  contractExists: boolean
+): RegionalPartnerAcceptanceState => {
+  if (status === "locked") {
+    return {
+      available: false,
+      reason: readiness.ready ? OFFER_REVIEW_FIRST_REASON : OFFER_LOCKED_REASON
+    };
+  }
+  if (decision) {
+    return {
+      available: false,
+      reason:
+        decision.decision === "accept"
+          ? OFFER_ALREADY_ACCEPTED_REASON
+          : OFFER_ALREADY_DECLINED_REASON
+    };
+  }
+  if (contractExists) {
+    return { available: false, reason: PARTNER_CONTRACT_EXISTS_REASON };
+  }
+  return { available: true, reason: null };
+};
 
 /**
  * Finds the progress record for the Act 3 partner trigger objective.

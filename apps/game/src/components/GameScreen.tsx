@@ -1,17 +1,27 @@
 import type { CSSProperties } from "react";
 
-import { isFeatureUnlocked } from "@airline-career-sim/game-core";
+import { getRegionalPartnerOfferPanel, isFeatureUnlocked } from "@airline-career-sim/game-core";
 
 import { OpsMap } from "../map/OpsMap";
 import { mapStateFromSave } from "../map/saveMapState";
 import { resolveLivery } from "../identity/livery";
+import { isRegionalPartnerOfferRelevant } from "../game/selectors";
 import type { GameStore, GameStoreState } from "../game/store";
 
 import { BottomStrip } from "./BottomStrip";
 import { ContextDrawer } from "./ContextDrawer";
-import { AircraftIcon, FinanceIcon, InboxIcon, MapIcon, ReportsIcon, ScheduleIcon } from "./Icons";
+import {
+  AircraftIcon,
+  FinanceIcon,
+  InboxIcon,
+  MapIcon,
+  PartnerIcon,
+  ReportsIcon,
+  ScheduleIcon
+} from "./Icons";
 import { InboxPanel } from "./InboxPanel";
 import { FEATURE_UNLOCK_IDS } from "./LockedFeature";
+import { PartnerOfferPanel } from "./PartnerOfferPanel";
 import { TopBar } from "./TopBar";
 import { TrackedObjectivePanel } from "./TrackedObjectivePanel";
 import { ScheduleBoardPanel } from "./ScheduleBoard";
@@ -71,6 +81,7 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
   const unreadCount = inboxUnlocked
     ? save.inboxMessages.filter((message) => !message.read && !message.archived).length
     : 0;
+  const partnerOfferRelevant = isRegionalPartnerOfferRelevant(getRegionalPartnerOfferPanel(save));
 
   return (
     <div className="game-shell" style={shellStyle}>
@@ -166,6 +177,20 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
             </span>
           ) : null}
         </button>
+        {partnerOfferRelevant ? (
+          <button
+            className={`command-button${state.mode === "partner" ? " command-button--active" : ""}`}
+            type="button"
+            aria-pressed={state.mode === "partner"}
+            aria-label="Partner offer"
+            onClick={() => void store.setMode("partner")}
+          >
+            <span className="command-button__icon" aria-hidden="true">
+              <PartnerIcon />
+            </span>
+            Partner
+          </button>
+        ) : null}
       </nav>
 
       {state.mode === "map" && state.selection ? (
@@ -176,6 +201,9 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
       {state.mode === "fleet" ? <FleetPanel save={save} store={store} /> : null}
       {state.mode === "reports" ? <ReportsPanel save={save} store={store} /> : null}
       {state.mode === "inbox" ? <InboxPanel save={save} store={store} /> : null}
+      {state.mode === "partner" && partnerOfferRelevant ? (
+        <PartnerOfferPanel save={save} store={store} />
+      ) : null}
 
       <BottomStrip save={save} nowIso={nowIso} events={state.events} store={store} />
     </div>
