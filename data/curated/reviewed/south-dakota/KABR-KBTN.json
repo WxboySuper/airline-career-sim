@@ -1,0 +1,86 @@
+{
+  "KABR": {
+    "icao": "KABR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KABR/",
+      "https://en.wikipedia.org/wiki/Aberdeen_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Aberdeen, South Dakota (Brown County)",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport about 2 nm east of Aberdeen, with a 6,901 ft concrete runway 13/31 per Wikipedia citing FAA 5010. SkyWest flies one daily Delta Connection route to Minneapolis/St. Paul, which makes it regional scale and rules out a starting airport. FedEx Feeder and Alpine Air are small feeder operations and not meaningful cargo. AirNav returned 503."
+  },
+  "KATY": {
+    "icao": "KATY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KATY/",
+      "https://en.wikipedia.org/wiki/Watertown_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Watertown, South Dakota (Codington County)",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport 2 mi northwest of Watertown, with two 6,900-ft concrete runways (12/30 at 6,898 ft is longest) per Wikipedia citing FAA 5010. SkyWest runs daily Delta Connection service to Minneapolis/St. Paul and United Express service to Denver, which makes it regional scale. OurAirports data is from 2010, so Wikipedia's service history is used. AirNav returned 503."
+  },
+  "KBKX": {
+    "icao": "KBKX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBKX/",
+      "https://en.wikipedia.org/wiki/Brookings_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Brookings, South Dakota",
+    "startingAirportEligible": true,
+    "notes": "City-owned public general aviation airport in Brookings, with a 6,000 ft asphalt/concrete runway 12/30 per Wikipedia citing FAA 5010. Wikipedia says no airline service is scheduled, and the last airline service ended in 2009 with the Essential Air Service subsidy. Wikipedia's 2020 operations figures show 32,025 operations, and no military or joint use is stated. AirNav returned 503."
+  },
+  "KBTN": {
+    "icao": "KBTN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBTN/",
+      "https://en.wikipedia.org/wiki/Britton_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Britton, South Dakota (Marshall County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public general aviation airport about 2 nm northeast of Britton, with a 4,210 ft asphalt runway 13/31 and a 2,034 ft turf runway per Wikipedia citing FAA 5010. The longest paved runway is 4,210 ft, which is small class. Neither source lists scheduled airline service, and no military or joint use is reported. AirNav returned 503, and Wikipedia's operations data is from 2022."
+  }
+}

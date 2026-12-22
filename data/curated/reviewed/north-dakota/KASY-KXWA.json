@@ -1,0 +1,319 @@
+{
+  "KASY": {
+    "icao": "KASY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KASY",
+      "https://en.wikipedia.org/wiki/Ashley_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Ashley, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Publicly owned by the Ashley Municipal Airport Authority and open to the public, with one 4,364 ft asphalt runway (15/33) and no tower. Neither AirNav nor Wikipedia lists scheduled airline service. Judgment call: Ashley is a town of under 1,000 people, too little demand for a starting air service, so it is not marked eligible."
+  },
+  "KBIS": {
+    "icao": "KBIS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KBIS",
+      "https://en.wikipedia.org/wiki/Bismarck_Municipal_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Bismarck-Mandan, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "City of Bismarck owned, open to the public, with an 8,794 ft concrete runway (13/31) and a control tower. Wikipedia lists Allegiant, American Eagle, Delta, Delta Connection and United Express service. It is joint use: an Army Aviation Support Facility and about 15 military aircraft are based on the field, so isMilitary is true. Judgment call: joint-use treated as military for the starter rule."
+  },
+  "KBPP": {
+    "icao": "KBPP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Bowman_Municipal_Airport",
+      "https://www.airnav.com/airport/KBPP"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Bowman, North Dakota",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Bowman County Airport Authority and public, with one 4,800 ft asphalt runway (11/29) about 2 miles west of downtown Bowman. Wikipedia lists no scheduled airline service. The AirNav page loaded as a generic search index with no airport data, so Wikipedia is the only airport-specific source. Judgment call: the county seat draws regional traffic, so it is marked eligible."
+  },
+  "KBWP": {
+    "icao": "KBWP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KBWP",
+      "https://en.wikipedia.org/wiki/Harry_Stern_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Wahpeton-Breckenridge, North Dakota",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Wahpeton Airport Authority and open to the public, with a 5,100 ft paved runway (15/33) and no tower. AirNav lists 3,254 ft of turf on 3/21, closed in winter. Neither source lists scheduled airline service. Source conflict: Wikipedia's runway table says asphalt while its body text says concrete; both are paved, so the surface is not decisive."
+  },
+  "KDIK": {
+    "icao": "KDIK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KDIK",
+      "https://en.wikipedia.org/wiki/Dickinson_Theodore_Roosevelt_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Dickinson, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Dickinson Airport Authority and open to the public, with a 7,301 ft concrete runway (14/32) and a 4,700 ft asphalt runway (7/25) that AirNav says is not available for Part 121 or 135 passenger ops above nine seats. Wikipedia says one airline, SkyWest for United Express, flies a CRJ200 to Denver. Scheduled service means it is not a starter. The AirNav page did not show the airline line, so the service comes from Wikipedia."
+  },
+  "KDVL": {
+    "icao": "KDVL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Devils_Lake_Regional_Airport",
+      "https://ourairports.com/airports/KDVL/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Devils Lake, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Devils Lake Airport Authority and open, with a 6,400 ft asphalt runway (13/31) and a 4,314 ft runway (3/21). Wikipedia lists one United Express flight to Denver, subsidized under Essential Air Service, so it has thin scheduled service and is not a starter. AirNav was unavailable (503), so runways come from Wikipedia."
+  },
+  "KFAR": {
+    "icao": "KFAR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Hector_International_Airport",
+      "https://ourairports.com/airports/KFAR/"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Fargo-Moorhead",
+    "startingAirportEligible": false,
+    "notes": "City of Fargo Municipal Airport Authority owned, with a 9,001 ft concrete runway (18/36). Wikipedia lists Allegiant, American Eagle, Delta, Delta Connection, Frontier, United and United Express passenger service. The 119th Wing, North Dakota Air National Guard, flies MQ-9 Reapers from the adjacent Fargo ANG base on the same field, so it is joint use and isMilitary is true. Judgment call: scale metro as the state's largest airport; cargo not verified."
+  },
+  "KGFK": {
+    "icao": "KGFK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Grand_Forks_International_Airport",
+      "https://ourairports.com/airports/KGFK/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Grand Forks, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Grand Forks Regional Airport Authority, with a 7,351 ft asphalt runway (17R/35L). Wikipedia lists Allegiant seasonal service and Delta Connection to Minneapolis/St. Paul. Grand Forks AFB is a separate field, and a CBP wing uses former FBO space, not a military tenant. AirNav was unavailable (503)."
+  },
+  "KISN": {
+    "icao": "KISN",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Sloulin_Field_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Williston, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Former City of Williston airport. Wikipedia says it closed to the public on October 10, 2019 after Williston Basin International (KXWA) opened, and it had Delta Connection and United Express service before closure. Scale and runway values describe the field at closure.",
+    "excludedReason": "Closed: closed to the public October 10, 2019; replaced by KXWA Williston Basin International."
+  },
+  "KJMS": {
+    "icao": "KJMS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Jamestown_Regional_Airport",
+      "https://ourairports.com/airports/KJMS/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Jamestown, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Jamestown Regional Airport Authority and open, with a 6,502 ft asphalt runway (13/31) and a 5,750 ft runway (4/22). Wikipedia says one airline, United Express via SkyWest, flies a CRJ200 to Denver about twice each weekday, so it has thin scheduled service and is not a starter. AirNav was unavailable (503)."
+  },
+  "KMIB": {
+    "icao": "KMIB",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Minot_Air_Force_Base",
+      "https://skyvector.com/airport/KMIB"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Minot, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Minot Air Force Base, a USAF base hosting the 5th Bomb Wing and 91st Missile Wing, plus ND ANG units per SkyVector. Runway 12/30 is about 13,198 ft. SkyVector lists restricted hours and PPR for arrivals. AirNav was unavailable (503), so the military status comes from Wikipedia and SkyVector.",
+    "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'open to the public' label does not override this."
+  },
+  "KMOT": {
+    "icao": "KMOT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Minot_International_Airport",
+      "https://ourairports.com/airports/KMOT/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Minot, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "City of Minot owned and open, with a 7,700 ft concrete runway (13/31) and an 8/26 asphalt runway. Wikipedia says 10 to 15 commercial flights daily from three airlines: Delta Connection, United Express and Allegiant. Minot AFB is a separate field. AirNav was unavailable (503)."
+  },
+  "KPMB": {
+    "icao": "KPMB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Pembina_Municipal_Airport",
+      "https://ourairports.com/airports/KPMB/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Pembina, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Pembina Airport Authority, with one 3,800 ft asphalt runway (15/33). Wikipedia lists no airline service, and open status is not stated explicitly. Judgment call: the town has about 600 people, so it is not marked a starter. Wikipedia's traffic figures are from 2009."
+  },
+  "KRDR": {
+    "icao": "KRDR",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Grand_Forks_Air_Force_Base",
+      "https://skyvector.com/airport/KRDR"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Grand Forks, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "Grand Forks Air Force Base, hosting the 319th Reconnaissance Wing, with a 12,351 ft runway. SkyVector says it is owned by the Air Force. The AirNav page was unavailable (503), so the status comes from Wikipedia and SkyVector.",
+    "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'open to the public' label does not override this."
+  },
+  "KXWA": {
+    "icao": "KXWA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Williston_Basin_International_Airport",
+      "https://ourairports.com/airports/KXWA/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Williston, North Dakota",
+    "startingAirportEligible": false,
+    "notes": "City of Williston owned, open since October 10, 2019, with a 7,503 ft concrete runway (14/32). Wikipedia lists Sun Country seasonal service to Las Vegas and United Express to Denver. A reference title says Minneapolis service was to end September 7, which the article body does not confirm, so that route is unverified. AirNav was unavailable (503)."
+  }
+}

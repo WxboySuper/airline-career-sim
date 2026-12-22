@@ -1,0 +1,123 @@
+{
+  "KOLU": {
+    "icao": "KOLU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Columbus, Nebraska",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 6,801 ft concrete runway 14/32, no control tower and no Part 139 scheduled-carrier code. The FAA lists no scheduled service."
+  },
+  "KOMA": {
+    "icao": "KOMA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Eppley_Airfield"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Omaha, Nebraska",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership, a 9,502 ft concrete runway 14R/32L, a control tower and a Part 139 scheduled-carrier code. Wikipedia lists Alaska, Allegiant, American, Delta and Southwest service, and Ameriflight cargo to Broken Bow, Grand Island, Hastings, Norfolk and O'Neill. Air Canada Express's Toronto service began in 2018 but is not in the current table, so no international service is recorded."
+  },
+  "KONL": {
+    "icao": "KONL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "O'Neill, Nebraska",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 4,408 ft concrete runway 13/31 and no Part 139 scheduled-carrier code. Ameriflight freight is listed from Omaha to O'Neill, but no passenger service is recorded."
+  },
+  "KSCB": {
+    "icao": "KSCB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Scribner, Nebraska",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with a 4,200 ft concrete runway 17/35 and no Part 139 scheduled-carrier code. The town is very small, so starting eligibility is a judgment call and the record says no."
+  },
+  "KSNY": {
+    "icao": "KSNY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Sidney, Nebraska",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 6,600 ft concrete runway 13/31 and no Part 139 scheduled-carrier code. The FAA lists no scheduled service."
+  },
+  "KVTN": {
+    "icao": "KVTN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Valentine, Nebraska",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 4,705 ft concrete runway 14/32 and no Part 139 scheduled-carrier code. The FAA lists no scheduled service."
+  }
+}
