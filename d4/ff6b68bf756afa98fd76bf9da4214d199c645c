@@ -1,0 +1,19 @@
+data/curated/reviewed/texas-3.json
+  s_95e5168b962e76::t_01cb7f0d89e5ff 1-790
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d4ff6b68bf756afa98fd76bf9da4214d199c645c",
+  "prompts": {},
+  "sessions": {
+    "s_95e5168b962e76": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "14349ac1-ab85-42cf-a68d-10c00265095b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
