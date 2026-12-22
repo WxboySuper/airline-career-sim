@@ -1,0 +1,21 @@
+data/curated/reviewed/hawaii/PHBK-PHNG.json
+  s_12f9c1f5d36da8::t_4d2768b944312f 1-257
+data/curated/reviewed/washington/KRLD-WN07.json
+  s_12f9c1f5d36da8::t_d859d52526d1c1 1-288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3907197d45069e687866d67f6de93134e86d2505",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
