@@ -1,0 +1,23 @@
+packages/game-data/src/reviewedAirportCatalog.ts
+  s_2f93a50c1d2c4f::t_c43e1914552a26 290-301
+packages/game-data/src/reviewedAirportCatalog.test.ts
+  s_2f93a50c1d2c4f::t_82b3d53080efa4 157-159,183-188
+docs/AirportsAndRoutes.md
+  s_2f93a50c1d2c4f::t_82b3d53080efa4 139,145-161,168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "75956045e59c144a14edfea0ab6ee24476d9969b",
+  "prompts": {},
+  "sessions": {
+    "s_2f93a50c1d2c4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e62b42d-6346-4295-a80d-31332d225a0b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
