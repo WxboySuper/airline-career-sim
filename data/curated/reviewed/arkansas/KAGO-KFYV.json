@@ -230,7 +230,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "El Dorado, Arkansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records and AirNav show a city-owned public-use field with a 6,601 ft asphalt runway and a 5,100 ft secondary runway. Wikipedia says Contour Airlines began its first scheduled flight there on March 16-17, 2026, under Essential Air Service, as the first scheduled jet service, so it is a regional field."
   },
   "KFCY": {

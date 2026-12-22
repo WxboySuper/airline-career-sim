@@ -117,7 +117,7 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Melbourne, Florida (Brevard County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned public airport with a 10,181 ft asphalt runway (09R/27L). Wikipedia lists Delta, PSA and TUI Airways as main carriers, with TUI seasonal flights from the UK, so international service is true. It has scheduled airline service since 1953."
   },
   "KMTH": {

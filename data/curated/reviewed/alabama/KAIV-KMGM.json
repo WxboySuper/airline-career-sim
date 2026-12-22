@@ -184,7 +184,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Dothan, Alabama",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public, 8,500 x 150 ft runway (14/32), tower and ARFF index A. Wikipedia says the only scheduled airline service is Delta Connection flights to Atlanta. The 2026 aggregator schedules found were stale, so the carrier is unconfirmed. NASR shows military landing rights only, not joint use, so isMilitary is false."
   },
   "KEDN": {
@@ -325,7 +325,7 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Gulf Shores-Orange Beach, Alabama",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Gulf Shores Airport Authority public-use field with a control tower, ARFF index A, and a 6,962 x 100 ft runway (9/27). Allegiant operates scheduled nonstop service, and search results report 13 routes in summer 2026. It is eligible under the literal rule despite existing ULCC service, and schedules vary by season."
   },
   "KMGM": {

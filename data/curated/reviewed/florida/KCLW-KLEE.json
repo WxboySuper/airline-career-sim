@@ -117,7 +117,7 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Daytona Beach, Florida (Volusia County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-owned airport with a 10,500 ft runway and about 332,000 operations. Wikipedia lists Avelo (seasonal), Breeze and American Eagle as scheduled passenger carriers. It has no scheduled international service listed, despite an international terminal."
   },
   "KDTS": {
@@ -137,7 +137,7 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Destin, Florida (Okaloosa County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport owned by Okaloosa County with a 5,001 ft asphalt runway (14/32). Wikipedia lists JSX as seasonal scheduled service from Dallas Love Field, which makes it thin commuter service. The batch name 'Destin Fort Walton Beach' is wrong: that is VPS on Eglin, a different airport. KDTS is Destin Executive (DSI)."
   },
   "KECP": {
@@ -157,7 +157,7 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Panama City Beach, Florida (Bay County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport owned by the Panama City-Bay County Airport and Industrial District with a 10,000 ft concrete runway (16/34) and about 98,556 operations. Wikipedia lists scheduled passenger service and says there are currently no scheduled international flights."
   },
   "KEGI": {
@@ -198,7 +198,7 @@
     "terrainContext": "island",
     "remoteness": "small_city",
     "marketArea": "Key West, Florida (Monroe County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Municipal airport with a 5,076 ft asphalt runway (09/27) that limits aircraft size. Wikipedia lists scheduled passenger service from Allegiant and Breeze. No scheduled international service appears in the sources read."
   },
   "KFHB": {
@@ -338,7 +338,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Gainesville, Florida (Alachua County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned airport with a 7,504 ft asphalt runway (11/29) and a 4,158 ft crosswind runway. Wikipedia lists American Eagle and Delta passenger service, and Silver Airways stopped in 2024. Wikipedia reports about 558,000 passengers in 2019."
   },
   "KHST": {
@@ -459,7 +459,7 @@
     "terrainContext": "flat",
     "remoteness": "suburban",
     "marketArea": "Lakeland, Florida (Polk County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned airport with 8,500 and 5,000 ft asphalt runways. Wikipedia lists Avelo as the operating base with scheduled passenger service, and Amazon Air's southeast regional cargo hub makes cargo relevant. No scheduled international service is listed."
   },
   "KLCQ": {

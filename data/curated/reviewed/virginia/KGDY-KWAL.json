@@ -212,7 +212,7 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Lynchburg, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned (City of Lynchburg) with a 7,100 ft asphalt runway 4/22 and a 3,386 ft runway 17/35 per Wikipedia. American Eagle flies to Charlotte, and United Express flies to Chicago O'Hare and Washington Dulles (Wikipedia). No international or scheduled cargo service is listed."
   },
   "KMFV": {
@@ -388,7 +388,7 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Newport News / Williamsburg, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Owned by the Peninsula Airport Commission, with an 8,003 ft asphalt runway 7/25 and a 6,526 ft concrete runway 2/20 per Wikipedia. American Eagle flies to Charlotte on behalf of American (Wikipedia). It is eligible under the literal rule even though it already has regional service; that reading is a judgment call the user should confirm. OurAirports' runway page was in outage, so runway data rests on Wikipedia alone."
   },
   "KPSK": {
@@ -475,7 +475,7 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Roanoke, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport with a 6,800 ft asphalt runway 6/24 and a 5,810 ft runway 16/34 per Wikipedia. Regional airline service is listed by both Wikipedia and OurAirports. No international service or scheduled cargo carrier was found in the sources. It is eligible under the literal rule even with regional service."
   },
   "KSHD": {
@@ -497,7 +497,7 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Staunton, Waynesboro and Harrisonburg, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Owned by the Shenandoah Valley Regional Airport Commission, with a 6,002 ft asphalt runway 5/23 (Wikipedia and OurAirports agree). OurAirports lists scheduled airline service, which is the basis for the regional scale. No international or scheduled cargo service is listed."
   },
   "KVJI": {
