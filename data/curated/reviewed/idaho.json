@@ -1,0 +1,351 @@
+{
+  "KBOI": {
+    "icao": "KBOI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBOI/",
+      "https://en.wikipedia.org/wiki/Boise_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Boise",
+    "startingAirportEligible": false,
+    "notes": "Joint civil-military airport with 10,000 ft and 9,763 ft runways, per Wikipedia, and an Air National Guard tenant. It is the busiest airport in Idaho with over 5 million passengers in 2025, so it cannot start the career."
+  },
+  "KBYI": {
+    "icao": "KBYI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBYI/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Burley / Mini-Cassia",
+    "startingAirportEligible": true,
+    "notes": "Burley Municipal is a public airport with 4,092 ft and 4,072 ft asphalt runways and no scheduled service per OurAirports. It serves the Burley area in the Snake River Plain."
+  },
+  "KCOE": {
+    "icao": "KCOE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KCOE/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Coeur d'Alene",
+    "startingAirportEligible": true,
+    "notes": "Public airport with 7,400 ft and 5,400 ft asphalt runways and no scheduled service per OurAirports. It is an active general aviation field for Coeur d'Alene in north Idaho."
+  },
+  "KGIC": {
+    "icao": "KGIC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KGIC/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Grangeville / Idaho County",
+    "startingAirportEligible": true,
+    "notes": "Idaho County airport with a 5,100 ft asphalt runway and no scheduled service per OurAirports. It serves Grangeville in a mountain county."
+  },
+  "KGNG": {
+    "icao": "KGNG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KGNG/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Gooding",
+    "startingAirportEligible": true,
+    "notes": "Gooding Municipal is a public airport with a 5,371 ft asphalt runway and no scheduled service per OurAirports. Gooding is a town of about 3,600 people on the Snake River Plain."
+  },
+  "KIDA": {
+    "icao": "KIDA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KIDA/",
+      "https://en.wikipedia.org/wiki/Idaho_Falls_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Idaho Falls",
+    "startingAirportEligible": false,
+    "notes": "Public airport with a 9,002 ft runway and scheduled service per OurAirports, plus 610,641 boarded passengers in 2024 per Wikipedia. Wikipedia does not list scheduled international service."
+  },
+  "KLLJ": {
+    "icao": "KLLJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KLLJ/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Challis / Custer County",
+    "startingAirportEligible": false,
+    "notes": "Challis Airport is a public airport with a 4,601 ft asphalt runway and no scheduled service per OurAirports. Challis is a town of about 1,000 people in a remote mountain county, so demand is too thin to start."
+  },
+  "KLWS": {
+    "icao": "KLWS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KLWS/",
+      "https://en.wikipedia.org/wiki/Lewiston–Nez_Perce_County_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Lewiston / Clarkston",
+    "startingAirportEligible": false,
+    "notes": "Public airport with a 6,511 ft asphalt runway and scheduled service per OurAirports. Wikipedia says airline operations are about 8 percent of traffic, so it has regular service and is not eligible to start."
+  },
+  "KMLD": {
+    "icao": "KMLD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMLD/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Malad City",
+    "startingAirportEligible": false,
+    "notes": "Malad City Airport is a public airport with a 4,946 ft asphalt runway and no scheduled service per OurAirports. Malad City is a town of about 2,000 people, which is too small for a starting air service."
+  },
+  "KMUO": {
+    "icao": "KMUO",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMUO/"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Mountain Home",
+    "startingAirportEligible": false,
+    "notes": "Mountain Home Air Force Base is an active Air Force base with a 13,510 ft runway, per Wikipedia and OurAirports' military tag. Civilian use is not open.",
+    "excludedReason": "Air force base: civilian use only by prior permission."
+  },
+  "KMYL": {
+    "icao": "KMYL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMYL/",
+      "https://en.wikipedia.org/wiki/McCall_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "McCall",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport with a 6,101 ft runway. OurAirports flags scheduled service, while Wikipedia's operations data shows mostly general aviation with air taxi; this is a judgment that the thin service exists, so it is not a starting airport."
+  },
+  "KPIH": {
+    "icao": "KPIH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KPIH/",
+      "https://en.wikipedia.org/wiki/Pocatello_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Pocatello",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport with a 9,059 ft runway and scheduled commercial service per OurAirports and Wikipedia, which lists scheduled commercial flights as a small share of operations. It is not eligible to start because it has service."
+  },
+  "KRXE": {
+    "icao": "KRXE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KRXE/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Rexburg / Madison County",
+    "startingAirportEligible": true,
+    "notes": "Madison County airport with a 4,204 ft asphalt runway and no scheduled service per OurAirports. It serves Rexburg, a city of about 30,000 people."
+  },
+  "KSMN": {
+    "icao": "KSMN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSMN/",
+      "https://en.wikipedia.org/wiki/Lemhi_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Salmon / Lemhi County",
+    "startingAirportEligible": false,
+    "notes": "Lemhi County airport with a 5,510 ft runway, with scheduled service per OurAirports. Wikipedia's entry is too short to confirm the carrier, so it is a flagged judgment; it is not eligible because it has service."
+  },
+  "KSUN": {
+    "icao": "KSUN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSUN/",
+      "https://en.wikipedia.org/wiki/Friedman_Memorial_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Hailey / Sun Valley",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport with a 7,550 ft runway and scheduled service per OurAirports and Wikipedia, which lists Delta Connection and United Express CRJ-700 flights. Service is seasonal and tied to the Sun Valley resort."
+  },
+  "KTWF": {
+    "icao": "KTWF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KTWF/",
+      "https://en.wikipedia.org/wiki/Magic_Valley_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Twin Falls",
+    "startingAirportEligible": false,
+    "notes": "Public airport with an 8,704 ft runway and scheduled service per OurAirports and Wikipedia. Wikipedia describes 1 percent scheduled commercial operations in 2020, so service is thin but real."
+  },
+  "KU70": {
+    "icao": "KU70",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KU70/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Cascade",
+    "startingAirportEligible": false,
+    "notes": "Cascade Airport is a public airport with a 4,300 ft asphalt runway and no scheduled service per OurAirports. Cascade is a town of about 1,000 people, too small to start a service."
+  }
+}

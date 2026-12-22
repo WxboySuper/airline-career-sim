@@ -1,0 +1,411 @@
+{
+  "KMDH": {
+    "icao": "KMDH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMDH/",
+      "https://en.wikipedia.org/wiki/Southern_Illinois_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Carbondale / Murphysboro",
+    "startingAirportEligible": true,
+    "notes": "Southern Illinois Airport is a public airport with a 6,506 ft asphalt runway and no scheduled service per OurAirports and Wikipedia. It serves Southern Illinois University and the Carbondale area."
+  },
+  "KMDW": {
+    "icao": "KMDW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMDW/",
+      "https://en.wikipedia.org/wiki/Chicago_Midway_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "marketArea": "Chicago (Midway)",
+    "startingAirportEligible": false,
+    "notes": "Chicago Midway is a primary commercial airport that handled 22 million passengers in 2023, per Wikipedia, with Southwest carrying over 90 percent of traffic. Its 43 gates include international passenger facilities, and international service is set true on that basis, which should be checked against route lists."
+  },
+  "KMLI": {
+    "icao": "KMLI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMLI/",
+      "https://en.wikipedia.org/wiki/Quad_City_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Quad Cities (Moline)",
+    "startingAirportEligible": false,
+    "notes": "Public airport with a 10,002 ft runway and scheduled airline service per OurAirports and Wikipedia. Wikipedia says it has no international commercial passenger flights, although it is a port of entry."
+  },
+  "KMQB": {
+    "icao": "KMQB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMQB/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Macomb",
+    "startingAirportEligible": true,
+    "notes": "Macomb Municipal is a city-owned public airport with a 5,100 ft asphalt runway and no scheduled service per OurAirports. It serves Macomb, a college town in western Illinois."
+  },
+  "KMTO": {
+    "icao": "KMTO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMTO/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Mattoon / Charleston",
+    "startingAirportEligible": true,
+    "notes": "Coles County Memorial is a public airport with a 5,799 ft asphalt runway and no scheduled service per OurAirports. It serves the Mattoon and Charleston area."
+  },
+  "KMVN": {
+    "icao": "KMVN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMVN/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Mount Vernon",
+    "startingAirportEligible": true,
+    "notes": "Mount Vernon Outland is a public airport with a 6,496 ft asphalt runway and no scheduled service per OurAirports. It serves Mount Vernon, a city of about 15,000 people in southern Illinois."
+  },
+  "KMWA": {
+    "icao": "KMWA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KMWA/",
+      "https://en.wikipedia.org/wiki/Veterans_Airport_of_Southern_Illinois"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Marion / Williamson County",
+    "startingAirportEligible": false,
+    "notes": "Veterans Airport of Southern Illinois is a public airport with an 8,012 ft runway. Wikipedia says one airline serves it under the Essential Air Service program, so it has thin commercial service and cannot start."
+  },
+  "KOLY": {
+    "icao": "KOLY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KOLY/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Olney",
+    "startingAirportEligible": true,
+    "notes": "Olney Noble is a public airport with a 4,099 ft asphalt runway and no scheduled service per OurAirports. It serves Olney, a town of about 8,000 people."
+  },
+  "KORD": {
+    "icao": "KORD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KORD/"
+    ],
+    "airportScale": "global_gateway",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Chicago (O'Hare)",
+    "startingAirportEligible": false,
+    "notes": "Chicago O'Hare is a major international gateway with scheduled international and cargo service per OurAirports, and it has a 13,000 ft concrete runway. It is far beyond the starting scope."
+  },
+  "KPIA": {
+    "icao": "KPIA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KPIA/",
+      "https://en.wikipedia.org/wiki/General_Wayne_A._Downing_Peoria_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Peoria",
+    "startingAirportEligible": false,
+    "notes": "Civil-military airport with a 10,104 ft concrete runway and scheduled service per OurAirports and Wikipedia, which lists it as a primary commercial service facility. International service was under negotiation in 2012 and is not listed in the sources read, so it is false."
+  },
+  "KPWK": {
+    "icao": "KPWK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KPWK/",
+      "https://en.wikipedia.org/wiki/Chicago_Executive_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Chicago (Prospect Heights / Wheeling)",
+    "startingAirportEligible": true,
+    "notes": "Chicago Executive is a public airport with a 5,001 ft asphalt runway and no scheduled airline service per OurAirports. Wikipedia describes a CBP facility and a reliever role in the Chicago metro."
+  },
+  "KRFD": {
+    "icao": "KRFD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KRFD/",
+      "https://en.wikipedia.org/wiki/Chicago_Rockford_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Rockford",
+    "startingAirportEligible": false,
+    "notes": "Public commercial airport with an 8,200 ft runway and scheduled service per OurAirports and Wikipedia. Wikipedia says Allegiant serves six year-round destinations; the cargo role is set true from general knowledge of cargo operations that the Wikipedia text read did not list, so this should be checked."
+  },
+  "KSAR": {
+    "icao": "KSAR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSAR/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Sparta",
+    "startingAirportEligible": true,
+    "notes": "Sparta Community Hunter Field is a public airport with a 4,002 ft asphalt runway and no scheduled service per OurAirports. It serves Sparta and the surrounding rural area."
+  },
+  "KSLO": {
+    "icao": "KSLO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSLO/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Salem",
+    "startingAirportEligible": true,
+    "notes": "Salem-Leckrone is a city-owned public airport with a 4,098 ft asphalt runway and no scheduled service per OurAirports. It serves Salem, a town of about 7,000 people."
+  },
+  "KSPI": {
+    "icao": "KSPI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSPI/",
+      "https://en.wikipedia.org/wiki/Abraham_Lincoln_Capital_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Springfield",
+    "startingAirportEligible": false,
+    "notes": "Civil-military airport with an 8,001 ft runway and scheduled service by Allegiant, Breeze and American Eagle, per Wikipedia. It has an Air National Guard tenant, so it is joint-use and cannot start."
+  },
+  "KSQI": {
+    "icao": "KSQI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KSQI/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Sterling / Rock Falls",
+    "startingAirportEligible": true,
+    "notes": "Whiteside County Joseph H. Bittorf Field is a public airport with a 6,499 ft asphalt runway and no scheduled service per OurAirports. It serves the Sterling and Rock Falls area."
+  },
+  "KUGN": {
+    "icao": "KUGN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KUGN/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Waukegan / North Chicago",
+    "startingAirportEligible": true,
+    "notes": "Waukegan National is a public airport with a 6,001 ft asphalt runway and no scheduled service per OurAirports. It sits on the Lake Michigan shore in the north Chicago suburbs."
+  },
+  "KUIN": {
+    "icao": "KUIN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KUIN/",
+      "https://en.wikipedia.org/wiki/Quincy_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Quincy",
+    "startingAirportEligible": false,
+    "notes": "City-owned public airport with a 7,098 ft runway. Wikipedia says Contour Airlines flies to Chicago O'Hare and Nashville under the Essential Air Service program, so it has thin subsidized service and cannot start."
+  },
+  "KVLA": {
+    "icao": "KVLA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVLA/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Vandalia",
+    "startingAirportEligible": true,
+    "notes": "Vandalia Municipal is a public airport with a 3,751 ft asphalt runway and no scheduled service per OurAirports. Vandalia is a town of about 6,000 people."
+  },
+  "KVYS": {
+    "icao": "KVYS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KVYS/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Peru / Illinois Valley",
+    "startingAirportEligible": true,
+    "notes": "Illinois Valley Regional Walter A. Duncan Field is a county public airport with a 5,999 ft asphalt runway and no scheduled service per OurAirports. It serves the Peru, LaSalle and Ottawa area."
+  }
+}
