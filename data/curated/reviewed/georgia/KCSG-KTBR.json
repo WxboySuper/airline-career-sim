@@ -319,13 +319,15 @@
   },
   "KMQW": {
     "icao": "KMQW",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://ourairports.com/airports/KMQW/runways.html"
+      "https://www.airnav.com/airport/KMQW",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Telfair-Wheeler_Airport"
     ],
     "airportScale": "community",
-    "airportUseType": "unknown",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
@@ -334,17 +336,16 @@
     "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "McRae-Helena, Georgia",
-    "startingAirportEligible": false,
-    "notes": "OurAirports shows a 5,001 ft paved runway 03/21 and no scheduled airline service. The ownership and use label could not be verified: AirNav was down and the Wikipedia page was not read. The town is small (about 5,000), so starting eligibility is also doubtful."
+    "startingAirportEligible": true,
+    "notes": "AirNav and FAA NASR: public-use field owned by the Telfair-Wheeler Airport Authority, with a 5,001 x 75 ft runway (03/21) and no tower or ARFF. No scheduled service is listed, and no military use is shown."
   },
   "KMUL": {
     "icao": "KMUL",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://ourairports.com/airports/KMUL/runways.html",
-      "https://en.wikipedia.org/wiki/Spence_Airport",
-      "https://airport-data.com/airport/MUL/"
+      "https://www.airnav.com/airport/KMUL",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
     ],
     "airportScale": "community",
     "airportUseType": "public",
@@ -356,8 +357,8 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Moultrie, Georgia",
-    "startingAirportEligible": false,
-    "notes": "City of Moultrie owns it and it is open to public use, per a 2026 search and the Georgia DOT data. Sources conflict on whether military use continues: one Wikipedia version says it does, another says the base was active only in 1941-45 and 1953-61, and the Georgia DOT diagram lists military training operations. The field is not decided because the joint-use status is unclear. Longest open runway is 4,500 ft (14/32); runway 04/22 is closed."
+    "startingAirportEligible": true,
+    "notes": "AirNav and FAA NASR: public-use, city-owned field with a 4,500 x 75 ft concrete runway (14/32), no tower and no ARFF. No scheduled airline service is listed. Note that Spence Field in the Smokies is a different place, so it is not used as a source."
   },
   "KPDK": {
     "icao": "KPDK",
@@ -491,13 +492,14 @@
   },
   "KSYV": {
     "icao": "KSYV",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://ourairports.com/airports/KSYV/runways.html"
+      "https://www.airnav.com/airport/KSYV",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip"
     ],
     "airportScale": "community",
-    "airportUseType": "unknown",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
@@ -506,8 +508,8 @@
     "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Sylvester, Georgia",
-    "startingAirportEligible": false,
-    "notes": "OurAirports shows a 4,525 ft paved runway 01/19 and no airline service. Ownership and use could not be verified: AirNav was down and no Wikipedia page was found. The town (about 6,000) is small, so starting eligibility is doubtful."
+    "startingAirportEligible": true,
+    "notes": "AirNav and FAA NASR: public-use, city-owned field with a 4,525 x 75 ft asphalt runway (01/19), no tower and no ARFF. No scheduled service is listed, and no military use is shown."
   },
   "KTBR": {
     "icao": "KTBR",
