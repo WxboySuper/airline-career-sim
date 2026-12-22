@@ -7,7 +7,6 @@ import {
 } from "@airline-career-sim/game-core";
 import type { AircraftInstance, AircraftType, Route, SaveGame } from "@airline-career-sim/shared";
 
-import { AircraftArt } from "../art/AircraftArt";
 import { TailEmblem } from "../art/TailEmblem";
 import {
   formatAirportClass,
@@ -437,22 +436,13 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
 
   return (
     <div className="drawer-body">
-      <div className="aircraft-portrait">
+      <div className="drawer-title-row">
         <span
           className="aircraft-portrait__mark"
           style={{ backgroundColor: livery.color, color: livery.ink }}
         >
           <TailEmblem emblemId={livery.emblemId} size={20} />
         </span>
-        <AircraftArt
-          aircraftTypeId={aircraft.aircraftTypeId}
-          variant="side"
-          livery={save.airline.livery}
-          className="aircraft-portrait__art"
-          title={`${save.airline.name} ${aircraftType?.name ?? "aircraft"} side profile`}
-        />
-      </div>
-      <div className="drawer-title-row">
         <span className="drawer-code">{aircraft.registration}</span>
         <div>
           <h2>{aircraftType?.name ?? aircraft.aircraftTypeId}</h2>

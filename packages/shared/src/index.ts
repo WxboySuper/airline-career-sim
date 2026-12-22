@@ -181,7 +181,7 @@ export type AirlineLivery = z.infer<typeof airlineLiverySchema>;
 
 /** Default livery used for new careers and for older saves without a saved livery. */
 export const DEFAULT_AIRLINE_LIVERY: AirlineLivery = {
-  colorId: "jade",
+  colorId: "cobalt",
   emblemId: "north-star"
 };
 

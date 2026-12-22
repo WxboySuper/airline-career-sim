@@ -1,16 +1,16 @@
 :root {
   color-scheme: dark;
-  --bg: #0b0f12;
-  --bg-deep: #070a0c;
-  --panel: rgba(18, 23, 27, 0.95);
-  --panel-solid: #12171b;
-  --panel-raised: #1a2127;
-  --panel-hover: #222b32;
-  --line: #2b343b;
-  --line-strong: #4b5a65;
-  --text: #f1f4f6;
-  --text-soft: #c3ccd3;
-  --muted: #87949e;
+  --bg: #04101a;
+  --bg-deep: #020910;
+  --panel: rgba(5, 18, 29, 0.94);
+  --panel-solid: #071824;
+  --panel-raised: #091e2e;
+  --panel-hover: #0f2c42;
+  --line: rgba(126, 226, 255, 0.28);
+  --line-strong: rgba(158, 238, 255, 0.6);
+  --text: #e6f4fb;
+  --text-soft: #b9d6e4;
+  --muted: #84a5b7;
   --amber: #f0b44c;
   --danger: #ff6b5f;
   --warning: #ff9a4d;
@@ -105,7 +105,7 @@ button:disabled {
 .ops-map {
   width: 100%;
   height: 100%;
-  background: #14222b;
+  background: #04101a;
 }
 
 .ops-map .maplibregl-canvas {
@@ -145,9 +145,9 @@ button:disabled {
   align-items: baseline;
   gap: 4px;
   padding: 3px 5px;
-  border: 1px solid #3a464f;
+  border: 1px solid #2d5268;
   border-radius: 3px;
-  background: rgba(13, 18, 22, 0.94);
+  background: rgba(5, 18, 29, 0.94);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
   color: #e8eef2;
   cursor: pointer;
@@ -184,7 +184,7 @@ button:disabled {
 
 .ops-map__label[data-home="true"] {
   border-color: var(--airline);
-  background: rgba(13, 18, 22, 0.97);
+  background: rgba(5, 18, 29, 0.97);
 }
 
 .ops-map__label[data-home="true"] .ops-map__label-code {
@@ -196,8 +196,8 @@ button:disabled {
 }
 
 .ops-map__label[data-unlocked="false"] {
-  border-color: #3a434a;
-  background: rgba(13, 18, 22, 0.78);
+  border-color: #2d5268;
+  background: rgba(5, 18, 29, 0.78);
   opacity: 0.82;
 }
 
@@ -566,7 +566,7 @@ button:disabled {
   overflow: hidden;
   border: 0;
   border-radius: 3px;
-  background: #090d10;
+  background: #04101a;
 }
 
 .progress-track--thin {
@@ -789,19 +789,6 @@ button:disabled {
   gap: 12px;
 }
 
-.aircraft-portrait {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 142px;
-  padding: 14px 12px 8px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  background: #182026;
-}
-
 .aircraft-portrait__mark {
   position: absolute;
   top: 10px;
@@ -811,12 +798,6 @@ button:disabled {
   width: 28px;
   height: 28px;
   border-radius: 4px;
-}
-
-.aircraft-portrait__art {
-  display: block;
-  width: min(100%, 300px);
-  height: auto;
 }
 
 .drawer-title-row {
@@ -886,7 +867,7 @@ button:disabled {
   grid-template-columns: minmax(120px, 0.85fr) 1.15fr;
   gap: 10px;
   padding: 5px 0;
-  border-bottom: 1px solid rgba(43, 52, 59, 0.7);
+  border-bottom: 1px solid rgba(126, 226, 255, 0.7);
   font-size: 11.5px;
 }
 
@@ -917,7 +898,7 @@ button:disabled {
   padding: 10px;
   border: 1px solid var(--line);
   border-radius: 5px;
-  background: #151b20;
+  background: #071824;
 }
 
 .drawer-action__copy {
@@ -968,7 +949,7 @@ button:disabled {
   padding: 9px;
   border: 1px solid var(--line);
   border-radius: 5px;
-  background: #151b20;
+  background: #071824;
 }
 
 .schedule-summary__id {
@@ -1074,7 +1055,7 @@ button:disabled {
   padding: 8px 9px;
   border: 1px solid var(--line);
   border-radius: 5px;
-  background: #151b20;
+  background: #071824;
 }
 
 .stat strong {
@@ -1133,7 +1114,7 @@ button:disabled {
 
 .ledger-table td {
   padding: 6px 9px;
-  border-bottom: 1px solid rgba(43, 52, 59, 0.7);
+  border-bottom: 1px solid rgba(126, 226, 255, 0.7);
   vertical-align: top;
 }
 
@@ -1158,7 +1139,7 @@ button:disabled {
   padding: 12px 13px;
   border: 1px solid var(--line);
   border-radius: 5px;
-  background: #151b20;
+  background: #071824;
 }
 
 .report-entry__header {
@@ -1230,73 +1211,12 @@ button:disabled {
 
 /* ---------- Start screen ---------- */
 
-.start-screen {
-  position: fixed;
-  inset: 0;
-  overflow-y: auto;
-  padding: 30px 24px 40px;
-  background: #0d1115;
-  color: var(--text);
-}
-
-.start-screen__header,
-.start-layout {
-  width: min(1180px, 100%);
-  margin-right: auto;
-  margin-left: auto;
-}
-
-.start-screen__header {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 24px;
-}
-
-.start-screen__mark {
-  display: inline-grid;
-  place-items: center;
-  flex: none;
-  width: 46px;
-  height: 46px;
-  border-radius: 6px;
-}
-
-.start-screen__header h1 {
-  margin: 0;
-  font-size: 28px;
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  line-height: 1.05;
-}
-
-.start-screen__lede {
-  margin: 5px 0 0;
-  color: var(--muted);
-  font-size: 13.5px;
-  line-height: 1.4;
-}
-
-.start-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 360px;
-  gap: 32px;
-  align-items: start;
-}
-
 .start-panel {
   padding-top: 16px;
   border-top: 1px solid var(--line);
 }
 
 .start-panel h2,
-.saves-panel h2 {
-  margin: 0 0 14px;
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-
 .career-form {
   display: grid;
   gap: 13px;
@@ -1328,9 +1248,9 @@ button:disabled {
   width: 100%;
   min-width: 0;
   padding: 8px 9px;
-  border: 1px solid #313c44;
+  border: 1px solid #23465c;
   border-radius: 4px;
-  background: #11161a;
+  background: #071824;
   color: var(--text);
   font-size: 13px;
 }
@@ -1380,7 +1300,7 @@ select.field__input {
   padding: 9px 11px;
   border: 1px solid var(--line);
   border-radius: 5px;
-  background: #12181d;
+  background: #071824;
   cursor: pointer;
 }
 
@@ -1390,7 +1310,7 @@ select.field__input {
 
 .choice-row--selected {
   border-color: var(--airline);
-  background: #161e25;
+  background: #0a2032;
   box-shadow: inset 3px 0 0 var(--airline);
 }
 
@@ -1398,25 +1318,6 @@ select.field__input {
   flex: none;
   margin: 0;
   accent-color: var(--airline);
-}
-
-.choice-row__art {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  width: 150px;
-  height: 62px;
-  padding: 3px 5px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: #182026;
-}
-
-.choice-row__aircraft {
-  display: block;
-  width: 100%;
-  height: auto;
 }
 
 .choice-row__body {
@@ -1464,7 +1365,7 @@ select.field__input {
   padding: 5px 6px;
   border: 1px solid var(--line);
   border-radius: 4px;
-  background: #12181d;
+  background: #071824;
   color: var(--text-soft);
   font-size: 11px;
   font-weight: 600;
@@ -1511,7 +1412,7 @@ select.field__input {
   padding: 5px 3px;
   border: 1px solid var(--line);
   border-radius: 4px;
-  background: #12181d;
+  background: #071824;
   color: var(--text-soft);
   cursor: pointer;
 }
@@ -1535,78 +1436,6 @@ select.field__input {
   font-weight: 600;
   line-height: 1.1;
   text-align: center;
-}
-
-.start-screen .primary-button {
-  width: 100%;
-}
-
-.start-side {
-  display: grid;
-  gap: 20px;
-}
-
-.start-preview {
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: var(--panel-solid);
-}
-
-.start-preview__brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 11px 13px;
-}
-
-.start-preview__brand-copy {
-  display: grid;
-  gap: 1px;
-  min-width: 0;
-}
-
-.start-preview__code {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.05em;
-}
-
-.start-preview__name {
-  overflow: hidden;
-  font-size: 13.5px;
-  font-weight: 700;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.start-preview__art {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 158px;
-  padding: 12px 14px;
-  background: #182026;
-}
-
-.start-preview__aircraft {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.start-preview__caption {
-  margin: 0;
-  padding: 9px 13px 11px;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 11.5px;
-  line-height: 1.4;
-}
-
-.saves-panel {
-  padding-top: 16px;
-  border-top: 1px solid var(--line);
 }
 
 .saves-list {
@@ -1644,11 +1473,6 @@ select.field__input {
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1080px) {
-  .start-layout {
-    grid-template-columns: minmax(0, 1fr) 310px;
-    gap: 22px;
-  }
-
   .choice-row__art {
     width: 120px;
   }
@@ -1659,7 +1483,6 @@ select.field__input {
 }
 
 @media (max-width: 900px) {
-  .start-layout,
   .workspace-columns {
     grid-template-columns: 1fr;
   }
@@ -1706,4 +1529,168 @@ select.field__input {
     scroll-behavior: auto !important;
     transition: none !important;
   }
+}
+
+/* Title screen: the map with a short menu; founding is one full screen per question. */
+.start-screen {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg);
+}
+.title-map,
+.title-map .ops-map-shell {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.title-map {
+  right: -36%;
+}
+.title-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(4, 16, 26, 0.95) 0%,
+    rgba(4, 16, 26, 0.6) 40%,
+    rgba(4, 16, 26, 0) 70%
+  );
+}
+.title-scrim--step {
+  background: rgba(4, 16, 26, 0.9);
+}
+.title-scrim--base {
+  background: linear-gradient(
+    90deg,
+    rgba(4, 16, 26, 0.96) 0%,
+    rgba(4, 16, 26, 0.85) 35%,
+    rgba(4, 16, 26, 0) 55%
+  );
+}
+.title-screen [hidden] {
+  display: none;
+}
+.title-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 72px 96px 56px;
+  overflow: auto;
+}
+.title-screen h1 {
+  margin: 0;
+  font-size: 76px;
+  line-height: 0.98;
+  font-weight: 800;
+  text-transform: uppercase;
+  max-width: 8em;
+}
+.title-screen h2 {
+  margin: 0 0 32px;
+  font-size: 44px;
+}
+.title-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 320px;
+  margin-top: auto;
+}
+.title-menu button,
+.load-list button {
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 24px;
+  text-align: left;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+.title-menu button:hover,
+.title-menu button:focus-visible,
+.load-list button:hover,
+.load-list button:focus-visible {
+  background: #4fd3f0;
+  color: #06202c;
+}
+.title-save {
+  position: absolute;
+  right: 40px;
+  bottom: 28px;
+  color: var(--text-muted, #7f9cac);
+  font-size: 13px;
+}
+.load-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 640px;
+}
+.load-list button {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+.load-list small {
+  font-size: 14px;
+  align-self: center;
+}
+.career-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.step {
+  width: 100%;
+  max-width: 720px;
+}
+.step-count {
+  margin: 0 0 8px;
+  color: #4fd3f0;
+  font-size: 14px;
+}
+.step .field__input {
+  font-size: 22px;
+  padding: 14px 16px;
+}
+.step select.field__input {
+  height: auto;
+}
+.tail-badge {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+  font-size: 30px;
+  font-weight: 800;
+}
+.tail-badge__mark {
+  display: grid;
+  place-items: center;
+  width: 112px;
+  height: 112px;
+  background: var(--airline);
+  color: var(--airline-ink);
+}
+.step-foot {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 32px;
+}
+.title-screen .step-foot button,
+.title-screen > section > .secondary-button {
+  width: 200px;
+  flex: 0 0 auto;
+}
+.title-screen > section > .secondary-button {
+  margin-top: 32px;
+}
+.title-menu:not(:has(button:hover, button:focus-visible)) button:first-child {
+  background: #4fd3f0;
+  color: #06202c;
+  font-weight: 700;
 }

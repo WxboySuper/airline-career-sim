@@ -57,7 +57,7 @@ describe("airline livery presets", () => {
     const fallback = resolveLivery(undefined);
     expect(fallback.colorId).toBe(DEFAULT_AIRLINE_LIVERY.colorId);
     expect(fallback.emblemId).toBe(DEFAULT_AIRLINE_LIVERY.emblemId);
-    expect(fallback.color).toBe(getLiveryColorPreset("jade").color);
+    expect(fallback.color).toBe(getLiveryColorPreset("cobalt").color);
 
     const chosen = resolveLivery({ colorId: "violet", emblemId: "cedar" });
     expect(chosen).toMatchObject({
