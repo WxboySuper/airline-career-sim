@@ -1,0 +1,64 @@
+apps/game/src/components/LockedFeature.tsx
+  s_18ac4b6f25688f::t_0250e9dc9df0e1 6-64
+  s_18ac4b6f25688f::t_976ce6ebdaf5ee 1-5
+apps/game/src/styles.css
+  s_18ac4b6f25688f::t_bc3f31d2fde263 1190-1240
+apps/game/src/components/panels.test.tsx
+  s_18ac4b6f25688f::t_53d114b663dc29 41-48,105,109-118,120,126-127,132,140-166,168-172,189-193,199-200,207,209
+  s_18ac4b6f25688f::t_1168e817c7ba42 167
+  s_090e8574f39efd::t_fbac10c0fdc45a 4,8-10
+apps/game/src/App.test.tsx
+  s_18ac4b6f25688f::t_a0f3e1aaae006e 52-53
+  s_18ac4b6f25688f::t_a4e1debd6b1d32 99-115,118-164
+  s_18ac4b6f25688f::t_78254c1dfcbcef 116-117
+  s_090e8574f39efd::t_8c34ddaca6f220 9
+apps/game/src/game/store.test.ts
+  s_18ac4b6f25688f::t_7deaee3d57db4b 175-183,186-209,264-265
+  s_18ac4b6f25688f::t_47b3d062237879 9,184-185
+apps/game/src/game/store.ts
+  s_18ac4b6f25688f::t_cf1fb6c1d95400 361
+  s_18ac4b6f25688f::t_f266e5a7364275 96,282-292,296-303,315,327,329-332
+  s_18ac4b6f25688f::t_0718a000c54d36 262
+  s_090e8574f39efd::t_029852d25c2bd0 47
+apps/game/src/components/WorkspacePanels.tsx
+  s_18ac4b6f25688f::t_7e11004626ea72 33-45,196-208
+  s_25ddd21e8cf889::t_6d93f7f0787bf3 1,18
+apps/game/src/components/ContextDrawer.tsx
+  s_18ac4b6f25688f::t_d01f59befc3e2c 23
+  s_18ac4b6f25688f::t_6f8027cb62d698 6-7
+  s_25ddd21e8cf889::t_c77861940358d4 418,438-444,448-458,460-499,501-518
+apps/game/src/components/GameScreen.tsx
+  s_18ac4b6f25688f::t_39aa4c658beb19 30-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84a9fc9751c81c7656cd71fc6882a2b45e9d9cc5",
+  "prompts": {},
+  "sessions": {
+    "s_090e8574f39efd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "980d9990-fda4-4485-a541-5b45969fcbec",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_18ac4b6f25688f": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d61d48b8cffeKcVbU8iQ133FJJ",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_25ddd21e8cf889": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d61d566eaffebS8VM5RDDkS595",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
