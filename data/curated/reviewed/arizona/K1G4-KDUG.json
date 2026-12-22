@@ -1,10 +1,11 @@
 {
   "K1G4": {
     "icao": "K1G4",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Grand_Canyon_West_Airport"
+      "https://en.wikipedia.org/wiki/Grand_Canyon_West_Airport",
+      "https://ourairports.com/airports/K1G4/runways.html"
     ],
     "airportScale": "community",
     "airportUseType": "public",
@@ -15,10 +16,9 @@
     "runwayClass": "medium",
     "terrainContext": "desert",
     "remoteness": "remote",
-    "marketArea": "Grand Canyon West / Hualapai Nation",
+    "marketArea": "Grand Canyon West / Peach Springs",
     "startingAirportEligible": false,
-    "notes": "Hualapai Tribe-owned public airport with runway 17/35 at 5,000 by 75 ft asphalt, so it is medium. Wikipedia cites 137,771 commercial passenger boardings in 2017, but a 2026 aggregator lists Scenic Airlines as the only carrier. The two conflict and neither is an official schedule, so the commercial flag is held.",
-    "deferReason": "Sources conflict on current scheduled service (2017 boardings vs 2026 aggregator)."
+    "notes": "Hualapai Tribe-owned public airport. Runway 17/35 is 5,000 by 75 ft, medium. Wikipedia's Airlines section lists only Grand Canyon Airlines charter flights to Boulder City, with no scheduled passenger service, though 137,771 enplanements were recorded in 2017. OurAirports marks the surface partly paved (asphalt/grass) while Wikipedia says asphalt; runway class is unaffected."
   },
   "KAVQ": {
     "icao": "KAVQ",
@@ -125,7 +125,8 @@
     "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Davis-Monthan_Air_Force_Base"
+      "https://en.wikipedia.org/wiki/Davis-Monthan_Air_Force_Base",
+      "https://ourairports.com/airports/KDMA/runways.html"
     ],
     "airportScale": "major",
     "airportUseType": "military",
@@ -138,15 +139,16 @@
     "remoteness": "urban",
     "marketArea": "Tucson",
     "startingAirportEligible": false,
-    "notes": "US Air Force base in Tucson, operated by the Air Force, and the source does not describe civilian scheduled service. Civilian use is only by prior permission.",
+    "notes": "US Air Force base in Tucson, operated by the Air Force, and the source does not describe civilian scheduled service. Civilian use is only by prior permission. The longest runway, 13-31, is 13,643 by 200 ft per OurAirports, so runwayClass heavy is sourced.",
     "excludedReason": "Air force base: civilian use only by prior permission."
   },
   "KDUG": {
     "icao": "KDUG",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/Bisbee_Douglas_International_Airport"
+      "https://en.wikipedia.org/wiki/Bisbee-Douglas_International_Airport",
+      "https://ourairports.com/airports/KDUG/runways.html"
     ],
     "airportScale": "community",
     "airportUseType": "public",
@@ -154,12 +156,11 @@
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
-    "runwayClass": "large",
+    "runwayClass": "medium",
     "terrainContext": "desert",
     "remoteness": "rural",
-    "marketArea": "Bisbee / Douglas",
-    "startingAirportEligible": false,
-    "notes": "Wikipedia gives two asphalt runways, 17/35 at 7,311 by 100 ft and 8/26 at about 5,000 ft, but its page does not settle current scheduled service. Current service status is unverified because AirNav was down and airport-data.com rate-limited, so the commercial flag is not confirmed.",
-    "deferReason": "Current scheduled service not verified from a source I could open."
+    "marketArea": "Douglas / Bisbee",
+    "startingAirportEligible": true,
+    "notes": "Cochise County-owned airport. OurAirports (current FAA-based data) lists 17-35 at 6,430 by 100 ft asphalt as the longest open runway, with 12-30 and 03-21 closed. Wikipedia's older figure of 7,311 ft for 17/35 conflicts, and I used the current data. Wikipedia mentions only historical American and Frontier service, and OurAirports reports no airline service."
   }
 }
