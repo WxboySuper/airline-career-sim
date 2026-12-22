@@ -1,0 +1,48 @@
+{
+  "KACB": {
+    "icao": "KACB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Antrim_County_Airport",
+      "https://ourairports.com/airports/KACB/",
+      "https://skyvector.com/airport/KACB",
+      "https://www.flightaware.com/resources/airport/KACB"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Bellaire, Michigan (Antrim County)",
+    "startingAirportEligible": true,
+    "notes": "County-owned public-use general aviation airport, 1 mile NE of Bellaire, with a 5,003 ft asphalt runway 02/20. All four sources agree on the runway. AirNav was down, so this comes from fallback sources. No scheduled airline service and no control tower (SkyVector and FlightAware; OurAirports 'Airline service? no')."
+  },
+  "KADG": {
+    "icao": "KADG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lenawee_County_Airport",
+      "https://ourairports.com/airports/KADG/",
+      "https://skyvector.com/airport/KADG",
+      "https://www.flightaware.com/resources/airport/KADG"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Adrian, Michigan (Lenawee County)",
+    "startingAirportEligible": true,
+    "notes": "County-owned public-use general aviation airport, 3 miles SW of Adrian, with a 5,001 ft asphalt runway 05/23 that all four sources agree on. No scheduled service and no tower (SkyVector, FlightAware, OurAirports). Sources conflict on the turf runway 11/29 (1,810 ft in Wikipedia, 1,779 ft elsewhere), which does not change the runway class."
+  }
+}
