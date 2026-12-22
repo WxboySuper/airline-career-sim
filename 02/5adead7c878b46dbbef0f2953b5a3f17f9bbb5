@@ -1,0 +1,20 @@
+data/curated/reviewed/michigan-1.json
+  s_f6b8a2cb264c85::t_964b20d5fb1b83 398-415
+  s_f6b8a2cb264c85::t_a9d28f5984d637 1-397,416-417
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "025adead7c878b46dbbef0f2953b5a3f17f9bbb5",
+  "prompts": {},
+  "sessions": {
+    "s_f6b8a2cb264c85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7e96c18c-6450-480a-bced-61e6c1fb06cf",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
