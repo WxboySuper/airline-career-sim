@@ -1,0 +1,21 @@
+data/curated/reviewed/california/KEMT-KHMT.json
+  s_12f9c1f5d36da8::t_1c48a953775bf7 1-165
+data/curated/reviewed/wyoming/KEMM-KWRL.json
+  s_12f9c1f5d36da8::t_55588799eb141c 1-380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "070c5fe0b52229b7a8d825e2c6aaf2a654f63247",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
