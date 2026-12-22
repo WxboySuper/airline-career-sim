@@ -1,0 +1,149 @@
+{
+  "KHLG": {
+    "icao": "KHLG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Wheeling_Ohio_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Wheeling, West Virginia",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Ohio County Commission, open to the public, with an ATCT and a 5,002 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says the last local airline service ended in 1970. Airport is about 8 miles NE of Wheeling."
+  },
+  "KHTS": {
+    "icao": "KHTS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Tri-State_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Huntington, West Virginia",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Tri-State Airport Authority, with an ATCT and a 7,017 ft asphalt runway. FAA NASR lists Part 139 class I scheduled service, Wikipedia lists two passenger airlines and one cargo airline, and CY2010 enplanements were 115,263."
+  },
+  "KLWB": {
+    "icao": "KLWB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Greenbrier_Valley_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Lewisburg, West Virginia",
+    "startingAirportEligible": false,
+    "notes": "Public airport with an ATCT and a 7,003 ft asphalt runway. FAA NASR lists Part 139 class I service, and Wikipedia says American Eagle flights to Charlotte and Chicago O'Hare are subsidized by EAS, with 10,902 enplanements in 2021. Thin commuter service keeps it at community scale."
+  },
+  "KMGW": {
+    "icao": "KMGW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Morgantown_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Morgantown, West Virginia",
+    "startingAirportEligible": false,
+    "notes": "Owned by the city, with an ATCT and a 5,199 ft asphalt runway. FAA NASR shows Part 139 class I scheduled service, and Wikipedia says one United Express (SkyWest) flight serves it under EAS, so it is ineligible for starting."
+  },
+  "KMRB": {
+    "icao": "KMRB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Eastern_West_Virginia_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Martinsburg, West Virginia",
+    "startingAirportEligible": false,
+    "notes": "Public airport with an ATCT and an 8,815 ft asphalt/concrete runway. It hosts the West Virginia Air National Guard 167th Airlift Wing under a joint-use agreement. Conflict: FAA NASR JOINT_USE flag is N, but it carries a military landing flag and Wikipedia documents the joint-use agreement, so military is set true. Commercial service ended in 1973."
+  },
+  "KPKB": {
+    "icao": "KPKB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Mid-Ohio_Valley_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Parkersburg, West Virginia",
+    "startingAirportEligible": false,
+    "notes": "Owned by the Wood County Airport Authority, with an ATCT and a 7,240 ft asphalt runway. FAA NASR lists Part 139 class I scheduled service, and Wikipedia says its scheduled passenger service is subsidized by EAS, so it is ineligible for starting."
+  },
+  "KW99": {
+    "icao": "KW99",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Grant_County_Airport_(West_Virginia)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Petersburg, West Virginia",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Grant County Airport Authority, open to the public, no tower, with a 5,000 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says it is about 99% general aviation. Demand in Petersburg is thin, so the eligibility call is marginal."
+  }
+}
