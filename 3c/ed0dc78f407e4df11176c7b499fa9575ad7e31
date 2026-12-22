@@ -1,0 +1,23 @@
+data/curated/reviewed/maryland/KADW-KVKX.json
+  s_12f9c1f5d36da8::t_d4df1b325742df 1-357
+data/curated/reviewed/new-jersey/KVAY-KWWD.json
+  s_12f9c1f5d36da8::t_ceee112c8f9825 1-66
+data/curated/reviewed/west-virginia/KBKW-KEKN.json
+  s_12f9c1f5d36da8::t_10c454f65251b7 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ced0dc78f407e4df11176c7b499fa9575ad7e31",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
