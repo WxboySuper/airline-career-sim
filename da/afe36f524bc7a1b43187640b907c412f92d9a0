@@ -1,0 +1,21 @@
+data/curated/reviewed/alabama/KAIV-KMGM.json
+  s_2f986957dd7592::t_dd3d889a61f4dd 1-350
+data/curated/reviewed/georgia/KTMA-KWRB.json
+  s_2f986957dd7592::t_2d012edb251136 1-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "daafe36f524bc7a1b43187640b907c412f92d9a0",
+  "prompts": {},
+  "sessions": {
+    "s_2f986957dd7592": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a265fda2-816c-4b5e-a7cc-cabf2518f321",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
