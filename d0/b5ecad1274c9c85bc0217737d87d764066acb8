@@ -1,0 +1,21 @@
+data/curated/reviewed/new-mexico/KGUP-KWSD.json
+  s_12f9c1f5d36da8::t_9d45beec7120ab 1-361
+data/curated/reviewed/utah/KBCE-KDTA.json
+  s_12f9c1f5d36da8::t_f8ed78e9994d54 1-179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d0b5ecad1274c9c85bc0217737d87d764066acb8",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
