@@ -1,0 +1,560 @@
+{
+  "KBIX": {
+    "icao": "KBIX",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Keesler_Air_Force_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Biloxi, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "Keesler is an Air Force base; the FAA record shows military ownership (MA) and private use (PR), so it is closed to civil use except by prior permission. AirNav was unavailable (503).",
+    "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'open to the public' label does not override this."
+  },
+  "KCBM": {
+    "icao": "KCBM",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Columbus_Air_Force_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Columbus, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "Columbus AFB is a USAF pilot training base; the FAA record shows military ownership (MA), private use (PR), and an ATCT-RAPCON, with a 12,004 ft runway.",
+    "excludedReason": "Military base: civilian use only by prior permission."
+  },
+  "KCKM": {
+    "icao": "KCKM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Fletcher_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Clarksdale, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,404 ft asphalt runway 18/36 and no control tower. Wikipedia states there is no scheduled commercial airline service, and the FAA lists no Part 139 scheduled-carrier code."
+  },
+  "KCRX": {
+    "icao": "KCRX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Roscoe_Turner_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Corinth, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 6,500 ft asphalt runway 18/36 and no control tower. The FAA lists no Part 139 scheduled-carrier code, so no scheduled service is recorded. Starting eligibility is a judgment call because Corinth is small."
+  },
+  "KGLH": {
+    "icao": "KGLH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Greenville_Mid-Delta_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Greenville, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with an 8,001 ft runway 18L/36R, a control tower, and a Part 139 scheduled-carrier code. Wikipedia names Boutique Air, but its carrier text is dated and a 2026 search is inconsistent. The commercial flag follows the FAA scheduled code."
+  },
+  "KGPT": {
+    "icao": "KGPT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Gulfport%E2%80%93Biloxi_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Gulfport\u2013Biloxi, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia calls it a joint civil-military public-use airport with Air Force and Air National Guard presence. Scheduled service includes American Eagle, Breeze, Delta, United Express and seasonal Sun Country, and the FAA lists a 9,002 ft runway 14/32. Customs is available, but scheduled passenger flights are domestic only."
+  },
+  "KGTR": {
+    "icao": "KGTR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Golden_Triangle_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Columbus\u2013Starkville\u2013West Point, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership, an 8,003 ft runway 18/36, a control tower, and a Part 139 scheduled-carrier code. Wikipedia lists American Eagle to Dallas/Fort Worth and Delta Connection to Atlanta."
+  },
+  "KGWO": {
+    "icao": "KGWO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Greenwood%E2%80%93Leflore_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Greenwood, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,011 ft asphalt runway 05/23 and a control tower. Wikipedia states there are no scheduled airline flights, and the FAA lists no Part 139 scheduled-carrier code."
+  },
+  "KHBG": {
+    "icao": "KHBG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Hattiesburg_Bobby_L._Chain_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Hattiesburg, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 6,094 ft asphalt runway 13/31. Wikipedia says there is no scheduled airline service, and the commercial airport Hattiesburg\u2013Laurel is about 9 nautical miles away, so demand overlaps. Starting eligibility is a judgment call."
+  },
+  "KHEZ": {
+    "icao": "KHEZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Natchez%E2%80%93Adams_County_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Natchez, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership, a 6,500 ft runway 14/32, and a Part 139 scheduled-carrier code. A 2026 search found United Express daily jet service to Houston starting July 1, 2026, so it is treated as current. Older Wikipedia text says no service since 1994 and is treated as outdated."
+  },
+  "KHKS": {
+    "icao": "KHKS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Jackson, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,387 ft asphalt runway 16/34 and a control tower. The FAA lists no Part 139 scheduled-carrier code, so no scheduled service is recorded. It is a Jackson-area reliever, so starting eligibility is a judgment call. AirNav and Wikipedia were not usable for this field."
+  },
+  "KJAN": {
+    "icao": "KJAN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Jackson%E2%80%93Medgar_Wiley_Evers_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Jackson, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia calls it a city-owned civil-military airport serving commercial, private and military aviation. It has American Eagle, Delta, Southwest and United Express passenger service, and the FAA lists an 8,500 ft runway 16L/34R. The civil-military use makes isMilitary true."
+  },
+  "KLMS": {
+    "icao": "KLMS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Louisville, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 4,669 ft asphalt runway 17/35 and no control tower. The FAA lists no Part 139 scheduled-carrier code. AirNav and Wikipedia were not usable for this field."
+  },
+  "KLUL": {
+    "icao": "KLUL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Laurel, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,513 ft asphalt runway 13/31 and no control tower. The FAA lists no Part 139 scheduled-carrier code. AirNav and Wikipedia were not usable for this field."
+  },
+  "KMBO": {
+    "icao": "KMBO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Bruce_Campbell_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Madison, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 4,444 ft asphalt runway 17/35 and no control tower. Wikipedia and the FAA list no scheduled service. It sits in the Jackson metro, so starting eligibility is a judgment call."
+  },
+  "KMCB": {
+    "icao": "KMCB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "McComb, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,000 ft asphalt runway 16/34 and no control tower. The FAA lists no Part 139 scheduled-carrier code. AirNav and Wikipedia were not usable for this field."
+  },
+  "KMEI": {
+    "icao": "KMEI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Meridian_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Meridian, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia calls it a joint civil-military public-use airport, and the FAA lists a 10,003 ft runway 01/19 with Part 139 scheduled carrier operations. United Express is the current carrier, per a 2026 search; Wikipedia's Essential Air Service text is older."
+  },
+  "KMMS": {
+    "icao": "KMMS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Marks, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 3,346 ft asphalt runway 02/20 and no control tower. The FAA lists no Part 139 scheduled-carrier code. Marks is very small, so starting eligibility is a judgment call."
+  },
+  "KOLV": {
+    "icao": "KOLV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Olive Branch, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 6,000 ft asphalt runway 18/36 and a control tower. The FAA lists no Part 139 scheduled-carrier code. It serves the Memphis suburban market."
+  },
+  "KOSX": {
+    "icao": "KOSX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Kosciusko, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,009 ft asphalt runway 14/32 and no control tower. The FAA lists no Part 139 scheduled-carrier code. AirNav and Wikipedia were not usable for this field."
+  },
+  "KPIB": {
+    "icao": "KPIB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Hattiesburg%E2%80%93Laurel_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Hattiesburg\u2013Laurel, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with a 6,503 ft runway 18/36, and a Part 139 scheduled-carrier code. Wikipedia says the airport is served by one commercial airline, United Express."
+  },
+  "KPQL": {
+    "icao": "KPQL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Pascagoula, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "Wikipedia describes it as a county-owned public-use airport, and the FAA lists a 6,501 ft asphalt runway 17/35 with a control tower and no Part 139 scheduled-carrier code. A 2026 search found no scheduled passenger airline service; it is mainly business aviation."
+  },
+  "KTUP": {
+    "icao": "KTUP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Tupelo_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Tupelo, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership, a 7,150 ft runway 18/36, a control tower, and a Part 139 scheduled-carrier code. Wikipedia and a 2026 search both describe Contour Airlines as the single carrier, subsidized by the Essential Air Service program."
+  },
+  "KUBS": {
+    "icao": "KUBS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Columbus, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 4,503 ft asphalt runway 18/36 and no control tower. The FAA lists no Part 139 scheduled-carrier code. Golden Triangle Regional (about 20 miles away) is the commercial field, so demand overlaps."
+  },
+  "KUOX": {
+    "icao": "KUOX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Oxford, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,600 ft asphalt runway 09/27 and a Part 139 unscheduled-only code. No scheduled carrier code is recorded."
+  },
+  "KUTA": {
+    "icao": "KUTA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Tunica_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Tunica, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with an 8,500 ft asphalt runway 17/35. Wikipedia says AirTran's Tunica service ended after 2010 and recorded no current scheduled service. Starting eligibility is a judgment call because the market is casino tourism rather than a town."
+  },
+  "KVKS": {
+    "icao": "KVKS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Vicksburg, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,000 ft asphalt runway 01/19 and no control tower. The FAA lists no Part 139 scheduled-carrier code."
+  }
+}
