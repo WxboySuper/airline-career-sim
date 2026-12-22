@@ -1,0 +1,21 @@
+data/curated/reviewed/oregon/KGCD-KTTD.json
+  s_12f9c1f5d36da8::t_efee7e9829c653 1-477
+data/curated/reviewed/washington/38WA-KALW.json
+  s_12f9c1f5d36da8::t_90ea7265acba37 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c51adc9c4e9a75cc23b3fe8386c0378c657782e5",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
