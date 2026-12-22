@@ -1,0 +1,21 @@
+data/curated/reviewed/iowa/KAIO-KAXA.json
+  s_12f9c1f5d36da8::t_d026b7ded990a9 1-90
+data/curated/reviewed/wisconsin/KMFI-KVOK.json
+  s_12f9c1f5d36da8::t_a5965a39760011 1-444
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6bf5af5ba2cbbfdfb8ac04adddad139620b1f60a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
