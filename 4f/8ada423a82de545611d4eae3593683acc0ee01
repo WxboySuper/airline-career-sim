@@ -1,0 +1,21 @@
+data/curated/reviewed/ohio/KTOL-KZZV.json
+  s_12f9c1f5d36da8::t_644b8988a3e127 1-88
+data/curated/reviewed/wisconsin/KAHH-KMDZ.json
+  s_12f9c1f5d36da8::t_689234c19a12ca 1-443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4f8ada423a82de545611d4eae3593683acc0ee01",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
