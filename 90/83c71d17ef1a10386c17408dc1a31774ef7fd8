@@ -1,0 +1,19 @@
+data/curated/reviewed/delaware.json
+  s_f03f6353c2d946::t_94cec41d6fe4f8 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9083c71d17ef1a10386c17408dc1a31774ef7fd8",
+  "prompts": {},
+  "sessions": {
+    "s_f03f6353c2d946": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8b7719ed-e31e-48d9-a674-07b32ea98423",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
