@@ -1,0 +1,256 @@
+{
+  "KBAM": {
+    "icao": "KBAM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Battle Mountain, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Lander County ownership, public use, and a 7,300 ft asphalt runway with no scheduled service. Battle Mountain is a town of about 3,500 on I-80, so a first commuter link has a plausible local market."
+  },
+  "KBTY": {
+    "icao": "KBTY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Beatty, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Nye County ownership, public use, and a 5,615 ft asphalt runway with no scheduled service. Beatty has about 1,000 residents, below the town-demand threshold used for starting fields."
+  },
+  "KBVU": {
+    "icao": "KBVU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "suburban",
+    "marketArea": "Boulder City, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Boulder City ownership, public use, and a 5,103 ft asphalt runway with no scheduled service. Boulder City sits about 25 miles southeast of Las Vegas and has its own town market of roughly 16,000."
+  },
+  "KCXP": {
+    "icao": "KCXP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Carson City, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Carson City Airport Authority ownership, public use, and a 6,101 ft asphalt runway with no scheduled service. Carson City is the state capital, about 30 miles from Reno-Tahoe."
+  },
+  "KDRA": {
+    "icao": "KDRA",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Mercury, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR codes Desert Rock (NV651) as private use only (PRP), so it is not open to the public. Listed here only to record the exclusion.",
+    "excludedReason": "Private-use only per FAA NASR (NV651, code PRP). Not open to the public."
+  },
+  "KEKO": {
+    "icao": "KEKO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Elko, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Elko ownership, public use, and a 7,454 ft asphalt runway, and it has scheduled air carrier service. Search results show nonstop service to Salt Lake City, though the operating carriers differ between aggregator sites."
+  },
+  "KELY": {
+    "icao": "KELY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Ely, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists White Pine County ownership, public use, and a 6,017 ft asphalt runway with no scheduled service. Ely is a town of about 4,000 in a remote part of eastern Nevada."
+  },
+  "KFLX": {
+    "icao": "KFLX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Fallon, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Fallon ownership, public use, and a 5,705 ft asphalt runway with no scheduled service. Fallon is a town of about 9,000 and a separate civil field from Naval Air Station Fallon."
+  },
+  "KGAB": {
+    "icao": "KGAB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Gabbs, Nevada",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Nye County ownership and public use, but both runways are dirt or unpaved, so there is no paved runway of 3,000 ft. Gabbs is a town of about 250 residents."
+  },
+  "KHND": {
+    "icao": "KHND",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "urban",
+    "marketArea": "Henderson, Nevada (Las Vegas metro)",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists public use with 6,501 ft and 5,001 ft asphalt runways and no scheduled service. It is a Las Vegas metro reliever, and metro demand is already served from Harry Reid, so it is not a starting-field candidate."
+  },
+  "KHTH": {
+    "icao": "KHTH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Hawthorne, Nevada",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Mineral County ownership, public use, and a 6,000 ft asphalt runway with no scheduled service. Hawthorne is a town of about 3,000 near the Fallon training area."
+  },
+  "KINS": {
+    "icao": "KINS",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "marketArea": "Indian Springs, Nevada",
+    "startingAirportEligible": false,
+    "notes": "Creech Air Force Base is an active USAF base. FAA NASR lists it as military ownership with a 9,002 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  }
+}
