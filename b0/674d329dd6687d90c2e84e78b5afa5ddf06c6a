@@ -1,0 +1,21 @@
+data/curated/reviewed/colorado/K00C-KCEZ.json
+  s_12f9c1f5d36da8::t_71efe80639e230 1-250
+data/curated/reviewed/south-dakota/KFSD-KYKN.json
+  s_12f9c1f5d36da8::t_8e8b8813dbb7e3 1-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b0674d329dd6687d90c2e84e78b5afa5ddf06c6a",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
