@@ -1,0 +1,19 @@
+data/curated/reviewed/illinois-1.json
+  s_2f986957dd7592::t_c2baf0797abe3e 1-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "598e355bac499b0206917212f7eb7ad549af0512",
+  "prompts": {},
+  "sessions": {
+    "s_2f986957dd7592": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a265fda2-816c-4b5e-a7cc-cabf2518f321",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
