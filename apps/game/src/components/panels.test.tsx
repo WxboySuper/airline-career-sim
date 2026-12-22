@@ -8,6 +8,7 @@ import {
 } from "@airline-career-sim/shared";
 
 import { createGameStore } from "../game/store";
+import { describeScore } from "./AirportFacts";
 import { ContextDrawer } from "./ContextDrawer";
 import { FinancePanel, ReportsPanel } from "./WorkspacePanels";
 
@@ -50,6 +51,9 @@ describe("contextual drawer and workspace rendering", () => {
     expect(markup).toContain("Mason City Municipal Airport");
     expect(markup).toContain("Open first route to MCW");
     expect(markup).toContain("Community Airport");
+    expect(markup).toContain("Passenger demand");
+    expect(markup).toContain('aria-label="Local"');
+    expect(markup).not.toContain("Sample/stub");
     expect(markup).toContain("No airline route serves this airport yet.");
   });
 
@@ -149,5 +153,18 @@ describe("contextual drawer and workspace rendering", () => {
     expect(emptyFinance).toContain("No transactions recorded yet");
     const emptyReports = renderToStaticMarkup(<ReportsPanel save={save} store={store} />);
     expect(emptyReports).toContain("No operations reports stored yet");
+  });
+});
+
+describe("airport score words", () => {
+  it("reads a score as the third of the scale it falls in", () => {
+    expect([0, 33, 34, 66, 67, 100].map((score) => describeScore(score))).toEqual([
+      "Low",
+      "Low",
+      "Medium",
+      "Medium",
+      "High",
+      "High"
+    ]);
   });
 });
