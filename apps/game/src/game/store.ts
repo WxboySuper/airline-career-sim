@@ -1,4 +1,8 @@
-import { pauseSimulation, type CatchUpReport } from "@airline-career-sim/game-core";
+import {
+  pauseSimulation,
+  type CatchUpReport,
+  type RegionalPartnerDecision
+} from "@airline-career-sim/game-core";
 import type {
   AircraftInstanceId,
   AirportId,
@@ -16,8 +20,10 @@ import {
   buildFirstSchedule as buildFirstScheduleAction,
   claimObjective as claimObjectiveAction,
   createCareerSave,
+  decideRegionalPartnerOffer as decideRegionalPartnerOfferAction,
   markInboxMessageRead as markInboxMessageReadAction,
   openFirstRoute as openFirstRouteAction,
+  openRegionalPartnerReview as openRegionalPartnerReviewAction,
   pauseGame,
   resumeGame,
   reviewFinance as reviewFinanceAction,
@@ -32,7 +38,8 @@ import { getPendingClaimObjective } from "./selectors";
 export type GameScreen = "start" | "game";
 
 /** Active workspace over the map shell. */
-export type WorkspaceMode = "map" | "schedule" | "fleet" | "finance" | "reports" | "inbox";
+export type WorkspaceMode =
+  "map" | "schedule" | "fleet" | "finance" | "reports" | "inbox" | "partner";
 
 /** Entity shown in the contextual right drawer. */
 export type DrawerSelection =
@@ -85,6 +92,8 @@ export interface GameStore {
   ): Promise<boolean>;
   reviewReport(reportId: string): Promise<boolean>;
   markInboxMessageRead(messageId: InboxMessageId): Promise<boolean>;
+  openRegionalPartnerReview(): Promise<boolean>;
+  decideRegionalPartnerOffer(decision: RegionalPartnerDecision): Promise<boolean>;
   claimObjective(objectiveId?: ObjectiveId): Promise<boolean>;
   retrySave(): Promise<boolean>;
   clearError(): void;
@@ -449,6 +458,16 @@ export function createGameStore(options: GameStoreOptions): GameStore {
     async markInboxMessageRead(messageId) {
       if (!state.save) return false;
       return commitActionResult(markInboxMessageReadAction(state.save, messageId));
+    },
+
+    async openRegionalPartnerReview() {
+      if (!state.save) return false;
+      return commitActionResult(openRegionalPartnerReviewAction(state.save));
+    },
+
+    async decideRegionalPartnerOffer(decision) {
+      if (!state.save) return false;
+      return commitActionResult(decideRegionalPartnerOfferAction(state.save, decision));
     },
 
     async claimObjective(objectiveId) {

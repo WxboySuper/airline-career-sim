@@ -1,6 +1,7 @@
 import {
   isObjectiveRewardClaimed,
-  type ObjectiveRequirementType
+  type ObjectiveRequirementType,
+  type RegionalPartnerOfferPanelResult
 } from "@airline-career-sim/game-core";
 import type {
   CareerObjective,
@@ -243,6 +244,20 @@ export function getUpcomingDayProgress(save: SaveGame, nowIso: string): DayProgr
     remainingMs,
     fraction: Math.min(1, remainder / requiredMs)
   };
+}
+
+/**
+ * Decides whether the partner offer panel is relevant to the current save: readiness is met, the
+ * offer is open or reviewed, or a decision has already been recorded. Old saves, locked saves
+ * with unmet readiness, and failed offers stay hidden from the shell.
+ *
+ * @param result - Result of reading the partner offer panel from game-core.
+ * @returns True when the shell may show the partner offer command and panel.
+ */
+export function isRegionalPartnerOfferRelevant(result: RegionalPartnerOfferPanelResult): boolean {
+  if (!result.ok) return false;
+  const { canOpenReview, status, decision } = result.value;
+  return canOpenReview || status === "open" || status === "reviewed" || decision !== null;
 }
 
 /**

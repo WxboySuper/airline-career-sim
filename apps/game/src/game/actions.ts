@@ -1,4 +1,5 @@
 import {
+  acceptRegionalPartnerOffer,
   activateSchedule,
   addRouteToSave,
   addScheduleToSave,
@@ -8,8 +9,10 @@ import {
   createNewAirlineSave,
   createRoutePlan,
   createRoundTripSchedule,
+  declineRegionalPartnerOffer,
   getCatchUpEligibility,
   isObjectiveRewardClaimed,
+  makeRegionalPartnerTriggerAvailable,
   markDailyOperationsReportReviewed,
   markInboxMessageRead as markInboxMessageReadCore,
   pauseSimulation,
@@ -21,7 +24,10 @@ import {
   type CatchUpReport,
   type CatchUpStopReason,
   type DailyOperationsReport,
-  type GameplayResult
+  type GameplayResult,
+  type RegionalPartnerDecision,
+  type RegionalPartnerDecisionError,
+  type RegionalPartnerTriggerError
 } from "@airline-career-sim/game-core";
 import {
   DEFAULT_AIRLINE_LIVERY,
@@ -79,6 +85,42 @@ export type LiveTickResult =
       messages: string[];
     }
   | { ok: false; message: string };
+
+const PARTNER_TRIGGER_ERROR_MESSAGES: Record<RegionalPartnerTriggerError, string> = {
+  "partner-trigger-objective-missing":
+    "This save predates the Act 3 partner catalog, so the offer cannot be reviewed.",
+  "partner-trigger-progress-missing":
+    "The partner offer trigger has no progress record, so the review cannot open until the save is repaired.",
+  "partner-trigger-not-locked": "The partner offer review is not waiting to be opened.",
+  "partner-readiness-unmet":
+    "Meet every partner readiness requirement before opening the offer review."
+};
+
+/**
+ * Formats a structured partner decision refusal for display.
+ *
+ * @param error - Structured refusal from game-core.
+ * @returns Player-facing error sentence.
+ */
+function partnerDecisionErrorMessage(error: RegionalPartnerDecisionError): string {
+  if (error.code === "offer-already-decided") {
+    return error.decision === "accept"
+      ? "The partner offer was already accepted. The decision is final."
+      : "The partner offer was already declined. The decision is final.";
+  }
+  switch (error.code) {
+    case "catalog-missing":
+      return "This save predates the Act 3 partner catalog, so the offer cannot be decided.";
+    case "offer-progress-missing":
+      return "The partner offer trigger has no progress record, so the offer cannot be decided until the save is repaired.";
+    case "offer-closed":
+      return "The partner offer has closed and can no longer be decided.";
+    case "offer-not-open":
+      return "Open the offer review before accepting or declining.";
+    case "partner-contract-exists":
+      return "The partnership contract is already on this save, so the offer cannot be decided again.";
+  }
+}
 
 const CLAIM_ERROR_MESSAGES: Record<string, string> = {
   "objective-not-found": "Objective was not found in this save.",
@@ -371,6 +413,46 @@ export function claimObjective(save: SaveGame, objectiveId: ObjectiveId): GameAc
   }
   const objective = save.objectives.find((item) => item.id === objectiveId);
   return finalizeAction(claimed.value, `Reward claimed for ${objective?.title ?? objectiveId}.`);
+}
+
+/**
+ * Explicitly opens the Act 3 partner offer review by making the trigger objective available.
+ * Only the player calls this through the partner offer panel; nothing opens the review on its own.
+ *
+ * @param save - Current save state.
+ * @returns Updated save or a player-facing refusal message.
+ */
+export function openRegionalPartnerReview(save: SaveGame): GameActionResult {
+  const opened = makeRegionalPartnerTriggerAvailable(save);
+  if (!opened.ok) {
+    return { ok: false, message: PARTNER_TRIGGER_ERROR_MESSAGES[opened.error] };
+  }
+  return finalizeAction(opened.value.save, "Opened the Prairie Crest partnership offer review.");
+}
+
+/**
+ * Records the player's final accept or decline decision on the Act 3 partner offer through
+ * game-core. Accepting creates the active partner contract; declining creates none.
+ *
+ * @param save - Current save state.
+ * @param decision - Player's explicit accept or decline choice.
+ * @returns Updated save or a player-facing refusal message.
+ */
+export function decideRegionalPartnerOffer(
+  save: SaveGame,
+  decision: RegionalPartnerDecision
+): GameActionResult {
+  const result =
+    decision === "accept" ? acceptRegionalPartnerOffer(save) : declineRegionalPartnerOffer(save);
+  if (!result.ok) {
+    return { ok: false, message: partnerDecisionErrorMessage(result.error) };
+  }
+  return finalizeAction(
+    result.value,
+    decision === "accept"
+      ? "Accepted the Prairie Crest partnership offer. The first partner contract is active."
+      : "Declined the Prairie Crest partnership offer."
+  );
 }
 
 /**
