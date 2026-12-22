@@ -57,7 +57,9 @@ describe("Act 2 objective and unlock stubs", () => {
 
   it("credits every Act 2 unlock to the objective whose reward grants it", () => {
     for (const unlock of actTwoFeatureUnlocks) {
-      const source = actTwoObjectives.find((objective) => objective.id === unlock.sourceObjectiveId);
+      const source = actTwoObjectives.find(
+        (objective) => objective.id === unlock.sourceObjectiveId
+      );
 
       expect(source?.rewards.unlockIds).toContain(unlock.id);
     }
@@ -76,14 +78,10 @@ describe("Act 2 objective and unlock stubs", () => {
     for (const objective of actOneObjectives) {
       expect(objective.actId).toBe(ACT_ONE_ID);
       const successorIds = [objective.nextObjectiveId, ...objective.rewards.nextObjectiveIds];
-      expect(
-        successorIds.some((id) => id !== undefined && act2ObjectiveIds.has(id))
-      ).toBe(false);
+      expect(successorIds.some((id) => id !== undefined && act2ObjectiveIds.has(id))).toBe(false);
       expect(objective.rewards.unlockIds.some((id) => act2UnlockIds.has(id))).toBe(false);
     }
-    expect(actOneMetadata.startingFeatureUnlockIds.some((id) => act2UnlockIds.has(id))).toBe(
-      false
-    );
+    expect(actOneMetadata.startingFeatureUnlockIds.some((id) => act2UnlockIds.has(id))).toBe(false);
     expect(actOneFeatureUnlocks.every((unlock) => unlock.actId === ACT_ONE_ID)).toBe(true);
   });
 
