@@ -1,0 +1,19 @@
+data/curated/reviewed/kansas.json
+  s_dc0506aa88670d::t_1ebefe7a4636ea 1-839
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "96eb37a80800257d20a22debca3c3589abd8b554",
+  "prompts": {},
+  "sessions": {
+    "s_dc0506aa88670d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f3266296-0a1d-417a-b022-60490688b53a",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
