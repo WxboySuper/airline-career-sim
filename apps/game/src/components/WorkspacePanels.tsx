@@ -1,3 +1,4 @@
+import { isFeatureUnlocked } from "@airline-career-sim/game-core";
 import type { SaveGame } from "@airline-career-sim/shared";
 
 import {
@@ -14,6 +15,7 @@ import {
   getTransactionsNewestFirst
 } from "../game/selectors";
 import type { GameStore } from "../game/store";
+import { FEATURE_UNLOCK_IDS, LockedFeatureNotice } from "./LockedFeature";
 
 /** Props shared by workspace overlay panels. */
 export interface WorkspacePanelProps {
@@ -28,6 +30,19 @@ export interface WorkspacePanelProps {
  * @returns Finance ledger panel.
  */
 export function FinancePanel({ save }: WorkspacePanelProps) {
+  if (!isFeatureUnlocked(save, FEATURE_UNLOCK_IDS.finance)) {
+    return (
+      <section className="workspace-panel" aria-label="Finance ledger locked">
+        <div className="workspace-panel__header">
+          <div>
+            <p className="eyebrow">Finance workspace</p>
+            <h2>Cash &amp; Operating Ledger</h2>
+          </div>
+        </div>
+        <LockedFeatureNotice save={save} unlockId={FEATURE_UNLOCK_IDS.finance} />
+      </section>
+    );
+  }
   const summary = getFinanceSummary(save);
   const transactions = getTransactionsNewestFirst(save);
   const finance = save.financeState;
@@ -178,6 +193,19 @@ export function FinancePanel({ save }: WorkspacePanelProps) {
  * @returns Reports panel.
  */
 export function ReportsPanel({ save, store }: WorkspacePanelProps) {
+  if (!isFeatureUnlocked(save, FEATURE_UNLOCK_IDS.reports)) {
+    return (
+      <section className="workspace-panel" aria-label="Operations reports locked">
+        <div className="workspace-panel__header">
+          <div>
+            <p className="eyebrow">Operations workspace</p>
+            <h2>Daily Operations Reports</h2>
+          </div>
+        </div>
+        <LockedFeatureNotice save={save} unlockId={FEATURE_UNLOCK_IDS.reports} />
+      </section>
+    );
+  }
   const reports = getReportsNewestFirst(save);
   const aircraftRegistration = (aircraftId: string): string => {
     const aircraft = save.aircraft.find((candidate) => candidate.id === aircraftId);

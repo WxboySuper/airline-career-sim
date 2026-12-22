@@ -3,7 +3,8 @@ import { useState, type FormEvent } from "react";
 import {
   calculateAircraftEffectiveReliability,
   evaluateAircraftReadiness,
-  isAircraftMaintenanceBlocked
+  isAircraftMaintenanceBlocked,
+  isFeatureUnlocked
 } from "@airline-career-sim/game-core";
 import type { AircraftInstance, AircraftType, Route, SaveGame } from "@airline-career-sim/shared";
 
@@ -19,6 +20,7 @@ import type { DrawerSelection, GameStore } from "../game/store";
 import { CloseIcon } from "./Icons";
 import { resolveLivery } from "../identity/livery";
 import { AirportFacts } from "./AirportFacts";
+import { FEATURE_UNLOCK_IDS, LockedFeatureNotice } from "./LockedFeature";
 
 /** Props for the contextual right drawer. */
 export interface ContextDrawerProps {
@@ -413,6 +415,7 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
   const schedule = save.schedules.find((candidate) => candidate.id === aircraft.assignedScheduleId);
   const base = save.airports.find((candidate) => candidate.id === aircraft.assignedBase);
   const livery = resolveLivery(save.airline.livery);
+  const maintenanceUnlocked = isFeatureUnlocked(save, FEATURE_UNLOCK_IDS.maintenance);
 
   return (
     <div className="drawer-body">
@@ -432,22 +435,30 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
         </div>
       </div>
       <div className="badge-row">
-        <span
-          className={`tag${isAircraftMaintenanceBlocked(aircraft.maintenanceStatus) ? " tag--danger" : " tag--ok"}`}
-        >
-          {formatMaintenanceStatus(aircraft.maintenanceStatus)}
-        </span>
+        {maintenanceUnlocked ? (
+          <span
+            className={`tag${isAircraftMaintenanceBlocked(aircraft.maintenanceStatus) ? " tag--danger" : " tag--ok"}`}
+          >
+            {formatMaintenanceStatus(aircraft.maintenanceStatus)}
+          </span>
+        ) : null}
         <span className="tag">{aircraft.ownership.acquisitionType}</span>
       </div>
 
-      <ConditionBar aircraft={aircraft} />
+      {maintenanceUnlocked ? (
+        <>
+          <ConditionBar aircraft={aircraft} />
 
-      {aircraftType ? (
-        <ReadinessPanel aircraft={aircraft} aircraftType={aircraftType} />
+          {aircraftType ? (
+            <ReadinessPanel aircraft={aircraft} aircraftType={aircraftType} />
+          ) : (
+            <p className="empty-copy">
+              Aircraft type record is missing; readiness cannot be evaluated.
+            </p>
+          )}
+        </>
       ) : (
-        <p className="empty-copy">
-          Aircraft type record is missing; readiness cannot be evaluated.
-        </p>
+        <LockedFeatureNotice save={save} unlockId={FEATURE_UNLOCK_IDS.maintenance} />
       )}
 
       <DataGrid
@@ -462,8 +473,12 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
             label: "Cruise speed",
             value: aircraftType ? `${aircraftType.cruiseSpeedKtas} ktas` : "—"
           },
-          { label: "Condition", value: `${aircraft.condition} / 100` },
-          { label: "Cabin condition", value: `${aircraft.cabinCondition} / 100` },
+          ...(maintenanceUnlocked
+            ? [
+                { label: "Condition", value: `${aircraft.condition} / 100` },
+                { label: "Cabin condition", value: `${aircraft.cabinCondition} / 100` }
+              ]
+            : []),
           { label: "Age", value: `${aircraft.ageYears} years` },
           { label: "Flight hours", value: aircraft.flightHours.toFixed(1) },
           { label: "Cycles", value: String(aircraft.cycles) },
