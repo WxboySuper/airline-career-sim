@@ -1,0 +1,19 @@
+data/curated/reviewed/new-york/06N7-KLKP.json
+  s_36328329260f40::t_27358e7f7043f7 1-526
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d48a8ee0d4235f93fac9210da89cb954979deb3f",
+  "prompts": {},
+  "sessions": {
+    "s_36328329260f40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e0d3a67b-bf70-4bc8-a01b-7fd3c817fa25",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
