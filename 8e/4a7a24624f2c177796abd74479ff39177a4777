@@ -1,0 +1,21 @@
+data/curated/reviewed/alaska-1.json
+  s_e2a4659c255cc1::t_21a7f6e143f810 624
+  s_e2a4659c255cc1::t_d5f426334bc58f 151
+  s_e2a4659c255cc1::t_aa1b61d202123e 1-150,152-623,625
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e4a7a24624f2c177796abd74479ff39177a4777",
+  "prompts": {},
+  "sessions": {
+    "s_e2a4659c255cc1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47692faa-6ed5-4a0d-b013-c306dc6e506e",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
