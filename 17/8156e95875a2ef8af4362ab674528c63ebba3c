@@ -1,0 +1,23 @@
+packages/game-core/src/contracts/partnerEligibility.ts
+  s_59d6fe208fe649::t_72cd776f9cf148 1-496
+packages/game-core/src/index.ts
+  s_59d6fe208fe649::t_72cd776f9cf148 1010-1024
+packages/game-core/src/contracts/partnerEligibility.test.ts
+  s_59d6fe208fe649::t_c91fc6bb375099 1-504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "178156e95875a2ef8af4362ab674528c63ebba3c",
+  "prompts": {},
+  "sessions": {
+    "s_59d6fe208fe649": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d2073238-22ef-430d-ba0b-75c51ec8fdc8",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
