@@ -1,0 +1,213 @@
+{
+  "19AK": {
+    "icao": "19AK",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/19AK"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "isolated",
+    "marketArea": "Icy Bay, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav (FAA-derived) lists private use with permission required prior to landing, unattended, with a 3,430 ft gravel runway. Scheduled service ended in 2012 per Wikipedia.",
+    "excludedReason": "Private use only: AirNav/FAA record says permission required prior to landing."
+  },
+  "2AK6": {
+    "icao": "2AK6",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/2AK6"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "flat",
+    "remoteness": "isolated",
+    "marketArea": "Hogatza, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a privately owned turf/gravel strip (5,500 x 125 ft) owned by Taiga Mining, private use, permission required prior to landing.",
+    "excludedReason": "Private use only: privately owned mining strip, permission required prior to landing."
+  },
+  "AK13": {
+    "icao": "AK13",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/AK13"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Chena Hot Springs, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a privately owned gravel strip (3,000 x 60 ft) owned by the Resort at Chena Hot Springs, private use, and states the airport is not for commercial use.",
+    "excludedReason": "Private use only: resort-owned strip, AirNav states not for commercial use."
+  },
+  "AK33": {
+    "icao": "AK33",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/AK33"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "isolated",
+    "marketArea": "Herendeen Bay, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a privately owned gravel/turf strip (1,090 and 970 ft) with private use, permission required prior to landing.",
+    "excludedReason": "Private use only: privately owned short gravel strip, permission required prior to landing."
+  },
+  "AK49": {
+    "icao": "AK49",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/AK49"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "mixed",
+    "remoteness": "remote",
+    "marketArea": "Taylor, Alaska (near Nome)",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a privately owned gravel strip (2,200 x 45 ft) for mine use only, with landing by prior permission only.",
+    "excludedReason": "Private use only: mine-use gravel strip, landing by prior permission only."
+  },
+  "AK75": {
+    "icao": "AK75",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/AK75"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "marketArea": "Candle, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a privately owned gravel strip (3,880 x 90 ft), private use, permission required prior to landing, with a fuel farm on the field.",
+    "excludedReason": "Private use only: privately owned gravel strip, permission required prior to landing."
+  },
+  "AK97": {
+    "icao": "AK97",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/AK97"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Boswell Bay, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav gives Forest Service ownership of a gravel strip (2,612 x 100 ft) but lists it as private use, permission required prior to landing, so the public-ownership label does not make it public use.",
+    "excludedReason": "Private use only: AirNav says permission required prior to landing despite public ownership."
+  },
+  "PAAK": {
+    "icao": "PAAK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAAK",
+      "https://en.wikipedia.org/wiki/Atka_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "isolated",
+    "marketArea": "Atka, Alaska (Aleutian Islands)",
+    "startingAirportEligible": false,
+    "notes": "AirNav shows a publicly owned 4,500 x 100 ft grooved asphalt runway, open to the public with NOTAM-D. Wikipedia says scheduled passenger service is subsidized by Essential Air Service, and the town has about 53 residents, too little demand for a starter."
+  },
+  "PAAL": {
+    "icao": "PAAL",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAAL",
+      "https://en.wikipedia.org/wiki/Port_Moller_Airport"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "marketArea": "Port Moller, Alaska",
+    "startingAirportEligible": false,
+    "notes": "AirNav lists a BLM-owned gravel strip (3,500 x 100 ft) as private use, permission required prior to landing. Wikipedia says it was once a USAF station, which is not current use.",
+    "excludedReason": "Private use only: AirNav/FAA record says permission required prior to landing."
+  },
+  "PAAQ": {
+    "icao": "PAAQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/PAAQ",
+      "https://en.wikipedia.org/wiki/Palmer_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Palmer / Mat-Su Valley, Alaska",
+    "startingAirportEligible": true,
+    "notes": "AirNav lists a city-owned, open-to-public field with a 6,006 x 100 ft asphalt runway, a 3,616 ft asphalt crosswind runway, 100LL and Jet-A fuel, and FBO services. No scheduled airline service appears in the sources read, and the town has about 5,900 residents."
+  }
+}
