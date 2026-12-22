@@ -1,6 +1,8 @@
 import { reviewedSaveAirports } from "./reviewedAirportCatalog";
+import { validateAircraftCatalog } from "./aircraftCatalog";
 
 export * from "./actOneContent";
+export * from "./aircraftCatalog";
 export * from "./callsigns";
 export * from "./mapStarterData";
 export * from "./airportPipeline";
@@ -512,6 +514,12 @@ export const starterAircraftTypeIds = [
 
 export const sampleManufacturers = aircraftManufacturers;
 export const sampleAircraftTypes = aircraftTypes;
+
+/** Consistency diagnostics for the shipped manufacturer and aircraft type catalogs. */
+export const aircraftCatalogDiagnostics = validateAircraftCatalog(
+  aircraftManufacturers,
+  aircraftTypes
+);
 
 export const sampleAircraft = [
   {
