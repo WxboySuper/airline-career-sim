@@ -1,5 +1,5 @@
 // Opens review pull requests of 15 to 25 airports from whatever research has finished.
-//   node scripts/airport-curation/publish.mjs [--dry-run] [--flush]
+//   node scripts/airport-curation/publish.mjs [--dry-run] [--flush] [--max=N]
 // Reads results from origin/data/airport-curation. Batches that fail the checker are skipped and
 // reported. Airports already published are remembered in ~/.airline-career-sim/published-airports.json.
 import { execFileSync } from "node:child_process";
@@ -47,7 +47,9 @@ for (const name of readdirSync("data/curated/batches")) {
 }
 if (skipped.length > 0) console.log(`Skipped, fails the checker: ${skipped.join(", ")}`);
 
-const plans = planPullRequests(airports, { flush });
+const maxFlag = flags.find((f) => f.startsWith("--max="));
+const maxPrs = maxFlag ? Number(maxFlag.slice(6)) : Infinity;
+const plans = planPullRequests(airports, { flush }).slice(0, maxPrs);
 console.log(`${airports.length} finished airports waiting, ${plans.length} pull requests to open`);
 
 for (const plan of plans) {
