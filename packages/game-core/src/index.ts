@@ -89,8 +89,14 @@ import { isAircraftMaintenanceBlocked } from "./simulation/aircraftReadiness";
 
 export {
   applyObjectiveUnlocks,
+  getMissingFeatureUnlocks,
   isContentVisible,
   isFeatureUnlocked
+} from "./progression/unlocks.js";
+export type {
+  UnlockApplicationFailure,
+  UnlockApplicationResult,
+  UnlockApplicationSuccess
 } from "./progression/unlocks.js";
 export {
   COMMUTER_CERTIFICATION_APPLIED_FLAG,

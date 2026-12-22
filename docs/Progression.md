@@ -184,3 +184,14 @@ Examples of early feature unlocks:
 - Business/finance view
 - Maintenance view
 - Certification path
+
+### Unlock Rules (game-core)
+
+- An objective's `rewards.unlockIds` are granted only when the player claims a completed objective's reward. Completion alone does not grant them.
+- Granting is idempotent. Re-applying an unlock keeps its original `unlockedAt` stamp and leaves the save unchanged.
+- Content gated by `relatedFeatureUnlockIds` or a required unlock is visible only when the airline holds every required unlock. Content with no requirements is always visible.
+- A reward that names an unlock missing from the save's catalog is rejected without changing the save. The failure lists every unknown unlock ID.
+- Missing unlocks can be listed for UI messages with `getMissingFeatureUnlocks`, so a hidden feature can say what it needs.
+- Saves created before an unlock existed keep the unlocks they already hold. Granting a reward only adds to that set.
+
+Not yet represented: airport and aircraft-category unlock state. These need schema work and belong to a follow-up issue.
