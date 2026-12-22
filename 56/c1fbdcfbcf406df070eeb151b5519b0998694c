@@ -1,0 +1,19 @@
+data/curated/reviewed/alabama.json
+  s_cef2b52591b06c::t_406942943c9db0 1-492
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "56c1fbdcfbcf406df070eeb151b5519b0998694c",
+  "prompts": {},
+  "sessions": {
+    "s_cef2b52591b06c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "25bad1d9-1a2e-4a95-9570-1397f4ce93d5",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
