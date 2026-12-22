@@ -1,0 +1,19 @@
+data/curated/reviewed/iowa-1.json
+  s_88044ccfade223::t_7889b43dfd474f 1-485
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "682e209323ba2f0cc83265858b4a99ba48ccf4fa",
+  "prompts": {},
+  "sessions": {
+    "s_88044ccfade223": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "198ff577-ac33-44fe-bfa6-7db41c9e73e1",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
