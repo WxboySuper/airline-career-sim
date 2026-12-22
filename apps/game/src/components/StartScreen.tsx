@@ -3,12 +3,14 @@ import { useState, type CSSProperties, type FormEvent } from "react";
 import {
   aircraftTypes,
   difficultyPresets,
+  pickAirlineName,
   sampleSimulationPaces,
   starterAirports
 } from "@airline-career-sim/game-data";
 import {
   aircraftTypeIdSchema,
   aircraftTypeSchema,
+  routeIdSchema,
   simulationPaceSchema,
   type AircraftType,
   type AircraftTypeId,
@@ -19,12 +21,14 @@ import {
   type TailEmblemId
 } from "@airline-career-sim/shared";
 
-import { AircraftArt } from "../art/AircraftArt";
 import { TailEmblem } from "../art/TailEmblem";
-import { deriveAirlineCode } from "../game/actions";
 import { formatDate, formatMoney } from "../game/format";
 import type { GameStore, GameStoreState } from "../game/store";
 import { LIVERY_COLOR_PRESETS, TAIL_EMBLEM_PRESETS, resolveLivery } from "../identity/livery";
+import { OpsMap } from "../map/OpsMap";
+import type { MapAirport, MapRoute } from "../map/types";
+import { desktopQuit } from "../platform/desktop";
+import { UpdateNotice } from "./UpdateNotice";
 
 /** Props for the start screen. */
 export interface StartScreenProps {
@@ -61,8 +65,28 @@ const DEFAULT_AIRPORT_ID = findDefaultAirportId();
 const DEFAULT_AIRCRAFT_TYPE_ID = findDefaultAircraftId();
 const DEFAULT_PACE_ID = findDefaultPaceId();
 
+const STEPS = [
+  "Name your airline",
+  "Where do you start?",
+  "Pick your first aircraft",
+  "Paint it",
+  "Set the rules"
+] as const;
+const LAST_STEP = STEPS.length - 1;
+const BASE_STEP = 1;
+
+const BACKDROP_AIRPORTS: MapAirport[] = STARTER_AIRPORTS.map((airport) => ({
+  ...airport,
+  unlocked: true
+}));
+const BACKDROP_ROUTES: MapRoute[] = STARTER_AIRPORTS.slice(1).map((airport) => ({
+  id: routeIdSchema.parse(`route:backdrop-${airport.icao.toLowerCase()}`),
+  originAirportId: DEFAULT_AIRPORT_ID,
+  destinationAirportId: airport.id
+}));
+
 /**
- * Start screen with new-career setup, livery selection, and the saved-career list.
+ * Title screen over the live map: a short menu, a load list, and founding one question per screen.
  *
  * @param props - Store API and current snapshot.
  * @returns Full-screen start screen.
@@ -70,6 +94,7 @@ const DEFAULT_PACE_ID = findDefaultPaceId();
 export function StartScreen({ store, state }: StartScreenProps) {
   const [airlineName, setAirlineName] = useState("");
   const [founderName, setFounderName] = useState("");
+  const [callsign, setCallsign] = useState("");
   const [starterAirportId, setStarterAirportId] = useState<AirportId>(DEFAULT_AIRPORT_ID);
   const [starterAircraftTypeId, setStarterAircraftTypeId] =
     useState<AircraftTypeId>(DEFAULT_AIRCRAFT_TYPE_ID);
@@ -79,12 +104,16 @@ export function StartScreen({ store, state }: StartScreenProps) {
   const [tailEmblemId, setTailEmblemId] = useState<TailEmblemId>("north-star");
   const [creating, setCreating] = useState(false);
   const [continuingId, setContinuingId] = useState<string | null>(null);
+  const [view, setView] = useState<"title" | "load" | "found">("title");
+  const [step, setStep] = useState(0);
+  const [updating, setUpdating] = useState(false);
+  const named = airlineName.trim() !== "" && founderName.trim() !== "";
 
   const livery = { colorId: liveryColorId, emblemId: tailEmblemId };
   const resolvedLivery = resolveLivery(livery);
-  const previewAircraft =
-    STARTER_AIRCRAFT_OPTIONS.find((option) => option.id === starterAircraftTypeId) ??
-    STARTER_AIRCRAFT_OPTIONS[0];
+  const savesByRecent = [...state.saves].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+  const latestSave = savesByRecent[0];
+  const quit = desktopQuit();
   const screenStyle = {
     "--airline": resolvedLivery.color,
     "--airline-ink": resolvedLivery.ink
@@ -92,11 +121,16 @@ export function StartScreen({ store, state }: StartScreenProps) {
 
   const handleCreate = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (step < LAST_STEP) {
+      if (named) setStep(step + 1);
+      return;
+    }
     setCreating(true);
     try {
       await store.createCareer({
         airlineName,
         founderName,
+        callsign,
         starterAirportId,
         starterAircraftTypeId,
         simulationPaceId,
@@ -117,23 +151,102 @@ export function StartScreen({ store, state }: StartScreenProps) {
     }
   };
 
+  const scrim =
+    view !== "found" ? "" : step === BASE_STEP ? " title-scrim--base" : " title-scrim--step";
+
   return (
     <main className="start-screen" style={screenStyle}>
-      <header className="start-screen__header">
-        <span
-          className="start-screen__mark"
-          style={{ backgroundColor: resolvedLivery.color, color: resolvedLivery.ink }}
+      <div className="title-map" aria-hidden="true" inert>
+        <OpsMap
+          airports={BACKDROP_AIRPORTS}
+          routes={BACKDROP_ROUTES}
+          homeAirportId={starterAirportId}
+          selectedAirportId={starterAirportId}
+          livery={livery}
+        />
+      </div>
+      <div className={`title-scrim${scrim}`} />
+      <div className="title-screen">
+        {view === "title" ? <h1>Airline Career Simulator</h1> : null}
+
+        <nav className="title-menu" aria-label="Main menu" hidden={view !== "title"}>
+          {latestSave ? (
+            <button
+              type="button"
+              onClick={() => void handleContinue(latestSave.id)}
+              disabled={updating || continuingId !== null}
+            >
+              Continue
+            </button>
+          ) : null}
+          <button type="button" onClick={() => setView("found")} disabled={updating}>
+            New Career
+          </button>
+          {latestSave ? (
+            <button type="button" onClick={() => setView("load")} disabled={updating}>
+              Load game
+            </button>
+          ) : null}
+          {quit ? (
+            <button type="button" onClick={quit} disabled={updating}>
+              Quit
+            </button>
+          ) : null}
+        </nav>
+        {latestSave && view === "title" ? (
+          <p className="title-save">
+            {latestSave.name} · last played {formatDate(latestSave.updatedAt)}
+          </p>
+        ) : null}
+
+        <UpdateNotice
+          hidden={view !== "title"}
+          disabled={continuingId !== null}
+          onInstalling={setUpdating}
+        />
+
+        <section hidden={view !== "load"} aria-labelledby="continue-career-heading">
+          <h2 id="continue-career-heading">Continue Career</h2>
+          <div className="load-list">
+            {savesByRecent.map((save) => (
+              <button
+                key={save.id}
+                type="button"
+                onClick={() => void handleContinue(save.id)}
+                disabled={continuingId !== null}
+              >
+                <span>{save.name}</span>
+                <small>last played {formatDate(save.updatedAt)}</small>
+              </button>
+            ))}
+          </div>
+          <button type="button" className="secondary-button" onClick={() => setView("title")}>
+            Back
+          </button>
+        </section>
+
+        <form
+          className="career-form"
+          hidden={view !== "found"}
+          onSubmit={(event) => void handleCreate(event)}
         >
-          <TailEmblem emblemId={resolvedLivery.emblemId} size={26} />
-        </span>
-        <div>
-          <h1>Airline Career Simulator</h1>
-        </div>
-      </header>
-      <div className="start-layout">
-        <section className="start-panel" aria-labelledby="new-career-heading">
-          <h2 id="new-career-heading">New Career</h2>
-          <form className="career-form" onSubmit={(event) => void handleCreate(event)}>
+          <p className="step-count">
+            {step + 1} of {STEPS.length}
+          </p>
+          <h2>{STEPS[step]}</h2>
+
+          <div className="step" hidden={step !== 0}>
+            <button
+              type="button"
+              className="secondary-button generate-button"
+              onClick={() => {
+                const suggestion = pickAirlineName(callsign);
+                setAirlineName(suggestion.airlineName);
+                setCallsign(suggestion.callsign.toUpperCase());
+              }}
+            >
+              Auto-generate name and call sign
+            </button>
             <div className="form-grid">
               <label className="field">
                 <span className="field__label">Airline name</span>
@@ -157,32 +270,59 @@ export function StartScreen({ store, state }: StartScreenProps) {
                   required
                 />
               </label>
+              <div className="field callsign-field">
+                <label className="field__label" htmlFor="callsign">
+                  Call sign
+                </label>
+                <input
+                  id="callsign"
+                  className="field__input"
+                  name="callsign"
+                  value={callsign}
+                  onChange={(event) => setCallsign(event.target.value)}
+                  maxLength={24}
+                />
+                <span className="field__hint">
+                  What controllers call your flights. Blank uses your airline name.
+                </span>
+              </div>
             </div>
+          </div>
 
-            <label className="field">
-              <span className="field__label">Home airport</span>
-              <select
-                className="field__input"
-                name="starterAirportId"
-                value={starterAirportId}
-                onChange={(event) => setStarterAirportId(event.target.value as AirportId)}
-              >
-                {STARTER_AIRPORTS.map((airport) => (
-                  <option key={airport.id} value={airport.id}>
-                    {airport.icao}, {airport.name} ({airport.city}, {airport.state})
-                  </option>
-                ))}
-              </select>
-            </label>
+          <fieldset className="option-group step" hidden={step !== 1}>
+            <legend className="sr-only">Home airport</legend>
+            <div className="option-stack">
+              {STARTER_AIRPORTS.map((airport) => (
+                <label
+                  key={airport.id}
+                  className={`choice-row${starterAirportId === airport.id ? " choice-row--selected" : ""}`}
+                >
+                  <input
+                    type="radio"
+                    name="starterAirportId"
+                    value={airport.id}
+                    checked={starterAirportId === airport.id}
+                    onChange={() => setStarterAirportId(airport.id)}
+                  />
+                  <span className="choice-row__body">
+                    <span className="choice-row__title">
+                      {airport.icao} · {airport.city}, {airport.state}
+                    </span>
+                    <span className="choice-row__specs">{airport.name}</span>
+                  </span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
 
+          <div className="step" hidden={step !== 2}>
             <fieldset className="option-group">
-              <legend className="field__label">Starter aircraft</legend>
+              <legend className="sr-only">Starter aircraft</legend>
               <div className="option-stack">
                 {STARTER_AIRCRAFT_OPTIONS.map((aircraftType) => (
                   <AircraftChoice
                     key={aircraftType.id}
                     aircraftType={aircraftType}
-                    livery={livery}
                     checked={starterAircraftTypeId === aircraftType.id}
                     onSelect={() =>
                       setStarterAircraftTypeId(aircraftTypeIdSchema.parse(aircraftType.id))
@@ -191,7 +331,19 @@ export function StartScreen({ store, state }: StartScreenProps) {
                 ))}
               </div>
             </fieldset>
+          </div>
 
+          <div className="step" hidden={step !== 3}>
+            <div className="tail-badge">
+              <span
+                className="tail-badge__mark"
+                role="img"
+                aria-label={`${resolvedLivery.colorName} livery with the ${resolvedLivery.emblemName} tail mark`}
+              >
+                <TailEmblem emblemId={tailEmblemId} size={72} />
+              </span>
+              <span>{airlineName}</span>
+            </div>
             <div className="identity-grid">
               <fieldset className="option-group">
                 <legend className="field__label">Livery color</legend>
@@ -245,7 +397,9 @@ export function StartScreen({ store, state }: StartScreenProps) {
                 </div>
               </fieldset>
             </div>
+          </div>
 
+          <div className="step" hidden={step !== 4}>
             <div className="form-grid">
               <label className="field">
                 <span className="field__label">Simulation pace</span>
@@ -281,72 +435,21 @@ export function StartScreen({ store, state }: StartScreenProps) {
                 </select>
               </label>
             </div>
+          </div>
 
-            <button className="primary-button" type="submit" disabled={creating}>
-              {creating ? "Founding airline…" : "Found the Airline"}
-            </button>
-          </form>
-        </section>
-
-        <aside className="start-side">
-          <section className="start-preview" aria-label="Airline identity preview">
-            <div
-              className="start-preview__brand"
-              style={{ backgroundColor: resolvedLivery.color, color: resolvedLivery.ink }}
+          <footer className="step-foot">
+            <button
+              type="button"
+              className="secondary-button"
+              onClick={() => (step === 0 ? setView("title") : setStep(step - 1))}
             >
-              <TailEmblem emblemId={resolvedLivery.emblemId} size={28} />
-              <div className="start-preview__brand-copy">
-                <span className="start-preview__code">
-                  {deriveAirlineCode(airlineName || "Your airline")}
-                </span>
-                <span className="start-preview__name">{airlineName.trim() || "Your airline"}</span>
-              </div>
-            </div>
-            <div className="start-preview__art">
-              {previewAircraft ? (
-                <AircraftArt
-                  aircraftTypeId={previewAircraft.id}
-                  variant="side"
-                  livery={livery}
-                  className="start-preview__aircraft"
-                  title={`${previewAircraft.name} side profile`}
-                />
-              ) : null}
-            </div>
-            <p className="start-preview__caption">
-              {previewAircraft?.name ?? "Starter aircraft"} · {resolvedLivery.colorName} livery ·{" "}
-              {resolvedLivery.emblemName} tail mark
-            </p>
-          </section>
-
-          <section className="saves-panel" aria-labelledby="continue-career-heading">
-            <h2 id="continue-career-heading">Continue Career</h2>
-            {state.saves.length === 0 ? (
-              <p className="empty-copy">No saved careers.</p>
-            ) : (
-              <ul className="saves-list">
-                {state.saves.map((save) => (
-                  <li key={save.id} className="saves-list__item">
-                    <div>
-                      <p className="saves-list__name">{save.name}</p>
-                      <p className="saves-list__meta">
-                        Founded {formatDate(save.createdAt)} · Revision {save.revision}
-                      </p>
-                    </div>
-                    <button
-                      className="secondary-button"
-                      type="button"
-                      onClick={() => void handleContinue(save.id)}
-                      disabled={continuingId !== null}
-                    >
-                      {continuingId === save.id ? "Loading…" : "Continue"}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </section>
-        </aside>
+              Back
+            </button>
+            <button className="primary-button" type="submit" disabled={creating || !named}>
+              {step < LAST_STEP ? "Next" : creating ? "Founding airline…" : "Found the Airline"}
+            </button>
+          </footer>
+        </form>
       </div>
     </main>
   );
@@ -354,7 +457,6 @@ export function StartScreen({ store, state }: StartScreenProps) {
 
 interface AircraftChoiceProps {
   aircraftType: AircraftType;
-  livery: { colorId: LiveryColorId; emblemId: TailEmblemId };
   checked: boolean;
   onSelect: () => void;
 }
@@ -362,10 +464,10 @@ interface AircraftChoiceProps {
 /**
  * Selectable starter aircraft summary inside the new-career form.
  *
- * @param props - Aircraft type, current livery, and selection state.
- * @returns Radio-style aircraft option with tinted side profile art.
+ * @param props - Aircraft type and selection state.
+ * @returns Radio-style aircraft option.
  */
-function AircraftChoice({ aircraftType, livery, checked, onSelect }: AircraftChoiceProps) {
+function AircraftChoice({ aircraftType, checked, onSelect }: AircraftChoiceProps) {
   return (
     <label className={`choice-row${checked ? " choice-row--selected" : ""}`}>
       <input
@@ -375,14 +477,6 @@ function AircraftChoice({ aircraftType, livery, checked, onSelect }: AircraftCho
         checked={checked}
         onChange={onSelect}
       />
-      <span className="choice-row__art" aria-hidden="true">
-        <AircraftArt
-          aircraftTypeId={aircraftType.id}
-          variant="side"
-          livery={livery}
-          className="choice-row__aircraft"
-        />
-      </span>
       <span className="choice-row__body">
         <span className="choice-row__title">{aircraftType.name}</span>
         <span className="choice-row__specs">

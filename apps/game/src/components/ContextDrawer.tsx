@@ -7,19 +7,18 @@ import {
 } from "@airline-career-sim/game-core";
 import type { AircraftInstance, AircraftType, Route, SaveGame } from "@airline-career-sim/shared";
 
-import { AircraftArt } from "../art/AircraftArt";
 import { TailEmblem } from "../art/TailEmblem";
 import {
   formatAirportClass,
   formatDate,
   formatMaintenanceStatus,
   formatMoney,
-  formatPercent,
-  formatRunwayClass
+  formatPercent
 } from "../game/format";
 import type { DrawerSelection, GameStore } from "../game/store";
 import { CloseIcon } from "./Icons";
 import { resolveLivery } from "../identity/livery";
+import { AirportFacts } from "./AirportFacts";
 
 /** Props for the contextual right drawer. */
 export interface ContextDrawerProps {
@@ -153,7 +152,7 @@ function AirportDetails({ save, airportId, store }: AirportDetailsProps) {
           <h2>{airport.name}</h2>
           <p className="drawer-subtitle">
             {airport.city}, {airport.state ? `${airport.state}, ` : ""}
-            {airport.country}
+            {airport.country} · {airport.icao}
           </p>
         </div>
       </div>
@@ -183,27 +182,7 @@ function AirportDetails({ save, airportId, store }: AirportDetailsProps) {
         </div>
       ) : null}
 
-      <DataGrid
-        rows={[
-          { label: "ICAO", value: airport.icao },
-          { label: "IATA", value: airport.iata || "—" },
-          { label: "Airport class", value: formatAirportClass(airport.airportClass) },
-          { label: "Runway class", value: formatRunwayClass(airport.runwayClass) },
-          { label: "Local demand", value: `${airport.localDemandRating} / 100` },
-          { label: "Business demand", value: `${airport.businessDemandRating} / 100` },
-          { label: "Leisure demand", value: `${airport.leisureDemandRating} / 100` },
-          { label: "Hub potential", value: `${airport.hubPotential} / 100` },
-          { label: "Gate capacity", value: String(airport.gateCapacity) },
-          { label: "Slot pressure", value: `${airport.slotPressure} / 100` },
-          { label: "Fee level", value: `${airport.feeLevel} / 100` },
-          { label: "Commercial viability", value: `${airport.commercialViability} / 100` },
-          { label: "Partner presence", value: `${airport.partnerPresence} / 100` },
-          { label: "Competitor presence", value: `${airport.competitorPresence} / 100` },
-          { label: "Region", value: `${airport.region} · ${airport.marketGroup}` }
-        ]}
-      />
-
-      {airport.notes ? <p className="drawer-note">{airport.notes}</p> : null}
+      <AirportFacts airport={airport} />
 
       <section className="drawer-section" aria-label="Routes serving this airport">
         <h3>Serving routes</h3>
@@ -437,22 +416,13 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
 
   return (
     <div className="drawer-body">
-      <div className="aircraft-portrait">
+      <div className="drawer-title-row">
         <span
           className="aircraft-portrait__mark"
           style={{ backgroundColor: livery.color, color: livery.ink }}
         >
           <TailEmblem emblemId={livery.emblemId} size={20} />
         </span>
-        <AircraftArt
-          aircraftTypeId={aircraft.aircraftTypeId}
-          variant="side"
-          livery={save.airline.livery}
-          className="aircraft-portrait__art"
-          title={`${save.airline.name} ${aircraftType?.name ?? "aircraft"} side profile`}
-        />
-      </div>
-      <div className="drawer-title-row">
         <span className="drawer-code">{aircraft.registration}</span>
         <div>
           <h2>{aircraftType?.name ?? aircraft.aircraftTypeId}</h2>

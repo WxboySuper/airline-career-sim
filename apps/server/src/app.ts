@@ -1,4 +1,4 @@
-import Fastify from "fastify";
+import Fastify, { type FastifyInstance } from "fastify";
 import { z } from "zod";
 
 import {
@@ -6,6 +6,7 @@ import {
   type CreateNewAirlineSaveOptions
 } from "@airline-career-sim/game-core";
 import {
+  createInMemorySaveRepository,
   productName,
   saveGameSchema,
   saveIdSchema,
@@ -13,7 +14,28 @@ import {
   type SaveRepository
 } from "@airline-career-sim/shared";
 
-import { createInMemorySaveRepository } from "@airline-career-sim/shared";
+const LOOPBACK_HOSTS = new Set(["127.0.0.1", "::1", "localhost"]);
+
+/**
+ * Configuration options for creating the Fastify server instance.
+ */
+export interface CreateServerOptions {
+  /**
+   * Explicitly enables unauthenticated `/dev/saves` CRUD routes outside production.
+   * Defaults to `false`.
+   */
+  enableDevRoutes?: boolean;
+}
+
+/**
+ * Checks whether a host string refers to a local loopback interface.
+ *
+ * @param host - Hostname or IP address to validate.
+ * @returns `true` when `host` is `127.0.0.1`, `::1`, or `localhost`.
+ */
+export function isLoopbackHost(host: string): boolean {
+  return LOOPBACK_HOSTS.has(host.trim().toLowerCase());
+}
 
 const saveIdParamsSchema = z.object({ saveId: saveIdSchema });
 
@@ -48,7 +70,7 @@ const createSaveRequestSchema = z.object({
  */
 const toSaveCreationErrorBody = (error: unknown) => {
   if (error instanceof z.ZodError) {
-    return { ok: false as const, errors: error.flatten() };
+    return { ok: false as const, errors: z.flattenError(error) };
   }
   if (error instanceof Error) {
     return { ok: false as const, error: error.message };
@@ -57,27 +79,18 @@ const toSaveCreationErrorBody = (error: unknown) => {
 };
 
 /**
- * Creates and configures the Fastify server instance.
+ * Registers unauthenticated `/dev/saves` CRUD endpoints for local development.
  *
+ * @param server - Fastify instance receiving the routes.
  * @param repository - Development save repository implementation.
- * @returns The configured Fastify server instance.
  */
-export function createServer(repository: SaveRepository = createInMemorySaveRepository()) {
-  const server = Fastify({
-    logger: true
-  });
-
-  server.get<{ Reply: HealthResponse }>("/health", () => ({
-    ok: true,
-    service: productName
-  }));
-
+function registerDevSaveRoutes(server: FastifyInstance, repository: SaveRepository) {
   server.post("/dev/saves", async (request, reply) => {
     const parsed = createSaveRequestSchema.safeParse(request.body);
     if (!parsed.success) {
       return reply.code(400).send({
         ok: false,
-        errors: parsed.error.flatten()
+        errors: z.flattenError(parsed.error)
       });
     }
 
@@ -124,7 +137,7 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
     if (!parsedSave.success) {
       return reply.code(400).send({
         ok: false,
-        errors: parsedSave.error.flatten()
+        errors: z.flattenError(parsedSave.error)
       });
     }
 
@@ -156,6 +169,31 @@ export function createServer(repository: SaveRepository = createInMemorySaveRepo
 
     return { ok: true };
   });
+}
+
+/**
+ * Creates and configures the Fastify server instance.
+ *
+ * @param repository - Development save repository implementation.
+ * @param options - Optional server configuration flags.
+ * @returns The configured Fastify server instance.
+ */
+export function createServer(
+  repository: SaveRepository = createInMemorySaveRepository(),
+  options: CreateServerOptions = {}
+) {
+  const server = Fastify({
+    logger: true
+  });
+
+  server.get<{ Reply: HealthResponse }>("/health", () => ({
+    ok: true,
+    service: productName
+  }));
+
+  if (options.enableDevRoutes === true && process.env.NODE_ENV !== "production") {
+    registerDevSaveRoutes(server, repository);
+  }
 
   return server;
 }

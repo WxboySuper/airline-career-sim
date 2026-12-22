@@ -49,15 +49,16 @@ describe("game app", () => {
     expect(markup).toContain("Aster A-8 Courier");
     expect(markup).toContain("Standard: 60 minutes per day");
     expect(markup).toContain("Found the Airline");
+    expect(markup).toContain("Auto-generate");
   });
 
-  it("offers livery colors, tail emblems, and a tinted starter aircraft preview", () => {
+  it("offers livery colors, tail emblems, and a a tail mark preview", () => {
     const markup = renderToStaticMarkup(<App />);
 
     expect(markup.match(/name="liveryColorId"/g)?.length ?? 0).toBeGreaterThanOrEqual(8);
     expect(markup.match(/name="tailEmblemId"/g)?.length ?? 0).toBeGreaterThanOrEqual(6);
-    expect(markup).toContain("start-preview__aircraft");
-    expect(markup).toContain("choice-row__aircraft");
+    expect(markup).toContain("tail-badge__mark");
+    expect(markup).not.toContain("side profile");
     expect(markup).toContain("Cobalt livery");
     expect(markup).toContain("North star tail mark");
     expect(markup).toContain("#3D6BFF");

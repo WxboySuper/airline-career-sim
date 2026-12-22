@@ -68,7 +68,7 @@ const scoreSchema = z.number().int().min(0).max(100);
 const conditionScoreSchema = z.number().min(0).max(100);
 const positiveMoneySchema = z.number().int().nonnegative();
 const moneySchema = z.number().int();
-const isoDateTimeSchema = z.string().datetime({ offset: true });
+const isoDateTimeSchema = z.iso.datetime({ offset: true });
 const minutesSchema = z.number().int().nonnegative();
 
 export const careerPhaseSchema = z.enum([
@@ -181,7 +181,7 @@ export type AirlineLivery = z.infer<typeof airlineLiverySchema>;
 
 /** Default livery used for new careers and for older saves without a saved livery. */
 export const DEFAULT_AIRLINE_LIVERY: AirlineLivery = {
-  colorId: "jade",
+  colorId: "cobalt",
   emblemId: "north-star"
 };
 
@@ -825,7 +825,7 @@ export const financeStateSchema = z.object({
 export type FinanceState = z.infer<typeof financeStateSchema>;
 
 export const dailyFinancialSummarySchema = z.object({
-  date: z.string().date(),
+  date: z.iso.date(),
   revenue: moneySchema,
   expenses: moneySchema,
   profitLoss: moneySchema,

@@ -129,7 +129,6 @@ function AircraftGlyph({ aircraft }: { aircraft: MapAircraft }) {
     >
       <AircraftArt
         aircraftTypeId={aircraft.aircraftTypeId}
-        variant="top"
         livery={aircraft.livery}
         className="ops-map__aircraft-art"
         title={label}
