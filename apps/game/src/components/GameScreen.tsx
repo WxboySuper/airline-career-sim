@@ -7,9 +7,10 @@ import type { GameStore, GameStoreState } from "../game/store";
 
 import { BottomStrip } from "./BottomStrip";
 import { ContextDrawer } from "./ContextDrawer";
-import { AircraftIcon, FinanceIcon, MapIcon, ReportsIcon } from "./Icons";
+import { AircraftIcon, FinanceIcon, MapIcon, ReportsIcon, ScheduleIcon } from "./Icons";
 import { TopBar } from "./TopBar";
 import { TrackedObjectivePanel } from "./TrackedObjectivePanel";
+import { ScheduleBoardPanel } from "./ScheduleBoard";
 import { FinancePanel, FleetPanel, ReportsPanel } from "./WorkspacePanels";
 
 /** Props for the in-game shell. */
@@ -97,6 +98,17 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
           Map
         </button>
         <button
+          className={`command-button${state.mode === "schedule" ? " command-button--active" : ""}`}
+          type="button"
+          aria-pressed={state.mode === "schedule"}
+          onClick={() => void store.setMode("schedule")}
+        >
+          <span className="command-button__icon" aria-hidden="true">
+            <ScheduleIcon />
+          </span>
+          Schedule
+        </button>
+        <button
           className={`command-button${state.mode === "finance" ? " command-button--active" : ""}`}
           type="button"
           aria-pressed={state.mode === "finance"}
@@ -134,6 +146,7 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
       {state.mode === "map" && state.selection ? (
         <ContextDrawer save={save} selection={state.selection} store={store} />
       ) : null}
+      {state.mode === "schedule" ? <ScheduleBoardPanel save={save} store={store} /> : null}
       {state.mode === "finance" ? <FinancePanel save={save} store={store} /> : null}
       {state.mode === "fleet" ? <FleetPanel save={save} store={store} /> : null}
       {state.mode === "reports" ? <ReportsPanel save={save} store={store} /> : null}

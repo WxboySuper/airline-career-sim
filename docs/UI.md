@@ -679,6 +679,8 @@ The board should show:
 - Utilization
 - Canceled or invalid segments
 
+The Schedule Board shows every fleet aircraft as a row against a 24-hour time-of-day track, with saved flight blocks and turn segments positioned from game-core timing. Each row reports utilization, schedule and flight status, and maintenance blocks. Game-core flight validation runs against the rest of the saved schedule to show overlaps as conflicts and grounded, invalid, or out-of-window flights as blocked findings with their error codes. Routes without a schedule expose the same daily round-trip builder used in the route drawer, including inline validation failures from game-core. The workspace has locked, empty-fleet, unscheduled-aircraft, conflict, blocked, and populated states, and an Expand board control turns the timeline into a large planning view.
+
 Early game may use a simplified schedule board.
 
 Future versions can add more advanced tools.
