@@ -1,0 +1,23 @@
+data/curated/reviewed/new-jersey/K47N-KTTN.json
+  s_12f9c1f5d36da8::t_56bd4a3129d46c 1-255
+data/curated/reviewed/rhode-island/KBID-KWST.json
+  s_12f9c1f5d36da8::t_c03f922177c641 1-138
+data/curated/reviewed/vermont/KBTV-KVSF.json
+  s_12f9c1f5d36da8::t_8b3f54a89bde45 1-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b07afd1d7bafdd16a2274ae142475a1101e830a7",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
