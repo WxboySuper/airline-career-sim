@@ -1,0 +1,23 @@
+.github/workflows/build-app.yml
+  s_12f9c1f5d36da8::t_5c058115e9aa1a 113-116
+.github/workflows/dev-release.yml
+  s_12f9c1f5d36da8::t_5c058115e9aa1a 3-4,6-8,13-17,23,28-40,46
+apps/desktop/README.md
+  s_12f9c1f5d36da8::t_5c058115e9aa1a 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fa21741be074f460c0c1755872da2c075fd191fd",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
