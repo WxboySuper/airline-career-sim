@@ -1,0 +1,90 @@
+{
+  "KAIO": {
+    "icao": "KAIO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Atlantic_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Atlantic, Iowa",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR 28-day data (eff. 2026-11-26) lists City Of Atlantic as owner, use code PU; longest paved runway 02/20 at 5000 ft (CONC-G). No scheduled passenger airline service found in NASR, OurAirports or Wikipedia."
+  },
+  "KALO": {
+    "icao": "KALO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Waterloo_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Waterloo-Cedar Falls, Iowa",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR 28-day data (eff. 2026-11-26) lists City Of Waterloo as owner, use code PU; longest paved runway 12/30 at 8399 ft (ASPH-G). Regional jet service to Chicago O'Hare (United Express, American Eagle); AirportRoutes shows Chicago only while FlightQ lists more destinations, so the service is counted as scheduled."
+  },
+  "KAMW": {
+    "icao": "KAMW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Ames_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Ames, Iowa",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR 28-day data (eff. 2026-11-26) lists City Of Ames as owner, use code PU; longest paved runway 01/19 at 5701 ft (ASPH-F). No scheduled passenger airline service found in NASR, OurAirports or Wikipedia."
+  },
+  "KAXA": {
+    "icao": "KAXA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Algona_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Algona, Iowa",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR 28-day data (eff. 2026-11-26) lists City Of Algona as owner, use code PU; longest paved runway 13/31 at 4200 ft (CONC-G). No scheduled passenger airline service found in NASR, OurAirports or Wikipedia."
+  }
+}
