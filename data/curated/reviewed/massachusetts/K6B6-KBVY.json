@@ -1,0 +1,140 @@
+{
+  "K6B6": {
+    "icao": "K6B6",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Minute_Man_Air_Field"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Stow, Massachusetts (MetroWest Boston)",
+    "startingAirportEligible": false,
+    "notes": "NASR lists it as privately owned (owner PR) but open to the public (use PU), with a 3,110 ft asphalt runway and no scheduled service. Wikipedia confirms the private ownership, so it is a private-style general aviation field: an airstrip, not a starter."
+  },
+  "KACK": {
+    "icao": "KACK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Nantucket_Memorial_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "island",
+    "remoteness": "remote",
+    "marketArea": "Nantucket Island",
+    "startingAirportEligible": false,
+    "notes": "Town-owned public airport with a tower and a 6,303 ft longest runway. Wikipedia describes Cape Air commuter aircraft and American Eagle, Delta Connection, United Express and JetBlue jets on its commercial apron, so it has scheduled passenger service and is not a starter."
+  },
+  "KBAF": {
+    "icao": "KBAF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Westfield-Barnes_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Westfield / Springfield, Massachusetts",
+    "startingAirportEligible": false,
+    "notes": "Public airport with a 9,000 ft longest runway. Wikipedia calls it a joint civil-military airport with about 12% military operations, so isMilitary is true even though NASR does not flag a joint-use agreement. It has no scheduled passenger service; flight training and general aviation dominate."
+  },
+  "KBED": {
+    "icao": "KBED",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Hanscom_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Bedford / Boston northwest suburbs",
+    "startingAirportEligible": false,
+    "notes": "Massport-operated public-use field whose runways Wikipedia says Hanscom Air Force Base also uses, so it is treated as joint-use military. Wikipedia describes mainly general aviation with only limited past passenger flights; the OurAirports scheduled flag conflicts and was not used."
+  },
+  "KBOS": {
+    "icao": "KBOS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Logan_International_Airport"
+    ],
+    "airportScale": "global_gateway",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "marketArea": "Boston, Massachusetts",
+    "startingAirportEligible": false,
+    "notes": "Boston Logan is an FAA large hub with international service and a 10,006 ft longest runway, per Wikipedia and NASR. Scheduled cargo is marked relevant because the brief treats scheduled cargo at large commercial airports as relevant; the cargo carriers were not individually verified in the sources read."
+  },
+  "KBVY": {
+    "icao": "KBVY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Beverly_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Beverly / Danvers, North Shore Massachusetts",
+    "startingAirportEligible": true,
+    "notes": "City-owned public-use reliever with a tower and a 5,001 ft longest runway (NASR). Wikipedia calls it a reliever for Logan's general aviation traffic, and neither NASR nor OurAirports shows scheduled service; it sits in the North Shore market."
+  }
+}
