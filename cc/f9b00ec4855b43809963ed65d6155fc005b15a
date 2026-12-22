@@ -1,0 +1,21 @@
+data/curated/reviewed/connecticut/KBDL-KOXC.json
+  s_9fe88ebac7e9f6::t_b1a6c26d4bf89c 1-149
+data/curated/reviewed/north-carolina/7NC2-KISO.json
+  s_9fe88ebac7e9f6::t_0a418832926e65 1-365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ccf9b00ec4855b43809963ed65d6155fc005b15a",
+  "prompts": {},
+  "sessions": {
+    "s_9fe88ebac7e9f6": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d64b2c618ffeAkDTYT4b6kgI2w",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
