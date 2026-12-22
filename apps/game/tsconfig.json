@@ -7,6 +7,11 @@
     "types": ["vite/client", "vitest/globals"],
     "noEmit": true
   },
-  "references": [{ "path": "../../packages/shared" }],
+  "references": [
+    { "path": "../../packages/shared" },
+    { "path": "../../packages/game-data" },
+    { "path": "../../packages/game-core" },
+    { "path": "../../packages/save-browser" }
+  ],
   "include": ["src", "vite.config.ts"]
 }

@@ -64,6 +64,8 @@ export const featureUnlockIdSchema = brandedIdSchema<"FeatureUnlockId">("unlock"
 export const founderIdSchema = brandedIdSchema<"FounderId">("founder");
 
 const scoreSchema = z.number().int().min(0).max(100);
+/** Continuous 0-100 physical condition score; wear accumulates fractionally between flights. */
+const conditionScoreSchema = z.number().min(0).max(100);
 const positiveMoneySchema = z.number().int().nonnegative();
 const moneySchema = z.number().int();
 const isoDateTimeSchema = z.iso.datetime({ offset: true });
@@ -144,6 +146,45 @@ export type SimulationPace = z.infer<typeof simulationPaceSchema>;
 export const airlineStatusSchema = z.enum(["forming", "active", "paused", "retired"]);
 export type AirlineStatus = z.infer<typeof airlineStatusSchema>;
 
+/** Preset identifiers for an airline's primary livery color. */
+export const liveryColorIdSchema = z.enum([
+  "cobalt",
+  "azure",
+  "teal",
+  "jade",
+  "pine",
+  "violet",
+  "plum",
+  "magenta"
+]);
+export type LiveryColorId = z.infer<typeof liveryColorIdSchema>;
+
+/** Preset identifiers for the original SVG mark painted on an airline's tail. */
+export const tailEmblemIdSchema = z.enum([
+  "north-star",
+  "cedar",
+  "current",
+  "ridge",
+  "orbit",
+  "beacon",
+  "kite",
+  "flint"
+]);
+export type TailEmblemId = z.infer<typeof tailEmblemIdSchema>;
+
+/** Optional visual identity chosen when the player founds an airline. */
+export const airlineLiverySchema = z.object({
+  colorId: liveryColorIdSchema,
+  emblemId: tailEmblemIdSchema
+});
+export type AirlineLivery = z.infer<typeof airlineLiverySchema>;
+
+/** Default livery used for new careers and for older saves without a saved livery. */
+export const DEFAULT_AIRLINE_LIVERY: AirlineLivery = {
+  colorId: "cobalt",
+  emblemId: "north-star"
+};
+
 export const airlineIdentitySchema = z.object({
   id: airlineIdSchema,
   name: z.string().min(1),
@@ -155,6 +196,8 @@ export const airlineIdentitySchema = z.object({
   homeAirportId: airportIdSchema,
   primaryMarketArea: z.string().min(1),
   brandingSeed: z.string().min(1).optional(),
+  /** Player-chosen visual identity; omitted on saves created before liveries existed. */
+  livery: airlineLiverySchema.optional(),
   status: airlineStatusSchema
 });
 export type AirlineIdentity = z.infer<typeof airlineIdentitySchema>;
@@ -320,8 +363,8 @@ export const aircraftTypeSchema = z.object({
       ageYears: z.number().nonnegative(),
       flightHours: z.number().nonnegative(),
       cycles: z.number().int().nonnegative(),
-      condition: scoreSchema,
-      cabinCondition: scoreSchema,
+      condition: conditionScoreSchema,
+      cabinCondition: conditionScoreSchema,
       reliabilityModifier: z.number().int().min(-50).max(50)
     })
     .optional(),
@@ -522,8 +565,8 @@ export const acquisitionOptionSchema = z
     upfrontCost: positiveMoneySchema,
     monthlyPayment: positiveMoneySchema,
     deliveryTimeDays: z.number().int().nonnegative(),
-    condition: scoreSchema.optional(),
-    cabinCondition: scoreSchema.optional(),
+    condition: conditionScoreSchema.optional(),
+    cabinCondition: conditionScoreSchema.optional(),
     reliabilityModifier: z.number().int().min(-50).max(50).optional(),
     legalOwner: legalOwnerSchema,
     paymentResponsibleParty: paymentResponsiblePartySchema,
@@ -614,8 +657,8 @@ export const aircraftInstanceSchema = z.object({
   ageYears: z.number().nonnegative(),
   flightHours: z.number().nonnegative(),
   cycles: z.number().int().nonnegative(),
-  condition: scoreSchema,
-  cabinCondition: scoreSchema,
+  condition: conditionScoreSchema,
+  cabinCondition: conditionScoreSchema,
   reliabilityModifier: z.number().min(-50).max(50),
   maintenanceStatus: z.enum([
     "available",
@@ -1001,8 +1044,8 @@ export const operationsReportSchema = z.object({
   aircraftConditionChanges: z.array(
     z.object({
       aircraftId: aircraftInstanceIdSchema,
-      conditionBefore: scoreSchema,
-      conditionAfter: scoreSchema
+      conditionBefore: conditionScoreSchema,
+      conditionAfter: conditionScoreSchema
     })
   ),
   contractProgress: z.array(z.string()).default([]),

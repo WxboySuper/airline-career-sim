@@ -1,10 +1,10 @@
 import { buildAirportPipelineFromValidated, validateCuratedAirportExport } from "./airportPipeline";
+import { curatedAirportStubs, rawAirportSourceStub } from "./starterAirportData";
 
 export * from "./actOneContent";
-export type DataModuleStatus = "foundation-ready";
-
-export const dataModuleStatus: DataModuleStatus = "foundation-ready";
-
+export * from "./callsigns";
+export { curatedAirportStubs, rawAirportSourceStub };
+export * from "./mapStarterData";
 export * from "./airportPipeline";
 
 export const sampleSimulationPaces = [
@@ -34,79 +34,6 @@ export const sampleSimulationPaces = [
     realMinutesPerGameDay: 30,
     catchUpEnabled: true,
     catchUpCapGameDays: 14
-  }
-];
-
-export const rawAirportSourceStub = {
-  KALO: {
-    icao: "KALO",
-    iata: "ALO",
-    name: "Waterloo Regional Airport",
-    city: "Waterloo",
-    state: "IA",
-    country: "United States",
-    elevationFeet: 873,
-    latitude: 42.5571,
-    longitude: -92.4003,
-    timezone: "America/Chicago"
-  },
-  KMCW: {
-    icao: "KMCW",
-    iata: "MCW",
-    name: "Mason City Municipal Airport",
-    city: "Mason City",
-    state: "IA",
-    country: "United States",
-    elevationFeet: 1214,
-    latitude: 43.1578,
-    longitude: -93.3313,
-    timezone: "America/Chicago"
-  }
-};
-
-export const curatedAirportStubs = [
-  {
-    ...rawAirportSourceStub.KALO,
-    id: "airport:kalo",
-    airportClass: "community",
-    startingAirportEligible: true,
-    localDemandRating: 42,
-    businessDemandRating: 32,
-    leisureDemandRating: 28,
-    hubPotential: 18,
-    gateCapacity: 2,
-    slotPressure: 10,
-    feeLevel: 18,
-    commercialViability: 44,
-    runwayClass: "small",
-    partnerPresence: 8,
-    competitorPresence: 22,
-    region: "Midwest",
-    marketGroup: "Iowa community airports",
-    notes:
-      "Sample/stub curated airport: small enough for the founder story with nearby commuter markets.",
-    manualOverrides: ["starting-airport-eligible"]
-  },
-  {
-    ...rawAirportSourceStub.KMCW,
-    id: "airport:kmcw",
-    airportClass: "community",
-    startingAirportEligible: true,
-    localDemandRating: 34,
-    businessDemandRating: 24,
-    leisureDemandRating: 30,
-    hubPotential: 12,
-    gateCapacity: 1,
-    slotPressure: 5,
-    feeLevel: 16,
-    commercialViability: 36,
-    runwayClass: "small",
-    partnerPresence: 4,
-    competitorPresence: 16,
-    region: "Midwest",
-    marketGroup: "Iowa community airports",
-    notes: "Sample/stub curated airport: thin early route target for simple founder operations.",
-    manualOverrides: []
   }
 ];
 
@@ -713,37 +640,6 @@ export const sampleSchedules = [
   }
 ];
 
-export const goal07DeveloperFixtures = {
-  starterAirports: sampleSaveAirports.slice(0, 2),
-  starterAircraft: sampleAircraft[0],
-  validStarterRoute: sampleRoutes[0],
-  invalidStarterRoutePlan: {
-    originAirportId: "airport:kalo",
-    destinationAirportId: "airport:kalo",
-    aircraftInstanceId: "aircraft:nc101as"
-  },
-  validRoundTrip: {
-    aircraftInstanceId: "aircraft:nc101as",
-    routeId: "route:kalo-kmcw",
-    firstDepartureTimeLocal: "08:00",
-    turnTimeMinutes: 30
-  },
-  invalidOverlappingSchedule: {
-    aircraftInstanceId: "aircraft:nc101as",
-    routeId: "route:kalo-kmcw",
-    departureTimeLocal: "08:15",
-    turnTimeMinutes: 30
-  }
-} as const;
-
-export const sampleFeatureUnlocks = [
-  {
-    id: "unlock:operations-report",
-    name: "Operations Report",
-    description: "Review the result of completed operating periods."
-  }
-];
-
 export const sampleObjectives = [
   {
     id: "objective:operate-first-route",
@@ -895,29 +791,6 @@ export const sampleInboxMessages = [
   }
 ];
 
-export const sampleReports = [
-  {
-    id: "report:first-operating-period",
-    reportType: "manual-period",
-    createdAt: "2026-05-04T10:00:00.000-05:00",
-    simulatedTimeRange: {
-      startsAt: "2026-05-04T08:00:00.000-05:00",
-      endsAt: "2026-05-04T10:00:00.000-05:00"
-    },
-    flightsOperated: 0,
-    passengersCarried: 0,
-    revenue: 0,
-    costs: 0,
-    profitLoss: 0,
-    reliability: 100,
-    aircraftConditionChanges: [],
-    contractProgress: [],
-    objectiveProgress: [],
-    warnings: [],
-    suggestedNextAction: "Run the first scheduled flight."
-  }
-];
-
 export const sampleFounderProfile = {
   id: "founder:local-founder",
   name: "Local Founder",
@@ -1041,5 +914,3 @@ export const sampleSaveGame = {
     autosaveEnabled: true
   }
 };
-
-export const goal07StarterSaveFixture = sampleSaveGame;

@@ -31,3 +31,19 @@ export const resumeSimulation = (save: SaveGame, now: string): CatchUpResult<Sav
     }
   };
 };
+
+/**
+ * Pauses a running save without changing its timestamps. Paused time does not accrue operations
+ * progress, and resuming later rebases the anchor so paused time never becomes catch-up time.
+ * An already paused save is returned unchanged.
+ *
+ * @param save - The save to pause. It is not mutated.
+ * @returns The paused save with `simulationConfig.paused` set to true.
+ */
+export const pauseSimulation = (save: SaveGame): SaveGame => {
+  if (save.simulationConfig.paused) return save;
+  return {
+    ...save,
+    simulationConfig: { ...save.simulationConfig, paused: true }
+  };
+};

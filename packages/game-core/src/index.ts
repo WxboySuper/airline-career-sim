@@ -7,6 +7,7 @@ import type {
   AircraftType,
   AircraftTypeId,
   AirlineIdentity,
+  AirlineLivery,
   AirlineStatus,
   AirlineId,
   CareerObjective,
@@ -884,10 +885,26 @@ export {
 } from "./progression/objectiveProgress";
 export { markDailyOperationsReportReviewed } from "./progression/objectiveProgress";
 export type { ManualOperationsObjectiveProgressInput } from "./progression/objectiveProgress";
+export {
+  claimObjectiveReward,
+  isObjectiveRewardClaimed,
+  recordObjectiveRequirementProgress
+} from "./progression/objectiveEvents";
+export type { ObjectiveRequirementType } from "./progression/objectiveEvents";
+export { activateSchedule } from "./scheduling/activation";
+export type {
+  ScheduleActivationError,
+  ScheduleActivationErrorCode,
+  ScheduleActivationResult
+} from "./scheduling/activation";
 export { simulateScheduledFlightOutcomesForDay } from "./simulation/flightOutcomes";
-export { applyFlightFinancialOutcomes } from "./simulation/revenue";
+export { applyFlightFinancialOutcomes, calculateFlightPassengers } from "./simulation/revenue";
 export { applyAircraftUsageOutcomes } from "./simulation/wear";
 export { buildDailyOperationsReport } from "./simulation/dailyReport";
+export {
+  buildOperationsReportRecord,
+  recordDailyOperationsReport
+} from "./simulation/operationsReportRecord";
 export { getCatchUpBlockReason, getCatchUpEligibility } from "./catchup/eligibility";
 export type { CatchUpClockInput, CatchUpEligibility } from "./catchup/eligibility";
 export { calculateCatchUpDuration } from "./catchup/duration";
@@ -911,7 +928,7 @@ export type {
   CatchUpStopExplanation,
   CatchUpTotals
 } from "./catchup/report";
-export { resumeSimulation } from "./catchup/resume";
+export { pauseSimulation, resumeSimulation } from "./catchup/resume";
 export type {
   CatchUpBlockReason,
   CatchUpError,
@@ -2164,6 +2181,8 @@ export type CreateNewAirlineSaveOptions = {
   airlineCode: string;
   primaryMarketArea?: string;
   brandingSeed?: string;
+  /** Optional player-chosen livery persisted on the airline record. */
+  livery?: AirlineLivery;
   founderBackgroundArchetype?: string;
   founderReputationModifier?: number;
   founderFinanceModifier?: number;
@@ -2760,6 +2779,7 @@ export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): Save
       primaryMarketArea:
         options.primaryMarketArea ?? starterAirport.curated.marketArea ?? starterAirport.city,
       brandingSeed: starterAirlineIdentity.brandingSeed,
+      ...(options.livery ? { livery: options.livery } : {}),
       status: "active" as AirlineStatus,
       currentPhase: "founder-operator",
       cash: financeState.currentCash,

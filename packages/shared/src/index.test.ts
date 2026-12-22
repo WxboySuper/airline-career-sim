@@ -7,6 +7,7 @@ import {
   aircraftInstanceSchema,
   dailyFinancialSummarySchema,
   difficultySchema,
+  operationsReportSchema,
   saveGameSchema,
   objectiveRequirementSchema,
   productName,
@@ -563,5 +564,81 @@ describe("shared package", () => {
         mustReturnOnSeparation: false
       })
     ).toThrow();
+  });
+
+  it("allows fractional aircraft and report condition scores while keeping 0-100 bounds", () => {
+    const baseAircraft = sampleSaveGame.aircraft[0];
+    if (!baseAircraft) throw new Error("Sample save aircraft is missing.");
+    const fractionalAircraft = {
+      ...baseAircraft,
+      condition: 77.89,
+      cabinCondition: 61.5
+    };
+    expect(aircraftInstanceSchema.safeParse(fractionalAircraft).success).toBe(true);
+    expect(
+      aircraftInstanceSchema.safeParse({ ...fractionalAircraft, condition: 100.01 }).success
+    ).toBe(false);
+    expect(
+      aircraftInstanceSchema.safeParse({ ...fractionalAircraft, condition: -0.01 }).success
+    ).toBe(false);
+    expect(
+      aircraftInstanceSchema.safeParse({ ...fractionalAircraft, cabinCondition: 100.01 }).success
+    ).toBe(false);
+
+    const baseReport = {
+      id: "report:condition-wear-test",
+      reportType: "daily-summary",
+      createdAt: "2026-05-04T08:00:00.000Z",
+      simulatedTimeRange: {
+        startsAt: "2026-05-04T00:00:00.000Z",
+        endsAt: "2026-05-05T00:00:00.000Z"
+      },
+      flightsOperated: 2,
+      passengersCarried: 8,
+      revenue: 600,
+      costs: 250,
+      profitLoss: 350,
+      reliability: 100,
+      aircraftConditionChanges: [
+        {
+          aircraftId: baseAircraft.id,
+          conditionBefore: 78,
+          conditionAfter: 77.89
+        },
+        {
+          aircraftId: baseAircraft.id,
+          conditionBefore: 77.89,
+          conditionAfter: 77.78
+        }
+      ],
+      contractProgress: [],
+      objectiveProgress: [],
+      warnings: []
+    };
+    expect(operationsReportSchema.safeParse(baseReport).success).toBe(true);
+    expect(
+      operationsReportSchema.safeParse({
+        ...baseReport,
+        aircraftConditionChanges: [
+          {
+            aircraftId: baseAircraft.id,
+            conditionBefore: -0.01,
+            conditionAfter: 77.89
+          }
+        ]
+      }).success
+    ).toBe(false);
+    expect(
+      operationsReportSchema.safeParse({
+        ...baseReport,
+        aircraftConditionChanges: [
+          {
+            aircraftId: baseAircraft.id,
+            conditionBefore: 78,
+            conditionAfter: 100.01
+          }
+        ]
+      }).success
+    ).toBe(false);
   });
 });
