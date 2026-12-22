@@ -524,22 +524,24 @@
   },
   "KPGV": {
     "icao": "KPGV",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
       "https://en.wikipedia.org/wiki/Pitt%E2%80%93Greenville_Airport",
-      "https://flypgv.com/flights/"
+      "https://www.airnav.com/airport/KPGV"
     ],
     "airportScale": "regional",
     "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
     "runwayClass": "medium",
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Greenville, NC",
-    "isMilitary": false,
-    "isCargoRelevant": false,
-    "notes": "Wikipedia says the airport is mostly general aviation but served by American Airlines commuter flights to Charlotte, with a 7,175 ft and 4,997 ft runway pair. The airport's flights page does not name any airline, and the FAA source was not reached, so current scheduled service cannot be confirmed and the record stays needs_research.",
-    "deferReason": "Sources conflict on current airline service: Wikipedia lists American commuter service, the airport site lists none. Needs an FAA or current schedule check."
+    "startingAirportEligible": true,
+    "notes": "AirNav's FAA data (effective 2026-11-26) lists the field as publicly owned by Pitt County and the City of Greenville, open to the public. The longest paved runway is 7,175 ft asphalt (Runway 2/20); the 4,997 ft runway 8/26 is in poor condition and restricted for large aircraft. Wikipedia's current passenger table lists American Eagle service to Charlotte (about 35,090 passengers in the Oct 2025 to Sep 2026 period), so scheduled service exists, but the airport's FlyPGV flights page returned 404 and AirNav names no carrier. Carrier identity is confirmed only by Wikipedia's table, and the single route makes this a regional field rather than a hub."
   },
   "KPOB": {
     "icao": "KPOB",

@@ -599,24 +599,24 @@
   },
   "KLYO": {
     "icao": "KLYO",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://davidmegginson.github.io/ourairports-data/airports.csv",
-      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+      "https://www.airnav.com/airport/KLYO",
+      "https://skyvector.com/airport/LYO/Lyons-Rice-County-Municipal-Airport"
     ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
-    "terrainContext": "flat",
-    "curationStatus": "needs_research",
-    "airportScale": "community",
-    "airportUseType": "unknown",
-    "hasCommercialService": false,
     "isMilitary": false,
     "runwayClass": "small",
+    "terrainContext": "flat",
     "remoteness": "rural",
-    "marketArea": "Lyons, Kansas",
-    "startingAirportEligible": false,
-    "notes": "Only OurAirports data was available: the longest open paved runway is 4,400 ft concrete, and the 1,700 ft and 2,550 ft grass runways are closed. Wikipedia had no page, and AirNav was down, so the owner and use type cannot be confirmed."
+    "marketArea": "Lyons, KS",
+    "startingAirportEligible": true,
+    "notes": "AirNav and SkyVector (FAA data effective 2026-11-26) both list the field as publicly owned by the City of Lyons and Rice County and open to the public. The longest paved runway is 4,400 ft concrete (Runway 17/35), and no closed runways or scheduled airline service are shown. Wikipedia had no page, and the OurAirports closed-grass note is superseded by the FAA-based listings."
   },
   "KMHK": {
     "icao": "KMHK",
@@ -642,24 +642,24 @@
   },
   "KMPR": {
     "icao": "KMPR",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://davidmegginson.github.io/ourairports-data/airports.csv",
-      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+      "https://www.airnav.com/airport/KMPR",
+      "https://skyvector.com/airport/MPR/Mc-Pherson-Airport"
     ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
-    "terrainContext": "flat",
-    "curationStatus": "needs_research",
-    "airportScale": "community",
-    "airportUseType": "unknown",
-    "hasCommercialService": false,
     "isMilitary": false,
     "runwayClass": "medium",
-    "remoteness": "rural",
-    "marketArea": "McPherson, Kansas",
-    "startingAirportEligible": false,
-    "notes": "Only OurAirports data was available: the longest open paved runway is 5,503 ft concrete, with no scheduled service listed. Wikipedia had no page, and AirNav was down, so the owner and use type cannot be confirmed."
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "McPherson, KS",
+    "startingAirportEligible": true,
+    "notes": "AirNav and SkyVector (FAA data effective 2026-11-26) list the field as publicly owned by the County and City of McPherson and open to the public. The longest paved runway is 5,503 ft concrete (Runway 18/36), with a 2,502 ft turf runway 8/26 and no closed runways. No scheduled airline service is shown, and the town of about 14,000 people is a plausible base for a small service."
   },
   "KOJC": {
     "icao": "KOJC",
@@ -751,24 +751,24 @@
   },
   "KRSL": {
     "icao": "KRSL",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://davidmegginson.github.io/ourairports-data/airports.csv",
-      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+      "https://www.airnav.com/airport/KRSL",
+      "https://skyvector.com/airport/KRSL"
     ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
-    "terrainContext": "flat",
-    "curationStatus": "needs_research",
-    "airportScale": "community",
-    "airportUseType": "unknown",
-    "hasCommercialService": false,
     "isMilitary": false,
     "runwayClass": "medium",
+    "terrainContext": "flat",
     "remoteness": "rural",
-    "marketArea": "Russell, Kansas",
-    "startingAirportEligible": false,
-    "notes": "Only OurAirports data was available: the longest open paved runway is 5,000 ft concrete, with no scheduled service listed. Wikipedia had no page, and AirNav was down, so the owner and use type cannot be confirmed."
+    "marketArea": "Russell, KS",
+    "startingAirportEligible": true,
+    "notes": "AirNav and SkyVector (FAA data effective 2026-11-26) list the field as publicly owned by the City of Russell and open to the public. The longest paved runway is 5,000 ft concrete (Runway 17/35), with a 1,602 ft turf runway 3/21 and no closed runways. No scheduled airline service is listed. Wikipedia had no page for this field, and the manager name differs between older listings, which does not change any record field."
   },
   "KSLN": {
     "icao": "KSLN",
