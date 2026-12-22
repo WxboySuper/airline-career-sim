@@ -1,0 +1,305 @@
+{
+  "KMUI": {
+    "icao": "KMUI",
+    "curationStatus": "excluded",
+    "excludedReason": "Military Army airfield (Fort Indiantown Gap): civilian use only by prior permission. AirNav's public-use label does not override this.",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Muir_Army_Airfield"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Fort Indiantown Gap (Annville)",
+    "startingAirportEligible": false,
+    "notes": "Army airfield at Fort Indiantown Gap, operated by the Pennsylvania Army National Guard, with the 28th Combat Aviation Brigade and the Eastern Army National Guard Aviation Training Site. Runway 7/25 is about 3,967 ft asphalt (infobox; the body says 3,978 ft). Both are under 4,000 ft, so the class does not change. Renamed Muir Army Heliport in 2023. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KOYM": {
+    "icao": "KOYM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/St._Marys_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "St. Marys, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public city-owned airport in St. Marys, Elk County PA. Single runway 10/28 is 4,300 ft asphalt. No scheduled passenger or cargo service is stated. FAA ID OYM, IATA STQ. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KPHL": {
+    "icao": "KPHL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Philadelphia_International_Airport"
+    ],
+    "airportScale": "major",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Philadelphia",
+    "startingAirportEligible": false,
+    "notes": "Large public hub owned by the City of Philadelphia, with American as hub carrier and 22 airlines serving it. Runway 9R/27L is 12,000 ft asphalt. The article calls it the primary international airport, and UPS Airlines operates a regional cargo hub. Source: Wikipedia (truncated; the verbatim body is used and the airline list beyond the infobox is not); AirNav was unavailable (503)."
+  },
+  "KPIT": {
+    "icao": "KPIT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+      "https://www.aviationpros.com/airport-business/news/55337966/aer-lingus-launching-new-nonstop-pittsburghdublin-service-in-2026"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Pittsburgh, Pennsylvania",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR: public-use airport with an 11,500 x 200 ft runway (10R/28L), a tower and ARFF index D. Wikipedia reports 9.8 million passengers and 191 million lb of cargo and mail in 2025. Aer Lingus began nonstop Dublin service in May 2026. The 911th Airlift Wing and the 171st Air Refueling Wing share the airfield, so isMilitary is true."
+  },
+  "KPNE": {
+    "icao": "KPNE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Northeast_Philadelphia_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Philadelphia (Northeast)",
+    "startingAirportEligible": true,
+    "notes": "Public general-aviation airport owned by the City of Philadelphia. Runways 06/24 (7,000 ft) and 15/33 (4,999 ft) are both asphalt. No scheduled airline service is stated; the last service ended in 1981. AgustaWestland (Leonardo) is a non-military tenant. Source: Wikipedia (truncated; the body was read); AirNav was unavailable (503)."
+  },
+  "KPSB": {
+    "icao": "KPSB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Mid-State_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Philipsburg, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public airport in Rush Township, 9 miles east of Philipsburg PA, run by the Mid-State Regional Airport Authority. Runways 16/34 (5,711 ft) and 6/24 (5,006 ft) are both asphalt. The article says it has no scheduled airline now; service moved to University Park in 1978. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KPTW": {
+    "icao": "KPTW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Heritage_Field_(airport)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Pottstown, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public-use airport in Limerick Township, 3 nm east of Pottstown PA. Single runway 10/28 is 3,371 ft asphalt. No scheduled service is stated. Owned by Limerick Aviation LP and served by one FBO. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KRDG": {
+    "icao": "KRDG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Reading_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Reading, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public airport in Bern Township, 3 miles NW of Reading PA, owned by the Reading Regional Airport Authority. Runways 13/31 (6,350 ft) and 18/36 (5,151 ft) are both asphalt. No scheduled airline service today; the article says Air Midwest ended in 2004 and mentions charter only. Source: Wikipedia (truncated; figures from the readable body); AirNav was unavailable (503)."
+  },
+  "KRVL": {
+    "icao": "KRVL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Mifflin_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Lewistown, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Mifflin County Airport Authority, 5 miles NW of Lewistown PA near Reedsville. Single runway 6/24 is 5,001 ft asphalt. No scheduled service or cargo is stated. FAA ID RVL, IATA RED. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KSEG": {
+    "icao": "KSEG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Penn_Valley_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Selinsgrove, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public airport in Monroe Township, Snyder County, 1 mile north of Selinsgrove PA, owned by the Penn Valley Airport Authority. Single runway 17/35 is 4,760 ft asphalt. No scheduled passenger or cargo service is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KTHV": {
+    "icao": "KTHV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/York_Airport_(Pennsylvania)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "York, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public-use airport in Jackson Township, 7 nm SW of York PA. Single runway 17/35 is 5,188 ft asphalt. The article calls it privately owned by York Aviation, but it is listed for public use. No scheduled service is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KUKT": {
+    "icao": "KUKT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Quakertown_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Quakertown, Bucks County",
+    "startingAirportEligible": true,
+    "notes": "Public airport in Milford Township, 2 miles west of Quakertown PA, owned by the Bucks County Airport Authority. Single runway 11/29 is 3,201 ft asphalt. No scheduled service is stated. A Civil Air Patrol squadron and a flight school are based there. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KUNV": {
+    "icao": "KUNV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/University_Park_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "State College, Pennsylvania",
+    "startingAirportEligible": false,
+    "notes": "Public airport in Benner Township near State College PA, renamed State College Regional Airport in 2023. Runway 6/24 is 6,701 ft asphalt. United Express (CommuteAir, GoJet, SkyWest) and American Eagle (Piedmont, PSA) serve it, with four daily to Dulles, three to Philadelphia, two to Charlotte and four to Chicago per the article's Oct 2026 note. Two carriers, so not a tiny-aircraft start. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
+  },
+  "KWAY": {
+    "icao": "KWAY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Greene_County_Airport_(Pennsylvania)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Waynesburg, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public county airport in Franklin Township, 2 nm east of Waynesburg PA. Single runway 9/27 is 3,500 ft asphalt. No scheduled airline or cargo service is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KWBW": {
+    "icao": "KWBW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Wilkes-Barre_Wyoming_Valley_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Wilkes-Barre",
+    "startingAirportEligible": true,
+    "notes": "Public county-owned airport in Forty Fort and Wyoming, Luzerne County. Runway 7/25 is 3,375 ft asphalt. Runway 9/27 is 2,191 ft asphalt/turf and does not count as paved for class. No scheduled service is stated. Source: Wikipedia (single-source article); AirNav was unavailable (503)."
+  }
+}

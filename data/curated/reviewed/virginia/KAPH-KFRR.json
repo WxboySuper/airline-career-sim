@@ -1,0 +1,220 @@
+{
+  "KAPH": {
+    "icao": "KAPH",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KAPH/",
+      "https://en.wikipedia.org/wiki/A.P._Hill_Army_Airfield"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "tiny",
+    "terrainContext": "flat",
+    "remoteness": "remote",
+    "marketArea": "Fort A. P. Hill, Virginia",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia lists the owner as the U.S. Army and the type as military, on Fort A. P. Hill. Its only runway is 5/23 at 2,202 ft of turf. No scheduled service (OurAirports). AirNav was down, so the military status rests on Wikipedia and OurAirports only.",
+    "excludedReason": "Army airfield on Fort A. P. Hill: military base, excluded under the military-base rule."
+  },
+  "KBCB": {
+    "icao": "KBCB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBCB/",
+      "https://en.wikipedia.org/wiki/Virginia_Tech_Montgomery_Executive_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Blacksburg, Virginia",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Virginia Tech Montgomery Regional Airport Authority, with one 5,500 ft asphalt runway (13/31) per Wikipedia. No scheduled airline service (OurAirports). Wikipedia and OurAirports differ on field elevation (2,120 vs 2,132 ft); no value here depends on it. AirNav was down, so this rests on two sources."
+  },
+  "KBKT": {
+    "icao": "KBKT",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KBKT/",
+      "https://en.wikipedia.org/wiki/Blackstone_Army_Airfield"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Blackstone, Virginia (Fort Pickett)",
+    "startingAirportEligible": false,
+    "notes": "An Army airfield at Fort Pickett, owned by the U.S. Army and the Town of Blackstone per Wikipedia, which also lists a 'Public/Military' type. Its concrete runways are 4/22 at 4,632 ft and 1/19 at 4,032 ft. No scheduled service. Wikipedia is the only source with runway data, and OurAirports adds the type only.",
+    "excludedReason": "Army airfield at Fort Pickett: treated as a military base under the military-base rule, so it is excluded. The 'Public/Military' label does not change that."
+  },
+  "KCHO": {
+    "icao": "KCHO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KCHO/",
+      "https://ourairports.com/airports/KCHO/runways.html",
+      "https://en.wikipedia.org/wiki/Charlottesville-Albemarle_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Charlottesville, Virginia",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Charlottesville-Albemarle Airport Authority, with one 6,801 ft asphalt runway (3/21) per Wikipedia and OurAirports. Served by three airlines' regional subsidiaries and 720,856 passengers in FY2025 (Wikipedia). It has no international or scheduled cargo service, and it is eligible under the literal rule even with regional service."
+  },
+  "KDAA": {
+    "icao": "KDAA",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KDAA/",
+      "https://ourairports.com/airports/KDAA/runways.html",
+      "https://en.wikipedia.org/wiki/Davison_Army_Airfield"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Fort Belvoir, Virginia (Fairfax County)",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia lists the U.S. Army as operator and the Department of Defense as owner, at Fort Belvoir. The runway is 14/32 at 5,421 ft of asphalt (OurAirports and Wikipedia agree). No scheduled service.",
+    "excludedReason": "Army airfield at Fort Belvoir: military base, excluded under the military-base rule."
+  },
+  "KDAN": {
+    "icao": "KDAN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KDAN/",
+      "https://en.wikipedia.org/wiki/Danville_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Danville, Virginia",
+    "startingAirportEligible": true,
+    "notes": "City-owned (City of Danville) with a 5,900 ft asphalt runway 2/20 and a 3,910 ft runway 13/31 per Wikipedia. OurAirports lists no scheduled service. OurAirports' runway page was in outage, so runway lengths rest on Wikipedia alone."
+  },
+  "KDCA": {
+    "icao": "KDCA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KDCA/",
+      "https://ourairports.com/airports/KDCA/runways.html",
+      "https://en.wikipedia.org/wiki/Ronald_Reagan_Washington_National_Airport"
+    ],
+    "airportScale": "major",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "marketArea": "Washington, D.C. metro",
+    "startingAirportEligible": false,
+    "notes": "Federally owned and run by the Metropolitan Washington Airports Authority, with 108 nonstop destinations and American Airlines as its hub (Wikipedia, May 2026). Its longest runway is 7,169 ft (01/19), so the class is medium. International flights go only to Canadian and Caribbean preclearance airports. Coast Guard Air Station Washington shares the field, so isMilitary is true even though the airport is civil."
+  },
+  "KFAF": {
+    "icao": "KFAF",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KFAF/",
+      "https://ourairports.com/airports/KFAF/runways.html",
+      "https://en.wikipedia.org/wiki/Felker_Army_Airfield"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Newport News, Virginia (Fort Eustis)",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia lists the Department of Defense as owner and a U.S. military joint base as the type, at Fort Eustis. OurAirports lists one 3,025 ft asphalt runway (75 ft wide). No scheduled service. Two sources only.",
+    "excludedReason": "Army airfield at Fort Eustis, a military joint base: military base, excluded under the military-base rule."
+  },
+  "KFKN": {
+    "icao": "KFKN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KFKN/",
+      "https://en.wikipedia.org/wiki/Franklin_Municipal%E2%80%93John_Beverly_Rose_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Franklin, Virginia",
+    "startingAirportEligible": true,
+    "notes": "City-owned (City of Franklin) with a 4,977 ft asphalt runway per Wikipedia, which cites the FAA. OurAirports lists no scheduled service. Runway length rests on Wikipedia alone."
+  },
+  "KFRR": {
+    "icao": "KFRR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://ourairports.com/airports/KFRR/",
+      "https://en.wikipedia.org/wiki/Front_Royal%E2%80%93Warren_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Front Royal, Virginia",
+    "startingAirportEligible": true,
+    "notes": "County-owned (County of Warren) with one 3,008 ft asphalt runway 10/28 per Wikipedia. That is 8 ft above the 3,000 ft eligibility floor, so eligibility is marginal. No scheduled service per OurAirports."
+  }
+}
