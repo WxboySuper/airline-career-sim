@@ -1,0 +1,19 @@
+data/curated/reviewed/texas/KDRT-KIWS.json
+  s_12f9c1f5d36da8::t_6d8b8fe0e705a5 1-535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5a0cd7b24a1e769a01fd94c6c3cce80f16c300c6",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
