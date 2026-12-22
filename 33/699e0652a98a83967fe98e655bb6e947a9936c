@@ -1,0 +1,30 @@
+packages/game-core/src/progression/regionalPartnerOffer.test.ts
+  s_5ed9627f0e7692::t_5b4391c8cec065 27-32,143,148-149,171-173
+  s_5ed9627f0e7692::t_29a316d2e8dd51 214-223,226-238,240-257,259-287
+  s_5ed9627f0e7692::t_71d580409bcb63 239,258
+  s_5ed9627f0e7692::t_23c984b9547564 26,288-289
+packages/game-core/src/progression/regionalPartnerOffer.ts
+  s_5ed9627f0e7692::t_9086773ed60c91 130-131,251,263-298
+  s_5ed9627f0e7692::t_128ca26d413994 2-8,22,26-53,55,57-60,79-81,152-153,178-179,184-185,239,243-244,249-250,258-259,262
+  s_5ed9627f0e7692::t_4183c54e8a2a62 125-129,132-139,180-181,186-220
+packages/game-core/src/index.ts
+  s_5ed9627f0e7692::t_ebdfe701680523 142,150-151
+packages/game-core/src/progression/regionalPartnerDecision.ts
+  s_5ed9627f0e7692::t_2778b1b0e9e110 14,16-18,23-28,146,150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "33699e0652a98a83967fe98e655bb6e947a9936c",
+  "prompts": {},
+  "sessions": {
+    "s_5ed9627f0e7692": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d617ffa63ffeiXj3lzyWAUxVso",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
