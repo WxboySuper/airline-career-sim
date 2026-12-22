@@ -1,0 +1,23 @@
+data/curated/reviewed/delaware/KDOV-KILG.json
+  s_12f9c1f5d36da8::t_130f5777e29ee3 1-63
+data/curated/reviewed/georgia/KABY-KBQK.json
+  s_12f9c1f5d36da8::t_2e1d3fb303db57 1-148
+data/curated/reviewed/new-york/KMGJ-KSYR.json
+  s_12f9c1f5d36da8::t_887b32c68ea0a9 1-317
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "234778fe580ada756c6014733a2c78b0e8e34663",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
