@@ -1,0 +1,19 @@
+data/curated/reviewed/north-carolina.json
+  s_0c0f9d3b891062::t_18e281ca827290 1-705
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "28fd94114f79550cddcc6609008547b892196064",
+  "prompts": {},
+  "sessions": {
+    "s_0c0f9d3b891062": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0fdd5d14-a2cf-4a39-8179-eb6fdc36d106",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
