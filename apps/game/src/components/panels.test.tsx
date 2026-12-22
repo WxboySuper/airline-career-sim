@@ -196,7 +196,10 @@ describe("contextual drawer and workspace rendering", () => {
     expect(financeMarkup).toContain("Recurring obligations");
     expect(financeMarkup).toContain("Recorded income");
 
-    const reportsSave = unlockFeature(afterDay, "objective:run-first-operating-period" as ObjectiveId);
+    const reportsSave = unlockFeature(
+      afterDay,
+      "objective:run-first-operating-period" as ObjectiveId
+    );
     const reportsMarkup = renderToStaticMarkup(<ReportsPanel save={reportsSave} store={store} />);
     expect(reportsMarkup).toContain("Daily Operations Reports");
     expect(reportsMarkup).toContain("Mark report reviewed");
