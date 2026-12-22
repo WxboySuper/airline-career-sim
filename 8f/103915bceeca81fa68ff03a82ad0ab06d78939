@@ -1,0 +1,19 @@
+data/curated/reviewed/alabama/KAIV-KMGM.json
+  s_12f9c1f5d36da8::t_257d29c742a115 107,111,122,124-125,129,132,139,142,146,171,174,187-188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8f103915bceeca81fa68ff03a82ad0ab06d78939",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
