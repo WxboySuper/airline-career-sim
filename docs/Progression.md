@@ -195,3 +195,17 @@ Examples of early feature unlocks:
 - Saves created before an unlock existed keep the unlocks they already hold. Granting a reward only adds to that set.
 
 Not yet represented: airport and aircraft-category unlock state. These need schema work and belong to a follow-up issue.
+
+### Act 2 Stubs (game-data)
+
+`packages/game-data/src/actTwoContent.ts` holds the Scheduled Commuter stubs, drawn from the Act 2 mechanics in `docs/CareerStoryline.md`:
+
+- Three objectives, `objective:operate-scheduled-routes` → `objective:prove-consistent-operations` → `objective:attract-partner-attention`. All are `visible: false`.
+- Four unlocks: Scheduled Route Authority, Multiple Scheduled Routes, Small Fleet Growth, Recurring Contracts.
+
+Current behavior:
+
+- New saves carry these objectives as locked progress and list the unlocks in their feature catalog. Neither is held at creation.
+- No Act 1 objective or reward links to an Act 2 entry, so Act 2 stays locked. The Act 1 to Act 2 transition is not wired. Its trigger is the Scheduled Commuter application, which is still a player choice.
+- Saves created before this change do not contain the Act 2 catalog. Their Act 2 rewards are rejected with `unknown-unlock`, and the Act 1 flow is unchanged. Once the transition is wired, those saves need a catalog-merge migration.
+- Requirement targets are unset on purpose. The Act 2 design pass sets them, along with rewards beyond the listed unlocks.

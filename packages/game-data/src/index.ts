@@ -3,6 +3,7 @@ import { validateAircraftCatalog } from "./aircraftCatalog";
 
 export * from "./actOneContent";
 export * from "./aircraftCatalog";
+export * from "./actTwoContent";
 export * from "./callsigns";
 export * from "./mapStarterData";
 export * from "./airportPipeline";
