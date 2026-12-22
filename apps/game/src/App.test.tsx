@@ -162,6 +162,19 @@ describe("game app", () => {
     expect(markup).not.toContain("Recorded income");
   });
 
+  it("renders the fleet ledger workspace from the shell mode", async () => {
+    const store = await readyStore();
+    const state = { ...store.getState(), mode: "fleet" as const };
+    const markup = renderToStaticMarkup(<GameScreen state={state} store={store} nowIso={NOW} />);
+
+    expect(markup).toContain('aria-label="Workspace commands"');
+    expect(markup).toContain('aria-pressed="true"');
+    expect(markup).toContain("Fleet Ledger");
+    expect(markup).toContain("Aster A-8 Courier");
+    expect(markup).toContain("Aircraft Condition and Maintenance View");
+    expect(markup).not.toContain("Cash &amp; Operating Ledger");
+  });
+
   it("shows unsaved save failure state and retry action instead of hiding it", async () => {
     const base = createInMemorySaveRepository();
     const failing: SaveRepository = {

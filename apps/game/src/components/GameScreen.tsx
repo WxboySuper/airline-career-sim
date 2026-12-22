@@ -10,7 +10,7 @@ import { ContextDrawer } from "./ContextDrawer";
 import { AircraftIcon, FinanceIcon, MapIcon, ReportsIcon } from "./Icons";
 import { TopBar } from "./TopBar";
 import { TrackedObjectivePanel } from "./TrackedObjectivePanel";
-import { FinancePanel, ReportsPanel } from "./WorkspacePanels";
+import { FinancePanel, FleetPanel, ReportsPanel } from "./WorkspacePanels";
 
 /** Props for the in-game shell. */
 export interface GameScreenProps {
@@ -58,17 +58,10 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
   }
   const mapState = mapStateFromSave(save);
   const livery = resolveLivery(save.airline.livery);
-  const primaryAircraft = save.aircraft[0];
   const shellStyle = {
     "--airline": livery.color,
     "--airline-ink": livery.ink
   } as CSSProperties;
-
-  const openAircraft = async () => {
-    if (!primaryAircraft) return;
-    await store.setMode("map");
-    await store.select({ kind: "aircraft", aircraftId: primaryAircraft.id });
-  };
 
   return (
     <div className="game-shell" style={shellStyle}>
@@ -126,19 +119,15 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
           Reports
         </button>
         <button
-          className={`command-button${
-            state.mode === "map" && state.selection?.kind === "aircraft"
-              ? " command-button--active"
-              : ""
-          }`}
+          className={`command-button${state.mode === "fleet" ? " command-button--active" : ""}`}
           type="button"
-          disabled={!primaryAircraft}
-          onClick={() => void openAircraft()}
+          aria-pressed={state.mode === "fleet"}
+          onClick={() => void store.setMode("fleet")}
         >
           <span className="command-button__icon" aria-hidden="true">
             <AircraftIcon />
           </span>
-          Aircraft
+          Fleet
         </button>
       </nav>
 
@@ -146,6 +135,7 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
         <ContextDrawer save={save} selection={state.selection} store={store} />
       ) : null}
       {state.mode === "finance" ? <FinancePanel save={save} store={store} /> : null}
+      {state.mode === "fleet" ? <FleetPanel save={save} store={store} /> : null}
       {state.mode === "reports" ? <ReportsPanel save={save} store={store} /> : null}
 
       <BottomStrip save={save} nowIso={nowIso} events={state.events} store={store} />

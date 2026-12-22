@@ -11,9 +11,10 @@ import {
 } from "@airline-career-sim/shared";
 
 import { createGameStore } from "../game/store";
+import { formatMoney } from "../game/format";
 import { describeScore } from "./AirportFacts";
 import { ContextDrawer } from "./ContextDrawer";
-import { FinancePanel, ReportsPanel } from "./WorkspacePanels";
+import { FinancePanel, FleetPanel, ReportsPanel } from "./WorkspacePanels";
 
 const NOW = "2026-05-04T08:00:00.000Z";
 const input = {
@@ -139,6 +140,76 @@ describe("contextual drawer and workspace rendering", () => {
       />
     );
     expect(missing).toContain("not part of the current save");
+  });
+
+  it("renders the fleet ledger with visible identity and assignment while gating condition and readiness", async () => {
+    const { store, save } = await createStore();
+    const aircraft = save.aircraft[0];
+    if (!aircraft) throw new Error("Expected starter aircraft.");
+    const aircraftType = save.aircraftTypes.find(
+      (candidate) => candidate.id === aircraft.aircraftTypeId
+    );
+    if (!aircraftType) throw new Error("Expected starter aircraft type.");
+    const base = save.airports.find((airport) => airport.id === aircraft.assignedBase);
+
+    const locked = renderToStaticMarkup(<FleetPanel save={save} store={store} />);
+    expect(locked).toContain("Fleet Ledger");
+    expect(locked).toContain("1 aircraft");
+    expect(locked).toContain("Fleet aircraft ledger");
+    expect(locked).toContain(aircraft.registration);
+    expect(locked).toContain(aircraftType.name);
+    expect(locked).toContain(`${aircraftType.capacity} seats`);
+    expect(locked).toContain(`${aircraftType.rangeNm} nm`);
+    expect(locked).toContain(formatMoney(aircraft.monthlyPayment));
+    expect(locked).toContain("starting-aircraft");
+    expect(locked).toContain(base?.name ?? aircraft.assignedBase);
+    expect(locked).toContain("Unassigned");
+    expect(locked).toContain("Aircraft Condition and Maintenance View");
+    expect(locked).toContain("Watch the Numbers");
+    expect(locked).not.toContain(">Condition</th>");
+    expect(locked).not.toContain(">Cabin condition</th>");
+    expect(locked).not.toContain(">Reliability</th>");
+    expect(locked).not.toContain(">Maintenance</th>");
+    expect(locked).not.toContain(">Readiness</th>");
+    expect(locked.match(/<button/g)).toHaveLength(1);
+    expect(locked).toContain(">Inspect</button>");
+
+    const unlocked = unlockFeature(save, "objective:watch-the-numbers" as ObjectiveId);
+    const unlockedMarkup = renderToStaticMarkup(<FleetPanel save={unlocked} store={store} />);
+    expect(unlockedMarkup).toContain(">Condition</th>");
+    expect(unlockedMarkup).toContain(">Cabin condition</th>");
+    expect(unlockedMarkup).toContain(">Reliability</th>");
+    expect(unlockedMarkup).toContain(">Maintenance</th>");
+    expect(unlockedMarkup).toContain(">Readiness</th>");
+    expect(unlockedMarkup).toContain(`${aircraft.condition} / 100`);
+    expect(unlockedMarkup).toContain(`${aircraft.cabinCondition} / 100`);
+    expect(unlockedMarkup).toContain("Available");
+    expect(unlockedMarkup).toContain("Ready");
+    expect(unlockedMarkup).not.toContain("Aircraft Condition and Maintenance View");
+
+    const groundedSave: SaveGame = {
+      ...unlocked,
+      aircraft: unlocked.aircraft.map((item) => ({
+        ...item,
+        maintenanceStatus: "grounded" as const
+      }))
+    };
+    const groundedMarkup = renderToStaticMarkup(<FleetPanel save={groundedSave} store={store} />);
+    expect(groundedMarkup).toContain("Grounded");
+    expect(groundedMarkup).toContain("tag--danger");
+    expect(groundedMarkup).toContain("Blocked");
+  });
+
+  it("shows an explicit empty fleet state without market or maintenance actions", async () => {
+    const { store, save } = await createStore();
+    const emptySave: SaveGame = { ...save, aircraft: [] };
+    const markup = renderToStaticMarkup(<FleetPanel save={emptySave} store={store} />);
+
+    expect(markup).toContain("Fleet Ledger");
+    expect(markup).toContain("0 aircraft");
+    expect(markup).toContain("No aircraft in the fleet yet");
+    expect(markup).not.toContain("<table");
+    expect(markup).not.toContain("<button");
   });
 
   it("shows locked workspace panels until their game-core unlocks are present", async () => {
