@@ -1,0 +1,20 @@
+data/curated/reviewed/connecticut.json
+  s_102c198d1f3466::t_b2878dc3a76b41 38
+  s_102c198d1f3466::t_a0be1334cdb3ab 1-37,39-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efa89b9d7e32440b468dd93f9358184b81452bd6",
+  "prompts": {},
+  "sessions": {
+    "s_102c198d1f3466": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37b49da1-d7ce-4115-88f5-161fc5196465",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
