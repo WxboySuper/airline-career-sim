@@ -7,7 +7,7 @@ export const CURRENT_FORMAT_VERSION = 1;
 /** Zod schema for the versioned wrapper stored by local save adapters. */
 export const saveEnvelopeSchema = z.object({
   formatVersion: z.number().int().nonnegative(),
-  savedAt: z.string().datetime({ offset: true }),
+  savedAt: z.iso.datetime({ offset: true }),
   revision: z.number().int().nonnegative().optional(),
   game: z.unknown()
 });
