@@ -1,0 +1,505 @@
+{
+  "KABE": {
+    "icao": "KABE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lehigh_Valley_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Lehigh Valley (Allentown)",
+    "startingAirportEligible": false,
+    "notes": "Public airport with a 7,599 ft asphalt runway (06/24) and a 5,800 ft runway (13/31). Served by Allegiant, American Eagle, Delta, Delta Connection and United Express, so it is not a tiny-aircraft start. No scheduled international or cargo service is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KAFJ": {
+    "icao": "KAFJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Washington_County_Airport_(Pennsylvania)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Washington, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public county airport 3 miles SW of Washington PA, owned by Washington County. Runway 9/27 is 5,004 ft asphalt. No scheduled airline service is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KAGC": {
+    "icao": "KAGC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Allegheny_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Pittsburgh (Allegheny County)",
+    "startingAirportEligible": true,
+    "notes": "Public county-authority airport in West Mifflin, 7 miles SE of Pittsburgh. Runway 10/28 is 6,501 ft concrete and 13/31 is 3,825 ft concrete. The article says it no longer has airlines. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
+  },
+  "KAOO": {
+    "icao": "KAOO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Altoona%E2%80%93Blair_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Altoona, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by Blair County Airport Authority, 14 miles south of Altoona. Runways 3/21 (5,465 ft) and 12/30 (3,668 ft) are both asphalt. Only scheduled service is Contour Airlines to Charlotte under Essential Air Service, plus seasonal Myrtle Beach. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KAVP": {
+    "icao": "KAVP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Wilkes-Barre/Scranton_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Scranton / Wilkes-Barre",
+    "startingAirportEligible": false,
+    "notes": "Public airport in Pittston Township, owned by Luzerne and Lackawanna Counties. Runway 04/22 is 7,502 ft asphalt. Service is American Eagle, United Express, Breeze and seasonal American, so it is not a tiny-aircraft start. The article says there is no scheduled international service. The FedEx feeder flight is seasonal and uncited, so cargo is marked false. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
+  },
+  "KBFD": {
+    "icao": "KBFD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Bradford_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Bradford, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public Essential Air Service airport in Lafayette Township, 11 miles south of Bradford PA. Runways 14/32 (6,307 ft) and 5/23 (4,499 ft) are both asphalt. Southern Airways Express (Pittsburgh, Dulles) runs to Jan 31 2027, and United Express (Dulles) starts Feb 1 2027. A National Guard armory is on the field, which the article does not describe as joint-use, so isMilitary is false. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KBTP": {
+    "icao": "KBTP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Pittsburgh-Butler_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Butler, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public Butler County Airport Authority field, renamed from Butler County Airport in 2016, 5 miles SW of Butler PA. Single asphalt runway 8/26 at 4,801 ft. No scheduled airline service is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KBVI": {
+    "icao": "KBVI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Beaver_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Beaver Falls / Beaver County",
+    "startingAirportEligible": true,
+    "notes": "Public county airport about 3 miles NW of Beaver Falls PA, owned by the County of Beaver. Runway 10/28 is 4,501 ft asphalt and an air traffic control tower is in place. No scheduled airline service is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KCXY": {
+    "icao": "KCXY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Capital_City_Airport_(Pennsylvania)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Harrisburg (Susquehanna Valley)",
+    "startingAirportEligible": true,
+    "notes": "Public general-aviation airport in Fairview Township, 3 miles SE of Harrisburg, owned by SARAA. Runways 8/26 (5,000 ft) and 12/30 (3,778 ft) are both asphalt. No scheduled airline service since before 1968. State aviation units and state police are based there, but no joint-use military tenant is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KDUJ": {
+    "icao": "KDUJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/DuBois_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "DuBois, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public Essential Air Service airport in Washington Township, 8 miles NW of DuBois PA, run by the Clearfield-Jefferson Counties Regional Airport Authority. Runway 7/25 is 5,503 ft asphalt. Southern Airways Express (Pittsburgh, Dulles) runs to Jan 31 2027, and Contour's new Atlanta and Chicago routes begin Feb 1 2027, so only Southern operates today. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
+  },
+  "KDYL": {
+    "icao": "KDYL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Doylestown_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Doylestown, Bucks County",
+    "startingAirportEligible": true,
+    "notes": "Public general-aviation airport 2 nm north of Doylestown PA, owned by the Bucks County Airport Authority. Single runway 5/23 is 3,002 ft asphalt, just over the 3,000 ft line. No scheduled service is stated; a Civil Air Patrol squadron is based there. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KERI": {
+    "icao": "KERI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Erie_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Erie, Pennsylvania",
+    "startingAirportEligible": false,
+    "notes": "Public airport in Millcreek Township, 5 miles SW of Erie PA, owned by the Erie Regional Airport Authority. Runway 6/24 is 8,420 ft asphalt/concrete. American Eagle (Piedmont to Charlotte, SkyWest to Chicago O'Hare) and Breeze (Orlando, seasonal Tampa) serve it. United returns Oct 2027 and is not counted. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
+  },
+  "KFKL": {
+    "icao": "KFKL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Venango_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Franklin / Oil City, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public county airport (Venango County) 2 miles SW of Franklin PA. Runway 3/21 is 5,201 ft asphalt. The article says no commercial airline service operates in 2026; the Essential Air Service subsidy ended in 2019. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KGKJ": {
+    "icao": "KGKJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Port_Meadville_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Meadville, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public airport run by the Crawford County Regional Airport Authority, 3 nm west of Meadville PA. Runway 7/25 is 5,001 ft asphalt, with a helipad used by a MedEvac helicopter. No scheduled passenger service is stated. FAA ID GKJ, IATA MEJ. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KHZL": {
+    "icao": "KHZL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Hazleton_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Hazleton, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public city-owned airport 2 miles NW of Hazleton PA in Luzerne County. Runway 10/28 is 4,898 ft asphalt. Airline mentions in the article are historical only (1957 to 1968 and an older Philadelphia shuttle), so no scheduled service is stated. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KIDI": {
+    "icao": "KIDI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Indiana_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Indiana, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "County-owned public airport in White Township, 2 miles east of Indiana PA. Runway 11/29 is 5,500 ft asphalt with MIRL lighting. No scheduled service is stated. The article describes an approved new 5,500 ft runway with an ILS and gives no completion date. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KIPT": {
+    "icao": "KIPT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Williamsport_Regional_Airport",
+      "https://www.flymag.com/contour-airlines-restores-williamsport-flights-with-charlotte-route/",
+      "https://www.sungazette.com/news/top-news/2026/09/cleared-for-takeoff-commercial-flights-to-resume-at-williamsport-regional-airport-starting-oct-19/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Williamsport, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use field with a 6,825 x 150 ft runway (09/27), a tower and ARFF index A. Southern Airways Express stopped in August 2026 and Contour announced daily Embraer 135 service to Charlotte from October 19, 2026. The launch is not confirmed by a report from after that date, so this is a judgment call."
+  },
+  "KJST": {
+    "icao": "KJST",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Johnstown%E2%80%93Cambria_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Johnstown, Pennsylvania",
+    "startingAirportEligible": false,
+    "notes": "Civil-military public airport in Richland Township, 3 miles NE of Johnstown PA. Runways 15/33 (7,004 ft) and 5/23 (4,387 ft) are both asphalt. United Express (SkyWest) flies to Dulles and Chicago O'Hare, described as only two scheduled flights. PA Army National Guard, Army and Marine Corps reserve units are based there, so it is not a civilian-only start. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
+  },
+  "KLBE": {
+    "icao": "KLBE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Arnold_Palmer_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Latrobe / Westmoreland County",
+    "startingAirportEligible": true,
+    "notes": "Public airport in Unity Township, 2 miles SW of Latrobe PA and about 33 miles SE of Pittsburgh, owned by the Westmoreland County Airport Authority. Runway 6/24 is 8,222 ft asphalt; runway 3/21 is closed indefinitely. Spirit, the only carrier, ceased operations May 2 2026. Breeze's Myrtle Beach and Orlando service starts in 2027, so there is no scheduled service today. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
+  },
+  "KLHV": {
+    "icao": "KLHV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/William_T._Piper_Memorial_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Lock Haven, Pennsylvania",
+    "startingAirportEligible": true,
+    "notes": "Public city-owned airport 2 miles east of Lock Haven PA, operated by the Lock Haven Airport Authority. Runway 9L/27R is 3,799 ft asphalt and 9R/27L is 2,179 ft turf. No scheduled service is stated. The article notes the flight school left in 2024 and the Piper Aviation Museum is on the field. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KLNS": {
+    "icao": "KLNS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lancaster_Airport_(Pennsylvania)"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Lancaster, Pennsylvania",
+    "startingAirportEligible": false,
+    "notes": "Public airport 4 nm north of Lancaster PA, owned by the Lancaster Airport Authority. Runways 8/26 (6,933 ft) and 13/31 (4,102 ft) are both asphalt. Breeze flies four weekly to Orlando, and SkyWest as United Express flies daily to Chicago O'Hare under Essential Air Service. With two carriers it is not a tiny-aircraft start. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KLOM": {
+    "icao": "KLOM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Wings_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Philadelphia suburbs (Blue Bell)",
+    "startingAirportEligible": true,
+    "notes": "Public general-aviation field in Blue Bell (Whitpain Township), about 3 miles NW of the Philadelphia city limits. Single runway 6/24 is 3,700 ft asphalt. No scheduled airline service is stated; Wings Airways is listed only as a past shuttle. The infobox lists it as public. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KMDT": {
+    "icao": "KMDT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Harrisburg_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Harrisburg",
+    "startingAirportEligible": false,
+    "notes": "Public airport in Lower Swatara Township, 9 miles SE of Harrisburg, owned by SARAA. Runway 13/31 is 10,001 ft asphalt. Allegiant, American, American Eagle, Delta, Delta Connection, United and United Express serve it. Frontier left April 13 2026. The infobox lists it as Public/military, so it is a joint-use field and not a civilian-only start. Source: Wikipedia (truncated; the military note rests on the infobox); AirNav was unavailable (503)."
+  },
+  "KMPO": {
+    "icao": "KMPO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Pocono_Mountains_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Mount Pocono / Poconos",
+    "startingAirportEligible": true,
+    "notes": "Public airport 2 miles NW of Mount Pocono PA in Coolbaugh Township, Monroe County. Runways 5/23 (4,000 ft) and 13/31 (5,001 ft) are both asphalt. No scheduled service is stated. Owned by the Pocono Mountains Regional Airport Authority. Source: Wikipedia; AirNav was unavailable (503)."
+  },
+  "KMQS": {
+    "icao": "KMQS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Chester_County_G._O._Carlson_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Coatesville / Chester County",
+    "startingAirportEligible": true,
+    "notes": "Public airport in Valley Township, 2 miles west of Coatesville PA, owned by the Chester County Area Airport Authority. Runway 11/29 is 5,400 ft asphalt. No scheduled service is stated. A 6,000 ft runway is planned but not built. FAA ID MQS, IATA CTH. Source: Wikipedia; AirNav was unavailable (503)."
+  }
+}
