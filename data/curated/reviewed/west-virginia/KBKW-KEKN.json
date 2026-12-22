@@ -1,0 +1,129 @@
+{
+  "KBKW": {
+    "icao": "KBKW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Raleigh_County_Memorial_Airport",
+      "https://www.airnav.com/airport/KBKW"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Beckley, West Virginia",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Part 139 class I with scheduled carrier service and a 6,750 ft asphalt runway; Wikipedia says one EAS-subsidized scheduled airline, plus FedEx and UPS feeder flights. Publicly owned by the Raleigh County Airport Authority, no tower. Commercial service rules out starting eligibility."
+  },
+  "KBLF": {
+    "icao": "KBLF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Mercer_County_Airport_(West_Virginia)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Bluefield, West Virginia",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned by the Mercer County Airport Authority, open to the public, no tower, with a 4,743 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says scheduled passenger flights ended in 2007. A plausible start field for a single aircraft near Bluefield."
+  },
+  "KCBE": {
+    "icao": "KCBE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Greater_Cumberland_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Cumberland, Maryland (Wiley Ford, WV)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Potomac Highland Airport Authority, open to the public, no tower, with a 5,047 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia says no major airlines serve it and operations are 97% general aviation. Field is in Wiley Ford, WV, and serves Cumberland, MD."
+  },
+  "KCKB": {
+    "icao": "KCKB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/North_Central_West_Virginia_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Clarksburg, West Virginia",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Part 139 class I with scheduled service and a 7,800 ft asphalt runway with a control tower. Wikipedia lists Allegiant and United Express service, and an Army National Guard fixed-wing training site shares the field, so it is marked military."
+  },
+  "KCRW": {
+    "icao": "KCRW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Yeager_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Charleston, West Virginia",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Part 139 class I with scheduled service, a 6,715 ft asphalt runway and an ATCT, and Wikipedia lists scheduled passenger airlines. The McLaughlin Air National Guard Base (130th Airlift Wing) is on the field, so it is marked military. Scheduled cargo was not verified, so cargo is false."
+  },
+  "KEKN": {
+    "icao": "KEKN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://en.wikipedia.org/wiki/Elkins-Randolph_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Elkins, West Virginia",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned by the Elkins-Randolph County airport authority, open to the public, no tower, with a 4,544 ft asphalt runway. FAA NASR shows no Part 139 scheduled carrier, and Wikipedia reports 12 enplanements in 2024 after the last airline left in 1994."
+  }
+}
