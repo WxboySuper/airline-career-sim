@@ -1,0 +1,20 @@
+data/curated/reviewed/colorado.json
+  s_36328329260f40::t_41270caf6929cd 1-370,372-594,596-702
+  s_36328329260f40::t_193c0116b6951f 371,595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5867bc541c9e2c606695e687f7213f85ba6e71ca",
+  "prompts": {},
+  "sessions": {
+    "s_36328329260f40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e0d3a67b-bf70-4bc8-a01b-7fd3c817fa25",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
