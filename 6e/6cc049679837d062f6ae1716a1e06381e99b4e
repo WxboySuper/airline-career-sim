@@ -1,0 +1,21 @@
+data/curated/reviewed/alaska/19AK-PAAQ.json
+  s_c20deba34c2e01::t_74c7bb737aae67 1-213
+data/curated/reviewed/california/KCCR-KEKA.json
+  s_c20deba34c2e01::t_af080a5d89c9cb 1-320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e6cc049679837d062f6ae1716a1e06381e99b4e",
+  "prompts": {},
+  "sessions": {
+    "s_c20deba34c2e01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73b0ebb7-56c0-4c09-9f30-c912d3d2cc99",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
