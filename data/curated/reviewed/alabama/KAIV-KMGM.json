@@ -104,10 +104,11 @@
   },
   "KBFM": {
     "icao": "KBFM",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
       "https://www.airnav.com/airport/KBFM",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
       "https://en.wikipedia.org/wiki/Mobile_Downtown_Airport"
     ],
     "airportScale": "community",
@@ -118,31 +119,31 @@
     "isMilitary": false,
     "runwayClass": "large",
     "terrainContext": "coastal",
-    "remoteness": "suburban",
+    "remoteness": "urban",
     "marketArea": "Mobile, Alabama",
-    "startingAirportEligible": false,
-    "notes": "Mobile Airport Authority field with a control tower and a 9,618 x 150 ft runway (14/32). Frontier ended service in 2020 and the new terminal slipped to early 2027, so current commercial status is unclear. Wikipedia reports 53% military operations and a National Guard frequency is listed, but no military tenant is confirmed, so isMilitary is unresolved; check FAA or Mobile Airport Authority data before reviewing."
+    "startingAirportEligible": true,
+    "notes": "FAA NASR and AirNav: public-use field with a 9,618 x 150 ft runway (14/32), a control tower and ARFF index B. Frontier ended its passenger service here in 2020, so no scheduled passenger airline is confirmed. Wikipedia says about 53% of operations are military, but no military unit is confirmed and NASR shows no joint-use agreement, so isMilitary is false."
   },
   "KBHM": {
     "icao": "KBHM",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://www.airnav.com/airport/KBHM",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
       "https://en.wikipedia.org/wiki/Birmingham%E2%80%93Shuttlesworth_International_Airport"
     ],
     "airportScale": "metro",
     "airportUseType": "mixed",
     "hasCommercialService": true,
     "hasInternationalService": false,
-    "isCargoRelevant": false,
+    "isCargoRelevant": true,
     "isMilitary": true,
     "runwayClass": "heavy",
-    "terrainContext": "mixed",
+    "terrainContext": "flat",
     "remoteness": "urban",
     "marketArea": "Birmingham, Alabama",
     "startingAirportEligible": false,
-    "notes": "Birmingham Airport Authority field with a control tower and a 12,007 x 150 ft runway (6/24), handling about 3.2 million passengers in 2024. It is a civil-military field shared with the 117th Air Refueling Wing, so isMilitary is true. International status is unresolved: Wikipedia says no scheduled international flights as of March 2020, while a third-party aggregator claims three international routes without naming them."
+    "notes": "FAA NASR: public, 12,007 x 150 ft main runway with a control tower. Wikipedia reports scheduled airline service and about 3.3 million passengers in 2025, plus 25,446 metric tons of freight in 2024. The 117th Air Refueling Wing (Sumpter Smith ANG Base) shares the field, so isMilitary is true. No scheduled international service is listed."
   },
   "KDCU": {
     "icao": "KDCU",
@@ -167,10 +168,10 @@
   },
   "KDHN": {
     "icao": "KDHN",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://www.airnav.com/airport/KDHN",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
       "https://en.wikipedia.org/wiki/Dothan_Regional_Airport"
     ],
     "airportScale": "regional",
@@ -183,8 +184,8 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Dothan, Alabama",
-    "startingAirportEligible": false,
-    "notes": "Dothan-Houston County Airport Authority public-use field with a control tower and an 8,500 x 150 ft runway (14/32), served by Delta Connection flights to Atlanta per Wikipedia and search results. AirNav lists military hot fuel and Wikipedia reports 55% military operations in 2011, but no joint-use tenant is confirmed, so isMilitary is unresolved. If no military tenant exists, the field would qualify as a starting airport."
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public, 8,500 x 150 ft runway (14/32), tower and ARFF index A. Wikipedia says the only scheduled airline service is Delta Connection flights to Atlanta. The 2026 aggregator schedules found were stale, so the carrier is unconfirmed. NASR shows military landing rights only, not joint use, so isMilitary is false."
   },
   "KEDN": {
     "icao": "KEDN",
