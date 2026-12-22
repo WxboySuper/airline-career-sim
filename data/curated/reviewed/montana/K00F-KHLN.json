@@ -1,0 +1,230 @@
+{
+  "K00F": {
+    "icao": "K00F",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Broadus, Montana",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with a 4,400 ft asphalt runway 10/28 and no Part 139 scheduled-carrier code. The town is very small, so starting eligibility is a judgment call; the record says no."
+  },
+  "KBIL": {
+    "icao": "KBIL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Billings_Logan_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Billings, Montana",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with a 10,518 ft asphalt runway 10L/28R and Part 139 scheduled-carrier code. Wikipedia lists Alaska, Allegiant, American Eagle, Delta and Delta Connection, plus Cape Air EAS flights to Glasgow, Glendive, Havre, Sidney and Wolf Point."
+  },
+  "KBTM": {
+    "icao": "KBTM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Bert_Mooney_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Butte, Montana",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public use, a 9,000 ft asphalt runway 15/33, and a Part 139 scheduled-carrier code. Wikipedia lists Delta Connection to Salt Lake City and United Express to Denver, and a 2026 search describes the route as EAS-subsidized."
+  },
+  "KBZN": {
+    "icao": "KBZN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Bozeman_Yellowstone_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Bozeman, Montana",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership, a 8,994 ft asphalt runway 12/30, a control tower, and a Part 139 scheduled-carrier code. Wikipedia lists Alaska, Allegiant, American, Delta and Delta Connection service, with seasonal American Eagle."
+  },
+  "KCTB": {
+    "icao": "KCTB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Cut_Bank_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Cut Bank, Montana",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,300 ft asphalt runway and no Part 139 scheduled-carrier code. Wikipedia lists no passenger airline; its only scheduled entry is Alpine Air Express freight to Billings and Great Falls, recorded as cargo. Starting eligibility is a judgment call because the town is small."
+  },
+  "KDLN": {
+    "icao": "KDLN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Dillon, Montana",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 6,501 ft asphalt runway 17/35, no control tower and no Part 139 scheduled-carrier code. Dillon is a Beaverhead County town in the mountains. Wikipedia was not usable for this field, and AirNav returned 503."
+  },
+  "KGDV": {
+    "icao": "KGDV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Dawson_Community_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Glendive, Montana",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with a 5,704 ft asphalt runway 12/30. Wikipedia says the airport has one airline, subsidized by the Essential Air Service program, and the Billings Cape Air route also lists Glendive."
+  },
+  "KGGW": {
+    "icao": "KGGW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Glasgow, Montana",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with a 5,002 ft asphalt runway 12/30 and no Part 139 scheduled-carrier code. Wikipedia has no article for this field; Billings' Wikipedia airline table lists Cape Air EAS flights to Glasgow, and a 2026 search confirmed the Billings–Glasgow route."
+  },
+  "KGPI": {
+    "icao": "KGPI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Glacier_Park_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Kalispell, Montana",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with a 9,007 ft asphalt runway 02/20, a control tower and a Part 139 scheduled-carrier code. Wikipedia lists Alaska, Allegiant, American, Delta and Delta Connection service."
+  },
+  "KGTF": {
+    "icao": "KGTF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Great_Falls_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Great Falls, Montana",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia calls it a public/military airport that hosts the Montana Air National Guard 120th Airlift Wing, so isMilitary is true. FAA lists a 10,502 ft asphalt runway 03/21 and a Part 139 scheduled-carrier code. Wikipedia lists Alaska, Allegiant, Delta Connection, and United Express service."
+  },
+  "KHLN": {
+    "icao": "KHLN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Helena_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Helena, Montana",
+    "startingAirportEligible": false,
+    "notes": "FAA lists public ownership and public use, with a 9,000 ft asphalt runway 09/27, a control tower and a Part 139 scheduled-carrier code. Wikipedia lists Alaska, Delta Connection, and United Express service."
+  }
+}
