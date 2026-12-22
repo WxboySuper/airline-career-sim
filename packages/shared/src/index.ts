@@ -1099,3 +1099,28 @@ export type SaveGame = z.infer<typeof saveGameSchema>;
 
 export * from "./saveEnvelope.js";
 export * from "./saveRepository.js";
+
+/** Identity and operating profile of a fictional regional partner airline. */
+export const regionalPartnerSchema = z
+  .object({
+    id: brandedIdSchema<"PartnerId">("partner"),
+    name: z.string().min(3),
+    shortName: z.string().min(2),
+    callsign: z.string().min(2),
+    code: z.string().regex(/^[A-Z]{3}$/),
+    homeAirportId: airportIdSchema,
+    headquarters: z.string().min(3),
+    description: z.string().min(20),
+    operatingProfile: z
+      .object({
+        focus: z.enum(["regional-feeder"]),
+        credibility: z.enum(["established"]),
+        fleetScale: z.enum(["regional"]),
+        relationshipTradeoff: z.string().min(20)
+      })
+      .strict()
+  })
+  .strict();
+
+/** A validated fictional regional partner airline. */
+export type RegionalPartner = z.infer<typeof regionalPartnerSchema>;
