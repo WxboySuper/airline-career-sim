@@ -1,0 +1,243 @@
+apps/game/src/identity/livery.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-171
+apps/game/src/assets/natural-earth/ne_50m_admin_0_boundary_lines_land.geojson
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-39377
+apps/game/src/styles.css
+  s_12f9c1f5d36da8::t_afe59a606e74bd 2-19,21-37,41-80,82-87,90-91,93-125,127-133,136-137,140-318,320,323-335,339-1344,1347-1436,1438-1457,1460,1462-1762
+packages/game-data/src/mapStarterData.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-81
+apps/game/src/art/AirportMarker.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-114
+apps/game/src/components/WorkspacePanels.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-289
+apps/game/src/map/types.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-70
+apps/game/src/assets/natural-earth/README.md
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-15
+.github/workflows/build-app.yml
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-150
+apps/game/src/map/OpsMap.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-441
+apps/server/src/app.test.ts
+  s_12f9c1f5d36da8::t_74367bd384e126 6,10,32,91,133,171,206,249,276,286-363
+apps/game/src/App.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-6,9-13,16-17,19,22-50,52-71
+apps/game/src/map/mapData.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-408
+packages/game-core/src/index.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 10,888-899,901,904-907,931,2184-2185,2782
+packages/shared/src/index.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 10,568-643
+apps/desktop/src-tauri/src/lib.rs
+  s_12f9c1f5d36da8::t_afe59a606e74bd 4-5
+apps/game/src/assets/natural-earth/ne_50m_admin_1_states_provinces_lines.geojson
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-48049
+apps/game/src/map/aircraftState.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-216
+packages/game-core/src/catchup/resume.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 7,99-128
+packages/game-core/src/catchup/resume.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 34-49
+apps/game/src/game/selectors.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-332
+apps/server/src/app.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1,9,17-38,82,84,87,172-196
+packages/game-data/package.json
+  s_12f9c1f5d36da8::t_afe59a606e74bd 10-13,18
+packages/game-core/src/simulation/operationsReportRecord.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-66
+apps/game/src/game/format.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-66
+apps/game/src/art/marks.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-71
+apps/game/src/map/greatCircle.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-84
+apps/game/src/App.test.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1,4-11,13-35,38,41-122
+apps/desktop/README.md
+  s_12f9c1f5d36da8::t_afe59a606e74bd 21-27
+apps/desktop/src-tauri/capabilities/default.json
+  s_12f9c1f5d36da8::t_afe59a606e74bd 5-13
+apps/game/src/map/selection.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-33
+apps/game/src/map/airportMarkers.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-100
+apps/game/src/map/mapData.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-289
+packages/game-core/src/simulation/flightOutcomes.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 9,34-46,70,100,114-115
+vitest.config.ts
+  s_12f9c1f5d36da8::t_ea91a196e2ffd0 12
+packages/game-data/src/callsigns.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-44
+apps/game/src/game/store.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-296
+apps/game/src/components/GameScreen.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-126
+apps/game/src/game/format.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-224
+apps/server/src/index.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-12,17,19-20,26
+packages/game-core/src/progression/objectives.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 30-32,123
+packages/game-core/src/simulation/operatingDay.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 3-6,33-41,44,46-55
+packages/game-core/src/simulation/operationsReportRecord.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-187
+packages/game-data/src/callsigns.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-101
+apps/desktop/src-tauri/tauri.conf.json
+  s_12f9c1f5d36da8::t_afe59a606e74bd 4,23-25,28-31,39-50
+apps/game/src/game/store.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-430
+apps/game/src/map/maplibreWorker.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-22
+packages/game-data/src/starterAirportData.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-74
+scripts/generate-map-starter-airports.mjs
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-74
+apps/game/src/map/greatCircle.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-124
+apps/game/src/platform/updater.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-48
+apps/game/src/map/assets.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-16
+apps/game/src/map/starterState.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-84
+apps/game/src/platform/desktop.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-20
+apps/game/src/platform/desktop.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-15
+packages/game-core/src/simulation/lookupIndex.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-87
+apps/game/src/map/maplibreWorker.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-15
+apps/game/src/assets/natural-earth/ne_50m_rivers_lake_centerlines.geojson
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-36211
+packages/game-core/src/scheduling/activation.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-77
+packages/shared/src/index.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 67-68,149-187,199-200,366-367,568-569,660-661,1047-1048
+apps/desktop/src-tauri/Cargo.toml
+  s_12f9c1f5d36da8::t_afe59a606e74bd 17-19
+.github/workflows/dev-release.yml
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-32
+apps/game/public/favicon.svg
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-4
+packages/game-data/src/index.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 2,5-7
+packages/game-core/src/simulation/operatingDayPerformance.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-553
+apps/game/src/art/aircraftArt.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-58
+apps/game/src/art/TailEmblem.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-116
+apps/game/src/game/persistence.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-312
+apps/game/src/game/selectors.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-304
+packages/game-core/src/simulation/dailyReport.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 162
+apps/game/src/assets/natural-earth/ne_50m_land.geojson
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-77725
+apps/game/src/components/Icons.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-176
+packages/game-core/src/progression/objectiveEvents.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-124
+packages/save-browser/src/index.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 6-12,27,29,48-56,67-70,75-87,99-127,149,151,160,162,164,175,180,182-197,200-206,210,212-213,215-216,218-231,234,243,245,247,249-250,256,258-262,264,270-271
+packages/game-core/src/simulation/dailyReport.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 3-4,37,50-83,94-106,108-109,113-116,139,166-169
+apps/game/src/map/starterState.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-89
+tsconfig.base.json
+  s_12f9c1f5d36da8::t_afe59a606e74bd 10
+packages/game-data/src/mapStarterData.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-42
+packages/game-core/src/progression/objectiveEvents.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-388
+apps/game/src/platform/updater.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-36
+apps/game/src/map/saveMapState.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-59
+apps/game/src/components/UpdateNotice.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-56
+apps/game/src/components/AirportFacts.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-87
+packages/game-core/src/scheduling/activation.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-184
+scripts/release.test.mjs
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-84
+apps/game/src/components/StartScreen.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-490
+apps/game/src/components/panels.test.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-170
+packages/game-core/src/simulation/revenue.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 3,23-44,61-62,64-66,117-121,123-181
+apps/game/src/components/TrackedObjectivePanel.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-158
+apps/game/src/assets/natural-earth/ne_50m_lakes.geojson
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-41316
+apps/game/src/components/TopBar.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-102
+apps/game/src/map/airportMarkers.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-70
+apps/game/src/map/saveMapState.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-99
+apps/game/src/styles.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-22
+apps/game/src/game/actions.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-434
+apps/game/src/map/selection.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-51
+packages/save-browser/src/index.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1,5-7,11-13,29-41,49,105,131,140,142-143,146,158-496,506-513
+apps/game/src/identity/livery.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-72
+apps/game/package.json
+  s_12f9c1f5d36da8::t_afe59a606e74bd 14-16,18-20,25-26,30
+apps/game/src/game/browserRepository.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-38
+packages/game-data/src/generated/mapStarterAirports.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-32
+scripts/release.mjs
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-109
+apps/game/tsconfig.json
+  s_12f9c1f5d36da8::t_afe59a606e74bd 10-15
+apps/game/src/game/actions.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-502
+apps/game/src/components/StartScreen.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-51
+apps/game/src/map/aircraftState.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-178
+apps/game/src/art/AircraftArt.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-629
+apps/game/src/components/BottomStrip.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-110
+apps/game/src/components/ContextDrawer.tsx
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-571
+apps/game/src/game/browserRepository.test.ts
+  s_12f9c1f5d36da8::t_afe59a606e74bd 1-83
+apps/game/index.html
+  s_12f9c1f5d36da8::t_afe59a606e74bd 6
+apps/desktop/src-tauri/Cargo.lock
+  s_12f9c1f5d36da8::t_c6c2150d5995f6 24,27-28,46-54,314-319,345-353,716-725,770-779,1015-1025,1045,1048,1192-1197,1288-1302,1323,1327,1450-1460,1468,1531-1559,1691-1696,1750-1755,1846-1857,2010,2026-2037,2101-2106,2113-2126,2257,2413,2419-2421,2426,2438-2451,2467-2552,2568-2573,2581,2607-2629,2819-2833,2930-2935,2989-3009,3055,3088-3098,3122,3214-3273,3284,3307,3372-3384,3488-3497,3517,3541,3650-3655,3680-3685,3948-3956,4068-4069,4111-4116,4133-4143,4153-4161,4171-4179,4186-4195,4222-4244,4271-4276,4283-4288,4295-4306,4313-4318,4325-4330,4337-4342,4349-4354,4404,4450-4459,4504-4523,4557-4574
+pnpm-lock.yaml
+  s_12f9c1f5d36da8::t_1d85507629e19b 61-69,73-81,89-94,104-106,575-603,842-844,916-921,1197-1199,1350-1352,1521-1523,1648-1653,1762-1765,1770-1772,1776-1778,1843-1846,1878-1880,1912-1914,1929-1931,2075-2077,2277-2294,2513-2550,2758-2759,2807-2814,3163-3166,3303-3304,3530-3531,3646-3649,3740-3765,3771-3772,3775-3776,3836-3839,3880-3881,3914-3915,3926-3927,4047-4048,4191-4195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efd6838f61199efb8a42a602e201a1ab96524e63",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
