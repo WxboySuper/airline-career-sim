@@ -1,0 +1,21 @@
+data/curated/reviewed/montana/KHVR-KWYS.json
+  s_12f9c1f5d36da8::t_0c10e7f4e3ab02 1-267
+data/curated/reviewed/nevada/KBAM-KINS.json
+  s_12f9c1f5d36da8::t_026dc64e03b07b 1-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "953c3703d843dea73adc748003612146fc31765b",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
