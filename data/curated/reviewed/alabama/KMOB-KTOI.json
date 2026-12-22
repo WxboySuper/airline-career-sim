@@ -1,11 +1,12 @@
 {
   "KMOB": {
     "icao": "KMOB",
-    "curationStatus": "needs_research",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://www.airnav.com/airport/KMOB",
-      "https://en.wikipedia.org/wiki/Mobile_Regional_Airport"
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Mobile_Regional_Airport",
+      "https://taketravelinfo.com/airline-options-for-mobile-alabama-delta-american-united-southwest/"
     ],
     "airportScale": "regional",
     "airportUseType": "mixed",
@@ -18,7 +19,7 @@
     "remoteness": "suburban",
     "marketArea": "Mobile, Alabama",
     "startingAirportEligible": false,
-    "notes": "Mobile Airport Authority field with a control tower, ARFF index B, and an 8,502 x 150 ft runway (15/33). Delta, American and United Express carry passengers per search results. AirNav lists no military tenant, while secondary sources report a Coast Guard air station and an Alabama Army Guard aviation company, so isMilitary is unresolved."
+    "notes": "FAA NASR: public, 8,502 x 150 ft runway (15/33), tower and ARFF index B. AirNav was down during this run. A July 2026 guide lists American, Delta and United as the scheduled carriers. Wikipedia says the U.S. Coast Guard Aviation Training Center and an Alabama Army National Guard aviation company are based here, so isMilitary is true. Passenger service is planned to move to Mobile International (BFM), with the new terminal now expected in spring 2027."
   },
   "KMSL": {
     "icao": "KMSL",
