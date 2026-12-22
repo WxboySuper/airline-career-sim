@@ -1,0 +1,21 @@
+data/curated/reviewed/massachusetts/KCEF-KPYM.json
+  s_12f9c1f5d36da8::t_c6483f47b07e4d 1-302
+data/curated/reviewed/new-hampshire/KAFN-KPSM.json
+  s_12f9c1f5d36da8::t_c5e24b4e06711c 1-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "65ae73794877f10a6c44f2a0d1cce12e541757f5",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
