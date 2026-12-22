@@ -1428,3 +1428,74 @@ button:disabled {
     transition: none !important;
   }
 }
+
+/* Start screen: a plain game menu. Flat surfaces, no decoration. */
+.start-screen {
+  background: #0d1822;
+}
+.start-screen::before,
+.start-screen::after {
+  display: none;
+}
+.start-screen__header,
+.start-layout {
+  max-width: 880px;
+}
+.start-screen__header {
+  text-align: left;
+}
+.start-screen__header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  text-shadow: none;
+  margin: 0 0 8px;
+}
+.start-layout {
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 40px;
+  border-top: 1px solid #27394a;
+  padding-top: 20px;
+}
+.start-screen h2 {
+  font-size: 16px;
+  margin: 0 0 14px;
+}
+.start-screen .field__label {
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 600;
+}
+.start-screen .field__input,
+.start-screen .choice-row,
+.start-screen .primary-button,
+.start-screen .secondary-button {
+  border-radius: 3px;
+  box-shadow: none;
+}
+.start-screen .choice-row--selected {
+  border-left-width: 1px;
+}
+.start-screen .choice-row__specs {
+  font-family: inherit;
+  font-size: 13px;
+}
+.start-screen .primary-button {
+  background: #3f8fc4;
+  text-transform: none;
+  font-size: 15px;
+}
+@media (max-width: 760px) {
+  .start-layout {
+    grid-template-columns: 1fr;
+  }
+}
+.start-screen .form-grid {
+  align-items: start;
+}
+.start-screen select.field__input {
+  height: 36px;
+}

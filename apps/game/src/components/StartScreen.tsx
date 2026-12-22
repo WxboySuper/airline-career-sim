@@ -17,7 +17,7 @@ import {
   type SimulationPace
 } from "@airline-career-sim/shared";
 
-import { formatDate, formatMoney, formatPaceDetails } from "../game/format";
+import { formatDate, formatMoney } from "../game/format";
 import type { GameStore, GameStoreState } from "../game/store";
 
 /** Props for the start screen. */
@@ -56,14 +56,14 @@ const DEFAULT_AIRCRAFT_TYPE_ID = findDefaultAircraftId();
 const DEFAULT_PACE_ID = findDefaultPaceId();
 
 /**
- * Start screen with new-career setup and the saved-career list from IndexedDB.
+ * Start screen with new-career setup and the saved-career list.
  *
  * @param props - Store API and current snapshot.
  * @returns Full-screen start screen.
  */
 export function StartScreen({ store, state }: StartScreenProps) {
-  const [airlineName, setAirlineName] = useState("Cedar Valley Air");
-  const [founderName, setFounderName] = useState("Jordan Vale");
+  const [airlineName, setAirlineName] = useState("");
+  const [founderName, setFounderName] = useState("");
   const [starterAirportId, setStarterAirportId] = useState<AirportId>(DEFAULT_AIRPORT_ID);
   const [starterAircraftTypeId, setStarterAircraftTypeId] =
     useState<AircraftTypeId>(DEFAULT_AIRCRAFT_TYPE_ID);
@@ -71,7 +71,6 @@ export function StartScreen({ store, state }: StartScreenProps) {
   const [difficulty, setDifficulty] = useState<Difficulty>("standard");
   const [creating, setCreating] = useState(false);
   const [continuingId, setContinuingId] = useState<string | null>(null);
-  const selectedPace = STARTER_PACE_OPTIONS.find((pace) => pace.id === simulationPaceId);
 
   const handleCreate = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -101,23 +100,12 @@ export function StartScreen({ store, state }: StartScreenProps) {
 
   return (
     <main className="start-screen">
-      <div className="start-screen__glow" aria-hidden="true" />
       <header className="start-screen__header">
-        <p className="eyebrow">Independent Air Service · Operations Simulator</p>
         <h1>Airline Career Simulator</h1>
-        <p className="start-screen__lede">
-          One aircraft. One home base. Build a founder operation that can survive the clock.
-        </p>
       </header>
       <div className="start-layout">
-        <section className="panel start-panel" aria-labelledby="new-career-heading">
-          <div className="panel__heading">
-            <span className="panel__index">01</span>
-            <div>
-              <p className="eyebrow">Founder setup</p>
-              <h2 id="new-career-heading">New Career</h2>
-            </div>
-          </div>
+        <section className="start-panel" aria-labelledby="new-career-heading">
+          <h2 id="new-career-heading">New Career</h2>
           <form className="career-form" onSubmit={(event) => void handleCreate(event)}>
             <div className="form-grid">
               <label className="field">
@@ -154,7 +142,7 @@ export function StartScreen({ store, state }: StartScreenProps) {
               >
                 {STARTER_AIRPORTS.map((airport) => (
                   <option key={airport.id} value={airport.id}>
-                    {airport.icao} · {airport.name} — {airport.city}, {airport.state}
+                    {airport.icao}, {airport.name} ({airport.city}, {airport.state})
                   </option>
                 ))}
               </select>
@@ -189,13 +177,11 @@ export function StartScreen({ store, state }: StartScreenProps) {
                 >
                   {STARTER_PACE_OPTIONS.map((pace) => (
                     <option key={pace.id} value={pace.id}>
-                      {pace.displayName} — {pace.realMinutesPerGameDay} real min / game day
+                      {pace.displayName}: {pace.realMinutesPerGameDay} minutes per day
                     </option>
                   ))}
                 </select>
-                <span className="field__hint">
-                  Pace is fixed for this save. You may pause and resume, never change speed.
-                </span>
+                <span className="field__hint">Can't be changed later.</span>
               </label>
               <label className="field">
                 <span className="field__label">Difficulty</span>
@@ -207,7 +193,7 @@ export function StartScreen({ store, state }: StartScreenProps) {
                 >
                   {difficultyPresets.map((preset) => (
                     <option key={preset.id} value={preset.id}>
-                      {preset.displayName} — {formatMoney(preset.startingCash)} starting cash
+                      {preset.displayName}: {formatMoney(preset.startingCash)}
                     </option>
                   ))}
                 </select>
@@ -220,18 +206,10 @@ export function StartScreen({ store, state }: StartScreenProps) {
           </form>
         </section>
 
-        <section className="panel saves-panel" aria-labelledby="continue-career-heading">
-          <div className="panel__heading">
-            <span className="panel__index">02</span>
-            <div>
-              <p className="eyebrow">Local browser saves</p>
-              <h2 id="continue-career-heading">Continue Career</h2>
-            </div>
-          </div>
+        <section className="saves-panel" aria-labelledby="continue-career-heading">
+          <h2 id="continue-career-heading">Continue Career</h2>
           {state.saves.length === 0 ? (
-            <p className="empty-copy">
-              No saved careers yet. Found a new airline and it will appear here through IndexedDB.
-            </p>
+            <p className="empty-copy">No saved careers.</p>
           ) : (
             <ul className="saves-list">
               {state.saves.map((save) => (
@@ -254,10 +232,6 @@ export function StartScreen({ store, state }: StartScreenProps) {
               ))}
             </ul>
           )}
-          <div className="saves-panel__footer">
-            {selectedPace ? <p>Selected pace: {formatPaceDetails(selectedPace)}</p> : null}
-            <p>Times shown are UTC, matching the shared simulation clock.</p>
-          </div>
         </section>
       </div>
     </main>
