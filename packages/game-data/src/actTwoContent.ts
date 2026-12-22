@@ -14,6 +14,9 @@ export const ACT_TWO_ID = "act2";
 /** Objective that opens the Act 2 chain once the transition is wired. */
 export const ACT_TWO_ENTRY_OBJECTIVE_ID = "objective:operate-scheduled-routes";
 
+/** Final Act 2 objective, whose completion shows the airline is worth a partner's attention. */
+export const ACT_TWO_PARTNER_ATTENTION_OBJECTIVE_ID = "objective:attract-partner-attention";
+
 /** Act 2 feature unlock stubs, granted only by Act 2 objective rewards. */
 export const actTwoFeatureUnlocks = [
   {
@@ -114,7 +117,7 @@ export const actTwoObjectives = [
     visible: false
   },
   {
-    id: "objective:attract-partner-attention",
+    id: ACT_TWO_PARTNER_ATTENTION_OBJECTIVE_ID,
     title: "Attract Partner Attention",
     description: "Complete recurring service work that shows the airline is dependable.",
     actId: ACT_TWO_ID,
