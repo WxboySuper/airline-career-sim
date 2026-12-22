@@ -1,0 +1,25 @@
+packages/game-core/src/progression/objectives.test.ts
+  s_24dfd0c92fd365::t_2176857648aa76 694-702
+  s_24dfd0c92fd365::t_e97baf0f25c6b2 667-669
+packages/game-core/src/index.ts
+  s_24dfd0c92fd365::t_50d13ff4cd6a8d 71-72,150-153,158-161,2854
+packages/game-core/src/progression/actTwoStubs.test.ts
+  s_24dfd0c92fd365::t_577124109f4a0f 1-12,14-111,115-122,127-132,137-171,173-183,186-203
+  s_24dfd0c92fd365::t_7e09224728c3e5 13,112-114,123-126,133-136,172,184-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "afd3513c2138bfbaf1072b63735b42c8ea04e0ed",
+  "prompts": {},
+  "sessions": {
+    "s_24dfd0c92fd365": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a34f4b1c-efd0-47df-b810-505069099175",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
