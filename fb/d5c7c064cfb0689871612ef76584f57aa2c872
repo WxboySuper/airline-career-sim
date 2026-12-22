@@ -1,0 +1,20 @@
+data/curated/reviewed/arizona.json
+  s_faa7377bf6a8f7::t_d5685de5051e2a 1-590,724-725
+  s_faa7377bf6a8f7::t_ffcec11f160212 591-723
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fbd5c7c064cfb0689871612ef76584f57aa2c872",
+  "prompts": {},
+  "sessions": {
+    "s_faa7377bf6a8f7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e2d5bb70-cc44-4f94-990b-90bf641d210e",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
