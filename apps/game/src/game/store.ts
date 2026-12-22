@@ -1,4 +1,4 @@
-import { pauseSimulation } from "@airline-career-sim/game-core";
+import { pauseSimulation, type CatchUpReport } from "@airline-career-sim/game-core";
 import type {
   AircraftInstanceId,
   AirportId,
@@ -47,6 +47,8 @@ export interface GameStoreState {
   loading: boolean;
   mode: WorkspaceMode;
   selection: DrawerSelection | null;
+  /** Session catch-up summaries newest first; catch-up reports are not persisted in the save. */
+  catchUpReports: CatchUpReport[];
   events: string[];
   error: string | null;
   unsavedChanges: boolean;
@@ -86,6 +88,7 @@ export interface GameStore {
 }
 
 const MAX_EVENT_HISTORY = 12;
+const MAX_CATCH_UP_REPORT_HISTORY = 5;
 const DEFAULT_SEED = 20260504;
 
 const initialGameState = (): GameStoreState => ({
@@ -96,6 +99,7 @@ const initialGameState = (): GameStoreState => ({
   loading: false,
   mode: "map",
   selection: null,
+  catchUpReports: [],
   events: [],
   error: null,
   unsavedChanges: false
@@ -215,8 +219,12 @@ export function createGameStore(options: GameStoreOptions): GameStore {
       return;
     }
     if (!result.changed) return;
+    const catchUpReports = result.catchUpReport
+      ? [result.catchUpReport, ...state.catchUpReports].slice(0, MAX_CATCH_UP_REPORT_HISTORY)
+      : state.catchUpReports;
     setState({
       save: result.save,
+      catchUpReports,
       error: null,
       unsavedChanges: true,
       events: appendEvents(result.messages)
@@ -262,6 +270,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
           loading: false,
           mode: "map",
           selection: null,
+          catchUpReports: [],
           error: null,
           unsavedChanges: false,
           events: [`Career founded: ${stored.value.airline.name}. The clock starts paused.`]
@@ -286,6 +295,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
         loading: true,
         mode: "map",
         selection: null,
+        catchUpReports: [],
         error: null,
         unsavedChanges: false,
         events: []
@@ -315,6 +325,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
           loading: false,
           mode: "map",
           selection: null,
+          catchUpReports: [],
           error: null,
           unsavedChanges: false,
           events: [`Loaded ${loaded.value.airline.name}.`]
@@ -361,6 +372,7 @@ export function createGameStore(options: GameStoreOptions): GameStore {
         loading: false,
         mode: "map",
         selection: null,
+        catchUpReports: [],
         error: null,
         unsavedChanges: false
       });

@@ -140,6 +140,11 @@ describe("game store", () => {
     if (!afterDay) throw new Error("Expected save after operating day.");
     expect(afterDay.currentGameTime).toBe("2026-05-05T08:00:00.000Z");
     expect(afterDay.reports).toHaveLength(1);
+    expect(store.getState().catchUpReports).toHaveLength(1);
+    expect(store.getState().catchUpReports[0]).toMatchObject({
+      daysSimulated: 1,
+      period: { startDate: "2026-05-04", endDate: "2026-05-04" }
+    });
     expect(afterDay.simulationConfig.paused).toBe(true);
     expect(
       afterDay.objectiveProgress.find((progress) => progress.objectiveId === OBJECTIVE_RUN)?.status
@@ -234,8 +239,11 @@ describe("game store", () => {
     await resumedStore.init();
     expect(await resumedStore.continueCareer(save.id)).toBe(true);
     expect(resumedStore.getState().save?.currentGameTime).toBe("2026-05-06T08:00:00.000Z");
+    expect(resumedStore.getState().catchUpReports).toHaveLength(1);
+    expect(resumedStore.getState().catchUpReports[0]?.daysSimulated).toBe(2);
 
     await resumedStore.leaveToTitle();
+    expect(resumedStore.getState().catchUpReports).toEqual([]);
     const stored = await repository.getById(save.id);
     expect(stored.ok).toBe(true);
     if (stored.ok) expect(stored.value.simulationConfig.paused).toBe(true);

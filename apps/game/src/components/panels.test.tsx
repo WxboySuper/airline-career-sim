@@ -172,6 +172,7 @@ describe("contextual drawer and workspace rendering", () => {
 
     const reportsMarkup = renderToStaticMarkup(<ReportsPanel save={reportsSave} store={store} />);
     expect(reportsMarkup).toContain("No operations reports stored yet");
+    expect(reportsMarkup).toContain("No catch-up reports yet");
   });
 
   it("renders finance and report workspaces from a real simulated day", async () => {
@@ -205,6 +206,14 @@ describe("contextual drawer and workspace rendering", () => {
       "objective:run-first-operating-period" as ObjectiveId
     );
     const reportsMarkup = renderToStaticMarkup(<ReportsPanel save={reportsSave} store={store} />);
+    expect(reportsMarkup).toContain("Operations Reports");
+    expect(reportsMarkup).toContain("Catch-up reports");
+    expect(reportsMarkup).toContain("Catch-up report");
+    expect(reportsMarkup).toContain("Days simulated");
+    expect(reportsMarkup).toContain("Flight outcomes");
+    expect(reportsMarkup).toContain("Cost breakdown");
+    expect(reportsMarkup).toContain("Catch-up completed all converted operating days");
+    expect(store.getState().catchUpReports).toHaveLength(1);
     expect(reportsMarkup).toContain("Daily Operations Reports");
     expect(reportsMarkup).toContain("Mark report reviewed");
     expect(reportsMarkup).toContain("May 4, 2026");
