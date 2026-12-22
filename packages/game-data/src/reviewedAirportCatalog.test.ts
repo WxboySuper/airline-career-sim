@@ -117,6 +117,18 @@ describe("deriving gameplay fields from reviewed facts", () => {
     expect(quiet.competitorPresence).toBe(0);
   });
 
+  it("refuses to derive fields for a reviewed airport that is missing a required field", () => {
+    const [airport] = buildAirportPipelineFromValidated(
+      { KTST: rawAirport },
+      { KTST: reviewed() }
+    ).airports;
+    if (!airport) throw new Error("Test airport did not pass the pipeline.");
+
+    expect(() =>
+      deriveGameplayFields({ ...airport.curated, remoteness: undefined }, airport.state)
+    ).toThrow("Reviewed airport is missing remoteness.");
+  });
+
   it("keeps every derived score between 0 and 100", () => {
     for (const airport of reviewedAirports) {
       const fields = deriveGameplayFields(airport.curated, airport.state);
@@ -171,6 +183,10 @@ describe("reviewed airport catalog", () => {
     const regions = new Set(reviewedSaveAirports.map((airport) => airport.region));
 
     expect(regions.has("Unassigned")).toBe(false);
+  });
+
+  it("leaves an airport with no state in the Unassigned region", () => {
+    expect(regionForState(undefined)).toBe("Unassigned");
   });
 
   it("maps states to the US Census regions", () => {

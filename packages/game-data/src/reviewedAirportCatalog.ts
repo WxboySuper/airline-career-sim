@@ -4,6 +4,7 @@ import {
   type AirportRemoteness,
   type AppAirportRecord,
   type CuratedAirportScale,
+  type CuratedRunwayClass,
   type TerrainContext,
   buildAirportPipelineFromValidated
 } from "./airportPipeline";
@@ -85,13 +86,44 @@ const LEISURE_TERRAIN_BONUS: Partial<Record<TerrainContext, number>> = {
 };
 
 /** Runway capability class for each curated runway class, as the save uses them. */
-const RUNWAY_CAPABILITY_BY_CURATED_CLASS: Record<string, RunwayClass> = {
+const RUNWAY_CAPABILITY_BY_CURATED_CLASS: Record<CuratedRunwayClass, RunwayClass> = {
   tiny: "short",
   small: "short",
   medium: "regional",
   large: "mainline",
-  heavy: "heavy"
+  heavy: "heavy",
+  unknown: "standard"
 };
+
+/** Fields a reviewed airport must carry before gameplay fields can be derived. */
+const REQUIRED_REVIEWED_FIELDS = [
+  "airportScale",
+  "remoteness",
+  "terrainContext",
+  "runwayClass",
+  "marketArea",
+  "hasCommercialService",
+  "hasInternationalService"
+] as const;
+
+/** Curated fields of a reviewed airport, with every required field present. */
+type ReviewedCurated = AppAirportRecord["curated"] &
+  Required<Pick<AppAirportRecord["curated"], (typeof REQUIRED_REVIEWED_FIELDS)[number]>>;
+
+/**
+ * Checks that a reviewed airport carries every field the derivation needs.
+ *
+ * @param curated - Curated fields from the pipeline.
+ * @throws Error naming the missing fields. The pipeline should already have rejected such a record.
+ */
+function assertReviewedCurated(
+  curated: AppAirportRecord["curated"]
+): asserts curated is ReviewedCurated {
+  const missing = REQUIRED_REVIEWED_FIELDS.filter((field) => curated[field] === undefined);
+  if (missing.length > 0) {
+    throw new Error(`Reviewed airport is missing ${missing.join(", ")}.`);
+  }
+}
 
 /** US Census region for each state name in data/airports.json. */
 const CENSUS_REGION_BY_STATE: Record<string, string> = {
@@ -155,7 +187,7 @@ const CENSUS_REGION_BY_STATE: Record<string, string> = {
  * @returns The region name, or `Unassigned` when the state is not a US state.
  */
 export function regionForState(state: string | undefined): string {
-  return (state && CENSUS_REGION_BY_STATE[state]) || "Unassigned";
+  return CENSUS_REGION_BY_STATE[state ?? ""] ?? "Unassigned";
 }
 
 /** Keeps a score inside the game's 0 to 100 range, rounded to a whole number. */
@@ -174,39 +206,37 @@ const clampScore = (value: number): number => Math.min(100, Math.max(0, Math.rou
  * @param curated - Gameplay curated fields of a reviewed airport, from the app pipeline.
  * @param state - The airport's state name, used for the census region.
  * @returns The derived fields.
- * @throws Error when a reviewed airport is missing its scale, which the pipeline should prevent.
+ * @throws Error when a required field is missing, which the pipeline should prevent.
  */
 export function deriveGameplayFields(
   curated: AppAirportRecord["curated"],
   state: string | undefined
 ): DerivedAirportFields {
-  const scale = curated.airportScale;
-  if (!scale) throw new Error("Reviewed airports need an airport scale to derive gameplay fields.");
-  const base = SCALE_BASE_SCORE[scale];
-  const service = curated.hasCommercialService === true;
-  const remoteness = curated.remoteness ?? "small_city";
-  const localDemandRating = clampScore(base + REMOTENESS_DEMAND_ADJUSTMENT[remoteness]);
+  assertReviewedCurated(curated);
+  const base = SCALE_BASE_SCORE[curated.airportScale];
+  const service = curated.hasCommercialService;
+  const localDemandRating = clampScore(base + REMOTENESS_DEMAND_ADJUSTMENT[curated.remoteness]);
   const businessDemandRating = clampScore(localDemandRating + (service ? 5 : -15));
   const leisureDemandRating = clampScore(
-    localDemandRating + (LEISURE_TERRAIN_BONUS[curated.terrainContext ?? "flat"] ?? 0)
+    localDemandRating + (LEISURE_TERRAIN_BONUS[curated.terrainContext] ?? 0)
   );
   const serviceScore = (value: number) => (service ? clampScore(value) : 0);
   return {
-    airportClass: AIRPORT_CLASS_BY_SCALE[scale],
-    runwayClass: RUNWAY_CAPABILITY_BY_CURATED_CLASS[curated.runwayClass ?? "medium"] ?? "regional",
+    airportClass: AIRPORT_CLASS_BY_SCALE[curated.airportScale],
+    runwayClass: RUNWAY_CAPABILITY_BY_CURATED_CLASS[curated.runwayClass],
     region: regionForState(state),
-    marketGroup: curated.marketArea ?? "Unassigned",
+    marketGroup: curated.marketArea,
     localDemandRating,
     businessDemandRating,
     leisureDemandRating,
     hubPotential: serviceScore(base / 2 + (curated.hasInternationalService ? 20 : 0)),
-    gateCapacity: GATES_BY_SCALE[scale],
+    gateCapacity: GATES_BY_SCALE[curated.airportScale],
     slotPressure: serviceScore(base * 0.6),
     feeLevel: clampScore(base * 0.4 + (service ? 10 : 0)),
     commercialViability: clampScore(localDemandRating * 0.6 + (service ? 20 : 0)),
     partnerPresence: serviceScore(base * 0.5),
     competitorPresence: serviceScore(
-      base * 0.4 + Math.max(0, REMOTENESS_DEMAND_ADJUSTMENT[remoteness])
+      base * 0.4 + Math.max(0, REMOTENESS_DEMAND_ADJUSTMENT[curated.remoteness])
     )
   };
 }
