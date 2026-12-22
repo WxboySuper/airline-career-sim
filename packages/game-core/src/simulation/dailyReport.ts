@@ -1,5 +1,6 @@
 import type { AircraftInstanceId, FlightId, SaveGame } from "@airline-career-sim/shared";
 
+import { calculateFlightPassengers } from "./revenue";
 import type { ScheduledFlightOutcome } from "./types";
 
 /** Describes the reported result and engine-recorded finances for one flight. */
@@ -32,6 +33,7 @@ export type DailyOperationsReport = {
     maintenanceCost: number;
     net: number;
   };
+  passengersCarried: number;
   aircraftConditionChanges: DailyAircraftConditionChange[];
   notableEvents: string[];
 };
@@ -119,6 +121,10 @@ export const buildDailyOperationsReport = (
     date: input.date,
     flights,
     totals: { ...totals, net: totals.revenue - totals.operatingCost - totals.maintenanceCost },
+    passengersCarried: input.flightOutcomes.reduce(
+      (sum, outcome) => sum + calculateFlightPassengers(input.saveBefore, outcome),
+      0
+    ),
     aircraftConditionChanges,
     notableEvents: notableEvents.slice(0, 5)
   };

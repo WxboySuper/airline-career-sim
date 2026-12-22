@@ -4,7 +4,7 @@ import type { AirportId, SaveGame, SimulationPace, UserId } from "@airline-caree
 
 import { runActOneOpeningCoreLoop } from "../index";
 import { calculateCatchUpDuration } from "./duration";
-import { resumeSimulation } from "./resume";
+import { pauseSimulation, resumeSimulation } from "./resume";
 import type { CatchUpResult } from "./types";
 
 const createdAt = "2026-05-11T08:00:00.000Z";
@@ -94,5 +94,35 @@ describe("resumeSimulation", () => {
     if (result.ok) throw new Error("Expected a failed resume.");
     expect(result.error.code).toBe("invalid-timestamp");
     expect(result.error.message).toMatch(/now/);
+  });
+});
+
+describe("pauseSimulation", () => {
+  it("pauses a running save without changing its timestamps", () => {
+    const running = createPausedSave(false);
+    const pauseAt = plusHours(createdAt, 48);
+
+    const paused = pauseSimulation({ ...running, lastSimulatedAt: pauseAt });
+
+    expect(paused.simulationConfig.paused).toBe(true);
+    expect(paused.lastSimulatedAt).toBe(pauseAt);
+    expect(paused.airline.lastSimulatedAt).toBe(running.airline.lastSimulatedAt);
+    expect(paused.currentGameTime).toBe(running.currentGameTime);
+  });
+
+  it("returns an already paused save unchanged", () => {
+    const paused = createPausedSave(true);
+
+    expect(pauseSimulation(paused)).toBe(paused);
+  });
+
+  it("does not mutate the running save it pauses", () => {
+    const running = createPausedSave(false);
+    const snapshot = structuredClone(running);
+
+    const paused = pauseSimulation(running);
+
+    expect(running).toEqual(snapshot);
+    expect(paused).not.toBe(running);
   });
 });

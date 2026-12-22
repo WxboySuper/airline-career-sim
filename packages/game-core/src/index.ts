@@ -884,10 +884,26 @@ export {
 } from "./progression/objectiveProgress";
 export { markDailyOperationsReportReviewed } from "./progression/objectiveProgress";
 export type { ManualOperationsObjectiveProgressInput } from "./progression/objectiveProgress";
+export {
+  claimObjectiveReward,
+  isObjectiveRewardClaimed,
+  recordObjectiveRequirementProgress
+} from "./progression/objectiveEvents";
+export type { ObjectiveRequirementType } from "./progression/objectiveEvents";
+export { activateSchedule } from "./scheduling/activation";
+export type {
+  ScheduleActivationError,
+  ScheduleActivationErrorCode,
+  ScheduleActivationResult
+} from "./scheduling/activation";
 export { simulateScheduledFlightOutcomesForDay } from "./simulation/flightOutcomes";
-export { applyFlightFinancialOutcomes } from "./simulation/revenue";
+export { applyFlightFinancialOutcomes, calculateFlightPassengers } from "./simulation/revenue";
 export { applyAircraftUsageOutcomes } from "./simulation/wear";
 export { buildDailyOperationsReport } from "./simulation/dailyReport";
+export {
+  buildOperationsReportRecord,
+  recordDailyOperationsReport
+} from "./simulation/operationsReportRecord";
 export { getCatchUpBlockReason, getCatchUpEligibility } from "./catchup/eligibility";
 export type { CatchUpClockInput, CatchUpEligibility } from "./catchup/eligibility";
 export { calculateCatchUpDuration } from "./catchup/duration";
@@ -911,7 +927,7 @@ export type {
   CatchUpStopExplanation,
   CatchUpTotals
 } from "./catchup/report";
-export { resumeSimulation } from "./catchup/resume";
+export { pauseSimulation, resumeSimulation } from "./catchup/resume";
 export type {
   CatchUpBlockReason,
   CatchUpError,

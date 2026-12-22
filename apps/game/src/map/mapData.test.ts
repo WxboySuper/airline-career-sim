@@ -9,6 +9,7 @@ import {
   DEFAULT_AIRPORT_RADIUS,
   getAirportCode,
   getAirportLabelMinZoom,
+  getAirportMapCenter,
   getAirportRadius,
   MAP_SELECTION_LAYER_IDS,
   shouldShowAirportLabel,
@@ -102,6 +103,16 @@ describe("airport sizing and label rules", () => {
     expect(getAirportCode(ord)).toBe("ORD");
     expect(getAirportCode({ iata: "", icao: "KORD" })).toBe("KORD");
     expect(getAirportCode({ icao: "KMKE" })).toBe("KMKE");
+  });
+
+  it("resolves home map centers from valid airport coordinates", () => {
+    expect(getAirportMapCenter([ord, mke], mke.id)).toEqual({
+      longitude: mke.longitude,
+      latitude: mke.latitude
+    });
+    expect(getAirportMapCenter([ord, mke], "airport:missing")).toBeNull();
+    const invalid: MapAirport = { ...mke, latitude: Number.NaN };
+    expect(getAirportMapCenter([invalid], mke.id)).toBeNull();
   });
 });
 

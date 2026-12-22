@@ -11,7 +11,9 @@ import {
   DEFAULT_MAP_CENTER,
   DEFAULT_MAP_ZOOM,
   getAirportCode,
+  getAirportMapCenter,
   getAirportRadius,
+  HOME_MAP_ZOOM,
   MAP_SELECTION_LAYER_IDS,
   shouldShowAirportLabel,
   toAirportFeatureCollection,
@@ -71,11 +73,15 @@ export function OpsMap({ airports, routes, homeAirportId, onSelect }: MapViewPro
     }
 
     configureMaplibreWorker();
+    const initial = latestProps.current;
+    const homeCenter = getAirportMapCenter(initial.airports, initial.homeAirportId);
     const map = new MapLibreMap({
       container,
       style: buildMapStyle(naturalEarthAssetUrls),
-      center: [DEFAULT_MAP_CENTER.longitude, DEFAULT_MAP_CENTER.latitude],
-      zoom: DEFAULT_MAP_ZOOM,
+      center: homeCenter
+        ? [homeCenter.longitude, homeCenter.latitude]
+        : [DEFAULT_MAP_CENTER.longitude, DEFAULT_MAP_CENTER.latitude],
+      zoom: homeCenter ? HOME_MAP_ZOOM : DEFAULT_MAP_ZOOM,
       minZoom: 2.5,
       maxZoom: 10,
       attributionControl: false,

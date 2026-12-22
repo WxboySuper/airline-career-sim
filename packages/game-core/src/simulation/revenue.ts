@@ -41,13 +41,9 @@ const createFlightTransactions = (
   save: SaveGame,
   outcome: ScheduledFlightOutcome
 ): SaveGame["financeState"]["transactionHistory"] => {
-  const flight = findFlight(save, outcome.flightId);
-  const route = save.routes.find((item) => item.id === flight?.routeId);
-  const aircraft = save.aircraft.find((item) => item.id === outcome.aircraftInstanceId);
-  const aircraftType = aircraft
-    ? save.aircraftTypes.find((item) => item.id === aircraft.aircraftTypeId)
-    : undefined;
-  if (!flight || !route || !aircraft || !aircraftType) return [];
+  const context = resolveFlightPassengerContext(save, outcome);
+  if (!context) return [];
+  const { route, aircraft, aircraftType } = context;
 
   const blockHours = outcome.blockTimeActuallyFlownMinutes / 60;
   const passengers = Math.min(
@@ -101,3 +97,54 @@ const createFlightTransactions = (
 
 const findFlight = (save: SaveGame, flightId: ScheduledFlightOutcome["flightId"]) =>
   save.schedules.flatMap((schedule) => schedule.flights).find((flight) => flight.id === flightId);
+
+type FlightPassengerContext = {
+  route: NonNullable<SaveGame["routes"][number]>;
+  aircraft: NonNullable<SaveGame["aircraft"][number]>;
+  aircraftType: NonNullable<SaveGame["aircraftTypes"][number]>;
+};
+
+/**
+ * Resolves the schedule flight, route, aircraft, and aircraft type used for a flight outcome.
+ *
+ * @param save - Save state to resolve records from.
+ * @param outcome - Flight outcome to match.
+ * @returns The resolved records, or undefined when any referenced record is missing.
+ */
+const resolveFlightPassengerContext = (
+  save: SaveGame,
+  outcome: ScheduledFlightOutcome
+): FlightPassengerContext | undefined => {
+  const flight = findFlight(save, outcome.flightId);
+  const route = save.routes.find((item) => item.id === flight?.routeId);
+  const aircraft = save.aircraft.find((item) => item.id === outcome.aircraftInstanceId);
+  const aircraftType = aircraft
+    ? save.aircraftTypes.find((item) => item.id === aircraft.aircraftTypeId)
+    : undefined;
+  return flight && route && aircraft && aircraftType
+    ? { route, aircraft, aircraftType }
+    : undefined;
+};
+
+/**
+ * Calculates how many passengers board one flight outcome from route market interest and aircraft
+ * capacity. Cancelled flights and outcomes with missing referenced records carry zero passengers.
+ *
+ * @param save - Save state supplying the route, aircraft, and aircraft type.
+ * @param outcome - Flight outcome being evaluated.
+ * @returns Nonnegative whole passenger count limited by aircraft capacity.
+ */
+export const calculateFlightPassengers = (
+  save: SaveGame,
+  outcome: ScheduledFlightOutcome
+): number => {
+  if (!outcome.operated) return 0;
+  const context = resolveFlightPassengerContext(save, outcome);
+  if (!context) return 0;
+  return Math.min(
+    context.aircraftType.capacity,
+    Math.floor(
+      (context.aircraftType.capacity * context.route.marketPlaceholder.localPassengerInterest) / 100
+    )
+  );
+};
