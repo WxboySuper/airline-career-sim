@@ -153,6 +153,19 @@ export type {
   RegionalPartnerOfferStatus
 } from "./progression/regionalPartnerOffer";
 export {
+  FIRST_REGIONAL_PARTNER_CONTRACT_ID,
+  REGIONAL_PARTNER_ACCEPT_DECISION_ID,
+  REGIONAL_PARTNER_DECLINE_DECISION_ID,
+  acceptRegionalPartnerOffer,
+  buildFirstRegionalPartnerContract,
+  declineRegionalPartnerOffer
+} from "./progression/regionalPartnerDecision";
+export type {
+  RegionalPartnerDecision,
+  RegionalPartnerDecisionError,
+  RegionalPartnerDecisionResult
+} from "./progression/regionalPartnerDecision";
+export {
   DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES,
   DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES,
   calculateBlockTimeMinutes,
