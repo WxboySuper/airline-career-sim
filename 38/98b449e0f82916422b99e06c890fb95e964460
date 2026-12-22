@@ -1,0 +1,68 @@
+apps/game/src/App.test.tsx
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 28,110
+apps/game/src/map/mapData.test.ts
+  s_2f93a50c1d2c4f::t_a763641ea25f01 58,121
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 59
+apps/game/src/components/starterAirportSearch.test.ts
+  s_2f93a50c1d2c4f::t_dedce98c2fee04 34
+  s_2f93a50c1d2c4f::t_6054e84b15d32b 1-33,35-40,42-99,101,103-105,107-108
+  s_2f93a50c1d2c4f::t_e4a68d4768278f 41,100,102,106
+apps/game/src/components/StartScreen.test.ts
+  s_2f93a50c1d2c4f::t_50838b83428100 28-35,59-66,69-71,73,75-82
+  s_2f93a50c1d2c4f::t_cff2b31af3b821 68
+  s_2f93a50c1d2c4f::t_1b8371a7975db3 74
+  s_2f93a50c1d2c4f::t_1509e806dfeda8 67,72
+  s_2f93a50c1d2c4f::t_14e92f51c7d176 83-85
+apps/game/src/game/selectors.test.ts
+  s_2f93a50c1d2c4f::t_bff62e89ce9473 182
+  s_2f93a50c1d2c4f::t_a763641ea25f01 29
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 27
+apps/game/src/styles.css
+  s_2f93a50c1d2c4f::t_dedce98c2fee04 1296-1302
+apps/game/src/game/store.test.ts
+  s_2f93a50c1d2c4f::t_a763641ea25f01 18
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 16
+apps/game/src/map/aircraftState.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 26
+  s_2f93a50c1d2c4f::t_a763641ea25f01 28
+  s_2f93a50c1d2c4f::t_5e6756f8eb638d 104-105,126
+apps/game/src/components/starterAirportSearch.ts
+  s_2f93a50c1d2c4f::t_a8623e9321f9d7 1-98
+apps/game/src/components/StartScreen.tsx
+  s_2f93a50c1d2c4f::t_7088d221bc6707 1,8,31,42,82-86,99-103,299-308,310-315,317-322
+  s_2f93a50c1d2c4f::t_cff2b31af3b821 309,316
+apps/game/src/map/saveMapState.test.ts
+  s_2f93a50c1d2c4f::t_a763641ea25f01 30,77
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 15,32,61,78
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 3,99
+  s_2f93a50c1d2c4f::t_5e6756f8eb638d 62-65,67-73
+apps/game/src/game/actions.test.ts
+  s_2f93a50c1d2c4f::t_a763641ea25f01 31
+  s_2f93a50c1d2c4f::t_bff62e89ce9473 130-132
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 29
+apps/game/src/components/panels.test.tsx
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 19
+apps/game/src/game/browserRepository.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 16
+apps/game/src/game/persistence.test.ts
+  s_2f93a50c1d2c4f::t_a763641ea25f01 32
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 30
+apps/game/src/map/starterState.test.ts
+  s_2f93a50c1d2c4f::t_5e6756f8eb638d 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3898b449e0f82916422b99e06c890fb95e964460",
+  "prompts": {},
+  "sessions": {
+    "s_2f93a50c1d2c4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e62b42d-6346-4295-a80d-31332d225a0b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
