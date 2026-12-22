@@ -1,0 +1,21 @@
+apps/game/src/components/ContextDrawer.tsx
+  s_12f9c1f5d36da8::t_e312fe726a4496 461,463-506
+apps/game/src/components/panels.test.tsx
+  s_12f9c1f5d36da8::t_e1056e7b360394 117-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "74db614c52c181073b0e1efe54cf0d8623e73c20",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
