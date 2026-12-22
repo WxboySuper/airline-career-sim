@@ -1,0 +1,32 @@
+apps/game/src/components/ContextDrawer.tsx
+  s_ad0a31b9e1e3eb::t_60f0bd6266d0b0 254
+  s_ad0a31b9e1e3eb::t_7a3b4dbf29fcba 335
+  s_ad0a31b9e1e3eb::t_df121e8dfdc39d 24
+  s_6e0f9215de20cd::t_791e5779a2034b 1
+apps/game/src/components/ScheduleForm.tsx
+  s_ad0a31b9e1e3eb::t_9a6f0dba0e4d4d 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "28088fdc39229b50b070170da5ae3706cec2f45e",
+  "prompts": {},
+  "sessions": {
+    "s_6e0f9215de20cd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e981462e-7485-42cd-9b2e-cbc41ca4e09f",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_ad0a31b9e1e3eb": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d61a36a5affefsQa21uulx0UeQ",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
