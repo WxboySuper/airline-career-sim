@@ -1,0 +1,23 @@
+{
+  "3IS8": {
+    "icao": "3IS8",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/3IS8"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Bradford, Illinois",
+    "startingAirportEligible": false,
+    "notes": "AirNav (FAA data effective 26 Nov 2026) lists private use, permission required prior to landing, privately owned, unattended. Turf runways only, 2,614 x 190 ft and 1,932 x 190 ft.",
+    "excludedReason": "Private use only: AirNav/FAA record says permission required prior to landing."
+  }
+}
