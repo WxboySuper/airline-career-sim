@@ -1,0 +1,702 @@
+{
+  "K00C": {
+    "icao": "K00C",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Animas_Air_Park",
+      "https://www.flightaware.com/resources/airport/K00C/"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Durango, Colorado",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia describes Animas Air Park as a privately owned, public-use airstrip with one 5,010 x 50 ft asphalt runway (FlightAware). No scheduled airline service. Too small to start an air service."
+  },
+  "KAFF": {
+    "icao": "KAFF",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/United_States_Air_Force_Academy_Airfield",
+      "https://www.flightaware.com/resources/airport/KAFF/"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Colorado Springs, Colorado",
+    "startingAirportEligible": false,
+    "notes": "Davis Airfield on the USAF Academy is a military, private-use field (Wikipedia); FlightAware lists a 4,501 x 75 ft asphalt runway. Civilian use only by prior permission, so it is excluded.",
+    "excludedReason": "Air Force base: civilian use only by prior permission. AirNav's 'public use' label does not override this."
+  },
+  "KAKO": {
+    "icao": "KAKO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Colorado_Plains_Regional_Airport",
+      "https://www.flightaware.com/resources/airport/KAKO/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Akron, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Town-owned public-use airport on the north side of Akron (pop. 1,757), with one 7,001 x 100 ft asphalt runway (Wikipedia, FlightAware). No scheduled airline service; a Flightradar24 listing of charter-type flights is not scheduled service."
+  },
+  "KALS": {
+    "icao": "KALS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KALS/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Alamosa, Colorado (San Luis Valley)",
+    "startingAirportEligible": true,
+    "notes": "City and County of Alamosa owns this public airport 2 miles south of town, with an 8,521 x 100 ft asphalt runway (FlightAware). Scheduled Essential Air Service flights run to Denver, but sources disagree on the carrier name, so it is not recorded here."
+  },
+  "KANK": {
+    "icao": "KANK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KANK/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Salida, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Jointly owned by the City of Salida and Chaffee County, two miles west of town. It has a 7,351 x 75 ft asphalt runway (FlightAware, and the City of Salida's figure of about 7,348 ft). No scheduled passenger service in the sources read."
+  },
+  "KAPA": {
+    "icao": "KAPA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KAPA/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Denver metro (Centennial)",
+    "startingAirportEligible": true,
+    "notes": "Arapahoe County public-use general aviation reliever in the Denver metro area, with a 10,001 x 100 ft asphalt runway (FlightAware). No scheduled airline service, and DEN handles airline traffic for the region."
+  },
+  "KASE": {
+    "icao": "KASE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KASE/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Aspen, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Pitkin County airport with an 8,006 x 100 ft asphalt runway (FlightAware). The airport's April 2026 fact sheet names United, American and Delta, flying through SkyWest, Envoy and Aero. International routes in aggregator data are not confirmed, so international service is false."
+  },
+  "KBDU": {
+    "icao": "KBDU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KBDU/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Boulder, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Municipal airport owned by the City of Boulder, with a 4,100 x 75 ft asphalt runway (FlightAware). General aviation only, no scheduled service."
+  },
+  "KBJC": {
+    "icao": "KBJC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Rocky_Mountain_Metropolitan_Airport",
+      "https://www.flightaware.com/resources/airport/KBJC/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Denver metro (Broomfield/Arvada)",
+    "startingAirportEligible": true,
+    "notes": "Owned and operated by Jefferson County, midway between Denver and Boulder (Wikipedia). It has a 9,000 x 100 ft asphalt runway (FlightAware). No scheduled passenger service in the sources read."
+  },
+  "KBKF": {
+    "icao": "KBKF",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Buckley_Space_Force_Base",
+      "https://www.flightaware.com/resources/airport/KBKF/"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Aurora, Colorado",
+    "startingAirportEligible": false,
+    "notes": "Buckley Space Force Base is a military base (Wikipedia) with an 11,006 x 150 ft runway (FlightAware). Civilian use only by prior permission, so it is excluded.",
+    "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'public use' label does not override this."
+  },
+  "KCAG": {
+    "icao": "KCAG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KCAG/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Craig, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Craig-Moffat Airport serves the town of Craig, with a 5,606 x 100 ft asphalt runway (FlightAware). No scheduled service in the sources read. Public-use status is inferred from its municipal role, not confirmed in a source read."
+  },
+  "KCEZ": {
+    "icao": "KCEZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Cortez_Municipal_Airport",
+      "https://www.flightaware.com/resources/airport/KCEZ/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Cortez, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Municipal airport in Montezuma County with a 7,205 x 100 ft asphalt runway (FlightAware). Wikipedia says it has passenger service from one airline, Key Lime Air dba Denver Air Connection, so it is a thin commuter field."
+  },
+  "KCOS": {
+    "icao": "KCOS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Colorado_Springs_Airport",
+      "https://www.flightaware.com/resources/airport/KCOS/"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "mixed",
+    "remoteness": "urban",
+    "marketArea": "Colorado Springs, Colorado",
+    "startingAirportEligible": false,
+    "notes": "Second-largest commercial airport in Colorado (Wikipedia). American, Delta, Southwest and United serve it year-round and Allegiant seasonally. The military part, Peterson Space Force Base, is a joint-use tenant, so isMilitary is true. No scheduled cargo carrier was confirmed in the sources read, so cargo is false."
+  },
+  "KDEN": {
+    "icao": "KDEN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KDEN/"
+    ],
+    "airportScale": "major",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Denver, Colorado",
+    "startingAirportEligible": false,
+    "notes": "Denver International Airport is a major hub with a 12,000 x 150 ft concrete runway (FlightAware). International and cargo service rest on background knowledge; the Wikipedia fetch failed, so re-check these two fields against a source before release."
+  },
+  "KDRO": {
+    "icao": "KDRO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KDRO/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Durango, Colorado",
+    "startingAirportEligible": true,
+    "notes": "County-owned airport with a 9,201 x 150 ft asphalt runway (FlightAware). American and United run scheduled service (Durango guide). Frontier and Delta status is unclear in the sources, so they are not recorded."
+  },
+  "KEGE": {
+    "icao": "KEGE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KEGE/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Vail / Eagle County, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Eagle County Regional Airport has a 9,000 x 150 ft asphalt runway (FlightAware). American, Delta, United and Alaska fly scheduled service, mostly seasonal (airport and Vail Daily sources). No international service was confirmed."
+  },
+  "KFCS": {
+    "icao": "KFCS",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KFCS/"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Fort Carson, Colorado",
+    "startingAirportEligible": false,
+    "notes": "Butts Army Airfield at Fort Carson, with a 4,500 x 75 ft asphalt runway (FlightAware). Military field with civilian use only by prior permission, so it is excluded.",
+    "excludedReason": "Army airfield at Fort Carson: civilian use only by prior permission."
+  },
+  "KFNL": {
+    "icao": "KFNL",
+    "curationStatus": "needs_research",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Northern_Colorado_Regional_Airport",
+      "https://www.flightaware.com/resources/airport/KFNL/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Fort Collins-Loveland, Colorado",
+    "startingAirportEligible": false,
+    "notes": "Public airport with an 8,500 x 100 ft asphalt runway (FlightAware). Avelo ended its service in June 2022 (Wikipedia and local news), and no service was confirmed for 2025-26, so commercial status is unverified."
+  },
+  "KGJT": {
+    "icao": "KGJT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Grand_Junction_Regional_Airport",
+      "https://www.flightaware.com/resources/airport/KGJT/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Grand Junction, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Grand Junction Regional Airport has a 9,339 x 150 ft asphalt runway (FlightAware). It is a non-hub primary commercial service airport (FAA NPIAS, per Wikipedia), with 482,773 passengers in 2023. No international or scheduled cargo service was confirmed."
+  },
+  "KGUC": {
+    "icao": "KGUC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KGUC/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Gunnison-Crested Butte, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Gunnison County's airport has a 9,400 x 150 ft asphalt runway (FlightAware). The county says United Express, United and American fly scheduled service (search summary of the county page, not a page read). No international service was confirmed."
+  },
+  "KGWS": {
+    "icao": "KGWS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KGWS/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Glenwood Springs, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Glenwood Springs Municipal Airport has a 3,305 x 50 ft asphalt runway (FlightAware), enough for a 3,000 ft starting-field check. The FlightAware page title says 'Sumers Airpark' for the same identifier, so the name conflict is noted. No scheduled service."
+  },
+  "KGXY": {
+    "icao": "KGXY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KGXY/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Greeley, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Weld County's airport has a 5,801 x 100 ft asphalt runway (FlightAware). No scheduled service in the sources read. Public-use status is inferred from county ownership, not confirmed in a source read."
+  },
+  "KHDN": {
+    "icao": "KHDN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Yampa_Valley_Airport",
+      "https://www.flightaware.com/resources/airport/KHDN/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Steamboat Springs / Hayden, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Yampa Valley Airport is the only scheduled passenger airport in northwest Colorado (Wikipedia), with a 10,000 x 150 ft asphalt runway (FlightAware). United Express and Southwest serve it year-round, and it is a primary commercial service airport. No international service was confirmed."
+  },
+  "KLAA": {
+    "icao": "KLAA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lamar_Municipal_Airport",
+      "https://www.flightaware.com/resources/airport/KLAA/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Lamar, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Lamar Municipal Airport has a 6,304 x 100 ft concrete runway (FlightAware, which counts as paved). No scheduled service in the sources read."
+  },
+  "KLIC": {
+    "icao": "KLIC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KLIC/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Limon, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Limon Municipal Airport has a 4,700 x 60 ft concrete runway (FlightAware). No scheduled service. Demand in a town of about 1,800 people is thin, so the starting-field eligibility is marginal."
+  },
+  "KLXV": {
+    "icao": "KLXV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KLXV/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Leadville, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Lake County Airport at 9,927 ft serves Leadville, with a 6,400 x 75 ft asphalt runway (FlightAware). No scheduled service in the sources read."
+  },
+  "KMTJ": {
+    "icao": "KMTJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Montrose_Regional_Airport",
+      "https://www.flightaware.com/resources/airport/KMTJ/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Montrose, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Non-towered public airport on the northwest side of Montrose (Wikipedia), with a 10,000 x 150 ft asphalt runway (FlightAware). United operates nonstop Denver service, with seasonal United flights from Chicago, Houston and Los Angeles. Other carriers in the sources conflict, so only United is recorded here."
+  },
+  "KPSO": {
+    "icao": "KPSO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KPSO/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Pagosa Springs, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Stevens Field serves Pagosa Springs, with an 8,100 x 100 ft asphalt runway (FlightAware). No scheduled service in the sources read."
+  },
+  "KPUB": {
+    "icao": "KPUB",
+    "curationStatus": "needs_research",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.flightaware.com/resources/airport/KPUB/"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Pueblo, Colorado",
+    "startingAirportEligible": false,
+    "notes": "Pueblo Memorial Airport has a 10,498 x 150 ft asphalt runway (FlightAware). Scheduled airline status was not verified in the sources read, so the record needs research before it can be trusted."
+  },
+  "KRIL": {
+    "icao": "KRIL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Rifle_Garfield_County_Airport",
+      "https://www.flightaware.com/resources/airport/KRIL/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Rifle, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Garfield County Regional Airport has a 7,000 x 100 ft asphalt runway (FlightAware). No scheduled service (Wikipedia: 84% general aviation, 16% air taxi in 2018)."
+  },
+  "KSBS": {
+    "icao": "KSBS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Steamboat_Springs_Airport",
+      "https://www.flightaware.com/resources/airport/KSBS/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Steamboat Springs, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Steamboat Springs Airport has a 4,452 x 100 ft asphalt runway (FlightAware). Scheduled jet service runs through Yampa Valley Airport (HDN) instead (Wikipedia), so this field has none."
+  },
+  "KSTK": {
+    "icao": "KSTK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Sterling_Municipal_Airport",
+      "https://www.flightaware.com/resources/airport/KSTK/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Sterling, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Sterling Municipal Airport has a 5,201 x 75 ft asphalt runway (FlightAware). Wikipedia reports a small military share of operations, but no joint-use tenant was found, so isMilitary is false. No scheduled service."
+  },
+  "KTAD": {
+    "icao": "KTAD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Perry_Stokes_Airport",
+      "https://www.flightaware.com/resources/airport/KTAD/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Trinidad, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Perry Stokes Airport serves Trinidad, with a 5,500 x 75 ft asphalt runway (FlightAware). Wikipedia mentions past airline service only, with no scheduled service today."
+  },
+  "KTEX": {
+    "icao": "KTEX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Telluride_Regional_Airport",
+      "https://www.flightaware.com/resources/airport/KTEX/"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Telluride, Colorado",
+    "startingAirportEligible": true,
+    "notes": "Telluride Regional Airport at 9,078 ft has a 7,111 x 100 ft asphalt runway (FlightAware). Denver Air Connection is the only scheduled passenger airline, with daily flights to Denver and Phoenix (Wikipedia). It is a thin commuter field."
+  }
+}
