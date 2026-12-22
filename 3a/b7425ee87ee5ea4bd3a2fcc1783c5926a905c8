@@ -1,0 +1,19 @@
+data/curated/reviewed/oregon.json
+  s_0ed64ca96e9da0::t_011637c77ca9c0 1-629
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ab7425ee87ee5ea4bd3a2fcc1783c5926a905c8",
+  "prompts": {},
+  "sessions": {
+    "s_0ed64ca96e9da0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8ab50d93-800d-42fd-a114-9448400fa693",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
