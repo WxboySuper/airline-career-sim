@@ -252,4 +252,15 @@ A partner contract's terms are data. The model is in place, and no save contains
 - `checkPartnerContractTerms(contract)` fails when a `partner` contract has no terms, or when terms sit on a non-partner contract.
 - `listPartnerTermGaps(contract)` lists the figures the design has not set: a reliability target, a penalty type, and a penalty size. The UI shows these. A missing reliability target never moves progress, because the engine does not invent a number.
 
-Not built yet: eligibility checks (#112) and the acceptance flow. The 85 reliability target is still a placeholder.
+### Act 3 Partner Route and Schedule Eligibility (game-core)
+
+Pure checks that say whether a partner route can serve a partner contract, and whether an aircraft can fly it. They never accept a contract, open a route, or assign an aircraft.
+
+- `checkPartnerRouteEligibility(save, contract, routeId)` refuses, in order: a non-`partner` contract (`contract-not-partner`), missing or misplaced partner terms (`partner-terms-invalid`), a contract that is not `active` (`partner-contract-not-active`), a missing route (`route-missing`), a route that is not `partner` kind (`route-not-partner-kind`), a route that does not name the contract in `relatedContractIds` (`route-not-linked-to-contract`), and a `closed` or `suspended` route (`route-not-operable`). Both airports then go through the Act 1 airport rules in `routes/eligibility.ts`.
+- `checkPartnerScheduleEligibility(save, contract, { aircraftInstanceId, routeId })` runs the route check, then the aircraft rules: the aircraft exists and has a type, it is not restricted to other contracts (`ownership.restrictedToContractIds` and `contractRestrictions`), it is not grounded or in maintenance, its acquisition type is in `partnerAircraftRequirements.allowedOwnershipTypes`, and its effective reliability meets `minimumReliability` when that is set.
+- `listUnsetAircraftTerms(contract)` lists figures the design has not set: no aircraft requirements at all, no minimum reliability, a minimum category the docs give no size order for (not checked), and `restrictedToPartnerFlying` (not checked yet). These are returned as `unsetTerms` and never refuse a schedule.
+- Route authority (`canOpenRoute`) is not used. Act 1 grants no `partner` route kind, and this check does not open routes. A partner route is eligible only through an active partner contract that names it.
+- Flight block checks (times, overlaps, range, runway) stay in `validateScheduledFlight`. Callers still run it for the flight itself.
+- No route list, reliability target, or category order is set. The first partner contract template still has no `partnerAircraftRequirements`, so the aircraft rules are inactive until data sets them.
+
+Not built yet: the acceptance flow, and any UI that shows these results. The 85 reliability target is still a placeholder.
