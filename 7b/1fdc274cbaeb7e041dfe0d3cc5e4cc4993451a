@@ -1,0 +1,35 @@
+apps/game/src/styles.css
+  s_e7ffc617335a9a::t_4b672815653f7a 1132-1144
+apps/game/src/game/store.test.ts
+  s_e7ffc617335a9a::t_4ae281e1f2c7fc 127-128
+apps/game/src/game/store.ts
+  s_e7ffc617335a9a::t_12e0959ff8a3fa 33
+apps/game/src/components/panels.test.tsx
+  s_e7ffc617335a9a::t_0ec7fa59aaba58 14,17,145-214
+apps/game/src/components/WorkspacePanels.tsx
+  s_e7ffc617335a9a::t_44d98fac8379ab 11,233,286,322-323
+  s_e7ffc617335a9a::t_c8864f18bbb616 199-232,234-285,287-321,324-393
+  s_e7ffc617335a9a::t_a9ea4eed9fc746 3-10,15
+apps/game/src/components/GameScreen.tsx
+  s_e7ffc617335a9a::t_70bff4bd96bfaf 13,122,124-125,130,138
+apps/game/src/App.test.tsx
+  s_e7ffc617335a9a::t_a939b587d6afbe 165-177
+apps/game/src/components/FleetPanel.test.tsx
+  s_e7ffc617335a9a::t_44d98fac8379ab 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7b1fdc274cbaeb7e041dfe0d3cc5e4cc4993451a",
+  "prompts": {},
+  "sessions": {
+    "s_e7ffc617335a9a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d61afed24ffeGz5HBgfE9CEOZ3",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
