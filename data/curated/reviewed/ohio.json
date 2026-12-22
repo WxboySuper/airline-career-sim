@@ -20,24 +20,26 @@
     "notes": "Owned by the City of Akron; Wikipedia describes general aviation only, with one asphalt runway 7/25 at 6,337 ft. ICE facilities exist but no scheduled international service is described. CAK is about 11 miles away and covers the market."
   },
   "KAOH": {
-    "curationStatus": "needs_research",
+    "icao": "KAOH",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lima_Allen_County_Airport",
+      "https://skyvector.com/airport/KAOH",
+      "https://www.flightaware.com/resources/airport/AOH/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KAOH",
     "airportScale": "community",
     "airportUseType": "public",
     "runwayClass": "medium",
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Lima, Ohio",
-    "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Lima_Allen_County_Airport"
-    ],
-    "notes": "Owned by the Allen County Regional Airport Authority; runway 10/28 at 6,000 ft asphalt. Current scheduled service is not described in the fetched text, and AirNav was down."
+    "startingAirportEligible": true,
+    "notes": "Owned by the Allen County Regional Airport Authority (FlightAware and Wikipedia agree). Runway 10/28 is 6,000 x 150 ft asphalt (SkyVector, FlightAware). Wikipedia's 2022 operations are 80% general aviation and 18% air taxi with no scheduled airline described; the airline status comes from one source only."
   },
   "KAXV": {
     "curationStatus": "reviewed",
@@ -80,44 +82,48 @@
     "notes": "Owned by Wayne County; one asphalt runway 10/28 at 5,190 ft; 98% general aviation, no scheduled airline service described. Wooster is a small city with no nearby commercial field in the sources read."
   },
   "KBKL": {
-    "curationStatus": "needs_research",
+    "icao": "KBKL",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Burke_Lakefront_Airport",
+      "https://skyvector.com/airport/KBKL",
+      "https://www.flightaware.com/resources/airport/BKL/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KBKL",
     "airportScale": "community",
     "airportUseType": "municipal",
-    "runwayClass": "small",
+    "runwayClass": "medium",
     "terrainContext": "coastal",
     "remoteness": "urban",
     "marketArea": "Cleveland, Ohio (downtown)",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Burke_Lakefront_Airport"
-    ],
-    "notes": "City-owned, general aviation reliever for CLE. Runway length is not in the fetched text, and the runwayClass value is a placeholder to confirm."
+    "notes": "City-owned by Cleveland (FlightAware, Wikipedia). Longest runway is 06L/24R at 6,604 x 150 ft asphalt (SkyVector, FlightAware), so the placeholder is replaced. Wikipedia's 2019 operations are 74% general aviation, 23% air taxi and 2% commercial, with the last scheduled service (Ultimate Air, 2015-2021) ended, and it is a reliever for CLE."
   },
   "KCAK": {
-    "curationStatus": "needs_research",
+    "icao": "KCAK",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Akron-Canton_Airport",
+      "https://skyvector.com/airport/KCAK",
+      "https://www.flightaware.com/resources/airport/CAK/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": true,
-    "icao": "KCAK",
     "airportScale": "regional",
     "airportUseType": "public",
-    "runwayClass": "heavy",
+    "runwayClass": "large",
     "terrainContext": "flat",
     "remoteness": "suburban",
     "marketArea": "Akron–Canton, Ohio",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Akron-Canton_Airport"
-    ],
-    "notes": "Jointly operated by Summit and Stark counties; runways 01/19 at 7,601 ft and 05/23 at 8,204 ft (medium/large). Scheduled service is described, but international service is not verified."
+    "notes": "Jointly operated by Summit and Stark counties (Wikipedia); the FlightAware owner is the Akron Canton Regional Airport Authority. Runways 05/23 at 8,204 ft and 01/19 at 7,601 ft asphalt (SkyVector, FlightAware). Wikipedia lists Breeze and Allegiant nonstops; international routes and cargo are not listed in the sources read."
   },
   "KCGF": {
     "curationStatus": "reviewed",
@@ -140,33 +146,40 @@
     "notes": "Owned and operated by Cuyahoga County; one asphalt runway 6/24 at 5,102 ft; general aviation reliever for Cleveland Hopkins with no airline service described. CLE and BKL cover the market."
   },
   "KCLE": {
-    "curationStatus": "needs_research",
+    "icao": "KCLE",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "hasInternationalService": false,
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Cleveland_Hopkins_International_Airport",
+      "https://skyvector.com/airport/KCLE",
+      "https://www.flightaware.com/resources/airport/CLE/"
+    ],
+    "hasInternationalService": true,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": true,
-    "icao": "KCLE",
     "airportScale": "metro",
-    "airportUseType": "public",
+    "airportUseType": "municipal",
     "runwayClass": "large",
     "terrainContext": "flat",
-    "remoteness": "urban",
+    "remoteness": "suburban",
     "marketArea": "Cleveland, Ohio",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Cleveland_Hopkins_International_Airport"
-    ],
-    "notes": "City-owned international airport and primary Cleveland airport. Runway lengths are not in the fetched text, so runwayClass and international service need confirmation; the value shown is a placeholder."
+    "notes": "City-owned international airport with 43 nonstop destinations (Wikipedia; FlightAware gives the City of Cleveland as owner). Longest runway is 06R/24L at 9,953 x 150 ft concrete (SkyVector). International status rests on Wikipedia's route mentions, including San Juan; one source only."
   },
   "KCMH": {
-    "curationStatus": "needs_research",
+    "icao": "KCMH",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "hasInternationalService": false,
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/John_Glenn_Columbus_International_Airport",
+      "https://skyvector.com/airport/KCMH",
+      "https://www.flightaware.com/resources/airport/CMH/"
+    ],
+    "hasInternationalService": true,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": true,
-    "icao": "KCMH",
     "airportScale": "metro",
     "airportUseType": "public",
     "runwayClass": "large",
@@ -174,19 +187,21 @@
     "remoteness": "suburban",
     "marketArea": "Columbus, Ohio",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/John_Glenn_Columbus_International_Airport"
-    ],
-    "notes": "Managed by the Columbus Regional Airport Authority; 148 non-stop flights to 31 airports described. Runway lengths and international routes are not in the fetched text."
+    "notes": "Managed by the Columbus Regional Airport Authority (FlightAware, Wikipedia) and serves 148 nonstop flights to 31 airports. Longest runway is 10R/28L at 10,114 x 150 ft asphalt (SkyVector). Wikipedia calls it an international airport; the international route list was not read, so that value rests on one source."
   },
   "KDAY": {
-    "curationStatus": "needs_research",
+    "icao": "KDAY",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Dayton_International_Airport",
+      "https://skyvector.com/airport/KDAY",
+      "https://www.flightaware.com/resources/airport/DAY/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": true,
-    "icao": "KDAY",
     "airportScale": "metro",
     "airportUseType": "municipal",
     "runwayClass": "large",
@@ -194,10 +209,7 @@
     "remoteness": "suburban",
     "marketArea": "Dayton, Ohio",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Dayton_International_Airport"
-    ],
-    "notes": "Primary commercial service airport for Dayton with non-stop flights to 17 destinations. Runway lengths are not in the fetched text, and the text says there are no current scheduled international flights."
+    "notes": "Owned by the City of Dayton (FlightAware), with 17 nonstop destinations and no scheduled international flights (Wikipedia). Longest runway is 06L/24R at 10,901 x 150 ft asphalt (SkyVector); the UPS freight hub mention in Wikipedia is historical, so cargo is marked false."
   },
   "KDFI": {
     "curationStatus": "reviewed",
@@ -220,24 +232,26 @@
     "notes": "Owned by the Board of County Commissioners; one asphalt runway 12/30 at 4,199 ft; no scheduled service described. Its paved runway meets the 3,000 ft starting minimum and the town has no commercial field nearby."
   },
   "KFDY": {
-    "curationStatus": "needs_research",
+    "icao": "KFDY",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Findlay_Airport",
+      "https://skyvector.com/airport/KFDY",
+      "https://www.flightaware.com/resources/airport/FDY/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KFDY",
     "airportScale": "community",
-    "airportUseType": "public",
+    "airportUseType": "municipal",
     "runwayClass": "medium",
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Findlay, Ohio",
-    "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Findlay_Airport"
-    ],
-    "notes": "Two runways, 18/36 at 6,499 ft and 7/25 at 5,883 ft. Ownership and current airline service are not in the fetched text."
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Findlay (FlightAware). Runway 18/36 is 6,499 x 100 ft asphalt (SkyVector, FlightAware). Wikipedia's 2021 operations are 98% general aviation; the last scheduled airline (Lake Central) ended in the mid-1960s."
   },
   "KFFO": {
     "curationStatus": "excluded",
@@ -261,24 +275,26 @@
     "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'public use' label does not override this."
   },
   "KGQQ": {
-    "curationStatus": "needs_research",
+    "icao": "KGQQ",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Galion_Municipal_Airport",
+      "https://skyvector.com/airport/KGQQ",
+      "https://www.flightaware.com/resources/airport/GQQ/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KGQQ",
     "airportScale": "community",
     "airportUseType": "municipal",
     "runwayClass": "small",
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Galion, Ohio",
-    "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Galion_Municipal_Airport"
-    ],
-    "notes": "City-owned since 1950 by deed transfer. The runway was being extended to 3,500 ft, but the final surface and length are not confirmed in the text."
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Galion (FlightAware). Runway 05/23 is 3,504 x 75 ft asphalt (SkyVector, FlightAware), which meets the 3,000 ft starting minimum. Wikipedia describes only general aviation, with no current scheduled airline."
   },
   "KHAO": {
     "curationStatus": "reviewed",
@@ -301,24 +317,26 @@
     "notes": "Publicly owned by the Butler County Board of Commissioners; one asphalt runway 11/29 at 5,500 ft. Wikipedia describes general aviation use with no scheduled airline service."
   },
   "KHTW": {
-    "curationStatus": "needs_research",
+    "icao": "KHTW",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lawrence_County_Airpark",
+      "https://skyvector.com/airport/KHTW",
+      "https://www.flightaware.com/resources/airport/HTW/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KHTW",
     "airportScale": "community",
     "airportUseType": "public",
-    "runwayClass": "small",
-    "terrainContext": "flat",
-    "remoteness": "small_city",
-    "marketArea": "Huntington, WV / Chesapeake, Ohio",
+    "runwayClass": "tiny",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Chesapeake/Huntington, Ohio–West Virginia",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Lawrence_County_Airpark"
-    ],
-    "notes": "Publicly owned by the Lawrence County Board of Commissioners. The current runway length and service are not in the fetched text."
+    "notes": "Owned by the Lawrence County Board of Commissioners (Wikipedia, FlightAware). Runway 08/26 is 2,998 x 70 ft asphalt (SkyVector, FlightAware), just under the 3,000 ft threshold, so it is tiny. No scheduled airline is described."
   },
   "KHZY": {
     "curationStatus": "reviewed",
@@ -341,33 +359,40 @@
     "notes": "Owned and operated by the Ashtabula County Airport Authority; one grooved asphalt runway 9/27 at 5,900 ft. No scheduled service is described, and the town of Ashtabula is nearby."
   },
   "KILN": {
-    "curationStatus": "needs_research",
+    "icao": "KILN",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Wilmington_Air_Park",
+      "https://skyvector.com/airport/KILN",
+      "https://www.flightaware.com/resources/airport/ILN/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": true,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KILN",
     "airportScale": "metro",
-    "airportUseType": "mixed",
-    "runwayClass": "medium",
+    "airportUseType": "public",
+    "runwayClass": "large",
     "terrainContext": "flat",
     "remoteness": "small_city",
-    "marketArea": "Wilmington, Ohio",
+    "marketArea": "Wilmington, Ohio (cargo)",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Wilmington_Air_Park"
-    ],
-    "notes": "Air Transport Services Group ran an Amazon Air cargo operation there. Cargo relevance is likely, but runway length and current scheduled cargo are not verified."
+    "notes": "Owned by the Clinton County Port Authority (Wikipedia, FlightAware). Runway 04L/22R is 10,701 x 150 ft concrete (SkyVector). Wikipedia says Amazon moved its flights to CVG in 2017, but ABX Air still lists an FBO at ILN on FlightAware, so cargo is marked true on that single source; no scheduled passenger service."
   },
   "KLCK": {
-    "curationStatus": "needs_research",
+    "icao": "KLCK",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Rickenbacker_International_Airport",
+      "https://skyvector.com/airport/KLCK",
+      "https://www.flightaware.com/resources/airport/LCK/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": true,
     "isMilitary": true,
     "hasCommercialService": true,
-    "icao": "KLCK",
     "airportScale": "metro",
     "airportUseType": "mixed",
     "runwayClass": "heavy",
@@ -375,10 +400,7 @@
     "remoteness": "suburban",
     "marketArea": "Columbus, Ohio (south)",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Rickenbacker_International_Airport"
-    ],
-    "notes": "Civil-military airport primarily serving cargo, with an Ohio Air National Guard unit (121st ARW). Runways 05R/23L at 12,103 ft and 05L/23R at 11,902 ft; passenger service is by Allegiant."
+    "notes": "Managed by the Columbus Regional Airport Authority (FlightAware, Wikipedia) and home to the Ohio Air National Guard's 121st Air Refueling Wing (Wikipedia), so it is joint-use. Runway 05R/23L is 12,103 x 200 ft and 05L/23R is 11,902 x 150 ft (SkyVector). Wikipedia calls it primarily a cargo airport with Allegiant passenger flights; international cargo is not counted as scheduled passenger service."
   },
   "KLNN": {
     "curationStatus": "reviewed",
@@ -401,44 +423,48 @@
     "notes": "A public-use airport in Lake County; two asphalt runways, 5/23 at 5,028 ft and 10/28 at 4,272 ft; 97% general aviation. CLE and BKL are nearby."
   },
   "KLUK": {
-    "curationStatus": "needs_research",
+    "icao": "KLUK",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lunken_Airport",
+      "https://skyvector.com/airport/KLUK",
+      "https://www.flightaware.com/resources/airport/LUK/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KLUK",
     "airportScale": "community",
     "airportUseType": "municipal",
-    "runwayClass": "small",
+    "runwayClass": "medium",
     "terrainContext": "flat",
     "remoteness": "urban",
     "marketArea": "Cincinnati, Ohio",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Lunken_Airport"
-    ],
-    "notes": "City-owned general aviation reliever; the text covers past charter service and no current airline service. Runway length is not in the fetched text."
+    "notes": "Owned by the City of Cincinnati (Wikipedia, FlightAware). Runway 03/21 is 6,101 x 150 ft asphalt (SkyVector, FlightAware). Ultimate Air Shuttle's charter service was suspended in 2020 and not restarted, and CVG covers the scheduled market."
   },
   "KMFD": {
-    "curationStatus": "needs_research",
+    "icao": "KMFD",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Mansfield_Lahm_Regional_Airport",
+      "https://skyvector.com/airport/KMFD",
+      "https://www.flightaware.com/resources/airport/MFD/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
-    "isMilitary": false,
+    "isMilitary": true,
     "hasCommercialService": false,
-    "icao": "KMFD",
-    "airportScale": "regional",
+    "airportScale": "community",
     "airportUseType": "mixed",
     "runwayClass": "large",
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Mansfield, Ohio",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Mansfield_Lahm_Regional_Airport"
-    ],
-    "notes": "Hosts the Mansfield Lahm Air National Guard Base (179th Airlift Wing), so it is joint-use. Runway 14/32 is 9,001 ft; current scheduled service is not in the fetched text."
+    "notes": "Owned by the City of Mansfield (FlightAware) and home to the 179th Airlift Wing of the Ohio Air National Guard (Wikipedia), so it is joint-use. Runway 14/32 is 9,001 x 150 ft asphalt (SkyVector). Wikipedia's 2023 operations are 85% general aviation, 8% military and under 1% airline, so no scheduled airline is recorded."
   },
   "KMGY": {
     "curationStatus": "reviewed",
@@ -461,24 +487,26 @@
     "notes": "City-owned per the city's land-development text; one asphalt runway 2/20 at 5,000 ft; 98% general aviation. A 1990 airline began service but went bankrupt within a year, and no current service is described."
   },
   "KMNN": {
-    "curationStatus": "needs_research",
+    "icao": "KMNN",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Marion_Municipal_Airport_(Ohio)",
+      "https://skyvector.com/airport/KMNN",
+      "https://www.flightaware.com/resources/airport/MNN/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KMNN",
     "airportScale": "community",
     "airportUseType": "public",
     "runwayClass": "medium",
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Marion, Ohio",
-    "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Marion_Municipal_Airport_(Ohio)"
-    ],
-    "notes": "Two asphalt runways, 7/25 at 5,000 ft and 13/31 at 3,498 ft. Owner, public-use status, and current airline service are not in the fetched text."
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of Marion (FlightAware). Runway 07/25 is 5,000 x 100 ft asphalt (SkyVector, FlightAware), and the Wikipedia operations summary is 98% general aviation. Wikipedia's airline history ends in 1961, so no current service is recorded."
   },
   "KMWO": {
     "curationStatus": "reviewed",
@@ -541,24 +569,26 @@
     "notes": "Single asphalt runway 5/23 at 4,011 ft. Wikipedia describes the field as serving Miami University and has no airline service in the sources read."
   },
   "KPHD": {
-    "curationStatus": "needs_research",
+    "icao": "KPHD",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Harry_Clever_Field",
+      "https://skyvector.com/airport/KPHD",
+      "https://www.flightaware.com/resources/airport/PHD/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KPHD",
     "airportScale": "community",
     "airportUseType": "public",
     "runwayClass": "small",
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "New Philadelphia, Ohio",
-    "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Harry_Clever_Field"
-    ],
-    "notes": "Runway 15/33 at 3,951 ft asphalt; runway 12/30 is turf and shorter. Ownership and service are not verified from the fetched text."
+    "startingAirportEligible": true,
+    "notes": "Owned by the City of New Philadelphia (FlightAware). Runway 15/33 is 3,951 x 100 ft asphalt (SkyVector, FlightAware); runway 12/30 is a 1,907 ft turf strip. Wikipedia's 2023 operations are 95% general aviation with no scheduled airline."
   },
   "KPMH": {
     "curationStatus": "reviewed",
@@ -601,13 +631,18 @@
     "notes": "Civil-military airport in Clark County. Runway 06/24 is 9,010 ft and the Air Force Research Lab tests drones there, so it is joint-use and not starting-eligible."
   },
   "KTDZ": {
-    "curationStatus": "needs_research",
+    "icao": "KTDZ",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Toledo_Executive_Airport",
+      "https://skyvector.com/airport/KTDZ",
+      "https://www.flightaware.com/resources/airport/TDZ/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KTDZ",
     "airportScale": "community",
     "airportUseType": "public",
     "runwayClass": "medium",
@@ -615,50 +650,51 @@
     "remoteness": "urban",
     "marketArea": "Toledo, Ohio",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Toledo_Executive_Airport"
-    ],
-    "notes": "Two asphalt runways, 14/32 at 5,829 ft and 4/22 at 3,799 ft. Ownership and public status are not in the fetched text."
+    "notes": "Owned by the Toledo Lucas County Port Authority (FlightAware). Runway 14/32 is 5,829 x 100 ft asphalt (SkyVector, FlightAware). Wikipedia's 2021 operations are 78% general aviation and 22% air taxi, and TOL covers the scheduled market."
   },
   "KTOL": {
-    "curationStatus": "needs_research",
-    "lastReviewedAt": "2026-12-21",
-    "hasInternationalService": false,
-    "isCargoRelevant": false,
-    "isMilitary": false,
-    "hasCommercialService": false,
     "icao": "KTOL",
-    "airportScale": "regional",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Toledo_Express_Airport",
+      "https://skyvector.com/airport/KTOL",
+      "https://www.flightaware.com/resources/airport/TOL/"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": true,
+    "hasCommercialService": false,
+    "airportScale": "community",
     "airportUseType": "mixed",
-    "runwayClass": "medium",
+    "runwayClass": "large",
     "terrainContext": "flat",
     "remoteness": "suburban",
     "marketArea": "Toledo, Ohio",
     "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Toledo_Express_Airport"
-    ],
-    "notes": "Civil-military airport west of Toledo. American's last scheduled passenger flight ended in September 2022, but current service and runway lengths are not confirmed."
+    "notes": "Owned by the Toledo Lucas County Port Authority (FlightAware) and home to the 180th Fighter Wing of the Ohio Air National Guard (Wikipedia), so it is joint-use. Runway 07/25 is 10,600 x 150 ft asphalt (SkyVector). Wikipedia says American's last passenger flight ended in September 2022 and marks BX Solutions' ground cargo hub, a single source for cargo."
   },
   "KUNI": {
-    "curationStatus": "needs_research",
+    "icao": "KUNI",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Gordon_K._Bush_Airport",
+      "https://skyvector.com/airport/KUNI",
+      "https://www.flightaware.com/resources/airport/ATO/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KUNI",
     "airportScale": "community",
     "airportUseType": "public",
     "runwayClass": "medium",
     "terrainContext": "flat",
-    "remoteness": "small_city",
+    "remoteness": "rural",
     "marketArea": "Athens, Ohio",
-    "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Ohio_University_Airport"
-    ],
-    "notes": "One asphalt runway 7/25 at 5,600 ft. Owner and current airline service are not in the fetched text."
+    "startingAirportEligible": true,
+    "notes": "Owned by Ohio University (Wikipedia, which names it Gordon K. Bush Airport, also called Snyder Field). Runway 7/25 is 5,600 x 100 ft asphalt (SkyVector). Wikipedia's 2021 operations are 99% general aviation with no scheduled airline."
   },
   "KYNG": {
     "curationStatus": "reviewed",
@@ -681,23 +717,25 @@
     "notes": "Runway 14/32 is 9,003 ft asphalt and 5/23 is 5,002 ft. Runway 143/323 is military-use only, so the field is joint-use. Wikipedia says there has been no commercial service since 2018."
   },
   "KZZV": {
-    "curationStatus": "needs_research",
+    "icao": "KZZV",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Zanesville_Municipal_Airport",
+      "https://skyvector.com/airport/KZZV",
+      "https://www.flightaware.com/resources/airport/ZZV/"
+    ],
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "hasCommercialService": false,
-    "icao": "KZZV",
     "airportScale": "community",
     "airportUseType": "municipal",
     "runwayClass": "small",
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Zanesville, Ohio",
-    "startingAirportEligible": false,
-    "researchUrls": [
-      "https://en.wikipedia.org/wiki/Zanesville_Municipal_Airport"
-    ],
-    "notes": "City-owned airport six miles east of Zanesville. Runway 04/22 is 4,999 ft asphalt and concrete; current scheduled service is not confirmed."
+    "startingAirportEligible": true,
+    "notes": "City-owned by Zanesville (Wikipedia, FlightAware). Runway 04/22 is 4,999 x 150 ft asphalt and 16/34 is 4,998 ft (SkyVector, FlightAware), and it meets the 3,000 ft starting minimum. Wikipedia's 2020 operations are 95% general aviation with no current scheduled airline."
   }
 }
