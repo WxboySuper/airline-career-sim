@@ -70,6 +70,7 @@ import {
   actOneObjectives,
   actTwoFeatureUnlocks,
   actTwoObjectives,
+  actThreeObjectives,
   ACT_ONE_DEFAULT_TRACKED_OBJECTIVE_ID,
   getActOneInitialInboxMessages,
   getActOneStartingFeatureUnlocks,
@@ -123,6 +124,22 @@ export type {
   CommuterCertificationUnmetCheck
 } from "./progression/commuterCertification";
 export {
+  REGIONAL_PARTNER_RECURRING_CONTRACTS_UNLOCK_ID,
+  REGIONAL_PARTNER_RELIABILITY_TARGET,
+  REGIONAL_PARTNER_TRIGGER_OBJECTIVE_ID,
+  evaluateRegionalPartnerReadiness,
+  makeRegionalPartnerTriggerAvailable
+} from "./progression/regionalPartnerTrigger";
+export type {
+  RegionalPartnerReadiness,
+  RegionalPartnerReadinessCheck,
+  RegionalPartnerReadinessCheckId,
+  RegionalPartnerTriggerError,
+  RegionalPartnerTriggerFailure,
+  RegionalPartnerTriggerResult,
+  RegionalPartnerTriggerSuccess
+} from "./progression/regionalPartnerTrigger";
+export {
   DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES,
   DEFAULT_SCHEDULE_TAXI_BUFFER_MINUTES,
   calculateBlockTimeMinutes,
@@ -158,7 +175,7 @@ const initialInboxMessages = z
 const starterObjectiveCatalog = z
   .array(careerObjectiveSchema)
   .min(1)
-  .parse([...actOneObjectives, ...actTwoObjectives]);
+  .parse([...actOneObjectives, ...actTwoObjectives, ...actThreeObjectives]);
 const starterSimulationPaceCatalog = z
   .array(simulationPaceSchema)
   .min(1)
