@@ -209,3 +209,18 @@ Current behavior:
 - No Act 1 objective or reward links to an Act 2 entry, so Act 2 stays locked. The Act 1 to Act 2 transition is not wired. Its trigger is the Scheduled Commuter application, which is still a player choice.
 - Saves created before this change do not contain the Act 2 catalog. Their Act 2 rewards are rejected with `unknown-unlock`, and the Act 1 flow is unchanged. Once the transition is wired, those saves need a catalog-merge migration.
 - Requirement targets are unset on purpose. The Act 2 design pass sets them, along with rewards beyond the listed unlocks.
+
+### Act 3 Partner Trigger (game-data, game-core)
+
+`packages/game-data/src/actThreeContent.ts` holds one stub, `objective:review-partner-offer`, the gate for Prairie Crest Regional's partnership offer. Its readiness gate lives in `packages/game-core/src/progression/regionalPartnerTrigger.ts`:
+
+- `evaluateRegionalPartnerReadiness(save)` is pure. It reports three gates, each with a reason: Attract Partner Attention is complete, the Recurring Contracts unlock is held, and airline reliability is at or above `REGIONAL_PARTNER_RELIABILITY_TARGET` (85).
+- `makeRegionalPartnerTriggerAvailable(save)` is the only path that moves the trigger from `locked` to `available`. It fails with `partner-readiness-unmet` and the full readiness result until every gate passes. It never activates, completes, or rewards the objective, and it records no story decision or offer.
+
+Current behavior:
+
+- New saves carry the trigger as locked, hidden progress. It has no requirements and no rewards.
+- No Act 1 or Act 2 objective lists the trigger as a successor, and no reward claim or operations catch-up reaches it. Only an explicit call to `makeRegionalPartnerTriggerAvailable` can start it. Nothing calls it yet.
+- Saves created before this change do not contain the Act 3 catalog. The gate fails with `partner-trigger-objective-missing`, the readiness check still runs, and the save still validates.
+- The 85 reliability target is an assumption that matches the Scheduled Commuter certification target. The Act 3 design pass sets the real value. No cash gate is defined yet, for the same reason.
+- The offer itself (panel, contract, acceptance) belongs to PARTNER-02 and later. Acceptance remains a player decision.
