@@ -93,8 +93,6 @@ export interface RawAirportSourceRecord {
   timezone?: string;
 }
 
-export type RawAirportSourceInput = Record<string, RawAirportSourceRecord>;
-
 export interface CuratedAirportExportRecord {
   icao?: string;
   airportScale?: CuratedAirportScale;
