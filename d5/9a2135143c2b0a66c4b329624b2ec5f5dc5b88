@@ -1,0 +1,20 @@
+data/curated/reviewed/hawaii.json
+  s_102c198d1f3466::t_b2878dc3a76b41 1-43,65-405
+  s_102c198d1f3466::t_81c94c1c626f2d 44-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d59a2135143c2b0a66c4b329624b2ec5f5dc5b88",
+  "prompts": {},
+  "sessions": {
+    "s_102c198d1f3466": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "37b49da1-d7ce-4115-88f5-161fc5196465",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
