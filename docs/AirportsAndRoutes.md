@@ -142,23 +142,23 @@ The export has no coordinates, demand, fees or slot numbers. Those are derived. 
 
 ### Derivation rules
 
-| Field | Rule |
-| --- | --- |
-| Airport class | Scale maps one to one: airstrip, community, regional, metro becomes `commercial`, major, global gateway. |
-| Runway class | Curated tiny or small becomes `short`, medium becomes `regional`, large becomes `mainline`, heavy stays `heavy`. Runway length is not used. |
-| Base score | Airstrip 10, community 25, regional 45, metro 65, major 80, global gateway 92. |
-| Local demand | Base, plus remoteness: urban +10, suburban +5, small city 0, rural -5, remote -10, isolated -15. |
-| Business demand | Local demand, plus 5 with airline service, minus 15 without. |
-| Leisure demand | Local demand, plus terrain: coastal and island +10, mountain and desert +5, urban -5. |
-| Gates | Airstrip 0, community 1, regional 3, metro 8, major 15, global gateway 30. |
-| Hub potential | Base / 2 with airline service, plus 20 with international service. 0 without airline service. |
-| Slot pressure | Base x 0.6 with airline service. 0 without. |
-| Fees | Base x 0.4, plus 10 with airline service. |
-| Commercial viability | Local demand x 0.6, plus 20 with airline service. |
-| Partner presence | Base x 0.5 with airline service. 0 without. |
-| Competitor presence | Base x 0.4, plus the urban remoteness bonus (urban and suburban). 0 without airline service. |
-| Region | US Census region of the state (Northeast, Midwest, South, West). |
-| Market group | The reviewed market area. |
+| Field                | Rule                                                                                                                                        |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Airport class        | Scale maps one to one: airstrip, community, regional, metro becomes `commercial`, major, global gateway.                                    |
+| Runway class         | Curated tiny or small becomes `short`, medium becomes `regional`, large becomes `mainline`, heavy stays `heavy`. Runway length is not used. |
+| Base score           | Airstrip 10, community 25, regional 45, metro 65, major 80, global gateway 92.                                                              |
+| Local demand         | Base, plus remoteness: urban +10, suburban +5, small city 0, rural -5, remote -10, isolated -15.                                            |
+| Business demand      | Local demand, plus 5 with airline service, minus 15 without.                                                                                |
+| Leisure demand       | Local demand, plus terrain: coastal and island +10, mountain and desert +5, urban -5.                                                       |
+| Gates                | Airstrip 0, community 1, regional 3, metro 8, major 15, global gateway 30.                                                                  |
+| Hub potential        | Base / 2 with airline service, plus 20 with international service. 0 without airline service.                                               |
+| Slot pressure        | Base x 0.6 with airline service. 0 without.                                                                                                 |
+| Fees                 | Base x 0.4, plus 10 with airline service.                                                                                                   |
+| Commercial viability | Local demand x 0.6, plus 20 with airline service.                                                                                           |
+| Partner presence     | Base x 0.5 with airline service. 0 without.                                                                                                 |
+| Competitor presence  | Base x 0.4, plus the urban remoteness bonus (urban and suburban). 0 without airline service.                                                |
+| Region               | US Census region of the state (Northeast, Midwest, South, West).                                                                            |
+| Market group         | The reviewed market area.                                                                                                                   |
 
 Every score is rounded and kept between 0 and 100. Scale sets the largest step between airport sizes. Remoteness and service move the scores within a scale.
 
