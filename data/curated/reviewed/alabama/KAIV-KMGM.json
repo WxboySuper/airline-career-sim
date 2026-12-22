@@ -1,0 +1,351 @@
+{
+  "KAIV": {
+    "icao": "KAIV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KAIV",
+      "https://en.wikipedia.org/wiki/George_Downer_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Aliceville, Alabama",
+    "startingAirportEligible": true,
+    "notes": "City-owned public-use field with a 5,001 x 80 ft asphalt runway (6/24), no control tower, and 100LL fuel only. AirNav lists no scheduled airline service, and the town is small, so demand is thin but real."
+  },
+  "KALX": {
+    "icao": "KALX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KALX"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Alexander City, Alabama",
+    "startingAirportEligible": true,
+    "notes": "City-owned public-use field with a 5,422 x 96 ft asphalt runway (18/36), no control tower, and 100LL and Jet-A fuel. AirNav lists no scheduled service, and the field is 2 miles SW of Alexander City."
+  },
+  "KANB": {
+    "icao": "KANB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KANB",
+      "https://en.wikipedia.org/wiki/Anniston_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Anniston-Oxford, Alabama",
+    "startingAirportEligible": true,
+    "notes": "City-owned public-use field with a 7,002 x 150 ft runway (5/23) and no tower. AirNav closes it to scheduled operations with more than 9 passenger seats, so there is no scheduled airline service; AirNav lists it as Anniston Regional, and the batch's Anniston Metropolitan is the former name."
+  },
+  "KASN": {
+    "icao": "KASN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KASN"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Talladega, Alabama",
+    "startingAirportEligible": true,
+    "notes": "City-owned public-use field with a 6,032 x 100 ft asphalt runway (4/22) and no tower. AirNav closes it to aircraft with more than 30 passenger seats unless prior permission is given, so it has no scheduled service; it sits 8 miles NE of Talladega."
+  },
+  "KAUO": {
+    "icao": "KAUO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KAUO",
+      "https://en.wikipedia.org/wiki/Auburn_University_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Auburn-Opelika, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Auburn University-owned public-use field with a control tower and a 5,264 x 100 ft runway (18/36). AirNav lists no scheduled passenger airline service, and the field sits 2 miles E of Auburn."
+  },
+  "KBFM": {
+    "icao": "KBFM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KBFM",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Mobile_Downtown_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "marketArea": "Mobile, Alabama",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR and AirNav: public-use field with a 9,618 x 150 ft runway (14/32), a control tower and ARFF index B. Frontier ended its passenger service here in 2020, so no scheduled passenger airline is confirmed. Wikipedia says about 53% of operations are military, but no military unit is confirmed and NASR shows no joint-use agreement, so isMilitary is false."
+  },
+  "KBHM": {
+    "icao": "KBHM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Birmingham%E2%80%93Shuttlesworth_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Birmingham, Alabama",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR: public, 12,007 x 150 ft main runway with a control tower. Wikipedia reports scheduled airline service and about 3.3 million passengers in 2025, plus 25,446 metric tons of freight in 2024. The 117th Air Refueling Wing (Sumpter Smith ANG Base) shares the field, so isMilitary is true. No scheduled international service is listed."
+  },
+  "KDCU": {
+    "icao": "KDCU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KDCU",
+      "https://en.wikipedia.org/wiki/Pryor_Field_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Decatur-Huntsville, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Decatur/Athens Airport Authority public-use field with a 6,107 x 100 ft runway (18/36) and no tower. AirNav lists no scheduled passenger service, and the field sits 3 miles NE of Decatur in the Huntsville-Decatur market."
+  },
+  "KDHN": {
+    "icao": "KDHN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Dothan_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Dothan, Alabama",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public, 8,500 x 150 ft runway (14/32), tower and ARFF index A. Wikipedia says the only scheduled airline service is Delta Connection flights to Atlanta. The 2026 aggregator schedules found were stale, so the carrier is unconfirmed. NASR shows military landing rights only, not joint use, so isMilitary is false."
+  },
+  "KEDN": {
+    "icao": "KEDN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KEDN"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Enterprise, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Town of Enterprise public-use field with a 5,080 x 100 ft asphalt runway (5/23) and no tower. AirNav lists no scheduled service, and the field sits 3 miles W of Enterprise."
+  },
+  "KEUF": {
+    "icao": "KEUF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KEUF"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Eufaula, Alabama",
+    "startingAirportEligible": true,
+    "notes": "City of Eufaula public-use field with a 5,000 x 100 ft asphalt runway (18/36) and no tower. AirNav lists no scheduled service, and the field sits 3 miles N of Eufaula."
+  },
+  "KGAD": {
+    "icao": "KGAD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KGAD"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Gadsden, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Gadsden Airport Authority public-use field with a 6,804 x 150 ft runway (6/24) and no tower. AirNav lists no scheduled service, and the field sits 4 miles SW of Gadsden."
+  },
+  "KHAB": {
+    "icao": "KHAB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KHAB"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Hamilton, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Marion County public-use field with a 5,495 x 100 ft asphalt runway (18/36) and no tower. AirNav lists no scheduled service, and the field sits 1 mile S of Hamilton, a small town with thin demand, so eligibility is marginal."
+  },
+  "KHSV": {
+    "icao": "KHSV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KHSV"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Huntsville, Alabama",
+    "startingAirportEligible": false,
+    "notes": "Huntsville-Madison County field with a control tower, ARFF index C, and a 12,600 x 150 ft runway. Search results list about 18 nonstop destinations from Allegiant, American, Breeze and Delta and no international destinations; it is a large metro field with no joint-use military tenant shown on AirNav."
+  },
+  "KHUA": {
+    "icao": "KHUA",
+    "curationStatus": "excluded",
+    "excludedReason": "Military: U.S. Army airfield at Redstone Arsenal, civilian use only by prior permission. AirNav's 'private use' label with 24-hour PPR does not change this.",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KHUA"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "suburban",
+    "marketArea": "Huntsville (Redstone Arsenal), Alabama",
+    "startingAirportEligible": false,
+    "notes": "U.S. Army owned airfield with a control tower and a 7,300 x 150 ft runway. AirNav lists it as private use, requiring PPR for all aircraft, and it is excluded as a military base."
+  },
+  "KJKA": {
+    "icao": "KJKA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KJKA"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Gulf Shores-Orange Beach, Alabama",
+    "startingAirportEligible": true,
+    "notes": "Gulf Shores Airport Authority public-use field with a control tower, ARFF index A, and a 6,962 x 100 ft runway (9/27). Allegiant operates scheduled nonstop service, and search results report 13 routes in summer 2026. It is eligible under the literal rule despite existing ULCC service, and schedules vary by season."
+  },
+  "KMGM": {
+    "icao": "KMGM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KMGM"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Montgomery, Alabama",
+    "startingAirportEligible": false,
+    "notes": "Montgomery Airport Authority field with a control tower, ARFF index B, and a 9,020 x 150 ft runway (10/28). AirNav lists Air National Guard operations and military notes, which confirms joint use with the 187th Fighter Wing, and search results report three airlines."
+  }
+}
