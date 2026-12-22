@@ -1,0 +1,19 @@
+data/curated/reviewed/pennsylvania.json
+  s_de94597051a746::t_5550072d2ac956 1-723
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7d92e66aa84c028f3433281f9463f85b9937bcca",
+  "prompts": {},
+  "sessions": {
+    "s_de94597051a746": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d5f311d4-0f52-4f43-93dc-2227526300a9",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
