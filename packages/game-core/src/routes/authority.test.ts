@@ -3,7 +3,7 @@ import {
   actOneFeatureUnlocks,
   aircraftTypes,
   sampleRoutes,
-  starterAirports
+  startingAirportChoices
 } from "@airline-career-sim/game-data";
 import { routeSchema } from "@airline-career-sim/shared";
 import type { FeatureUnlockId, Route, SaveGame } from "@airline-career-sim/shared";
@@ -25,7 +25,7 @@ const freshSave = (): SaveGame =>
     airlineName: "Cedar Valley Air",
     airlineCode: "CVA",
     founderName: "Local Founder",
-    starterAirportId: starterAirports[0]?.id,
+    starterAirportId: startingAirportChoices[0]?.id,
     starterAircraftTypeId: aircraftTypes.find((item) => item.starterAircraft)?.id,
     simulationPaceId: "standard",
     difficulty: "standard",

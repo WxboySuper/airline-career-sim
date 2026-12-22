@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { aircraftTypes, starterAirports } from "@airline-career-sim/game-data";
-import { saveGameSchema } from "@airline-career-sim/shared";
+import { aircraftTypes, startingAirportChoices } from "@airline-career-sim/game-data";
+import { type AirportId, saveGameSchema } from "@airline-career-sim/shared";
 
 import {
   createNewAirlineSave,
@@ -14,7 +14,7 @@ const baseOptions = {
   airlineName: "Cedar Valley Air",
   airlineCode: "CVA",
   founderName: "Local Founder",
-  starterAirportId: starterAirports[0]?.id,
+  starterAirportId: "airport:kccy" as AirportId,
   starterAircraftTypeId: aircraftTypes.find((aircraftType) => aircraftType.starterAircraft)?.id,
   simulationPaceId: "standard" as const,
   difficulty: "standard" as const,
@@ -51,7 +51,7 @@ describe("airline save bootstrap", () => {
   });
 
   it("validates starter airports and aircraft", () => {
-    const starterAirport = starterAirports[0];
+    const starterAirport = startingAirportChoices[0];
     if (!starterAirport) {
       throw new Error("No starter airport was exported from game-data.");
     }
@@ -108,8 +108,8 @@ describe("airline save bootstrap", () => {
     expect(save.inboxMessages.every((message) => message.read === false)).toBe(true);
     expect(save.inboxState.messageIds).toEqual(save.inboxMessages.map((message) => message.id));
     expect(save.inboxMessages.map((message) => message.id)).toEqual([
-      "message:cedar-valley-air-kalo-maya-welcome-setup",
-      "message:cedar-valley-air-kalo-maya-first-route-guidance"
+      "message:cedar-valley-air-kccy-maya-welcome-setup",
+      "message:cedar-valley-air-kccy-maya-first-route-guidance"
     ]);
     expect(save.objectiveState.trackedObjectiveId).toBe("objective:choose-first-route");
     expect(save.objectiveState.activeObjectiveIds).toEqual(["objective:choose-first-route"]);
@@ -146,7 +146,7 @@ describe("airline save bootstrap", () => {
   });
 
   it("reports invalid starter helper inputs directly", () => {
-    const starterAirport = starterAirports[0];
+    const starterAirport = startingAirportChoices[0];
     const starterAircraftType = aircraftTypes.find((aircraftType) => aircraftType.starterAircraft);
 
     if (!starterAirport || !starterAircraftType) {
@@ -179,7 +179,9 @@ describe("airline save bootstrap", () => {
   });
 
   it("reports other starter airport eligibility issues", () => {
-    const starterAirport = starterAirports[0] as NonNullable<(typeof starterAirports)[0]>;
+    const starterAirport = startingAirportChoices[0] as NonNullable<
+      (typeof startingAirportChoices)[0]
+    >;
 
     expect(
       validateStarterAirportEligibility({
@@ -216,7 +218,9 @@ describe("airline save bootstrap", () => {
     const starterAircraftType = aircraftTypes.find(
       (aircraftType) => aircraftType.starterAircraft
     ) as NonNullable<(typeof aircraftTypes)[0]>;
-    const starterAirport = starterAirports[0] as NonNullable<(typeof starterAirports)[0]>;
+    const starterAirport = startingAirportChoices[0] as NonNullable<
+      (typeof startingAirportChoices)[0]
+    >;
 
     const testRunway = (runwayClass: CuratedRunwayClass) =>
       validateStarterAircraftEligibility(starterAircraftType, {

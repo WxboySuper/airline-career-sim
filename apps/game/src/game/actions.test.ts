@@ -26,9 +26,9 @@ import {
 
 const NOW = "2026-05-04T08:00:00.000Z";
 const STARTER_AIRCRAFT_ID = "aircraft-type:aster-a8-courier" as AircraftTypeId;
-const HOME_ID = "airport:kalo" as AirportId;
+const HOME_ID = "airport:kccy" as AirportId;
 const DESTINATION_ID = "airport:kmcw" as AirportId;
-const ROUTE_ID = "route:kalo-kmcw" as RouteId;
+const ROUTE_ID = "route:kccy-kmcw" as RouteId;
 const OBJECTIVE_CHOOSE = "objective:choose-first-route" as ObjectiveId;
 const OBJECTIVE_SCHEDULE = "objective:build-first-schedule" as ObjectiveId;
 const OBJECTIVE_RUN = "objective:run-first-operating-period" as ObjectiveId;
@@ -127,7 +127,9 @@ describe("career setup actions", () => {
     expect(save.airline.code).toBe("CVA");
     expect(save.simulationConfig.paused).toBe(true);
     expect(save.currentGameTime).toBe(NOW);
-    expect(save.airports.map((airport) => airport.id)).toEqual([HOME_ID, DESTINATION_ID]);
+    expect(save.airports.map((airport) => airport.id)).toContain(HOME_ID);
+    expect(save.airports.map((airport) => airport.id)).toContain(DESTINATION_ID);
+    expect(save.unlockedAirportIds).toEqual(expect.arrayContaining([HOME_ID, DESTINATION_ID]));
   });
 });
 

@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import { createNewAirlineSave } from "@airline-career-sim/game-core";
+import { compactSaveForStorage, createNewAirlineSave } from "@airline-career-sim/game-core";
 import { createInMemorySaveRepository, saveIdSchema } from "@airline-career-sim/shared";
 
 import { createServer, isLoopbackHost } from "./app";
@@ -39,7 +39,7 @@ describe("server", () => {
         airlineName: "Server Test Air",
         founderName: "Avery Stone",
         airlineCode: "STA",
-        starterAirportId: "airport:kalo",
+        starterAirportId: "airport:kccy",
         starterAircraftTypeId: "aircraft-type:aster-a8-courier"
       }
     });
@@ -67,13 +67,13 @@ describe("server", () => {
       airlineName: "Server Test Air",
       founderName: "Avery Stone",
       airlineCode: "STA",
-      starterAirportId: "airport:kalo",
+      starterAirportId: "airport:kccy",
       starterAircraftTypeId: "aircraft-type:aster-a8-courier"
     });
     const updateResponse = await server.inject({
       method: "PUT",
       url: `/dev/saves/${save.id}`,
-      payload: save
+      payload: compactSaveForStorage(save)
     });
     expect(updateResponse.statusCode).toBe(200);
 
@@ -97,7 +97,7 @@ describe("server", () => {
         airlineName: "Collision Air",
         founderName: "First Founder",
         airlineCode: "ONE",
-        starterAirportId: "airport:kalo"
+        starterAirportId: "airport:kccy"
       }
     });
     const first = firstResponse.json() as {
@@ -112,7 +112,7 @@ describe("server", () => {
         airlineName: "Collision Air",
         founderName: "Second Founder",
         airlineCode: "TWO",
-        starterAirportId: "airport:kalo"
+        starterAirportId: "airport:kccy"
       }
     });
     const saves = await repository.getById(saveIdSchema.parse(first.save.id));
@@ -177,7 +177,7 @@ describe("server", () => {
         airlineName: "Bad Timestamp Air",
         founderName: "Avery Stone",
         airlineCode: "BTA",
-        starterAirportId: "airport:kalo",
+        starterAirportId: "airport:kccy",
         createdAt: "2026-05-11T08:00:00",
         currentGameTime: "2026-05-11T08:00:00"
       }
@@ -200,7 +200,7 @@ describe("server", () => {
       airlineName: "Update Error Air",
       founderName: "Avery Stone",
       airlineCode: "UEA",
-      starterAirportId: "airport:kalo",
+      starterAirportId: "airport:kccy",
       starterAircraftTypeId: "aircraft-type:aster-a8-courier"
     });
     const server = createServer(createInMemorySaveRepository(), { enableDevRoutes: true });
@@ -209,7 +209,7 @@ describe("server", () => {
       method: "PUT",
       url: `/dev/saves/${save.id}`,
       payload: {
-        ...save,
+        ...compactSaveForStorage(save),
         currentGameTime: "2026-05-11T08:00:00",
         founderProfile: {
           ...save.founderProfile,
@@ -270,14 +270,14 @@ describe("server", () => {
       airlineName: "Never Stored Air",
       founderName: "Avery Stone",
       airlineCode: "NSA",
-      starterAirportId: "airport:kalo",
+      starterAirportId: "airport:kccy",
       starterAircraftTypeId: "aircraft-type:aster-a8-courier"
     });
     const server = createServer(createInMemorySaveRepository(), { enableDevRoutes: true });
     const response = await server.inject({
       method: "PUT",
       url: `/dev/saves/${save.id}`,
-      payload: save
+      payload: compactSaveForStorage(save)
     });
 
     await server.close();
@@ -306,7 +306,11 @@ describe("server", () => {
       }),
       server.inject({ method: "GET", url: "/dev/saves" }),
       server.inject({ method: "GET", url: `/dev/saves/${save.id}` }),
-      server.inject({ method: "PUT", url: `/dev/saves/${save.id}`, payload: save }),
+      server.inject({
+        method: "PUT",
+        url: `/dev/saves/${save.id}`,
+        payload: compactSaveForStorage(save)
+      }),
       server.inject({ method: "DELETE", url: `/dev/saves/${save.id}` })
     ]);
 
@@ -340,7 +344,11 @@ describe("server", () => {
       }),
       server.inject({ method: "GET", url: "/dev/saves" }),
       server.inject({ method: "GET", url: `/dev/saves/${save.id}` }),
-      server.inject({ method: "PUT", url: `/dev/saves/${save.id}`, payload: save }),
+      server.inject({
+        method: "PUT",
+        url: `/dev/saves/${save.id}`,
+        payload: compactSaveForStorage(save)
+      }),
       server.inject({ method: "DELETE", url: `/dev/saves/${save.id}` })
     ]);
 

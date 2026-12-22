@@ -1,5 +1,6 @@
 // Tools for curating gameplay airport data in batches that research workers can fill in.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
 
 const MAX_BATCH = 40;
 const STATUSES = ["reviewed", "excluded", "deferred", "needs_research"];
@@ -265,4 +266,56 @@ Researched by claude-haiku-5-5, batched and published by claude-sonnet-5-5.
 
 Authored by: claude-sonnet-5-5 via Claude Code`
   };
+}
+
+/**
+ * Lists every JSON file under a folder, including the per-state folders of reviewed results.
+ *
+ * @param dir - Folder to search.
+ * @returns Paths to the JSON files, sorted so the merge is stable.
+ */
+export function listJsonFiles(dir) {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir, { withFileTypes: true })
+    .flatMap((entry) => {
+      const path = join(dir, entry.name);
+      if (entry.isDirectory()) return listJsonFiles(path);
+      return entry.name.endsWith(".json") ? [path] : [];
+    })
+    .sort();
+}
+
+/**
+ * Builds the final reviewed airport export from every researched results file.
+ *
+ * Every record must pass the game's curated airport rules. Every ICAO must exist in the raw airport
+ * file. Only `reviewed` records make it into the export; excluded, deferred and unfinished records are
+ * checked but left out.
+ *
+ * @param resultFiles - Results files as `{ path, records }`, where records are keyed by ICAO.
+ * @param rawAirports - Raw airport records from `data/airports.json`, keyed by ICAO.
+ * @param validateCuratedAirportExport - The game's curated airport validator.
+ * @returns `{ airports, problems }`. Airports are the reviewed records sorted by ICAO. Problems
+ *   is empty when the export can be written.
+ */
+export function buildReviewedExport(resultFiles, rawAirports, validateCuratedAirportExport) {
+  const problems = [];
+  let merged = {};
+  try {
+    merged = mergeResults(resultFiles.map((file) => file.records));
+  } catch (error) {
+    problems.push(error instanceof Error ? error.message : String(error));
+  }
+  problems.push(...checkRecords(merged));
+  const { airports, diagnostics } = validateCuratedAirportExport(merged);
+  for (const diagnostic of diagnostics) {
+    problems.push(`${diagnostic.code ?? "file"}: ${diagnostic.message}`);
+  }
+  for (const icao of Object.keys(merged)) {
+    if (!rawAirports[icao]) problems.push(`${icao}: not in the raw airport file`);
+  }
+  const reviewed = Object.fromEntries(
+    Object.entries(airports).filter(([, record]) => record.curationStatus === "reviewed")
+  );
+  return { airports: reviewed, problems };
 }

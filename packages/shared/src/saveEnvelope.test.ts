@@ -12,7 +12,7 @@ const game = createNewAirlineSave({
   airlineName: "Test Air",
   founderName: "Test Founder",
   airlineCode: "TA",
-  starterAirportId: "airport:kalo" as never,
+  starterAirportId: "airport:kccy" as never,
   createdAt: "2026-05-11T08:00:00.000Z",
   currentGameTime: "2026-05-11T08:00:00.000Z"
 });

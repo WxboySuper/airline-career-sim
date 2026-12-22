@@ -1,8 +1,11 @@
 import { describe, expect, it } from "vitest";
 
+import { validateCuratedAirportExport } from "../../packages/game-data/src/airportPipeline.ts";
+
 import {
   candidateAirports,
   checkBatchResults,
+  buildReviewedExport,
   checkRecords,
   chunkFiles,
   makeBatches,
@@ -176,5 +179,64 @@ describe("review output", () => {
     expect(table.split("\n")).toHaveLength(4);
     expect(table).toContain("Excluded: Closed");
     expect(table).toContain("a/b");
+  });
+});
+
+describe("building the reviewed export", () => {
+  const raw = { KAAA: { icao: "KAAA" }, KBBB: { icao: "KBBB" }, KCCC: { icao: "KCCC" } };
+  const file = (path, records) => ({ path, records });
+
+  it("reads records from every state file and keeps only reviewed airports", () => {
+    const { airports, problems } = buildReviewedExport(
+      [
+        file("reviewed/ohio/KAAA.json", { KAAA: reviewed("KAAA") }),
+        file("reviewed/texas/KBBB.json", {
+          KBBB: {
+            icao: "KBBB",
+            curationStatus: "excluded",
+            excludedReason: "closed",
+            lastReviewedAt: "2026-12-21",
+            researchUrls: ["https://en.wikipedia.org/wiki/Example"]
+          }
+        })
+      ],
+      raw,
+      validateCuratedAirportExport
+    );
+    expect(problems).toEqual([]);
+    expect(Object.keys(airports)).toEqual(["KAAA"]);
+    expect(airports.KAAA.runwayClass).toBe("small");
+  });
+
+  it("reports a reviewed record that breaks a curated rule", () => {
+    const broken = reviewed("KAAA");
+    delete broken.marketArea;
+    const { problems } = buildReviewedExport(
+      [file("reviewed/ohio/KAAA.json", { KAAA: broken })],
+      raw,
+      validateCuratedAirportExport
+    );
+    expect(problems).toContain("KAAA: reviewed airports need marketArea");
+  });
+
+  it("reports an airport that is not in the raw airport file", () => {
+    const { problems } = buildReviewedExport(
+      [file("reviewed/ohio/KZZZ.json", { KZZZ: reviewed("KZZZ") })],
+      raw,
+      validateCuratedAirportExport
+    );
+    expect(problems).toContain("KZZZ: not in the raw airport file");
+  });
+
+  it("refuses an airport that appears in two state files", () => {
+    const { problems } = buildReviewedExport(
+      [
+        file("reviewed/ohio/KAAA.json", { KAAA: reviewed("KAAA") }),
+        file("reviewed/iowa/KAAA.json", { KAAA: reviewed("KAAA") })
+      ],
+      raw,
+      validateCuratedAirportExport
+    );
+    expect(problems.join(" ")).toContain("KAAA appears in more than one batch");
   });
 });

@@ -16,7 +16,7 @@ const NOW = "2026-05-04T08:00:00.000Z";
 const input = {
   airlineName: "Cedar Valley Air",
   founderName: "Jordan Vale",
-  starterAirportId: "airport:kalo" as AirportId,
+  starterAirportId: "airport:kccy" as AirportId,
   starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
   simulationPaceId: "standard" as const,
   difficulty: "standard" as const

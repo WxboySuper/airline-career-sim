@@ -1293,6 +1293,13 @@ select.field__input {
   gap: 8px;
 }
 
+/* Long lists (starting airports) scroll inside their own box instead of stretching the screen. */
+.option-stack--scroll {
+  max-height: 46vh;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
 .choice-row {
   display: flex;
   align-items: center;

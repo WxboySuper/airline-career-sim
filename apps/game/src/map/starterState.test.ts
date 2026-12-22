@@ -45,12 +45,11 @@ describe("starter map state", () => {
     ]);
   });
 
-  it("includes existing curated starter airports as locked known airports", () => {
+  it("shows every other reviewed airport as a locked known airport", () => {
     const state = buildStarterMapState();
     const locked = state.airports.filter((airport) => !airport.unlocked);
 
     expect(locked).toHaveLength(mapStarterLockedAirports.length);
-    expect(locked.every((airport) => airport.airportClass === "community")).toBe(true);
     expect(locked.map((airport) => airport.icao)).toEqual(
       mapStarterLockedAirports.map((airport) => airport.icao)
     );

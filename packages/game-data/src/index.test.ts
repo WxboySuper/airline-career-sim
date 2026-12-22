@@ -11,6 +11,7 @@ import {
   aircraftTypeSchema,
   contractSchema,
   curatedAirportSchema,
+  runwayClassSchema,
   inboxStateSchema,
   inboxMessageSchema,
   objectiveStateSchema,
@@ -41,12 +42,12 @@ import {
   sampleSaveGame,
   sampleStoryState,
   sampleSaveAirports,
-  starterAirports,
-  starterAirportPipeline,
+  startingAirportChoices,
+  reviewedAirportPipeline,
   starterAircraftTypeIds,
-  rawAirportSourceStub,
   mapStarterRunwayClass
 } from "./index";
+import { generatedReviewedRawAirports } from "./generated/reviewedAirports";
 
 describe("sample game data", () => {
   it("validates a representative keyed raw airport source entry", () => {
@@ -70,15 +71,14 @@ describe("sample game data", () => {
   });
 
   it("validates sample data against shared schemas", () => {
-    expect(() => rawAirportSchema.parse(rawAirportSourceStub)).not.toThrow();
-    for (const airport of Object.values(rawAirportSourceStub)) {
+    expect(() => rawAirportSchema.parse(generatedReviewedRawAirports)).not.toThrow();
+    for (const airport of Object.values(generatedReviewedRawAirports)) {
       expect(() => rawAirportEntrySchema.parse(airport)).not.toThrow();
     }
-    expect(starterAirports[0]?.curated.runwayClass).toBe("small");
-    expect(starterAirports[0]?.flags.supportsFounderAircraft).toBe(true);
+    expect(startingAirportChoices[0]?.flags.supportsFounderAircraft).toBe(true);
     for (const airport of sampleSaveAirports) {
       expect(() => curatedAirportSchema.parse(airport)).not.toThrow();
-      expect(airport.runwayClass).toBe("short");
+      expect(runwayClassSchema.options).toContain(airport.runwayClass);
     }
     for (const manufacturer of sampleManufacturers) {
       expect(() => aircraftManufacturerSchema.parse(manufacturer)).not.toThrow();
@@ -177,9 +177,13 @@ describe("sample game data", () => {
   });
 
   it("validates starter airports and difficulty presets for the bootstrap layer", () => {
-    console.log(JSON.stringify(starterAirportPipeline.diagnostics, null, 2));
-    expect(starterAirports.length).toBeGreaterThan(0);
-    for (const airport of starterAirports) {
+    const { diagnostics } = reviewedAirportPipeline;
+    expect(diagnostics.invalidRawRecords).toEqual([]);
+    expect(diagnostics.invalidCuratedRecords).toEqual([]);
+    expect(diagnostics.missingRequiredCuratedFields).toEqual([]);
+    expect(diagnostics.duplicateAirportIds).toEqual([]);
+    expect(startingAirportChoices.length).toBeGreaterThan(0);
+    for (const airport of startingAirportChoices) {
       expect(airport.flags.startingAirportEligible).toBe(true);
       expect(airport.flags.supportsFounderAircraft).toBe(true);
       expect(airport.flags.isPlayable).toBe(true);

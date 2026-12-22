@@ -81,7 +81,11 @@ export type RouteEligibilityResult =
  * `airport-class-not-allowed`.
  * TODO: define the feature unlocks that widen regional and larger class access in later acts.
  */
-const ACT_ONE_OPEN_AIRPORT_CLASSES: readonly AirportClass[] = ["airstrip", "community", "regional"];
+export const ACT_ONE_OPEN_AIRPORT_CLASSES: readonly AirportClass[] = [
+  "airstrip",
+  "community",
+  "regional"
+];
 
 /**
  * Checks whether Act 1 lets the airline serve an airport class.

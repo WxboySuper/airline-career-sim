@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { aircraftTypes, starterAirports } from "@airline-career-sim/game-data";
+import { aircraftTypes, startingAirportChoices } from "@airline-career-sim/game-data";
 import {
   aircraftInstanceIdSchema,
   aircraftScheduleSchema,
@@ -42,7 +42,7 @@ const saveWithFlights = (flightIds: ReadonlyArray<[FlightId, RouteId]>): SaveGam
     airlineName: "Cedar Valley Air",
     airlineCode: "CVA",
     founderName: "Contract Tester",
-    starterAirportId: starterAirports[0]?.id,
+    starterAirportId: startingAirportChoices[0]?.id,
     starterAircraftTypeId: aircraftTypes.find((item) => item.starterAircraft)?.id,
     simulationPaceId: "standard",
     difficulty: "standard",
@@ -55,8 +55,8 @@ const saveWithFlights = (flightIds: ReadonlyArray<[FlightId, RouteId]>): SaveGam
       id,
       routeId,
       aircraftInstanceId: aircraftId,
-      originAirportId: starterAirports[0]?.id,
-      destinationAirportId: starterAirports[1]?.id,
+      originAirportId: startingAirportChoices[0]?.id,
+      destinationAirportId: startingAirportChoices[1]?.id,
       departureTimeLocal: "08:00",
       blockTimeMinutes: 60,
       turnTimeMinutes: 30,
@@ -68,7 +68,7 @@ const saveWithFlights = (flightIds: ReadonlyArray<[FlightId, RouteId]>): SaveGam
     id: "schedule:main",
     airlineId: base.airline.id,
     aircraftInstanceId: aircraftId,
-    baseAirportId: starterAirports[0]?.id,
+    baseAirportId: startingAirportChoices[0]?.id,
     flights,
     status: "active",
     warnings: []

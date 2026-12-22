@@ -23,9 +23,9 @@ import {
 import { mapStateFromSave } from "./saveMapState";
 
 const NOW = "2026-05-04T08:00:00.000Z";
-const HOME_ID = "airport:kalo" as AirportId;
+const HOME_ID = "airport:kccy" as AirportId;
 const DESTINATION_ID = "airport:kmcw" as AirportId;
-const ROUTE_ID = "route:kalo-kmcw" as RouteId;
+const ROUTE_ID = "route:kccy-kmcw" as RouteId;
 const AIRCRAFT_TYPE_ID = "aircraft-type:aster-a8-courier" as AircraftTypeId;
 const OBJECTIVE_CHOOSE = "objective:choose-first-route" as ObjectiveId;
 const OBJECTIVE_SCHEDULE = "objective:build-first-schedule" as ObjectiveId;
@@ -101,7 +101,8 @@ describe("aircraft map position from real flight state", () => {
       airportId: HOME_ID,
       aircraftTypeId: AIRCRAFT_TYPE_ID
     });
-    expect(located?.latitude).toBeCloseTo(created.save.airports[0]?.latitude ?? 0, 6);
+    const home = created.save.airports.find((airport) => airport.id === HOME_ID);
+    expect(located?.latitude).toBeCloseTo(home?.latitude ?? 0, 6);
   });
 
   it("parks at home before departure, flies the outbound leg, and parks at the destination", () => {
@@ -122,7 +123,7 @@ describe("aircraft map position from real flight state", () => {
     expect(airborne).toMatchObject({
       status: "airborne",
       routeId: ROUTE_ID,
-      originCode: "ALO",
+      originCode: "CCY",
       destinationCode: "MCW"
     });
     expect(airborne?.headingDegrees).toBeGreaterThanOrEqual(0);

@@ -24,9 +24,9 @@ import {
 
 const NOW = "2026-05-04T08:00:00.000Z";
 const STARTER_AIRCRAFT_ID = "aircraft-type:aster-a8-courier" as AircraftTypeId;
-const HOME_ID = "airport:kalo" as AirportId;
+const HOME_ID = "airport:kccy" as AirportId;
 const DESTINATION_ID = "airport:kmcw" as AirportId;
-const ROUTE_ID = "route:kalo-kmcw";
+const ROUTE_ID = "route:kccy-kmcw";
 const OBJECTIVE_CHOOSE = "objective:choose-first-route" as ObjectiveId;
 const OBJECTIVE_SCHEDULE = "objective:build-first-schedule" as ObjectiveId;
 
@@ -179,7 +179,7 @@ describe("schedule and clock selectors", () => {
     const next = getNextScheduledFlight(withSchedule);
     expect(next).toMatchObject({
       departureTimeLocal: "08:00",
-      originCode: "ALO",
+      originCode: "CCY",
       destinationCode: "MCW",
       status: "active"
     });

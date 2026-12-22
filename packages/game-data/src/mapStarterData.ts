@@ -1,7 +1,7 @@
 import type { AirportId, RouteId } from "@airline-career-sim/shared";
 
 import { generatedMapStarterRawAirports } from "./generated/mapStarterAirports";
-import { curatedAirportStubs } from "./starterAirportData";
+import { reviewedSaveAirports } from "./reviewedAirportCatalog";
 
 /**
  * Raw airport records for the starter Ops Map, generated from `data/airports.json`.
@@ -12,12 +12,14 @@ import { curatedAirportStubs } from "./starterAirportData";
 export const mapStarterRawAirports = generatedMapStarterRawAirports;
 
 /**
- * All curated starter airports from the existing game-data package.
+ * Every reviewed airport that is not already on the starter map, as known and locked.
  *
- * The starter map shows every airport the curated starter data knows about as a known,
- * locked airport until live game state drives unlock status.
+ * The starter map shows these as known, locked airports until live game state drives unlock status.
+ * The home and destination airports above are left out so each airport appears once.
  */
-export const mapStarterLockedAirports = curatedAirportStubs;
+export const mapStarterLockedAirports = reviewedSaveAirports.filter(
+  (airport) => !(airport.icao in mapStarterRawAirports)
+);
 
 /** Branded ID for the starter home airport (Chicago O'Hare). */
 export const mapStarterHomeAirportId = "airport:kord" as AirportId;

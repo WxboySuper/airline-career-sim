@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { aircraftTypes, starterAirports } from "@airline-career-sim/game-data";
+import { aircraftTypes, startingAirportChoices } from "@airline-career-sim/game-data";
 import { createNewAirlineSave } from "@airline-career-sim/game-core";
 import type { AircraftTypeId, AirportId, SaveGame, UserId } from "@airline-career-sim/shared";
 
@@ -12,7 +12,7 @@ const createSave = (): SaveGame =>
     airlineName: "North Air",
     founderName: "Casey Morgan",
     airlineCode: "NTH",
-    starterAirportId: "airport:kalo" as AirportId,
+    starterAirportId: "airport:kccy" as AirportId,
     starterAircraftTypeId: aircraftTypes.find((type) => type.starterAircraft)?.id as AircraftTypeId,
     simulationPaceId: "standard",
     difficulty: "standard",
@@ -27,9 +27,9 @@ describe("save-derived map state", () => {
       ...save,
       routes: [
         {
-          id: "route:kalo-kmcw" as never,
+          id: "route:kccy-kmcw" as never,
           airlineId: save.airline.id,
-          originAirportId: "airport:kalo" as AirportId,
+          originAirportId: "airport:kccy" as AirportId,
           destinationAirportId: "airport:kmcw" as AirportId,
           distanceNm: 84,
           status: "active",
@@ -58,22 +58,24 @@ describe("save-derived map state", () => {
 
     const mapState = mapStateFromSave(withRoute);
 
-    expect(mapState.homeAirportId).toBe("airport:kalo");
-    expect(mapState.airports.map((airport) => airport.id)).toEqual([
-      "airport:kalo",
-      "airport:kmcw"
-    ]);
-    expect(mapState.airports.every((airport) => airport.unlocked)).toBe(true);
-    expect(mapState.airports[0]).toMatchObject({
-      icao: "KALO",
-      iata: "ALO",
+    expect(mapState.homeAirportId).toBe("airport:kccy");
+    expect(mapState.airports).toHaveLength(save.airports.length);
+    expect(mapState.airports.find((airport) => airport.id === "airport:kccy")).toMatchObject({
+      icao: "KCCY",
+      iata: "CCY",
       airportClass: "community",
-      city: "Waterloo"
+      city: "Charles City",
+      unlocked: true
+    });
+    expect(mapState.airports.find((airport) => airport.id === "airport:kmcw")?.unlocked).toBe(true);
+    expect(mapState.airports.find((airport) => airport.id === "airport:kdsm")).toMatchObject({
+      airportClass: "commercial",
+      unlocked: false
     });
     expect(mapState.routes).toEqual([
       {
-        id: "route:kalo-kmcw",
-        originAirportId: "airport:kalo",
+        id: "route:kccy-kmcw",
+        originAirportId: "airport:kccy",
         destinationAirportId: "airport:kmcw"
       }
     ]);
@@ -94,6 +96,6 @@ describe("save-derived map state", () => {
     expect(mapped.unlocked).toBe(false);
     expect(mapped.iata).toBeUndefined();
     expect(mapped.state).toBeUndefined();
-    expect(starterAirports.length).toBeGreaterThan(0);
+    expect(startingAirportChoices.length).toBeGreaterThan(0);
   });
 });
