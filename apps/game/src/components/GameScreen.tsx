@@ -9,14 +9,7 @@ import type { GameStore, GameStoreState } from "../game/store";
 
 import { BottomStrip } from "./BottomStrip";
 import { ContextDrawer } from "./ContextDrawer";
-import {
-  AircraftIcon,
-  FinanceIcon,
-  InboxIcon,
-  MapIcon,
-  ReportsIcon,
-  ScheduleIcon
-} from "./Icons";
+import { AircraftIcon, FinanceIcon, InboxIcon, MapIcon, ReportsIcon, ScheduleIcon } from "./Icons";
 import { InboxPanel } from "./InboxPanel";
 import { FEATURE_UNLOCK_IDS } from "./LockedFeature";
 import { TopBar } from "./TopBar";
