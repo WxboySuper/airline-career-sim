@@ -1,0 +1,19 @@
+data/curated/reviewed/texas-1.json
+  s_fef6f6aa6ef730::t_341cb060b3f3dc 1-753
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "242f6caf4cd0539dadbb98e386fb2242cd2ebf0d",
+  "prompts": {},
+  "sessions": {
+    "s_fef6f6aa6ef730": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0234276b-ba35-43a0-ab1f-26cbef6538ff",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
