@@ -1,0 +1,321 @@
+{
+  "KCCR": {
+    "icao": "KCCR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airnav.com/airport/KCCR",
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Buchanan_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Concord, California",
+    "startingAirportEligible": true,
+    "notes": "AirNav and FAA NASR: public-use field with a 5,001 x 150 ft longest runway (01L/19R), a tower and ARFF index A. NASR shows ARFF code U (no scheduled service), and AirNav restricts Part 121 passenger operations, so no scheduled airline is confirmed. The Army Air Base history does not describe a current military tenant."
+  },
+  "KCEC": {
+    "icao": "KCEC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Del_Norte_County_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Crescent City / Del Norte County",
+    "notes": "Jack McNamara Field is public, with a 5,002 ft asphalt runway. Wikipedia records United Express service in the past, but no current scheduled service was found, and the FAA scheduled-service flag reads U."
+  },
+  "KCIC": {
+    "icao": "KCIC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://chicoca.gov/City-Services/Airport/Airport-Information/Air-Service-Development/index.html",
+      "https://en.wikipedia.org/wiki/Chico_Regional_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Chico, Butte County",
+    "notes": "Chico Regional Airport is public, with a 6,724 ft asphalt runway. The city's Air Service Development page says there is no commercial passenger service, and Wikipedia says SkyWest's service ended in 2014."
+  },
+  "KCLR": {
+    "icao": "KCLR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Cliff_Hatfield_Memorial_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Calipatria, Imperial Valley",
+    "notes": "Cliff Hatfield Memorial Airport is publicly owned, with a 3,423 ft asphalt runway. The FAA data and Wikipedia show no scheduled service."
+  },
+  "KCNO": {
+    "icao": "KCNO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Chino_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Chino / Inland Empire",
+    "notes": "Chino Airport is public, with a 7,000 ft asphalt runway and a tower. It is a general aviation field, and the FAA data shows no scheduled service."
+  },
+  "KCPM": {
+    "icao": "KCPM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Compton_Woodley_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Compton / South Los Angeles",
+    "notes": "Compton/Woodley is public, with a 3,323 ft asphalt runway. Wikipedia describes it as a general aviation alternative to LAX, with no scheduled service."
+  },
+  "KCRO": {
+    "icao": "KCRO",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Corcoran_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "runwayClass": "small",
+    "marketArea": "Corcoran, California",
+    "notes": "The FAA file lists this field under identifier 43CN (KINGS county, private owner and use, 3,690 ft asphalt runway 13/31). Wikipedia still uses CRO and calls it closed; the FAA record shows it open, so the identifier change is noted.",
+    "excludedReason": "Private-use only: FAA record 43CN is privately owned and privately used, and is limited to agricultural and Part 137 operations."
+  },
+  "KCRQ": {
+    "icao": "KCRQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://www.sandiegocounty.gov/dpw/airports/palomar.html",
+      "https://en.wikipedia.org/wiki/McClellan%E2%80%93Palomar_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": true,
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "startingAirportEligible": true,
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Carlsbad / North San Diego County",
+    "notes": "McClellan-Palomar Airport is public, with a 4,897 ft asphalt runway and a tower. United (Denver, San Francisco) and American (Phoenix) serve it under county leases, and JSX also operates. A legal challenge to American's lease is unresolved."
+  },
+  "KCVH": {
+    "icao": "KCVH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Hollister_Municipal_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Hollister, San Benito County",
+    "notes": "Hollister Municipal Airport is publicly owned, with a 6,350 ft asphalt runway. The FAA data shows no scheduled service."
+  },
+  "KCXL": {
+    "icao": "KCXL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Calexico_International_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Calexico / Mexicali border",
+    "notes": "Calexico International Airport is public, with a 4,683 ft asphalt runway and no tower. Wikipedia shows no scheduled airline service, so international service is false."
+  },
+  "KDAG": {
+    "icao": "KDAG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Barstow / Daggett",
+    "notes": "Barstow-Daggett Airport is publicly owned, with a 6,402 ft asphalt runway. The FAA data shows no scheduled service."
+  },
+  "KDVO": {
+    "icao": "KDVO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Marin_County_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Novato, Marin County",
+    "notes": "Gnoss Field (FAA DVO) is public, with a 3,303 ft asphalt runway and a tower. Wikipedia describes it as Marin County's general aviation airport, with no scheduled service."
+  },
+  "KEDW": {
+    "icao": "KEDW",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Edwards_Air_Force_Base"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "remote",
+    "startingAirportEligible": false,
+    "airportScale": "metro",
+    "airportUseType": "military",
+    "runwayClass": "heavy",
+    "marketArea": "Edwards, California",
+    "notes": "Edwards Air Force Base is Air Force-owned (MA) with private use (PR) and a 15,024 ft concrete runway. It is a flight test base, so the military rule applies.",
+    "excludedReason": "Military base: civilian use only by prior permission."
+  },
+  "KEED": {
+    "icao": "KEED",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Needles_Airport"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "medium",
+    "marketArea": "Needles, California",
+    "notes": "Needles Airport is public, with a 5,005 ft asphalt runway and a tower. Wikipedia and the FAA data show no scheduled service."
+  },
+  "KEKA": {
+    "icao": "KEKA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26",
+      "https://en.wikipedia.org/wiki/Murray_Field"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "hasCommercialService": false,
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "startingAirportEligible": true,
+    "airportScale": "community",
+    "airportUseType": "public",
+    "runwayClass": "small",
+    "marketArea": "Eureka / Humboldt County",
+    "notes": "Murray Field is public, with a 3,011 ft asphalt runway. Wikipedia says it is mostly general aviation, with UPS feeder stops for package delivery; that is not confirmed as scheduled cargo, so isCargoRelevant is false. Its scheduled passenger service ended in the 1970s."
+  }
+}
