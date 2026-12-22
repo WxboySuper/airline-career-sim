@@ -1,0 +1,19 @@
+data/curated/reviewed/alaska/PALP-PAOH.json
+  s_12f9c1f5d36da8::t_1061b319ed84e6 1-560
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1f9c5d2757fa93afedb1ebca6d32ffaccdf36d6d",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
