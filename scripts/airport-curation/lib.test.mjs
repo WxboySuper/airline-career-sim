@@ -1,6 +1,13 @@
-import { describe, expect, it } from "vitest";
-
-import { candidateAirports, checkBatchResults, makeBatches, mergeResults } from "./lib.mjs";
+import {
+  candidateAirports,
+  checkBatchResults,
+  checkRecords,
+  chunkFiles,
+  makeBatches,
+  mergeResults,
+  planPullRequests,
+  reviewTable
+} from "./lib.mjs";
 
 const airport = (icao, state, iata = "XXX") => ({ icao, iata, state, country: "US" });
 const noDiagnostics = () => ({ diagnostics: [] });
@@ -100,5 +107,77 @@ describe("checking a worker's results", () => {
   it("merges batches sorted by code and refuses duplicates", () => {
     expect(Object.keys(mergeResults([{ KBBB: {} }, { KAAA: {} }]))).toEqual(["KAAA", "KBBB"]);
     expect(() => mergeResults([{ KAAA: {} }, { KAAA: {} }])).toThrow(/more than one batch/);
+  });
+});
+
+describe("planning review pull requests", () => {
+  const list = (state, count, prefix) =>
+    Array.from({ length: count }, (_, i) => ({
+      icao: `${prefix}${String(i).padStart(2, "0")}`,
+      state
+    }));
+
+  it("keeps every pull request between 15 and 25 airports and never loses an airport", () => {
+    const airports = [
+      ...list("Texas", 108, "KT"),
+      ...list("Utah", 24, "KU"),
+      ...list("Ohio", 35, "KO")
+    ];
+    const plans = planPullRequests(airports);
+
+    for (const plan of plans) expect(plan.airports.length).toBeGreaterThanOrEqual(15);
+    for (const plan of plans) expect(plan.airports.length).toBeLessThanOrEqual(25);
+    expect(plans.flatMap((p) => p.airports).length).toBe(167);
+    expect(new Set(plans.flatMap((p) => p.airports.map((a) => a.icao))).size).toBe(167);
+  });
+
+  it("cuts each division into even chunks in state order, so none is tiny", () => {
+    const plans = planPullRequests([
+      ...list("Vermont", 7, "KV"),
+      ...list("Maine", 19, "KM"),
+      ...list("Alabama", 20, "KA"),
+      ...list("Connecticut", 7, "KC")
+    ]);
+
+    expect(plans.map((p) => p.airports.length)).toEqual([17, 16, 20]);
+    expect(plans.flatMap((p) => p.states)).toEqual([
+      "Connecticut",
+      "Maine",
+      "Maine",
+      "Vermont",
+      "Alabama"
+    ]);
+  });
+
+  it("checks finished records on their own", () => {
+    expect(checkRecords({ KAAA: reviewed("KAAA") })).toEqual([]);
+    expect(checkRecords({ KAAA: reviewed("KAAA", { runwayClass: "unknown" }) })).toHaveLength(1);
+  });
+});
+
+describe("review output", () => {
+  const plan = {
+    states: ["Maine"],
+    airports: [
+      { icao: "KBGR", name: "Bangor Intl", city: "Bangor", state: "Maine" },
+      { icao: "KAUG", name: "Augusta State", city: "Augusta", state: "Maine" }
+    ]
+  };
+  const results = {
+    KBGR: reviewed("KBGR", { notes: "a|b" }),
+    KAUG: { icao: "KAUG", curationStatus: "excluded", excludedReason: "Closed" }
+  };
+
+  it("files airports by state with the ICAO range in the name", () => {
+    const [file] = chunkFiles(plan, results);
+    expect(file.path).toBe("data/curated/reviewed/maine/KAUG-KBGR.json");
+    expect(Object.keys(file.records)).toEqual(["KAUG", "KBGR"]);
+  });
+
+  it("gives reviewers one row per airport and flags the ones needing a look", () => {
+    const table = reviewTable(plan, results);
+    expect(table.split("\n")).toHaveLength(4);
+    expect(table).toContain("Excluded: Closed");
+    expect(table).toContain("a/b");
   });
 });
