@@ -1,0 +1,68 @@
+{
+  "KSLN": {
+    "icao": "KSLN",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Salina_Regional_Airport",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "terrainContext": "flat",
+    "curationStatus": "reviewed",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "remoteness": "small_city",
+    "marketArea": "Salina, Kansas",
+    "startingAirportEligible": false,
+    "notes": "Wikipedia says the Salina Airport Authority owns it and SkyWest Airlines serves it under the Essential Air Service program. The longest paved runway is 12,301 ft asphalt (OurAirports), and OurAirports lists scheduled service."
+  },
+  "KTOP": {
+    "icao": "KTOP",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Philip_Billard_Municipal_Airport",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "terrainContext": "flat",
+    "curationStatus": "reviewed",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "remoteness": "urban",
+    "marketArea": "Topeka, Kansas",
+    "startingAirportEligible": true,
+    "notes": "Wikipedia says the Metropolitan Topeka Airport Authority owns it, three miles NE of downtown Topeka. The longest paved runway is 5,099 ft asphalt (OurAirports), and there is no scheduled service."
+  },
+  "KWLD": {
+    "icao": "KWLD",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Strother_Field",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "terrainContext": "flat",
+    "curationStatus": "reviewed",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "remoteness": "rural",
+    "marketArea": "Winfield / Arkansas City, Kansas",
+    "startingAirportEligible": true,
+    "notes": "Wikipedia says it is jointly owned by Winfield and Arkansas City and sits six miles SW of Winfield. The longest paved runway is 5,506 ft asphalt (OurAirports), and there is no scheduled service."
+  }
+}
