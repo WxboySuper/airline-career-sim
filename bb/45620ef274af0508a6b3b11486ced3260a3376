@@ -1,0 +1,20 @@
+data/curated/reviewed/north-dakota.json
+  s_0ed64ca96e9da0::t_8cccc5e6bb5f4f 1-273,275
+  s_0ed64ca96e9da0::t_cd6088b9ff2d1c 274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bb45620ef274af0508a6b3b11486ced3260a3376",
+  "prompts": {},
+  "sessions": {
+    "s_0ed64ca96e9da0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8ab50d93-800d-42fd-a114-9448400fa693",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
