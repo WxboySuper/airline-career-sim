@@ -1,0 +1,19 @@
+data/curated/reviewed/maine.json
+  s_f3969baacd4edf::t_b41c86115945b1 1-420
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "beebcee5b5bb6b8c2ec81b980e1d6215a3e86ed5",
+  "prompts": {},
+  "sessions": {
+    "s_f3969baacd4edf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eaa4fd5a-fd2a-48c8-9e96-ee5ed4030df0",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
