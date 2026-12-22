@@ -25,7 +25,7 @@ const readyStore = async (livery?: AirlineLivery) => {
   await store.createCareer({
     airlineName: "Cedar Valley Air",
     founderName: "Jordan Vale",
-    starterAirportId: "airport:kalo" as AirportId,
+    starterAirportId: "airport:kccy" as AirportId,
     starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
     simulationPaceId: "standard",
     difficulty: "standard",
@@ -107,7 +107,7 @@ describe("game app", () => {
     await failingStore.createCareer({
       airlineName: "Air",
       founderName: "Jordan Vale",
-      starterAirportId: "airport:kalo" as AirportId,
+      starterAirportId: "airport:kccy" as AirportId,
       starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
       simulationPaceId: "standard",
       difficulty: "standard"

@@ -13,7 +13,7 @@ const createSave = () => {
     {
       airlineName: "Cedar Valley Air",
       founderName: "Jordan Vale",
-      starterAirportId: "airport:kalo" as AirportId,
+      starterAirportId: "airport:kccy" as AirportId,
       starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
       simulationPaceId: "standard",
       difficulty: "standard"

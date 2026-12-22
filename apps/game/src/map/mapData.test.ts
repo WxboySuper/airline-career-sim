@@ -55,8 +55,8 @@ const mke: MapAirport = {
   unlocked: true
 };
 
-const kalo: MapAirport = {
-  id: airportIdSchema.parse("airport:kalo"),
+const kccy: MapAirport = {
+  id: airportIdSchema.parse("airport:kccy"),
   icao: "KALO",
   iata: "ALO",
   name: "Waterloo Regional Airport",
@@ -118,7 +118,7 @@ describe("airport sizing and label rules", () => {
 
 describe("airport and route feature collections", () => {
   it("builds typed airport features with class, lock, and home properties", () => {
-    const collection = toAirportFeatureCollection([ord, mke, kalo], ord.id);
+    const collection = toAirportFeatureCollection([ord, mke, kccy], ord.id);
 
     expect(collection.type).toBe("FeatureCollection");
     expect(collection.features).toHaveLength(3);

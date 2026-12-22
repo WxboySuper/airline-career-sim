@@ -1,16 +1,15 @@
-import { useState, type CSSProperties, type FormEvent } from "react";
+import { useMemo, useState, type CSSProperties, type FormEvent } from "react";
 
 import {
   aircraftTypes,
   difficultyPresets,
   pickAirlineName,
   sampleSimulationPaces,
-  starterAirports
+  startingAirportChoices
 } from "@airline-career-sim/game-data";
 import {
   aircraftTypeIdSchema,
   aircraftTypeSchema,
-  routeIdSchema,
   simulationPaceSchema,
   type AircraftType,
   type AircraftTypeId,
@@ -29,6 +28,7 @@ import { OpsMap } from "../map/OpsMap";
 import type { MapAirport, MapRoute } from "../map/types";
 import { desktopQuit } from "../platform/desktop";
 import { UpdateNotice } from "./UpdateNotice";
+import { searchStarterAirports } from "./starterAirportSearch";
 
 /** Props for the start screen. */
 export interface StartScreenProps {
@@ -39,7 +39,7 @@ export interface StartScreenProps {
 const STARTER_PACE_OPTIONS: SimulationPace[] = sampleSimulationPaces
   .filter((pace) => pace.catchUpEnabled)
   .map((pace) => simulationPaceSchema.parse(pace));
-const STARTER_AIRPORTS = starterAirports.filter((airport) => airport.flags.startingAirportEligible);
+const STARTER_AIRPORTS = startingAirportChoices;
 const STARTER_AIRCRAFT_OPTIONS: AircraftType[] = aircraftTypes
   .filter((aircraftType) => aircraftType.starterAircraft)
   .map((aircraftType) => aircraftTypeSchema.parse(aircraftType));
@@ -79,11 +79,11 @@ const BACKDROP_AIRPORTS: MapAirport[] = STARTER_AIRPORTS.map((airport) => ({
   ...airport,
   unlocked: true
 }));
-const BACKDROP_ROUTES: MapRoute[] = STARTER_AIRPORTS.slice(1).map((airport) => ({
-  id: routeIdSchema.parse(`route:backdrop-${airport.icao.toLowerCase()}`),
-  originAirportId: DEFAULT_AIRPORT_ID,
-  destinationAirportId: airport.id
-}));
+/**
+ * The title map draws no route lines. With every starting airport in view, one line per airport would
+ * cover the map and slow it down.
+ */
+const BACKDROP_ROUTES: MapRoute[] = [];
 
 /**
  * Title screen over the live map: a short menu, a load list, and founding one question per screen.
@@ -96,6 +96,11 @@ export function StartScreen({ store, state }: StartScreenProps) {
   const [founderName, setFounderName] = useState("");
   const [callsign, setCallsign] = useState("");
   const [starterAirportId, setStarterAirportId] = useState<AirportId>(DEFAULT_AIRPORT_ID);
+  const [airportQuery, setAirportQuery] = useState("");
+  const airportResults = useMemo(
+    () => searchStarterAirports(STARTER_AIRPORTS, airportQuery, { selectedId: starterAirportId }),
+    [airportQuery, starterAirportId]
+  );
   const [starterAircraftTypeId, setStarterAircraftTypeId] =
     useState<AircraftTypeId>(DEFAULT_AIRCRAFT_TYPE_ID);
   const [simulationPaceId, setSimulationPaceId] = useState<SimulationPace["id"]>(DEFAULT_PACE_ID);
@@ -291,8 +296,30 @@ export function StartScreen({ store, state }: StartScreenProps) {
 
           <fieldset className="option-group step" hidden={step !== 1}>
             <legend className="sr-only">Home airport</legend>
-            <div className="option-stack">
-              {STARTER_AIRPORTS.map((airport) => (
+            <label className="field">
+              <span className="field__label">Search airports</span>
+              <input
+                className="field__input"
+                type="search"
+                name="airportSearch"
+                value={airportQuery}
+                placeholder="Code, city, airport name or state"
+                autoComplete="off"
+                aria-controls="starter-airport-list"
+                aria-describedby="starter-airport-count"
+                onChange={(event) => setAirportQuery(event.target.value)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter") event.preventDefault();
+                }}
+              />
+            </label>
+            <p className="field__hint" id="starter-airport-count" aria-live="polite">
+              {airportResults.total === 0
+                ? "No starting airports match."
+                : `Showing ${airportResults.shown.length} of ${airportResults.total} starting airports.`}
+            </p>
+            <div className="option-stack option-stack--scroll" id="starter-airport-list">
+              {airportResults.shown.map((airport) => (
                 <label
                   key={airport.id}
                   className={`choice-row${starterAirportId === airport.id ? " choice-row--selected" : ""}`}
