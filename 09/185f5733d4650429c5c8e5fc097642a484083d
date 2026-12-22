@@ -1,0 +1,21 @@
+docs/Progression.md
+  s_5ed9627f0e7692::t_3b4e9ee1ddbab0 230,234,237,241-242,283
+docs/UI.md
+  s_5ed9627f0e7692::t_48cf0fad716f96 665-668
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "09185f5733d4650429c5c8e5fc097642a484083d",
+  "prompts": {},
+  "sessions": {
+    "s_5ed9627f0e7692": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d617ffa63ffeiXj3lzyWAUxVso",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
