@@ -1,0 +1,38 @@
+apps/game/src/game/store.ts
+  s_5ed9627f0e7692::t_df11eb33e86e7e 1-5,23,26,41-42,95-96,463-472
+apps/game/src/game/actions.ts
+  s_5ed9627f0e7692::t_df11eb33e86e7e 2,12,15,27-30,89-124,418-457
+apps/game/src/game/selectors.ts
+  s_5ed9627f0e7692::t_df11eb33e86e7e 3-4,249-262
+apps/game/src/components/PartnerOfferPanel.test.tsx
+  s_5ed9627f0e7692::t_14452b7c5e873b 92-98,100-101
+  s_5ed9627f0e7692::t_f2a226581bb1ec 1-64,66-91,99,102-294,297-327,329-385,389-452
+  s_5ed9627f0e7692::t_8077fca3b3ebc8 65,386-388
+  s_5ed9627f0e7692::t_8bdf7678f64340 295-296
+  s_5ed9627f0e7692::t_c6ac862828e9a9 328
+apps/game/src/components/PartnerOfferPanel.tsx
+  s_5ed9627f0e7692::t_930b6935062a36 1-389
+apps/game/src/components/GameScreen.tsx
+  s_5ed9627f0e7692::t_f7519223952776 84,180-193,204-206
+  s_5ed9627f0e7692::t_2070579ff41530 3,8,13-21,24
+apps/game/src/styles.css
+  s_5ed9627f0e7692::t_1f59a628bae458 1373-1563
+apps/game/src/components/Icons.tsx
+  s_5ed9627f0e7692::t_c463df08dc7fc0 163-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c3efe6a99a1dbe97a194b8c0a4ade8ea2c3c521",
+  "prompts": {},
+  "sessions": {
+    "s_5ed9627f0e7692": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d617ffa63ffeiXj3lzyWAUxVso",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
