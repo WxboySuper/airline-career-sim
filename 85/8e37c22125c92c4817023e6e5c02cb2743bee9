@@ -1,0 +1,30 @@
+packages/game-core/src/progression/regionalPartnerDecision.test.ts
+  s_b6c612c5d5dc62::t_c8ab31d8d65f2b 367
+  s_b6c612c5d5dc62::t_3261f7f5e86e76 1-17,19-315,321-330,336-339,341-347,351-355,362-366,368-386,390-401,403-412
+  s_b6c612c5d5dc62::t_fb83ac4a357c71 18
+  s_b6c612c5d5dc62::t_0ac53c7b87a84f 331-335,348-350,387-389
+  s_b6c612c5d5dc62::t_72616d09aaa579 316-320
+  s_b6c612c5d5dc62::t_352bb15864e6e0 356-361
+  s_b6c612c5d5dc62::t_d7a29513285fe5 340
+  s_b6c612c5d5dc62::t_71fd3e7283f7ef 402
+packages/game-core/src/index.ts
+  s_b6c612c5d5dc62::t_4932c2dadee515 155-167
+packages/game-core/src/progression/regionalPartnerDecision.ts
+  s_b6c612c5d5dc62::t_6bd5ff4ed6ac16 1-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "858e37c22125c92c4817023e6e5c02cb2743bee9",
+  "prompts": {},
+  "sessions": {
+    "s_b6c612c5d5dc62": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ede21802-5bcc-44ef-958d-b40e28fd172d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
