@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { act, createElement } from "react";
+import { act, createElement, useSyncExternalStore } from "react";
 import { createRoot } from "react-dom/client";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -14,7 +14,10 @@ import {
 } from "@airline-career-sim/shared";
 
 import { createGameStore, type GameStore } from "../game/store";
+import { GameScreen } from "./GameScreen";
 import { InboxPanel } from "./InboxPanel";
+
+vi.mock("../map/OpsMap", () => ({ OpsMap: () => null }));
 
 const NOW = "2026-05-04T08:00:00.000Z";
 const input = {
@@ -57,6 +60,19 @@ const mountPanel = async (save: SaveGame, store: GameStore) => {
   const host = document.createElement("div");
   const root = createRoot(host);
   await act(async () => root.render(createElement(InboxPanel, { save, store })));
+  return { host, root };
+};
+
+function LiveGameScreen({ store }: { store: GameStore }) {
+  const state = useSyncExternalStore(store.subscribe, store.getState, store.getState);
+  return <GameScreen state={state} store={store} nowIso={NOW} />;
+}
+
+const mountGameScreen = async (store: GameStore) => {
+  vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT", true);
+  const host = document.createElement("div");
+  const root = createRoot(host);
+  await act(async () => root.render(createElement(LiveGameScreen, { store })));
   return { host, root };
 };
 
@@ -115,6 +131,31 @@ describe("inbox workspace states", () => {
     expect(
       findListButton(host, "Pick the route that lets us come home").getAttribute("aria-current")
     ).toBeNull();
+
+    act(() => root.unmount());
+  });
+
+  it("marks opened messages read and lowers the unread command badge", async () => {
+    const { store } = await createReadyStore();
+    await store.setMode("inbox");
+    const { host, root } = await mountGameScreen(store);
+
+    const inboxButton = () => {
+      const found = host.querySelector('nav.command-rail button[aria-label^="Inbox"]');
+      if (!found) throw new Error("Expected Inbox command button.");
+      return found;
+    };
+
+    expect(inboxButton().getAttribute("aria-label")).toBe("Inbox, 1 unread");
+    expect(store.getState().save?.inboxMessages.filter((message) => message.read)).toHaveLength(1);
+    expect(host.querySelector(".inbox-reading-pane")?.textContent).toContain("Read");
+
+    await act(async () => findListButton(host, "We are open, but keep it simple").click());
+
+    expect(inboxButton().getAttribute("aria-label")).toBe("Inbox");
+    expect(host.querySelector(".command-button__badge")).toBeNull();
+    expect(store.getState().save?.inboxMessages.every((message) => message.read)).toBe(true);
+    expect(store.getState().save?.inboxState.unreadMessageIds).toEqual([]);
 
     act(() => root.unmount());
   });
