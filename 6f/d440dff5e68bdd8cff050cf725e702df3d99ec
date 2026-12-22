@@ -1,0 +1,21 @@
+apps/game/src/components/InboxPanel.test.tsx
+  s_8decbdff6a1f97::t_f2d7bd84ee450a 2,17,20-21
+  s_8decbdff6a1f97::t_a6a6ce1e4eb2c7 138-162
+  s_8decbdff6a1f97::t_12dfcd657008a0 66-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6fd440dff5e68bdd8cff050cf725e702df3d99ec",
+  "prompts": {},
+  "sessions": {
+    "s_8decbdff6a1f97": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d618c0a36ffeRwKd0TFcCzwxQV",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
