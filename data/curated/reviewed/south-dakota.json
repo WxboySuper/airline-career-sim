@@ -148,24 +148,26 @@
   },
   "KLEM": {
     "icao": "KLEM",
-    "curationStatus": "deferred",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "deferReason": "Runway, ownership and use are not verified. AirNav returned 503 twice, Airport-Data returned 403, Wikipedia has no article, and OurAirports has no runway or owner data. Defer until AirNav or another FAA-based source can be read.",
     "researchUrls": [
-      "https://ourairports.com/airports/KLEM/"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
-    "airportScale": "airstrip",
-    "airportUseType": "unknown",
+    "airportScale": "community",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
-    "runwayClass": "tiny",
-    "terrainContext": "remote",
+    "runwayClass": "small",
+    "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Lemmon, South Dakota",
-    "startingAirportEligible": false,
-    "notes": "Field elevation 2,571 ft at Lemmon, South Dakota, per OurAirports, with the alias Ray Kolb Field. Runway length, surface and ownership are unknown and not guessed, so the runway class above is a placeholder and must be re-checked. OurAirports lists no airline service, and the record was last updated in 2015."
+    "startingAirportEligible": true,
+    "notes": "NASR lists Lemmon Municipal as publicly owned and open to public use, with a 4,499 ft asphalt runway 12/30 in excellent condition. The military landing rights flag is set but joint use is not, so it is not treated as military. No Part 139 certificate or scheduled service is listed."
   },
   "KMBG": {
     "icao": "KMBG",
@@ -232,25 +234,26 @@
   },
   "KPHP": {
     "icao": "KPHP",
-    "curationStatus": "deferred",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "deferReason": "Ownership and public use are not verified. AirNav returned 503 twice, and the Wikipedia guess returned 404. OurAirports gives the runway data but no owner or use field, so starting eligibility cannot be judged yet.",
     "researchUrls": [
-      "https://ourairports.com/airports/KPHP/",
-      "https://ourairports.com/airports/KPHP/runways.html"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
-    "airportScale": "airstrip",
-    "airportUseType": "unknown",
+    "airportScale": "community",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "runwayClass": "small",
-    "terrainContext": "remote",
+    "terrainContext": "flat",
     "remoteness": "rural",
     "marketArea": "Philip, South Dakota",
-    "startingAirportEligible": false,
-    "notes": "OurAirports lists a 3,998 ft asphalt runway 12/30, lighted, plus a 3,588 ft grass runway 05/23, at 2,207 ft elevation near Philip. Ownership and use are not in any source read, and OurAirports lists no airline service. The runway class is from OurAirports, but eligibility is held until AirNav or an official source confirms public use and ownership."
+    "startingAirportEligible": true,
+    "notes": "NASR lists Philip Airport as publicly owned and open to public use, with a 3,998 ft asphalt runway 12/30 in excellent condition and a 3,588 ft turf runway 05/23. The military landing rights flag is set but joint use is not. No Part 139 certificate or scheduled service is listed."
   },
   "KPIR": {
     "icao": "KPIR",

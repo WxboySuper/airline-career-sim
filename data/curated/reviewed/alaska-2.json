@@ -396,14 +396,27 @@
   },
   "PAFW": {
     "icao": "PAFW",
-    "curationStatus": "deferred",
+    "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
+    "excludedReason": "Private-use only: NASR lists 0AA4 Farewell, with facility use PR and no ICAO assigned, at the curated point. Its only runway is unpaved, so there is no public use to review.",
     "researchUrls": [
-      "https://en.wikipedia.org/wiki/List_of_airports_in_Alaska",
-      "https://www.airnav.com/airport/PAFW"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
-    "deferReason": "No record under ICAO PAFW: AirNav gave only a blank search page and OurAirports returned 404. The Alaska airport list shows Farewell Airport (IATA FWL) as a private-use field, unverified.",
-    "notes": "Farewell Airport (IATA FWL) appears in Wikipedia's Alaska list as private use. No FAA-derived runway, use or service record was found, so it waits until a source can confirm the ICAO."
+    "airportScale": "airstrip",
+    "airportUseType": "private",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "isolated",
+    "marketArea": "Farewell, Alaska",
+    "startingAirportEligible": false,
+    "notes": "NASR lists 0AA4 Farewell at 62.509, -153.891 and 1,535 ft, about 0.4 km from the curated point at the same elevation. The 4,600 ft gravel runway 08/26 is unpaved, so the class is tiny."
   },
   "PAGA": {
     "icao": "PAGA",
@@ -704,13 +717,26 @@
   },
   "PAHE": {
     "icao": "PAHE",
-    "curationStatus": "deferred",
+    "curationStatus": "excluded",
     "lastReviewedAt": "2026-12-21",
+    "excludedReason": "Not an FAA-listed public airport: NASR 2026-11-26 has no field at the Tahneta Pass position (61.90, -147.30) or at the OurAirports Healy point (65.09, -150.87).",
     "researchUrls": [
-      "https://ourairports.com/airports/PAHE/",
-      "https://en.wikipedia.org/wiki/List_of_airports_in_Alaska"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
-    "deferReason": "Identity conflict: OurAirports names PAHE 'Healy Airport' at 65.09, -150.87, while the curated row is Tahneta Pass (IATA HNE) at 61.90, -147.30. The list page calls Tahneta Pass a closed former airport, unverified. Wait for an FAA-confirmed record.",
-    "notes": "OurAirports lists PAHE as a small airport with no airline service. Tahneta Pass and Healy cannot both be right for these coordinates, so the record is deferred."
+    "airportScale": "airstrip",
+    "airportUseType": "unknown",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "remote",
+    "remoteness": "isolated",
+    "marketArea": "Tahneta Pass or Healy area, Alaska",
+    "startingAirportEligible": false,
+    "notes": "No NASR record carries the ICAO PAHE. The only public-use fields nearby are Sheep Mountain (SMU), about 15 km from Tahneta Pass, and American Creek (80A) and Manley Hot Springs (MLY), about 15 km from the Healy point. No runway exists to classify, so runwayClass is the tiny placeholder."
   }
 }

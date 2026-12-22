@@ -631,11 +631,13 @@
   },
   "KTNT": {
     "icao": "KTNT",
-    "curationStatus": "deferred",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
     "researchUrls": [
-      "https://ourairports.com/airports/KTNT/",
-      "https://en.wikipedia.org/wiki/Dade-Collier_Training_and_Transition_Airport"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
     "airportScale": "community",
     "airportUseType": "public",
@@ -644,12 +646,11 @@
     "isCargoRelevant": false,
     "isMilitary": false,
     "runwayClass": "large",
-    "terrainContext": "remote",
+    "terrainContext": "flat",
     "remoteness": "remote",
-    "marketArea": "Everglades / Collier County",
+    "marketArea": "Western Miami-Dade County, Florida",
     "startingAirportEligible": false,
-    "notes": "Miami-Dade owned airport with a 10,499 ft runway on Tamiami Trail. Wikipedia says the site is in use as a state immigration detention facility while it remains open to general aviation, so the civil operating status needs review before it can be used.",
-    "deferReason": "Site is in use as a state immigration detention facility; civil operating status unclear, so it waits for a later phase."
+    "notes": "NASR lists Dade-Collier Training and Transition as publicly owned, operational and open to public use, with a 10,499 ft asphalt runway 09/27 in fair condition. No Part 139 certificate or scheduled service is listed, and the field is a training airport far from any town, so it is not a starting airport. The earlier deferral cited a state detention use at the site, which NASR does not mention."
   },
   "KTPA": {
     "icao": "KTPA",

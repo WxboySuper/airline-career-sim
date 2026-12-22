@@ -23,24 +23,26 @@
   },
   "KE13": {
     "icao": "KE13",
-    "curationStatus": "deferred",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "deferReason": "Ownership, use and runway data are not in any readable source. AirNav returned 503 twice, Wikipedia has no article, and airport-data returned 403. Defer until AirNav or an FAA source can be read.",
     "researchUrls": [
-      "https://ourairports.com/airports/KE13/"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
-    "airportScale": "airstrip",
-    "airportUseType": "unknown",
+    "airportScale": "community",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
-    "runwayClass": "tiny",
-    "terrainContext": "desert",
-    "remoteness": "rural",
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
     "marketArea": "Crane, Texas",
-    "startingAirportEligible": false,
-    "notes": "OurAirports places this field at 2,552 ft near Crane, Texas, and lists no airline service. Runway length and surface are unknown, so the runway class above is a placeholder that must be re-checked. Starting eligibility is held until the runway and public use are verified. OurAirports was last updated in 2014."
+    "startingAirportEligible": true,
+    "notes": "NASR lists this field as Crane County Airport, FAA id E13, with no ICAO assigned. It is publicly owned and open to public use, with a 4,258 ft asphalt runway 12/30 in fair condition. Its coordinates sit about 0.5 km from the curated point, and no Part 139 certificate or scheduled service is listed."
   },
   "KEFD": {
     "icao": "KEFD",
@@ -65,25 +67,26 @@
   },
   "KELA": {
     "icao": "KELA",
-    "curationStatus": "deferred",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "deferReason": "Ownership and use are not verified. AirNav returned 503 twice, and the Wikipedia guesses returned 404. OurAirports gives the runway but no owner or use field, so starting eligibility cannot be judged yet.",
     "researchUrls": [
-      "https://ourairports.com/airports/KELA/",
-      "https://ourairports.com/airports/KELA/runways.html"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
-    "airportScale": "airstrip",
-    "airportUseType": "unknown",
+    "airportScale": "community",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "runwayClass": "small",
     "terrainContext": "flat",
-    "remoteness": "rural",
+    "remoteness": "small_city",
     "marketArea": "Eagle Lake, Texas",
-    "startingAirportEligible": false,
-    "notes": "OurAirports lists a 4,280 ft by 60 ft asphalt runway 17/35, lighted, at 184 ft near Eagle Lake, and no airline service. Ownership, military status and use are not in any source read, so the record waits for AirNav or an FAA source. OurAirports was last updated in 2014."
+    "startingAirportEligible": true,
+    "notes": "NASR lists Eagle Lake Airport as publicly owned and open to public use, with a 4,280 ft asphalt runway 17/35 in good condition. No military flags are set, and no Part 139 certificate or scheduled service is listed."
   },
   "KELP": {
     "icao": "KELP",
@@ -129,24 +132,26 @@
   },
   "KETN": {
     "icao": "KETN",
-    "curationStatus": "deferred",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "deferReason": "Ownership, use and runway data are not in any readable source. AirNav returned 503 twice, Wikipedia has no article under the guessed titles, and airport-data returned 403. Defer until AirNav or an FAA source can be read.",
     "researchUrls": [
-      "https://ourairports.com/airports/KETN/"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
-    "airportScale": "airstrip",
-    "airportUseType": "unknown",
+    "airportScale": "community",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
-    "runwayClass": "tiny",
-    "terrainContext": "mixed",
+    "runwayClass": "medium",
+    "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Eastland, Texas",
-    "startingAirportEligible": false,
-    "notes": "OurAirports places this field at 1,464 ft near Eastland, Texas, and lists no airline service. Runway and ownership data are unknown, so the runway class above is a placeholder that must be re-checked. Starting eligibility is held until those are verified. OurAirports was last updated in 2014."
+    "startingAirportEligible": true,
+    "notes": "NASR lists Eastland Municipal as publicly owned and open to public use, with a 5,000 ft asphalt runway 17/35 in good condition. The 5,000 ft length falls in the medium class. No military flags are set, and no Part 139 certificate or scheduled service is listed."
   },
   "KFST": {
     "icao": "KFST",
@@ -487,47 +492,49 @@
   },
   "KJAS": {
     "icao": "KJAS",
-    "curationStatus": "deferred",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "deferReason": "Ownership and use are not verified. AirNav returned 503 twice and no Wikipedia article is linked from OurAirports. OurAirports gives the runway but no owner or use field, so starting eligibility cannot be judged yet.",
     "researchUrls": [
-      "https://ourairports.com/airports/KJAS/",
-      "https://ourairports.com/airports/KJAS/runways.html"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
     "airportScale": "community",
-    "airportUseType": "unknown",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "runwayClass": "medium",
     "terrainContext": "flat",
-    "remoteness": "rural",
+    "remoteness": "small_city",
     "marketArea": "Jasper, Texas",
-    "startingAirportEligible": false,
-    "notes": "OurAirports lists a 5,500 ft asphalt runway 18/36 at 213 ft near Jasper, Texas, with no airline service. The name suggests county ownership, but no source states it, so the record waits for AirNav or an FAA source. OurAirports was last updated in 2021."
+    "startingAirportEligible": true,
+    "notes": "NASR lists Jasper County-Bell Field as publicly owned and open to public use, with a 5,500 ft asphalt runway 18/36 in good condition. The military landing rights flag is set but joint use is not. No Part 139 certificate or scheduled service is listed."
   },
   "KJCT": {
     "icao": "KJCT",
-    "curationStatus": "deferred",
+    "curationStatus": "reviewed",
     "lastReviewedAt": "2026-12-21",
-    "deferReason": "Ownership and use are not verified. AirNav returned 503 twice and no Wikipedia article is linked from OurAirports. OurAirports gives the runway but no owner or use field, so starting eligibility cannot be judged yet.",
     "researchUrls": [
-      "https://ourairports.com/airports/KJCT/",
-      "https://ourairports.com/airports/KJCT/runways.html"
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0",
+      "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Runways_View/FeatureServer/0",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/"
     ],
     "airportScale": "community",
-    "airportUseType": "unknown",
+    "airportUseType": "public",
     "hasCommercialService": false,
     "hasInternationalService": false,
     "isCargoRelevant": false,
     "isMilitary": false,
     "runwayClass": "medium",
     "terrainContext": "mixed",
-    "remoteness": "rural",
-    "marketArea": "Junction, Texas (Kimble County)",
-    "startingAirportEligible": false,
-    "notes": "OurAirports lists a 5,004 ft asphalt runway 17/35 at 1,749 ft near Junction, Texas, with a 2,255 ft unpaved crosswind runway 08/26, and no airline service. Ownership and use are not in any source read, so the record waits for AirNav or an FAA source. OurAirports was last updated in 2014."
+    "remoteness": "small_city",
+    "marketArea": "Junction, Texas",
+    "startingAirportEligible": true,
+    "notes": "NASR lists Kimble County Airport as publicly owned and open to public use, with a 5,004 ft asphalt runway 17/35 in good condition and a 2,255 ft turf crosswind runway 08/26. The military landing rights flag is set but joint use is not. No Part 139 certificate or scheduled service is listed."
   },
   "KJSO": {
     "icao": "KJSO",
