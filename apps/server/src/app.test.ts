@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import { createNewAirlineSave } from "@airline-career-sim/game-core";
+import { compactSaveForStorage, createNewAirlineSave } from "@airline-career-sim/game-core";
 import { createInMemorySaveRepository, saveIdSchema } from "@airline-career-sim/shared";
 
 import { createServer, isLoopbackHost } from "./app";
@@ -73,7 +73,7 @@ describe("server", () => {
     const updateResponse = await server.inject({
       method: "PUT",
       url: `/dev/saves/${save.id}`,
-      payload: save
+      payload: compactSaveForStorage(save)
     });
     expect(updateResponse.statusCode).toBe(200);
 
@@ -209,7 +209,7 @@ describe("server", () => {
       method: "PUT",
       url: `/dev/saves/${save.id}`,
       payload: {
-        ...save,
+        ...compactSaveForStorage(save),
         currentGameTime: "2026-05-11T08:00:00",
         founderProfile: {
           ...save.founderProfile,
@@ -277,7 +277,7 @@ describe("server", () => {
     const response = await server.inject({
       method: "PUT",
       url: `/dev/saves/${save.id}`,
-      payload: save
+      payload: compactSaveForStorage(save)
     });
 
     await server.close();
@@ -306,7 +306,11 @@ describe("server", () => {
       }),
       server.inject({ method: "GET", url: "/dev/saves" }),
       server.inject({ method: "GET", url: `/dev/saves/${save.id}` }),
-      server.inject({ method: "PUT", url: `/dev/saves/${save.id}`, payload: save }),
+      server.inject({
+        method: "PUT",
+        url: `/dev/saves/${save.id}`,
+        payload: compactSaveForStorage(save)
+      }),
       server.inject({ method: "DELETE", url: `/dev/saves/${save.id}` })
     ]);
 
@@ -340,7 +344,11 @@ describe("server", () => {
       }),
       server.inject({ method: "GET", url: "/dev/saves" }),
       server.inject({ method: "GET", url: `/dev/saves/${save.id}` }),
-      server.inject({ method: "PUT", url: `/dev/saves/${save.id}`, payload: save }),
+      server.inject({
+        method: "PUT",
+        url: `/dev/saves/${save.id}`,
+        payload: compactSaveForStorage(save)
+      }),
       server.inject({ method: "DELETE", url: `/dev/saves/${save.id}` })
     ]);
 

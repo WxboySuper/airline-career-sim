@@ -172,9 +172,6 @@ function registerDevSaveRoutes(server: FastifyInstance, repository: SaveReposito
   });
 }
 
-/** Largest request body the server accepts. Sized for one full save with every reviewed airport. */
-const SAVE_BODY_LIMIT_BYTES = 8 * 1024 * 1024;
-
 /**
  * Creates and configures the Fastify server instance.
  *
@@ -186,10 +183,8 @@ export function createServer(
   repository: SaveRepository = createInMemorySaveRepository(),
   options: CreateServerOptions = {}
 ) {
-  // A save embeds the reviewed airport catalog (about 1.5 MB). Fastify's 1 MiB default would refuse it.
   const server = Fastify({
-    logger: true,
-    bodyLimit: SAVE_BODY_LIMIT_BYTES
+    logger: true
   });
 
   server.get<{ Reply: HealthResponse }>("/health", () => ({
