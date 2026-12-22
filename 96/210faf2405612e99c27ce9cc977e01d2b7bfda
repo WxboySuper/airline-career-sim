@@ -1,0 +1,33 @@
+scripts/airport-curation/lib.test.mjs
+  s_2f93a50c1d2c4f::t_252d13915f9909 3-4,8,184-193,201-241
+  s_2f93a50c1d2c4f::t_46e701d4879d65 194-200
+  s_2f93a50c1d2c4f::t_16b4bd880665f0 242
+scripts/airport-curation/cli.mjs
+  s_2f93a50c1d2c4f::t_65a268111b4df7 5,54-63
+  s_2f93a50c1d2c4f::t_c66401c2f3b175 64-66
+  s_2f93a50c1d2c4f::t_b040237152ff1c 9,12
+scripts/airport-curation/lib.mjs
+  s_2f93a50c1d2c4f::t_9f34593c0e149f 2-3
+  s_2f93a50c1d2c4f::t_1bb13aeeeaf2e7 271-320
+  s_2f93a50c1d2c4f::t_dd549c178f6614 270,321
+scripts/airport-curation/reviewedExport.test.mjs
+  s_2f93a50c1d2c4f::t_33d90a8c1a8b7f 1-35
+data/curated/airports.us.reviewed.json
+  s_2f93a50c1d2c4f::t_dd7afbc6e059c4 1-34198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "96210faf2405612e99c27ce9cc977e01d2b7bfda",
+  "prompts": {},
+  "sessions": {
+    "s_2f93a50c1d2c4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e62b42d-6346-4295-a80d-31332d225a0b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
