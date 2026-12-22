@@ -1,0 +1,21 @@
+data/curated/reviewed/california/KSZP-KWVI.json
+  s_12f9c1f5d36da8::t_ca56116c923451 1-381
+data/curated/reviewed/oregon/K3S8-KEUG.json
+  s_12f9c1f5d36da8::t_688d9ba6994214 1-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b09fb9502e14f8d30c88a110767272c8e2598a74",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
