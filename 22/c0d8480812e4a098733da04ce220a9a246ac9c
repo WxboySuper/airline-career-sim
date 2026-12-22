@@ -1,0 +1,19 @@
+data/curated/reviewed/florida/KCLW-KLEE.json
+  s_f3969baacd4edf::t_b7a31b355289a1 1-505
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "22c0d8480812e4a098733da04ce220a9a246ac9c",
+  "prompts": {},
+  "sessions": {
+    "s_f3969baacd4edf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eaa4fd5a-fd2a-48c8-9e96-ee5ed4030df0",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
