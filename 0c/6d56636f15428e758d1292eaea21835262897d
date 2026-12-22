@@ -1,0 +1,40 @@
+apps/game/src/components/InboxPanel.test.tsx
+  s_c999f7b9762f08::t_b21732e091e189 316
+  s_c999f7b9762f08::t_06b09d3ef173ad 51
+  s_c999f7b9762f08::t_a9461e371bdff7 1-50,52-315,317-368
+apps/game/src/App.test.tsx
+  s_c999f7b9762f08::t_1b534fa1119cd5 190-203
+docs/UI.md
+  s_c999f7b9762f08::t_d84702db069204 545-546
+apps/game/src/game/store.test.ts
+  s_c999f7b9762f08::t_78c5209b6fbd4e 131-132
+apps/game/src/game/store.ts
+  s_c999f7b9762f08::t_b3e0d9806f5784 33
+apps/game/src/components/InboxPanel.tsx
+  s_c999f7b9762f08::t_06b09d3ef173ad 120,222,332,373
+  s_c999f7b9762f08::t_69d9fe56cd2476 1-119,121-221,223-331,333-372,374-393
+apps/game/src/components/LockedFeature.tsx
+  s_c999f7b9762f08::t_99d962715bb4c7 9
+apps/game/src/components/Icons.tsx
+  s_c999f7b9762f08::t_91626a75862129 137-162
+apps/game/src/components/GameScreen.tsx
+  s_c999f7b9762f08::t_664c6328bb104e 3-4,12-21,77-80,159-175,185
+apps/game/src/styles.css
+  s_c999f7b9762f08::t_8030e9ff444837 640,660-677,1174-1372
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0c6d56636f15428e758d1292eaea21835262897d",
+  "prompts": {},
+  "sessions": {
+    "s_c999f7b9762f08": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d619426eaffepDy2ZOB1JlM4oP",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
