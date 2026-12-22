@@ -1,0 +1,465 @@
+{
+  "KGFD": {
+    "icao": "KGFD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Pope_Field_(Indiana)",
+      "https://skyvector.com/airport/GFD/Pope-Field-Airport"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Greenfield, Indiana (Hancock County)",
+    "startingAirportEligible": false,
+    "notes": "Privately owned by Pope Airport Inc. and open to the public. Its only runway is 18/36, a 2,165 ft turf strip, so it has no paved runway. Wikipedia and SkyVector agree it is operational with no scheduled airline service, and that it is mostly general aviation. Wikipedia's Pope Field article covers this airport; the other Pope Field (Fort Bragg) article was not used."
+  },
+  "KGSH": {
+    "icao": "KGSH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Goshen_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Goshen, Indiana (Elkhart County)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Goshen Board of Aviation Commissioners, with a 6,050 ft asphalt runway 9/27 as the longest paved runway. Wikipedia says the runway was rebuilt in April and May 2026 and reopened May 15. It reports 97% general aviation and no scheduled service. Single source (Wikipedia)."
+  },
+  "KGUS": {
+    "icao": "KGUS",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Grissom_Air_Reserve_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Peru, Indiana (Miami County)",
+    "startingAirportEligible": false,
+    "notes": "Host base is the Air Force Reserve 434th Air Refueling Wing, with Army and Marine Reserve units also based there. Wikipedia calls it a joint-use civil/military base, and the civil side is Grissom Aeroplex. The runway is 12,501 ft. Wikipedia's infobox says it is operational. AirNav and airport-data were unavailable. Single source (Wikipedia).",
+    "excludedReason": "Air Force Reserve base: civilian use only by prior permission, with civil operations run through the separate Grissom Aeroplex. The military rule applies even though the airport is shown as joint use."
+  },
+  "KGYY": {
+    "icao": "KGYY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Gary/Chicago_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Gary/Chicago metro, Indiana",
+    "startingAirportEligible": false,
+    "notes": "Public airport owned by the Chicago/Gary Regional Airport Authority, with an 8,859 ft runway 12/30 as the longest paved runway. Wikipedia says there has been no scheduled passenger service since August 2013, but UPS Airlines has run scheduled express cargo since November 2020. An Indiana Army National Guard aviation facility is on the field, so isMilitary is true. Wikipedia's infobox says concrete for 12/30, but the text says asphalt; this does not change the class. Single source (Wikipedia)."
+  },
+  "KHLB": {
+    "icao": "KHLB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.skyvector.com/airport/HLB/Batesville-Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Batesville, Indiana",
+    "startingAirportEligible": false,
+    "notes": "SkyVector lists a privately owned airport that is open to the public, with one 5,933 ft asphalt runway 18/36 and no scheduled airline service. The owner conflicts across listings (East West Helicopter, Inc. on SkyVector, another listing names Hill-rom), so it is not a public starting field. Wikipedia's Batesville article is for Batesville, Arkansas and was not used. AirNav was unavailable. Single source (SkyVector)."
+  },
+  "KHNB": {
+    "icao": "KHNB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Huntingburg_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Huntingburg, Indiana (Dubois County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport run by the Dubois County Airport Authority, with one asphalt runway 9/27. Its length is 5,501 ft in the infobox and 5,000 ft in the text, both medium, so the class is unchanged. Wikipedia reports general aviation use and no airline service. Single source (Wikipedia)."
+  },
+  "KHUF": {
+    "icao": "KHUF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Terre_Haute_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Terre Haute, Indiana",
+    "startingAirportEligible": false,
+    "notes": "Public airport run by the Terre Haute Regional Airport Authority, with a 9,021 ft asphalt runway 5/23 as the longest paved runway. The Indiana Air National Guard 181st Intelligence Wing is based on the field, so isMilitary is true. Wikipedia says there has been no scheduled passenger service since United Express ended in July 1999. Single source (Wikipedia)."
+  },
+  "KIMS": {
+    "icao": "KIMS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Madison_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Madison, Indiana (Jefferson County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Madison Board of Aviation Commissioners and operated by the City of Madison, with a 5,000 ft grooved asphalt runway 03/21. Its services are general aviation (flight instruction, aircraft rental, air ambulance), and no airline service is named. Single source (Wikipedia)."
+  },
+  "KIND": {
+    "icao": "KIND",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Indianapolis_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Indianapolis, Indiana",
+    "startingAirportEligible": false,
+    "notes": "Public airport owned and operated by the Indianapolis Airport Authority, with an 11,200 ft concrete runway 5L/23R as the longest paved runway. It is a NPIAS medium hub with many airlines, FedEx as a major hub (Wikipedia says it is the second largest FedEx Express hub worldwide), and seasonal and Aer Lingus international routes. The military check rests on the summarized text, which does not mention the Indiana ANG 122nd Fighter Wing; verify isMilitary before relying on it. Single source (Wikipedia, partly summarized)."
+  },
+  "KLAF": {
+    "icao": "KLAF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Purdue_University_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Lafayette-West Lafayette, Indiana",
+    "startingAirportEligible": false,
+    "notes": "Public airport owned by Purdue University, with a 6,600 ft asphalt runway 10/28 as the longest paved runway. United Express (SkyWest) flies daily to Chicago O'Hare, service Wikipedia says resumed in May 2024. No cargo or international service was found. Single source (Wikipedia, partly summarized)."
+  },
+  "KMGC": {
+    "icao": "KMGC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Michigan_City_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Michigan City, Indiana",
+    "startingAirportEligible": true,
+    "notes": "Public airport run by the Michigan City Board of Aviation Commissioners, with a 4,100 ft asphalt runway 2/20 as its only paved runway. Wikipedia reports about 90% general aviation and 10% air taxi (2005 data) and no scheduled service. The runway data is from a 2009 FAA form. Single source (Wikipedia)."
+  },
+  "KMIE": {
+    "icao": "KMIE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Delaware_County_Regional_Airport",
+      "https://www.skyvector.com/airport/MIE"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Muncie, Indiana",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Delaware County Airport Authority, with a control tower and a 6,500 ft asphalt runway 14/32 as the longest paved runway. SkyVector says it is closed to scheduled operations above 9 passenger seats, and Wikipedia shows no current airline (past commuter service only). The second runway's length differs between sources (2/20 vs 3/21), but the class is unchanged. AirNav was unavailable."
+  },
+  "KMZZ": {
+    "icao": "KMZZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Marion_Municipal_Airport_(Indiana)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Marion, Indiana (Grant County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport run by the City of Marion Board of Aviation Commissioners, with a 6,011 ft asphalt runway 4/22 as the longest paved runway. Wikipedia lists no current passenger service; Lake Central service ran from 1956 until 1970. Data is from a FAA form effective December 2021. Single source (Wikipedia)."
+  },
+  "KOKK": {
+    "icao": "KOKK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Kokomo_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Kokomo, Indiana (Howard County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport run by the Kokomo Board of Aviation Commissioners, with a 6,001 ft asphalt runway 5/23 as the longest paved runway. Wikipedia says the last scheduled airline (Allegheny) ended in 1969-70 and that it was a former Essential Air Service point. It reports about 93% general aviation. Single source (Wikipedia)."
+  },
+  "KPPO": {
+    "icao": "KPPO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/La_Porte_Municipal_Airport_(Indiana)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "La Porte, Indiana",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport run by the La Porte Airport Authority, with a 5,000 ft asphalt runway 2/20 as the longest paved runway. Wikipedia reports 99.7% general aviation (2005 data) and no passenger or cargo service. Closure status was not stated. Single source (Wikipedia)."
+  },
+  "KRCR": {
+    "icao": "KRCR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Fulton_County_Airport_(Indiana)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Rochester, Indiana (Fulton County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Fulton County Airport Authority, with a 5,001 ft asphalt runway 11/29 as its only runway. Wikipedia reports all general aviation and 10 based aircraft (2019 data). Closure status was not stated. Single source (Wikipedia)."
+  },
+  "KRID": {
+    "icao": "KRID",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Richmond_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Richmond, Indiana",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Richmond Board of Aviation Commissioners, with a 5,502 ft asphalt runway 6/24 as the longest paved runway. Wikipedia says the last airline service (Lake Central) ended in 1965, and it reports 97% general aviation. A 2019 incident report says the airport was closed at that time, so current operating status needs confirming. Single source (Wikipedia)."
+  },
+  "KRZL": {
+    "icao": "KRZL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Jasper_County_Airport_(Indiana)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Rensselaer, Indiana (Jasper County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Jasper County Board of Aviation Commissioners, with a 4,000 ft concrete runway 18/36 as its longest paved runway. The 9/27 turf runway is not paved. Wikipedia reports 98% general aviation and no airline service. Single source (Wikipedia); airport-data returned 404."
+  },
+  "KSBN": {
+    "icao": "KSBN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/South_Bend_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "South Bend-Elkhart, Indiana",
+    "startingAirportEligible": false,
+    "notes": "Public airport owned by the St. Joseph County Airport Authority, with an 8,414 ft asphalt runway 9R/27L as the longest paved runway. Scheduled service is Allegiant, American Eagle, Breeze, Delta Connection and United Express, all domestic. Scheduled FedEx Express and FedEx Feeder (CSA Air) operations are listed, although Wikipedia marks the list as incomplete. The page was truncated, but the facts above come from the verbatim part. Single source (Wikipedia)."
+  },
+  "KSER": {
+    "icao": "KSER",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Freeman_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Seymour, Indiana (Jackson County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Seymour Airport Authority, with a 6,001 ft asphalt runway 5/23 as the longest paved runway. Wikipedia reports a general aviation facility with 78% GA and 21% air taxi (2017 data), and no airline or cargo service. Its WWII Army airfield history is historical only. Single source (Wikipedia)."
+  },
+  "KSIV": {
+    "icao": "KSIV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Sullivan_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Sullivan, Indiana",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Sullivan County Board of Aviation Commissioners, with one 4,359 ft asphalt runway 18/36. Wikipedia calls it a general aviation facility (97% GA, 3% air taxi in 2019) and names no airline or cargo service. Single source (Wikipedia)."
+  },
+  "KSMD": {
+    "icao": "KSMD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Smith_Field_(Indiana)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Fort Wayne, Indiana",
+    "startingAirportEligible": true,
+    "notes": "Owned and run by the Fort Wayne-Allen County Airport Authority. Its longest usable paved runway is 5/23 at 3,124 ft asphalt, and runway 18/36 is closed. Wikipedia calls it a general aviation airport with flight instruction and rentals, and no current airline service is named. Single source (Wikipedia)."
+  },
+  "KVPZ": {
+    "icao": "KVPZ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Porter_County_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Valparaiso, Indiana (Porter County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Porter County Municipal Airport Authority, with a 7,001 ft asphalt runway 9/27 as the longest paved runway. Wikipedia reports 97% general aviation, 2% air taxi and 1% military operations (2013 data), with no airline service named. The 1% military figure is operations, not a tenant. Single source (Wikipedia)."
+  }
+}
