@@ -1,0 +1,255 @@
+{
+  "KABQ": {
+    "icao": "KABQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "desert",
+    "remoteness": "urban",
+    "marketArea": "Albuquerque, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Albuquerque ownership, public use, scheduled air carrier service, and a 13,793 ft longest runway. It is the state's largest airport."
+  },
+  "KALM": {
+    "icao": "KALM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Alamogordo, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Alamogordo ownership, public use, and a 9,207 ft asphalt runway with no scheduled service. Alamogordo is a city of about 31,000 near White Sands."
+  },
+  "KATS": {
+    "icao": "KATS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Artesia, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Artesia ownership, public use, and a 6,800 ft asphalt runway with no scheduled service. Artesia is a city of about 11,000 in the Permian Basin."
+  },
+  "KAXX": {
+    "icao": "KAXX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "mountain",
+    "remoteness": "remote",
+    "marketArea": "Angel Fire, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Colfax County ownership, public use, and an 8,900 ft asphalt runway with no scheduled service. Angel Fire is a ski village of about 1,000 residents."
+  },
+  "KCAO": {
+    "icao": "KCAO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Clayton, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists Town of Clayton ownership, public use, and a 6,307 ft asphalt runway with no scheduled service. Clayton is a town of about 2,000 in Union County."
+  },
+  "KCNM": {
+    "icao": "KCNM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Carlsbad, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Carlsbad ownership, public use, and a 7,854 ft runway. Subsidized Essential Air Service flights operate per city and aggregator sources; carrier names differ between sources."
+  },
+  "KCVN": {
+    "icao": "KCVN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Clovis, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Clovis ownership, public use, and a 7,200 ft asphalt runway. Key Lime Air operates Essential Air Service flights to Denver and Dallas per 2026 schedule listings."
+  },
+  "KCVS": {
+    "icao": "KCVS",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Clovis, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "Cannon Air Force Base is an active USAF base. FAA NASR records it with military ownership and a 10,003 ft runway.",
+    "excludedReason": "Active military base: civilian use only by prior permission. AirNav's public label does not override this."
+  },
+  "KDMN": {
+    "icao": "KDMN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Deming, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Deming ownership, public use, and an 8,018 ft asphalt runway with no scheduled service. Deming is a city of about 14,000."
+  },
+  "KFMN": {
+    "icao": "KFMN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "municipal",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "small_city",
+    "marketArea": "Farmington, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists City of Farmington ownership, public use, and a 6,704 ft asphalt runway. SkyWest (United Express) has flown to Denver since May 2025 per the city and news reports."
+  },
+  "KFSU": {
+    "icao": "KFSU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "desert",
+    "remoteness": "rural",
+    "marketArea": "Fort Sumner, New Mexico",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists Village of Fort Sumner ownership, public use, and a 5,800 ft asphalt runway with no scheduled service. Fort Sumner is a village of about 1,000 residents, below the threshold."
+  },
+  "KGNT": {
+    "icao": "KGNT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Grants, New Mexico",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR lists City of Grants ownership, public use, and a 7,172 ft asphalt runway with no scheduled service. Grants is a town of about 9,000 in Cibola County."
+  }
+}
