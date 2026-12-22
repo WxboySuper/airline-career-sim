@@ -1,0 +1,149 @@
+{
+  "KBDL": {
+    "icao": "KBDL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "startingAirportEligible": false,
+    "marketArea": "Hartford and Central Connecticut",
+    "notes": "State-authority airport with a 9,510 ft runway 06/24, a tower and many airlines, including Aer Lingus international service. Wikipedia calls it a dual-use field that hosts the 103rd Airlift Wing of the Connecticut Air National Guard and a growing cargo operation. NASR's joint-use flag is N, but the Guard unit is based there, so it is treated as joint use.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Bradley_International_Airport"
+    ]
+  },
+  "KBDR": {
+    "icao": "KBDR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "startingAirportEligible": true,
+    "marketArea": "Bridgeport and Fairfield County",
+    "notes": "City-owned public airport with a 4,759 ft runway 11/29 and a tower. Wikipedia says its first airline service since 1999, a helicopter service to Manhattan, ended in 2009, so no scheduled passenger service runs today.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Sikorsky_Memorial_Airport"
+    ]
+  },
+  "KDXR": {
+    "icao": "KDXR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "municipal",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "startingAirportEligible": true,
+    "marketArea": "Danbury and Western Connecticut",
+    "notes": "City-owned public airport with a 4,421 ft runway 08/26 and a tower. Wikipedia lists only a seasonal charter operator (Reliant Air) to Nantucket and Martha's Vineyard, not scheduled passenger service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Danbury_Municipal_Airport"
+    ]
+  },
+  "KGON": {
+    "icao": "KGON",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "marketArea": "Groton and New London",
+    "notes": "State-owned public airport with a 5,000 ft runway 05/23 and a tower. Wikipedia says the last scheduled carrier (US Airways Express) has left and the Connecticut Army National Guard aviation group has been based on the field since 1979, so it is treated as joint use even though NASR's joint flag is N.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Groton–New_London_Airport"
+    ]
+  },
+  "KHFD": {
+    "icao": "KHFD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "startingAirportEligible": true,
+    "marketArea": "Hartford",
+    "notes": "State-authority public airport with a 4,417 ft runway 02/20 and a tower. Wikipedia says it is 99% general aviation and has no scheduled passenger service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Hartford–Brainard_Airport"
+    ]
+  },
+  "KHVN": {
+    "icao": "KHVN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "startingAirportEligible": false,
+    "marketArea": "New Haven",
+    "notes": "State-authority public airport with a 5,600 ft runway 02/20 and a tower. Wikipedia describes scheduled service from Avelo Airlines and other carriers since 2021, so it is not a starting airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Tweed_New_Haven_Airport"
+    ]
+  },
+  "KOXC": {
+    "icao": "KOXC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "startingAirportEligible": true,
+    "marketArea": "Waterbury and the Naugatuck Valley",
+    "notes": "Public-use airport with a 5,801 ft runway 18/36 and a tower. Wikipedia says it is not currently served by scheduled air carriers, though seasonal scheduled flights from other New York-area fields operate elsewhere.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Waterbury–Oxford_Airport"
+    ]
+  }
+}
