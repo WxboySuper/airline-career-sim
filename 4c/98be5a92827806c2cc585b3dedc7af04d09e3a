@@ -1,0 +1,19 @@
+data/curated/reviewed/south-carolina.json
+  s_614ece76a944a2::t_a7266d1930cddd 1-656
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c98be5a92827806c2cc585b3dedc7af04d09e3a",
+  "prompts": {},
+  "sessions": {
+    "s_614ece76a944a2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1a44ae9-4231-4c55-bccf-05cd19b24cd0",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
