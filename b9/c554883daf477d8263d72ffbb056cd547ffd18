@@ -1,0 +1,29 @@
+data/curated/reviewed/florida/K40J-KCEW.json
+  s_c181fce5227b0f::t_66e1b9fbe943f4 1-162
+data/curated/reviewed/north-carolina/KJQF-KUKF.json
+  s_f3969baacd4edf::t_60dc4fc30fcc38 1-344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b9c554883daf477d8263d72ffbb056cd547ffd18",
+  "prompts": {},
+  "sessions": {
+    "s_c181fce5227b0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3657d577-c888-4f53-a282-c4faeb903254",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    },
+    "s_f3969baacd4edf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eaa4fd5a-fd2a-48c8-9e96-ee5ed4030df0",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
