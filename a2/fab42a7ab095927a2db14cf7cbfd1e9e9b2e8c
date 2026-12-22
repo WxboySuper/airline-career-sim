@@ -1,0 +1,20 @@
+data/curated/reviewed/ohio.json
+  s_1e7165bcfdb26a::t_9301fd094a4bdd 40,100,108,120,148,160,168,180,188,200,240,281,321,347,361,367-369,381,421,441,481,561,621,641,660-679,681,701
+  s_1e7165bcfdb26a::t_f8773c6d999127 1-39,41-99,101-107,109-119,121-147,149-159,161-167,169-179,181-187,189-199,201-239,241-280,282-320,322-346,348-360,362-366,370-380,382-420,422-440,442-480,482-560,562-620,622-640,642-659,680,682-700,702-703
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a2fab42a7ab095927a2db14cf7cbfd1e9e9b2e8c",
+  "prompts": {},
+  "sessions": {
+    "s_1e7165bcfdb26a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0b246fe2-f52d-4c81-91be-714b1fa9b979",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
