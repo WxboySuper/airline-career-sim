@@ -936,6 +936,7 @@ export {
 } from "./progression/objectiveEvents";
 export type { ObjectiveRequirementType } from "./progression/objectiveEvents";
 export { activateSchedule } from "./scheduling/activation";
+export { markInboxMessageRead } from "./inbox/markInboxMessageRead";
 export type {
   ScheduleActivationError,
   ScheduleActivationErrorCode,

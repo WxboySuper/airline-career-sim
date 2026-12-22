@@ -2,6 +2,7 @@ import { pauseSimulation, type CatchUpReport } from "@airline-career-sim/game-co
 import type {
   AircraftInstanceId,
   AirportId,
+  InboxMessageId,
   ObjectiveId,
   RouteId,
   SaveGame,
@@ -15,6 +16,7 @@ import {
   buildFirstSchedule as buildFirstScheduleAction,
   claimObjective as claimObjectiveAction,
   createCareerSave,
+  markInboxMessageRead as markInboxMessageReadAction,
   openFirstRoute as openFirstRouteAction,
   pauseGame,
   resumeGame,
@@ -82,6 +84,7 @@ export interface GameStore {
     turnTimeMinutes: number
   ): Promise<boolean>;
   reviewReport(reportId: string): Promise<boolean>;
+  markInboxMessageRead(messageId: InboxMessageId): Promise<boolean>;
   claimObjective(objectiveId?: ObjectiveId): Promise<boolean>;
   retrySave(): Promise<boolean>;
   clearError(): void;
@@ -441,6 +444,11 @@ export function createGameStore(options: GameStoreOptions): GameStore {
     async reviewReport(reportId) {
       if (!state.save) return false;
       return commitActionResult(reviewOperationsReport(state.save, reportId));
+    },
+
+    async markInboxMessageRead(messageId) {
+      if (!state.save) return false;
+      return commitActionResult(markInboxMessageReadAction(state.save, messageId));
     },
 
     async claimObjective(objectiveId) {

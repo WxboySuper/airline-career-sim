@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { isFeatureUnlocked } from "@airline-career-sim/game-core";
 import type { InboxMessage, InboxMessageId, SaveGame } from "@airline-career-sim/shared";
@@ -301,8 +301,19 @@ function InboxReadingPane({ save, message, store, onSelectMessage }: InboxReadin
  */
 export function InboxPanel({ save, store }: InboxPanelProps) {
   const [selectedMessageId, setSelectedMessageId] = useState<InboxMessageId | null>(null);
+  const inboxUnlocked = isFeatureUnlocked(save, FEATURE_UNLOCK_IDS.inbox);
+  const messages = sortMessagesNewestFirst(save.inboxMessages);
+  const selectedMessage =
+    messages.find((message) => message.id === selectedMessageId) ?? messages[0] ?? null;
+  const unreadSelectedMessageId =
+    inboxUnlocked && selectedMessage && !selectedMessage.read ? selectedMessage.id : null;
 
-  if (!isFeatureUnlocked(save, FEATURE_UNLOCK_IDS.inbox)) {
+  useEffect(() => {
+    if (!unreadSelectedMessageId) return;
+    void store.markInboxMessageRead(unreadSelectedMessageId);
+  }, [store, unreadSelectedMessageId]);
+
+  if (!inboxUnlocked) {
     return (
       <section className="workspace-panel" aria-label="Inbox locked">
         <div className="workspace-panel__header">
@@ -316,10 +327,7 @@ export function InboxPanel({ save, store }: InboxPanelProps) {
     );
   }
 
-  const messages = sortMessagesNewestFirst(save.inboxMessages);
   const unreadCount = messages.filter((message) => !message.read && !message.archived).length;
-  const selectedMessage =
-    messages.find((message) => message.id === selectedMessageId) ?? messages[0] ?? null;
 
   return (
     <section className="workspace-panel" aria-label="Inbox">

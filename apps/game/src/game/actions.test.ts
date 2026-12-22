@@ -15,6 +15,7 @@ import {
   completeReadyObjectives,
   createCareerSave,
   deriveAirlineCode,
+  markInboxMessageRead,
   openFirstRoute,
   pauseGame,
   resumeGame,
@@ -264,6 +265,29 @@ describe("objective progress and route actions", () => {
     });
     const missing = claimObjective(createSave(), "objective:missing" as ObjectiveId);
     expect(missing).toEqual({ ok: false, message: "Objective was not found in this save." });
+  });
+
+  it("marks one inbox message read and refuses missing messages", () => {
+    const save = createSave();
+    const target = save.inboxMessages[0];
+    const other = save.inboxMessages[1];
+    if (!target || !other) throw new Error("Expected starter inbox messages.");
+
+    const result = unwrapAction(markInboxMessageRead(save, target.id));
+
+    expect(result.message).toBe(`Read inbox message: ${target.subject}.`);
+    expect(result.completedObjectiveIds).toEqual([]);
+    expect(result.save.inboxMessages[0]?.read).toBe(true);
+    expect(result.save.inboxMessages[1]?.read).toBe(false);
+    expect(result.save.inboxState.unreadMessageIds).toEqual([other.id]);
+    expect(save.inboxMessages[0]?.read).toBe(false);
+
+    const alreadyRead = unwrapAction(markInboxMessageRead(result.save, target.id));
+    expect(alreadyRead.save.inboxMessages[0]?.read).toBe(true);
+    expect(markInboxMessageRead(save, "message:missing" as never)).toEqual({
+      ok: false,
+      message: "The selected inbox message was not found."
+    });
   });
 });
 

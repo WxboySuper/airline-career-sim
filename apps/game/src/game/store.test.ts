@@ -331,6 +331,35 @@ describe("game store", () => {
     expect(store.getState().error).toBe("The first scheduled route is already open.");
   });
 
+  it("persists inbox message read state like other store actions", async () => {
+    const repository = createInMemorySaveRepository();
+    const store = createGameStore({ repository, now: () => NOW });
+    await store.createCareer(newCareerInput);
+    const save = store.getState().save;
+    if (!save) throw new Error("Expected save.");
+    const target = save.inboxMessages[0];
+    const other = save.inboxMessages[1];
+    if (!target || !other) throw new Error("Expected starter inbox messages.");
+
+    expect(await store.markInboxMessageRead(target.id)).toBe(true);
+    const state = store.getState();
+    expect(state.save?.inboxMessages[0]?.read).toBe(true);
+    expect(state.save?.inboxState.unreadMessageIds).toEqual([other.id]);
+    expect(state.events.join(" ")).toContain(`Read inbox message: ${target.subject}.`);
+    const stored = await repository.getById(save.id);
+    expect(stored.ok).toBe(true);
+    if (stored.ok) {
+      expect(stored.value.inboxMessages[0]?.read).toBe(true);
+      expect(stored.value.inboxState.unreadMessageIds).toEqual([other.id]);
+    }
+
+    const revisionAfterRead = store.getState().revision;
+    expect(await store.markInboxMessageRead(target.id)).toBe(true);
+    expect(store.getState().revision).toBe(revisionAfterRead);
+    expect(await store.markInboxMessageRead("message:missing" as never)).toBe(false);
+    expect(store.getState().error).toBe("The selected inbox message was not found.");
+  });
+
   it("blocks resume when paused objective completion awaits claim and handles duplicate claim errors", async () => {
     const repository = createInMemorySaveRepository();
     const store = createGameStore({ repository, now: () => NOW });
