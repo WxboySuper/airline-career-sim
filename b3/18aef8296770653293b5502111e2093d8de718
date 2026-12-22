@@ -1,0 +1,26 @@
+packages/game-core/src/index.ts
+  s_0bde1252445576::t_f48f67c1f531b0 73,178
+  s_0bde1252445576::t_9fac4086bde2a5 127-141
+  s_0bde1252445576::t_9dfd2b9eee45b1 126
+packages/game-core/src/progression/regionalPartnerTrigger.test.ts
+  s_0bde1252445576::t_b58eef400a29f6 1-300
+packages/game-core/src/progression/regionalPartnerTrigger.ts
+  s_0bde1252445576::t_b58eef400a29f6 1-5,93-94,128-130
+  s_0bde1252445576::t_6ca8c1508b7ed2 6-92,95-127,131-224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b318aef8296770653293b5502111e2093d8de718",
+  "prompts": {},
+  "sessions": {
+    "s_0bde1252445576": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0890dd4d-1602-498d-9390-3afe7473ba16",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
