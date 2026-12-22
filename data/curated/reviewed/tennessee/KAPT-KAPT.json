@@ -1,0 +1,24 @@
+{
+  "KAPT": {
+    "icao": "KAPT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://davidmegginson.github.io/ourairports-data/runways.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Jasper, Tennessee (Marion County)",
+    "startingAirportEligible": true,
+    "notes": "FAA lists a publicly used field with one 3,498 ft asphalt runway and no tower, and OurAirports shows no scheduled service. Jasper is a small county seat near the Chattanooga market, so demand is thin but the field is paved and public."
+  }
+}
