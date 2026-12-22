@@ -1,0 +1,162 @@
+{
+  "K40J": {
+    "icao": "K40J",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Perry-Foley_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Perry, Florida (Taylor County)",
+    "startingAirportEligible": true,
+    "notes": "Public-use field owned by Taylor County with a 5,013 ft asphalt runway (12/30 is 4,754 ft) and about 18,400 operations; Perry is the county seat. Wikipedia lists no scheduled airline service. Its WWII Army airfield history has no current military role."
+  },
+  "KAAF": {
+    "icao": "KAAF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Apalachicola_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Apalachicola, Florida (Franklin County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by Franklin County with concrete runways up to 5,425 ft (14/32). Apalachicola is the county seat on Apalachicola Bay. no scheduled airline service is listed in Wikipedia, and the military history is WWII-era only."
+  },
+  "KAPF": {
+    "icao": "KAPF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Naples_Airport_(Florida)"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Naples, Florida (Collier County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport run by the Naples Airport Authority with a 6,600 ft asphalt runway. Wikipedia lists JSX and American Eagle passenger service as current, so it is regional. It is about 2 nmi NE of downtown Naples."
+  },
+  "KAVO": {
+    "icao": "KAVO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Avon_Park_Executive_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Avon Park, Florida (Highlands County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the City of Avon Park with a 5,374 ft asphalt runway and about 32,400 operations. no scheduled airline service is listed in Wikipedia. Its WWII pilot-training history has no current military role."
+  },
+  "KBCT": {
+    "icao": "KBCT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Boca_Raton_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "marketArea": "Boca Raton, Florida (Palm Beach County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport with a 6,276 ft asphalt runway and about 81,550 operations, run by the Boca Raton Airport Authority. Wikipedia describes general aviation with no scheduled airline service, in the Greater Miami market."
+  },
+  "KBOW": {
+    "icao": "KBOW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Bartow_Executive_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Bartow, Florida (Polk County)",
+    "startingAirportEligible": true,
+    "notes": "Owned by the Bartow Airport Authority with 5,000 ft asphalt runways (05/23 and 09L/27R). Wikipedia calls it Bartow Executive Airport; the batch name 'Bartow Municipal' is an older name. It is general aviation with no scheduled service, and its WWII base closed in 1945."
+  },
+  "KCDK": {
+    "icao": "KCDK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/George_T._Lewis_Airport"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "marketArea": "Cedar Key, Florida (Levy County)",
+    "startingAirportEligible": false,
+    "notes": "County-owned public airport with a single 2,355 ft asphalt runway (5/23), under the 3,000 ft starter minimum. Wikipedia notes it has no control tower and lists no scheduled airline service."
+  },
+  "KCEW": {
+    "icao": "KCEW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Bob_Sikes_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Crestview, Florida (Okaloosa County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by Okaloosa County with an 8,005 ft asphalt runway (17/35). Wikipedia describes general aviation, aerospace modification work and military training use by Eglin-based aircraft. It has no scheduled airline service listed, and Eglin's aircraft do not make it a joint-use field."
+  }
+}
