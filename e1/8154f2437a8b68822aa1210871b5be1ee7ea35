@@ -1,0 +1,21 @@
+data/curated/reviewed/georgia.json
+  s_3cd3fba94482e8::t_ebd84b2e82756c 1-35,37-161,163-367,369-727
+  s_3cd3fba94482e8::t_feee2406dcba3a 368
+  s_3cd3fba94482e8::t_80f7be49571f3a 36,162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e18154f2437a8b68822aa1210871b5be1ee7ea35",
+  "prompts": {},
+  "sessions": {
+    "s_3cd3fba94482e8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2fcc43f9-556e-48f4-bcb3-e9b5c7563a89",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
