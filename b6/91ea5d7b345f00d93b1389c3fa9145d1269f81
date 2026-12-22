@@ -1,0 +1,19 @@
+data/curated/reviewed/indiana.json
+  s_4f4d10697bedb5::t_e4618ab4a1c280 1-597
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b691ea5d7b345f00d93b1389c3fa9145d1269f81",
+  "prompts": {},
+  "sessions": {
+    "s_4f4d10697bedb5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cd664149-dd01-4d8f-9412-f09246245a2d",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
