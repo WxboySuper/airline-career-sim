@@ -135,6 +135,32 @@ export function AircraftIcon({ size = 18, className }: IconProps) {
 }
 
 /**
+ * Renders an envelope icon for the Inbox command.
+ *
+ * @param props - Pixel size and optional class name.
+ * @returns SVG icon.
+ */
+export function InboxIcon({ size = 18, className }: IconProps) {
+  return (
+    <svg
+      className={className}
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3 7 9 6 9-6" />
+    </svg>
+  );
+}
+
+/**
  * Renders a play icon for the simulation resume button.
  *
  * @param props - Pixel size and optional class name.

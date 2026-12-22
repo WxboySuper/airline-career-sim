@@ -542,6 +542,8 @@ The inbox should feel like part of the airline operation.
 
 It should not be a throwaway notification list.
 
+The Inbox workspace presents saved messages in a message list beside a reading pane, with sender, role, category, timestamp, body paragraphs, read/unread and archived state, and related objective, contract, route, aircraft, and reward-unlock references from the save. Maya Reyes's co-founder guidance appears in the same inbox, and the command rail shows an unread badge. Message actions navigate to the relevant existing workspace or use existing game-core behavior only; workspaces that are not built yet remain explicit and disabled, and messages are never accepted or resolved automatically. The workspace has locked and empty states that explain what is required or how messages arrive.
+
 ## Co-Founder Messages
 
 The co-founder should primarily communicate through the inbox.

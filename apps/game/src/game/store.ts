@@ -30,7 +30,7 @@ import { getPendingClaimObjective } from "./selectors";
 export type GameScreen = "start" | "game";
 
 /** Active workspace over the map shell. */
-export type WorkspaceMode = "map" | "schedule" | "fleet" | "finance" | "reports";
+export type WorkspaceMode = "map" | "schedule" | "fleet" | "finance" | "reports" | "inbox";
 
 /** Entity shown in the contextual right drawer. */
 export type DrawerSelection =

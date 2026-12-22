@@ -1,5 +1,7 @@
 import type { CSSProperties } from "react";
 
+import { isFeatureUnlocked } from "@airline-career-sim/game-core";
+
 import { OpsMap } from "../map/OpsMap";
 import { mapStateFromSave } from "../map/saveMapState";
 import { resolveLivery } from "../identity/livery";
@@ -7,7 +9,16 @@ import type { GameStore, GameStoreState } from "../game/store";
 
 import { BottomStrip } from "./BottomStrip";
 import { ContextDrawer } from "./ContextDrawer";
-import { AircraftIcon, FinanceIcon, MapIcon, ReportsIcon, ScheduleIcon } from "./Icons";
+import {
+  AircraftIcon,
+  FinanceIcon,
+  InboxIcon,
+  MapIcon,
+  ReportsIcon,
+  ScheduleIcon
+} from "./Icons";
+import { InboxPanel } from "./InboxPanel";
+import { FEATURE_UNLOCK_IDS } from "./LockedFeature";
 import { TopBar } from "./TopBar";
 import { TrackedObjectivePanel } from "./TrackedObjectivePanel";
 import { ScheduleBoardPanel } from "./ScheduleBoard";
@@ -63,6 +74,10 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
     "--airline": livery.color,
     "--airline-ink": livery.ink
   } as CSSProperties;
+  const inboxUnlocked = isFeatureUnlocked(save, FEATURE_UNLOCK_IDS.inbox);
+  const unreadCount = inboxUnlocked
+    ? save.inboxMessages.filter((message) => !message.read && !message.archived).length
+    : 0;
 
   return (
     <div className="game-shell" style={shellStyle}>
@@ -141,6 +156,23 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
           </span>
           Fleet
         </button>
+        <button
+          className={`command-button${state.mode === "inbox" ? " command-button--active" : ""}`}
+          type="button"
+          aria-pressed={state.mode === "inbox"}
+          aria-label={unreadCount > 0 ? `Inbox, ${unreadCount} unread` : "Inbox"}
+          onClick={() => void store.setMode("inbox")}
+        >
+          <span className="command-button__icon" aria-hidden="true">
+            <InboxIcon />
+          </span>
+          Inbox
+          {unreadCount > 0 ? (
+            <span className="command-button__badge" aria-hidden="true">
+              {unreadCount}
+            </span>
+          ) : null}
+        </button>
       </nav>
 
       {state.mode === "map" && state.selection ? (
@@ -150,6 +182,7 @@ export function GameScreen({ state, store, nowIso }: GameScreenProps) {
       {state.mode === "finance" ? <FinancePanel save={save} store={store} /> : null}
       {state.mode === "fleet" ? <FleetPanel save={save} store={store} /> : null}
       {state.mode === "reports" ? <ReportsPanel save={save} store={store} /> : null}
+      {state.mode === "inbox" ? <InboxPanel save={save} store={store} /> : null}
 
       <BottomStrip save={save} nowIso={nowIso} events={state.events} store={store} />
     </div>
