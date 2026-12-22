@@ -10,7 +10,7 @@ import {
   mapStarterRawAirports,
   mapStarterRoute
 } from "./mapStarterData";
-import { curatedAirportStubs, rawAirportSourceStub, starterAirports } from "./index";
+import { reviewedAirports } from "./index";
 
 interface RawAirportFileEntry {
   icao: string;
@@ -56,16 +56,16 @@ describe("map starter data", () => {
     }
   });
 
-  it("exposes every airport from the existing curated starter data as locked", () => {
-    expect(mapStarterLockedAirports).toBe(curatedAirportStubs);
-    expect(mapStarterLockedAirports).toHaveLength(starterAirports.length);
-    expect(mapStarterLockedAirports.map((airport) => airport.icao)).toEqual(
-      Object.values(rawAirportSourceStub).map((airport) => airport.icao)
-    );
+  it("exposes every other reviewed airport as locked, each one once", () => {
+    const starterCodes = new Set(Object.keys(mapStarterRawAirports));
+    const reviewedIds = new Set(reviewedAirports.map((airport) => airport.id));
+    const lockedIcaos = mapStarterLockedAirports.map((airport) => airport.icao);
+
+    expect(mapStarterLockedAirports).toHaveLength(reviewedAirports.length - starterCodes.size);
+    expect(new Set(lockedIcaos).size).toBe(lockedIcaos.length);
     for (const airport of mapStarterLockedAirports) {
-      const starter = starterAirports.find((candidate) => candidate.id === airport.id);
-      expect(starter).toBeDefined();
-      expect(starter?.curated.airportScale).toBe(airport.airportClass);
+      expect(starterCodes.has(airport.icao)).toBe(false);
+      expect(reviewedIds.has(airport.id)).toBe(true);
     }
   });
 

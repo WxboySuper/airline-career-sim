@@ -22,9 +22,9 @@ const kestrel = findAircraftType("aircraft-type:kestrel-k10-trail");
 const bridgeJet = findAircraftType("aircraft-type:hawthorne-hj72-bridge");
 
 const baseInput: StarterAircraftInstanceInput = {
-  saveId: "save:cedar-valley-air-kalo" as SaveId,
+  saveId: "save:cedar-valley-air-kccy" as SaveId,
   airlineCode: "CVA",
-  assignedBase: "airport:kalo" as AirportId
+  assignedBase: "airport:kccy" as AirportId
 };
 
 const expectStarterInstance = (
@@ -51,7 +51,7 @@ describe("createStarterAircraftInstance", () => {
       expect(result).toEqual({
         ok: true,
         value: {
-          id: "aircraft:cedar-valley-air-kalo",
+          id: "aircraft:cedar-valley-air-kccy",
           aircraftTypeId: aircraftType.id,
           registration: `CVA-${aircraftType.modelCode}`,
           ageYears: profile.ageYears,
@@ -72,7 +72,7 @@ describe("createStarterAircraftInstance", () => {
           },
           monthlyPayment: 0,
           residualValue: Math.round(aircraftType.purchasePrice * 0.55),
-          assignedBase: "airport:kalo",
+          assignedBase: "airport:kccy",
           contractRestrictions: []
         }
       });
@@ -93,7 +93,7 @@ describe("createStarterAircraftInstance", () => {
       registration: "NC-101AS"
     });
 
-    expect(instance.id).toBe("aircraft:cedar-valley-air-kalo");
+    expect(instance.id).toBe("aircraft:cedar-valley-air-kccy");
     expect(instance.registration).toBe("NC-101AS");
   });
 
@@ -203,9 +203,9 @@ describe("createStarterAircraftInstance", () => {
 describe("starter aircraft bootstrap integration", () => {
   it("uses the starter aircraft rules for new airline saves", () => {
     const expected = expectStarterInstance(aster, {
-      saveId: "save:cedar-valley-air-kalo" as SaveId,
+      saveId: "save:cedar-valley-air-kccy" as SaveId,
       airlineCode: "CVA",
-      assignedBase: "airport:kalo" as AirportId
+      assignedBase: "airport:kccy" as AirportId
     });
 
     const save = createNewAirlineSave({
@@ -213,7 +213,7 @@ describe("starter aircraft bootstrap integration", () => {
       airlineName: "Cedar Valley Air",
       airlineCode: "CVA",
       founderName: "Jordan Lee",
-      starterAirportId: "airport:kalo" as AirportId,
+      starterAirportId: "airport:kccy" as AirportId,
       starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
       difficulty: "standard",
       createdAt: "2026-05-11T08:00:00.000-05:00",
@@ -230,7 +230,7 @@ describe("starter aircraft bootstrap integration", () => {
         airlineName: "Cedar Valley Air",
         airlineCode: "CVA",
         founderName: "Jordan Lee",
-        starterAirportId: "airport:kalo" as AirportId,
+        starterAirportId: "airport:kccy" as AirportId,
         starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
         aircraftRegistration: "   ",
         createdAt: "2026-05-11T08:00:00.000-05:00",

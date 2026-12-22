@@ -17,14 +17,14 @@ const createScheduledSave = (): { save: SaveGame; scheduleId: ScheduleId } => {
     airlineName: "North Air",
     founderName: "Casey Morgan",
     airlineCode: "NTH",
-    starterAirportId: "airport:kalo" as AirportId,
+    starterAirportId: "airport:kccy" as AirportId,
     createdAt: "2026-05-11T08:00:00.000Z",
     currentGameTime: "2026-05-11T08:00:00.000Z"
   });
   const aircraft = base.aircraft[0];
   if (!aircraft) throw new Error("Starter aircraft is missing.");
   const routePlan = createRoutePlan(base, {
-    originAirportId: "airport:kalo" as AirportId,
+    originAirportId: "airport:kccy" as AirportId,
     destinationAirportId: "airport:kmcw" as AirportId,
     aircraftInstanceId: aircraft.id
   });

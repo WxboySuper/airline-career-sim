@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { aircraftTypes, starterAirports } from "@airline-career-sim/game-data";
+import { aircraftTypes, startingAirportChoices } from "@airline-career-sim/game-data";
 import {
   saveGameSchema,
   type AircraftInstanceId,
@@ -32,7 +32,7 @@ const baseOptions = {
   airlineName: "Cedar Valley Air",
   airlineCode: "CVA",
   founderName: "Objective Tester",
-  starterAirportId: starterAirports[0]?.id,
+  starterAirportId: startingAirportChoices[0]?.id,
   starterAircraftTypeId: aircraftTypes.find((aircraftType) => aircraftType.starterAircraft)?.id,
   simulationPaceId: "standard" as const,
   difficulty: "standard" as const,

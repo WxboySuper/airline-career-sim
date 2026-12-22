@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   actOnePrivateContractTemplates,
   aircraftTypes,
-  starterAirports
+  startingAirportChoices
 } from "@airline-career-sim/game-data";
 import {
   contractIdSchema,
@@ -32,7 +32,7 @@ const freshSave = (): SaveGame =>
     airlineName: "Cedar Valley Air",
     airlineCode: "CVA",
     founderName: "Local Founder",
-    starterAirportId: starterAirports[0]?.id,
+    starterAirportId: startingAirportChoices[0]?.id,
     starterAircraftTypeId: aircraftTypes.find((item) => item.starterAircraft)?.id,
     simulationPaceId: "standard",
     difficulty: "standard",

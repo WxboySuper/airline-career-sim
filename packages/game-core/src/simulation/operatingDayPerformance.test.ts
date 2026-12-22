@@ -39,7 +39,7 @@ const createBaseOpeningSave = (): SaveGame => {
     airlineName: "North Air",
     founderName: "Casey Morgan",
     airlineCode: "NTH",
-    starterAirportId: "airport:kalo" as AirportId,
+    starterAirportId: "airport:kccy" as AirportId,
     createdAt: CREATED_AT,
     currentGameTime: CREATED_AT,
     destinationAirportId: "airport:kmcw" as AirportId,

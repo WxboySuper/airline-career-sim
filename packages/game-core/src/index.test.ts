@@ -98,7 +98,7 @@ describe("game-core package", () => {
         message: "Airline route reference is missing: route:missing"
       }
     ]);
-    expect(parsedSave.airline.routeIds).toEqual(["route:kalo-kmcw"]);
+    expect(parsedSave.airline.routeIds).toEqual(["route:kccy-kmcw"]);
   });
 
   it("reports missing activeTrackedObjectiveId", () => {
@@ -568,7 +568,7 @@ describe("game-core package", () => {
     const instance = createStartingAircraftInstance(aster, {
       id: "aircraft:nc101as" as AircraftInstanceId,
       registration: "NC-101AS",
-      assignedBase: "airport:kalo" as AirportId
+      assignedBase: "airport:kccy" as AirportId
     });
 
     expect(instance).toMatchObject({
@@ -597,7 +597,7 @@ describe("game-core package", () => {
     const instance = createUsedAircraftInstance(kestrel, {
       id: "aircraft:nc219kh" as AircraftInstanceId,
       registration: "NC-219KH",
-      assignedBase: "airport:kalo" as AirportId,
+      assignedBase: "airport:kccy" as AirportId,
       ageYears: 16,
       flightHours: 7200,
       cycles: 4800,
@@ -623,7 +623,7 @@ describe("game-core package", () => {
     const instance = createUsedAircraftInstance(kestrel, {
       id: "aircraft:old" as AircraftInstanceId,
       registration: "N-OLD",
-      assignedBase: "airport:kalo" as AirportId,
+      assignedBase: "airport:kccy" as AirportId,
       ageYears: 100,
       flightHours: 100000,
       cycles: 80000,
@@ -646,7 +646,7 @@ describe("game-core package", () => {
     const instance = createLeasedAircraftInstance(hawthorne, {
       id: "aircraft:nc556hc" as AircraftInstanceId,
       registration: "NC-556HC",
-      assignedBase: "airport:kalo" as AirportId
+      assignedBase: "airport:kccy" as AirportId
     });
 
     expect(instance.monthlyPayment).toBe(hawthorne.monthlyLeasePrice);
@@ -672,7 +672,7 @@ describe("game-core package", () => {
       {
         id: "aircraft:wet" as AircraftInstanceId,
         registration: "N-WET",
-        assignedBase: "airport:kalo" as AirportId
+        assignedBase: "airport:kccy" as AirportId
       },
       "wet-lease"
     );
@@ -684,7 +684,7 @@ describe("game-core package", () => {
       {
         id: "aircraft:finance" as AircraftInstanceId,
         registration: "N-FIN",
-        assignedBase: "airport:kalo" as AirportId
+        assignedBase: "airport:kccy" as AirportId
       },
       "finance-lease"
     );
@@ -723,7 +723,7 @@ describe("game-core package", () => {
     const instance = createAircraftInstanceFromAcquisition(aircraftType, option, {
       id: "aircraft:nc772pb" as AircraftInstanceId,
       registration: "NC-772PB",
-      assignedBase: "airport:kalo" as AirportId
+      assignedBase: "airport:kccy" as AirportId
     });
 
     expect(instance.ownership).toMatchObject({
@@ -763,7 +763,7 @@ describe("game-core package", () => {
       createAircraftInstanceFromAcquisition(aircraftType, option, {
         id: "aircraft:missing-partner" as AircraftInstanceId,
         registration: "N-MISS",
-        assignedBase: "airport:kalo" as AirportId
+        assignedBase: "airport:kccy" as AirportId
       })
     ).toThrow("partnerId");
   });
@@ -774,14 +774,14 @@ describe("game-core package", () => {
       airlineName: "Goal Seven Air",
       founderName: "Casey Morgan",
       airlineCode: "G7",
-      starterAirportId: "airport:kalo" as AirportId,
+      starterAirportId: "airport:kccy" as AirportId,
       createdAt: "2026-05-11T08:00:00.000-05:00",
       currentGameTime: "2026-05-11T08:00:00.000-05:00"
     });
 
   it("calculates airport distance and rejects invalid coordinates", () => {
     const save = buildStarterSave();
-    const origin = save.airports.find((airport) => airport.id === "airport:kalo");
+    const origin = save.airports.find((airport) => airport.id === "airport:kccy");
     const destination = save.airports.find((airport) => airport.id === "airport:kmcw");
     if (!origin || !destination) throw new Error("Starter airports missing");
 
@@ -796,7 +796,7 @@ describe("game-core package", () => {
   it("creates, stores, and inspects a valid Act 1 starter route immutably", () => {
     const save = buildStarterSave();
     const plan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -816,7 +816,7 @@ describe("game-core package", () => {
     expect(
       createRoutePlan(updated.value, {
         originAirportId: "airport:kmcw" as AirportId,
-        destinationAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kccy" as AirportId,
         aircraftInstanceId: updated.value.aircraft[0].id
       })
     ).toMatchObject({ ok: false });
@@ -833,7 +833,7 @@ describe("game-core package", () => {
     expect(
       createRoutePlan(unlockedSecondRouteSave, {
         originAirportId: "airport:kmcw" as AirportId,
-        destinationAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kccy" as AirportId,
         aircraftInstanceId: updated.value.aircraft[0].id
       })
     ).toMatchObject({ ok: false });
@@ -844,21 +844,21 @@ describe("game-core package", () => {
     const aircraftId = save.aircraft[0].id;
     expect(
       createRoutePlan(save, {
-        originAirportId: "airport:kalo" as AirportId,
-        destinationAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
+        destinationAirportId: "airport:kccy" as AirportId,
         aircraftInstanceId: aircraftId
       })
     ).toMatchObject({ ok: false });
     expect(
       createRoutePlan(save, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:missing" as AirportId,
         aircraftInstanceId: aircraftId
       })
     ).toMatchObject({ ok: false });
     expect(
       createRoutePlan(save, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:kmcw" as AirportId,
         aircraftInstanceId: aircraftId,
         excludedAirportIds: ["airport:kmcw" as AirportId]
@@ -866,10 +866,10 @@ describe("game-core package", () => {
     ).toMatchObject({ ok: false });
     expect(
       createRoutePlan(save, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:kmcw" as AirportId,
         aircraftInstanceId: aircraftId,
-        playableAirportIds: ["airport:kalo" as AirportId]
+        playableAirportIds: ["airport:kccy" as AirportId]
       })
     ).toMatchObject({ ok: false });
   });
@@ -903,7 +903,7 @@ describe("game-core package", () => {
     };
     expect(
       createRoutePlan(tooShortRangeSave, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:kmcw" as AirportId,
         aircraftInstanceId: save.aircraft[0].id
       })
@@ -919,7 +919,7 @@ describe("game-core package", () => {
     };
     expect(
       createRoutePlan(runwayBlockedSave, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:kmcw" as AirportId,
         aircraftInstanceId: save.aircraft[0].id
       })
@@ -941,7 +941,7 @@ describe("game-core package", () => {
 
     expect(
       createRoutePlan(ineligibleSave, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:kmcw" as AirportId,
         aircraftInstanceId: save.aircraft[0].id
       })
@@ -956,7 +956,7 @@ describe("game-core package", () => {
   it("builds schedules, catches overlaps, and updates progression hooks", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -978,10 +978,10 @@ describe("game-core package", () => {
 
     // Directionality check
     const [outbound, inbound] = roundTrip.value.flights;
-    expect(outbound.originAirportId).toBe("airport:kalo");
+    expect(outbound.originAirportId).toBe("airport:kccy");
     expect(outbound.destinationAirportId).toBe("airport:kmcw");
     expect(inbound.originAirportId).toBe("airport:kmcw");
-    expect(inbound.destinationAirportId).toBe("airport:kalo");
+    expect(inbound.destinationAirportId).toBe("airport:kccy");
 
     const withSchedule = addScheduleToSave(withRoute.value, roundTrip.value);
     expect(withSchedule.ok).toBe(true);
@@ -1009,7 +1009,7 @@ describe("game-core package", () => {
   it("rejects flight endpoints outside the referenced route", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1031,7 +1031,7 @@ describe("game-core package", () => {
       validateScheduledFlight(withExtraAirport, {
         aircraftInstanceId: save.aircraft[0].id,
         routeId: routePlan.value.id,
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:extra" as AirportId,
         departureTimeLocal: "08:00",
         turnTimeMinutes: 30
@@ -1047,7 +1047,7 @@ describe("game-core package", () => {
         aircraftInstanceId: save.aircraft[0].id,
         routeId: routePlan.value.id,
         originAirportId: "airport:kmcw" as AirportId,
-        destinationAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kccy" as AirportId,
         departureTimeLocal: "08:00",
         turnTimeMinutes: 30
       }).ok
@@ -1057,7 +1057,7 @@ describe("game-core package", () => {
   it("rejects non-finite scheduled flight turn times", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1089,7 +1089,7 @@ describe("game-core package", () => {
   it("checks schedule overlaps only on shared operating days", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1140,7 +1140,7 @@ describe("game-core package", () => {
   it("blocks grounded or in-maintenance aircraft but allows low-condition available aircraft", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1212,7 +1212,7 @@ describe("game-core package", () => {
   it("enforces aircraft turn-time requirements while keeping the Act 1 minimum", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1275,7 +1275,7 @@ describe("game-core package", () => {
     const save = buildStarterSave();
     const aircraftId = save.aircraft[0].id;
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: aircraftId
     });
@@ -1295,7 +1295,7 @@ describe("game-core package", () => {
     };
     expect(
       createRoutePlan(secondRouteSave, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:kmcw" as AirportId,
         aircraftInstanceId: aircraftId
       })
@@ -1334,7 +1334,7 @@ describe("game-core package", () => {
   it("reports readiness errors when a scheduled flight exceeds aircraft range", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1372,7 +1372,7 @@ describe("game-core package", () => {
   it("creates a placeholder operations readiness report", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1408,7 +1408,7 @@ describe("game-core package", () => {
       airlineName: "Harness Air",
       founderName: "Jordan Lee",
       airlineCode: "HAR",
-      starterAirportId: "airport:kalo" as AirportId,
+      starterAirportId: "airport:kccy" as AirportId,
       starterAircraftTypeId: "aircraft-type:aster-a8-courier" as AircraftTypeId,
       createdAt: "2026-05-11T08:00:00.000-05:00",
       currentGameTime: "2026-05-11T08:00:00.000-05:00",
@@ -1444,8 +1444,8 @@ describe("game-core package", () => {
       airlineName: "Harness Invalid Air",
       founderName: "Jordan Lee",
       airlineCode: "HIA",
-      starterAirportId: "airport:kalo" as AirportId,
-      destinationAirportId: "airport:kalo" as AirportId
+      starterAirportId: "airport:kccy" as AirportId,
+      destinationAirportId: "airport:kccy" as AirportId
     });
 
     expect(result.ok).toBe(false);
@@ -1458,7 +1458,7 @@ describe("game-core package", () => {
   it("enforces Act 1 route limits and hub-style restrictions", () => {
     const save = buildStarterSave();
     const route1 = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1468,7 +1468,7 @@ describe("game-core package", () => {
 
     // Limit check
     const route2 = createRoutePlan(withRoute1.value, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kcin" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1492,7 +1492,7 @@ describe("game-core package", () => {
   it("catches batch overlaps within a single schedule", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1513,7 +1513,7 @@ describe("game-core package", () => {
   it("wires all routes in a multi-route schedule to the save", () => {
     const save = buildStarterSave();
     const route1Plan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1542,10 +1542,10 @@ describe("game-core package", () => {
     };
 
     const route2Plan = createRoutePlan(expandedSave, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kcin" as AirportId,
       aircraftInstanceId: save.aircraft[0].id,
-      playableAirportIds: ["airport:kalo", "airport:kmcw", "airport:kcin"] as AirportId[]
+      playableAirportIds: ["airport:kccy", "airport:kmcw", "airport:kcin"] as AirportId[]
     });
 
     expect(route1Plan.ok).toBe(true);
@@ -1566,7 +1566,7 @@ describe("game-core package", () => {
           id: "flight:1" as FlightId,
           routeId: route1Plan.value.id,
           aircraftInstanceId: save.aircraft[0].id,
-          originAirportId: "airport:kalo" as AirportId,
+          originAirportId: "airport:kccy" as AirportId,
           destinationAirportId: "airport:kmcw" as AirportId,
           departureTimeLocal: "08:00",
           arrivalTimeLocal: "08:45",
@@ -1608,7 +1608,7 @@ describe("game-core package", () => {
   it("rejects schedule time, turn time, and aircraft or route mismatch errors", () => {
     const save = buildStarterSave();
     const routePlan = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1753,7 +1753,7 @@ describe("game-core package", () => {
     const save = buildStarterSave();
     const planPrivateContract = (candidate: typeof save) =>
       createRoutePlan(candidate, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:kmcw" as AirportId,
         aircraftInstanceId: candidate.aircraft[0].id,
         routeType: "private_contract"
@@ -1782,7 +1782,7 @@ describe("game-core package", () => {
   it("keeps private contracts off the scheduled slot limit at creation", () => {
     const save = buildStarterSave();
     const route1 = createRoutePlan(save, {
-      originAirportId: "airport:kalo" as AirportId,
+      originAirportId: "airport:kccy" as AirportId,
       destinationAirportId: "airport:kmcw" as AirportId,
       aircraftInstanceId: save.aircraft[0].id
     });
@@ -1804,7 +1804,7 @@ describe("game-core package", () => {
     expect(
       createRoutePlan(withPrivateContracts, {
         originAirportId: "airport:kmcw" as AirportId,
-        destinationAirportId: "airport:kalo" as AirportId,
+        destinationAirportId: "airport:kccy" as AirportId,
         aircraftInstanceId: withPrivateContracts.aircraft[0].id,
         routeType: "private_contract"
       })
@@ -1824,7 +1824,7 @@ describe("game-core package", () => {
 
     expect(
       createRoutePlan(commercialDestinationSave, {
-        originAirportId: "airport:kalo" as AirportId,
+        originAirportId: "airport:kccy" as AirportId,
         destinationAirportId: "airport:kmcw" as AirportId,
         aircraftInstanceId: save.aircraft[0].id
       })

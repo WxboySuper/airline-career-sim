@@ -1,11 +1,10 @@
-import { buildAirportPipelineFromValidated, validateCuratedAirportExport } from "./airportPipeline";
-import { curatedAirportStubs, rawAirportSourceStub } from "./starterAirportData";
+import { reviewedSaveAirports } from "./reviewedAirportCatalog";
 
 export * from "./actOneContent";
 export * from "./callsigns";
-export { curatedAirportStubs, rawAirportSourceStub };
 export * from "./mapStarterData";
 export * from "./airportPipeline";
+export * from "./reviewedAirportCatalog";
 
 export const sampleSimulationPaces = [
   {
@@ -59,30 +58,6 @@ export const mapStarterRunwayClass = (runwayClass: string) => {
   }
 };
 
-export const sampleSaveAirports = curatedAirportStubs.map((airport) => ({
-  ...airport,
-  runwayClass: mapStarterRunwayClass(airport.runwayClass)
-}));
-
-const starterAirportCuratedExport = validateCuratedAirportExport(
-  curatedAirportStubs.reduce<Record<string, unknown>>((records, airport) => {
-    records[airport.icao] = {
-      ...airport,
-      curationStatus: "reviewed",
-      marketArea: airport.marketGroup,
-      airportScale: airport.airportClass,
-      airportUseType: "municipal",
-      hasCommercialService: true,
-      hasInternationalService: false,
-      isCargoRelevant: false,
-      isMilitary: false,
-      terrainContext: "flat",
-      remoteness: "rural"
-    };
-    return records;
-  }, {})
-).airports;
-
 export const difficultyPresets = [
   {
     id: "easy",
@@ -117,16 +92,6 @@ export const difficultyPresets = [
     reputationForgiveness: -10
   }
 ] as const;
-
-export const starterAirportPipeline = buildAirportPipelineFromValidated(
-  rawAirportSourceStub,
-  starterAirportCuratedExport,
-  {
-    includeUnreviewed: true
-  }
-);
-
-export const starterAirports = starterAirportPipeline.airports;
 
 /**
  * Catalog of fictional aircraft manufacturers.
@@ -571,7 +536,7 @@ export const sampleAircraft = [
     },
     monthlyPayment: 0,
     residualValue: 260000,
-    assignedBase: "airport:kalo",
+    assignedBase: "airport:kccy",
     assignedScheduleId: "schedule:nc101as-weekly",
     contractRestrictions: []
   }
@@ -579,9 +544,9 @@ export const sampleAircraft = [
 
 export const sampleRoutes = [
   {
-    id: "route:kalo-kmcw",
+    id: "route:kccy-kmcw",
     airlineId: "airline:northfield-air-service",
-    originAirportId: "airport:kalo",
+    originAirportId: "airport:kccy",
     destinationAirportId: "airport:kmcw",
     distanceNm: 84,
     status: "active",
@@ -618,13 +583,13 @@ export const sampleSchedules = [
     id: "schedule:nc101as-weekly",
     airlineId: "airline:northfield-air-service",
     aircraftInstanceId: "aircraft:nc101as",
-    baseAirportId: "airport:kalo",
+    baseAirportId: "airport:kccy",
     flights: [
       {
-        id: "flight:kalo-kmcw-morning",
-        routeId: "route:kalo-kmcw",
+        id: "flight:kccy-kmcw-morning",
+        routeId: "route:kccy-kmcw",
         aircraftInstanceId: "aircraft:nc101as",
-        originAirportId: "airport:kalo",
+        originAirportId: "airport:kccy",
         destinationAirportId: "airport:kmcw",
         departureTimeLocal: "08:00",
         arrivalTimeLocal: "08:45",
@@ -690,14 +655,14 @@ export const sampleContracts = [
     title: "Weekend Community Shuttle",
     client: "Mason City Community Airport Office",
     sender: "Community Airport Office",
-    relatedRouteId: "route:kalo-kmcw",
-    relatedAirportIds: ["airport:kalo", "airport:kmcw"],
+    relatedRouteId: "route:kccy-kmcw",
+    relatedAirportIds: ["airport:kccy", "airport:kmcw"],
     requirements: [
       {
         type: "operate-route",
         description: "Operate the Waterloo to Mason City shuttle.",
         targetValue: 2,
-        routeId: "route:kalo-kmcw"
+        routeId: "route:kccy-kmcw"
       },
       {
         type: "maintain-reliability",
@@ -857,9 +822,9 @@ export const sampleAirline = {
   code: "CVA",
   founderName: sampleFounderProfile.name,
   foundedAt: "2026-05-04T08:00:00.000-05:00",
-  homeAirportId: "airport:kalo",
+  homeAirportId: "airport:kccy",
   primaryMarketArea: "Cedar Valley / Waterloo",
-  brandingSeed: "cedar-valley-air:airport:kalo:founder:local-founder",
+  brandingSeed: "cedar-valley-air:airport:kccy:founder:local-founder",
   status: "active",
   currentPhase: "founder-operator",
   cash: 125000,
@@ -874,10 +839,15 @@ export const sampleAirline = {
   featureUnlocks: [],
   activeTrackedObjectiveId: "objective:operate-first-route",
   aircraftIds: ["aircraft:nc101as"],
-  routeIds: ["route:kalo-kmcw"],
+  routeIds: ["route:kccy-kmcw"],
   contractIds: ["contract:weekend-community-shuttle"],
   objectiveProgressIds: ["objective-progress:operate-first-route"]
 };
+
+/** The two airports the sample save flies between, taken from the reviewed catalog. */
+export const sampleSaveAirports = reviewedSaveAirports.filter((airport) =>
+  ["airport:kccy", "airport:kmcw"].includes(airport.id)
+);
 
 export const sampleSaveGame = {
   id: "save:cedar-valley-act1",
@@ -889,8 +859,8 @@ export const sampleSaveGame = {
   lastSimulatedAt: "2026-05-04T08:00:00.000-05:00",
   simulationPace: sampleSimulationPaces[2],
   financeState: sampleFinanceState,
-  knownAirportIds: ["airport:kalo", "airport:kmcw"],
-  unlockedAirportIds: ["airport:kalo", "airport:kmcw"],
+  knownAirportIds: ["airport:kccy", "airport:kmcw"],
+  unlockedAirportIds: ["airport:kccy", "airport:kmcw"],
   airports: sampleSaveAirports,
   aircraftManufacturers: sampleManufacturers,
   aircraftTypes: sampleAircraftTypes,

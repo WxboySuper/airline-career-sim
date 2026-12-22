@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { aircraftTypes, sampleRoutes, starterAirports } from "@airline-career-sim/game-data";
+import { aircraftTypes, sampleRoutes, startingAirportChoices } from "@airline-career-sim/game-data";
 import { airportIdSchema } from "@airline-career-sim/shared";
 import type { AirportId, AirportClass, CuratedAirport, SaveGame } from "@airline-career-sim/shared";
 import { createNewAirlineSave } from "../index.js";
@@ -13,7 +13,7 @@ import {
   checkRouteAirportEligibility
 } from "./eligibility.js";
 
-const HOME_AIRPORT_ID = "airport:kalo" as AirportId;
+const HOME_AIRPORT_ID = "airport:kccy" as AirportId;
 const OTHER_AIRPORT_ID = "airport:kmcw" as AirportId;
 
 /**
@@ -27,7 +27,7 @@ const freshSave = (): SaveGame =>
     airlineName: "Cedar Valley Air",
     airlineCode: "CVA",
     founderName: "Local Founder",
-    starterAirportId: starterAirports[0]?.id,
+    starterAirportId: startingAirportChoices[0]?.id,
     starterAircraftTypeId: aircraftTypes.find((item) => item.starterAircraft)?.id,
     simulationPaceId: "standard",
     difficulty: "standard",
@@ -43,7 +43,7 @@ const freshSave = (): SaveGame =>
  * @returns A curated airport record that parses against the shared schema shape.
  */
 const airportOfClass = (id: string, airportClass: AirportClass): CuratedAirport => {
-  const [template] = starterAirports;
+  const [template] = startingAirportChoices;
   if (!template) {
     throw new Error("Fixture requires at least one starter airport.");
   }
@@ -198,18 +198,18 @@ describe("airport eligibility for route candidates", () => {
 
 describe("route airport pair eligibility", () => {
   it("returns both airport records when origin and destination are both open", () => {
-    const save = withAirport(freshSave(), airportOfClass("airport:kalo-twin", "community"), true);
+    const save = withAirport(freshSave(), airportOfClass("airport:kccy-twin", "community"), true);
 
     const result = checkRouteAirportEligibility(
       save,
       HOME_AIRPORT_ID,
-      airportIdSchema.parse("airport:kalo-twin")
+      airportIdSchema.parse("airport:kccy-twin")
     );
 
     expect(result.ok).toBe(true);
     if (result.ok) {
       expect(result.value.origin.id).toBe(HOME_AIRPORT_ID);
-      expect(result.value.destination.id).toBe("airport:kalo-twin");
+      expect(result.value.destination.id).toBe("airport:kccy-twin");
     }
   });
 
@@ -249,12 +249,12 @@ describe("route airport pair eligibility", () => {
 
 describe("full route eligibility", () => {
   it("opens a scheduled route between two unlocked community airports and returns authority status", () => {
-    const save = withAirport(freshSave(), airportOfClass("airport:kalo-twin", "community"), true);
+    const save = withAirport(freshSave(), airportOfClass("airport:kccy-twin", "community"), true);
 
     const result = checkRouteEligibility(save, {
       routeType: "scheduled",
       originAirportId: HOME_AIRPORT_ID,
-      destinationAirportId: airportIdSchema.parse("airport:kalo-twin")
+      destinationAirportId: airportIdSchema.parse("airport:kccy-twin")
     });
 
     expect(result.ok).toBe(true);

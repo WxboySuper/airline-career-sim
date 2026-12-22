@@ -33,7 +33,7 @@ const createOperatingSave = (options: FixtureOptions = {}): SaveGame => {
     airlineName: "North Air",
     founderName: "Casey Morgan",
     airlineCode: "NTH",
-    starterAirportId: "airport:kalo" as AirportId,
+    starterAirportId: "airport:kccy" as AirportId,
     createdAt,
     currentGameTime: createdAt,
     destinationAirportId: "airport:kmcw" as AirportId,

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { aircraftTypes, starterAirports } from "@airline-career-sim/game-data";
+import { aircraftTypes, startingAirportChoices } from "@airline-career-sim/game-data";
 import type {
   FeatureUnlockId,
   ObjectiveId,
@@ -28,7 +28,7 @@ const createSave = (): SaveGame =>
     airlineName: "North Air",
     founderName: "Casey Morgan",
     airlineCode: "NTH",
-    starterAirportId: starterAirports[0]?.id,
+    starterAirportId: startingAirportChoices[0]?.id,
     starterAircraftTypeId: aircraftTypes.find((aircraftType) => aircraftType.starterAircraft)?.id,
     simulationPaceId: "standard",
     difficulty: "standard",

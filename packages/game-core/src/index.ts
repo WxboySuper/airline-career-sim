@@ -44,6 +44,7 @@ import {
   ROUTE_LIMIT_REACHED
 } from "./routes/authority";
 import {
+  ACT_ONE_OPEN_AIRPORT_CLASSES,
   AIRPORT_CLASS_NOT_ALLOWED,
   AIRPORT_LOCKED,
   AIRPORT_MISSING,
@@ -70,11 +71,10 @@ import {
   ACT_ONE_DEFAULT_TRACKED_OBJECTIVE_ID,
   getActOneInitialInboxMessages,
   getActOneStartingFeatureUnlocks,
-  curatedAirportStubs as starterAirportCuratedStubs,
   difficultyPresets as starterDifficultyPresets,
-  sampleSaveAirports as starterSaveAirports,
-  sampleSimulationPaces as starterSimulationPaces,
-  starterAirports as starterAirportCatalog
+  reviewedAirports as starterAirportCatalog,
+  reviewedSaveAirports as starterSaveAirports,
+  sampleSimulationPaces as starterSimulationPaces
 } from "@airline-career-sim/game-data";
 import {
   DEFAULT_SCHEDULE_MINIMUM_TURN_TIME_MINUTES,
@@ -2329,7 +2329,7 @@ const chooseSimulationPace = (paceId: SimulationPace["id"]) => {
 const chooseStarterAirport = (starterAirportId?: AirportId) => {
   const airport =
     starterAirportId === undefined
-      ? starterAirportCatalogEntries[0]
+      ? starterAirportCatalogEntries.find((candidate) => candidate.flags.startingAirportEligible)
       : starterAirportCatalogEntries.find((candidate) => candidate.id === starterAirportId);
 
   if (!airport) {
@@ -2530,23 +2530,21 @@ const buildSaveId = (airlineName: string, airportId: AirportId) =>
   `save:${slugify(airlineName)}-${airportId.replace(/^airport:/, "")}` as SaveId;
 
 /**
- * Builds the set of known airports available at the start of the game.
+ * Builds the airport access for a new career.
  *
- * @param selectedAirportId - The chosen starting airport ID.
- * @returns An array of unlocked starter airport records.
+ * Every reviewed airport is known and embedded in the save, so the map and routes can reach it.
+ * Only airports whose class is open in Act 1 are unlocked. Starting airports are always community
+ * or regional, so the starting airport is unlocked too. Metro, major and global airports stay
+ * known but locked until progression opens them.
+ *
+ * @returns Known and unlocked airport IDs for the new save.
  */
-const buildStarterAirportSet = (selectedAirportId: AirportId) => {
-  const airports = starterAirportCuratedStubs.filter((airport) => {
-    const rec = airport as Record<string, unknown>;
-    const flags = rec.flags as Record<string, unknown> | undefined;
-    return (
-      rec.id === selectedAirportId ||
-      rec.startingAirportEligible === true ||
-      flags?.startingAirportEligible === true
-    );
-  });
-
-  return airports.length > 0 ? airports : starterAirportCuratedStubs;
+const buildStarterAirportAccess = () => {
+  const knownAirportIds = starterSaveAirports.map((airport) => airport.id);
+  const unlockedAirportIds = starterSaveAirports
+    .filter((airport) => ACT_ONE_OPEN_AIRPORT_CLASSES.includes(airport.airportClass))
+    .map((airport) => airport.id);
+  return { knownAirportIds, unlockedAirportIds };
 };
 
 /**
@@ -2756,12 +2754,7 @@ export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): Save
   const objectiveState = buildObjectiveState(activeObjective);
   const inboxMessages = buildInboxMessages(saveId, createdAt);
   const financeState = buildFinanceState(difficultyPreset.startingCash, difficultyPreset);
-  const selectedAirportIds = [
-    starterAirport.id,
-    ...buildStarterAirportSet(starterAirport.id)
-      .map((airport) => airport.id)
-      .filter((airportId) => airportId !== starterAirport.id)
-  ] as AirportId[];
+  const airportAccess = buildStarterAirportAccess();
 
   const saveCandidate = {
     id: saveId,
@@ -2822,11 +2815,9 @@ export const createNewAirlineSave = (options: CreateNewAirlineSaveOptions): Save
     lastSimulatedAt: currentGameTime,
     simulationPace,
     financeState,
-    knownAirportIds: selectedAirportIds,
-    unlockedAirportIds: selectedAirportIds,
-    airports: starterSaveAirports.filter((airport) =>
-      selectedAirportIds.includes(airport.id as AirportId)
-    ) as unknown as SaveGame["airports"],
+    knownAirportIds: airportAccess.knownAirportIds,
+    unlockedAirportIds: airportAccess.unlockedAirportIds,
+    airports: starterSaveAirports,
     aircraftManufacturers: starterAircraftManufacturersCatalog,
     aircraftTypes: starterAircraftTypesCatalog,
     aircraft: [adjustedStarterAircraft],

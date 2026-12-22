@@ -10,7 +10,7 @@ const createScheduledSave = (): SaveGame => {
     airlineName: "North Air",
     founderName: "Casey Morgan",
     airlineCode: "NTH",
-    starterAirportId: "airport:kalo" as AirportId,
+    starterAirportId: "airport:kccy" as AirportId,
     createdAt: "2026-05-11T08:00:00.000Z",
     currentGameTime: "2026-05-11T08:00:00.000Z",
     destinationAirportId: "airport:kmcw" as AirportId,
