@@ -1,0 +1,22 @@
+{
+  "KVKS": {
+    "icao": "KVKS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Vicksburg, Mississippi",
+    "startingAirportEligible": true,
+    "notes": "FAA lists public ownership and public use, with a 5,000 ft asphalt runway 01/19 and no control tower. The FAA lists no Part 139 scheduled-carrier code."
+  }
+}
