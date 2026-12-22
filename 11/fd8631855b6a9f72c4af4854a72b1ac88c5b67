@@ -1,0 +1,19 @@
+data/curated/reviewed/alaska/PAAT-PADL.json
+  s_12f9c1f5d36da8::t_83a9dbd7274125 385,388,391-402,406-407,410,413-424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "11fd8631855b6a9f72c4af4854a72b1ac88c5b67",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
