@@ -1,0 +1,257 @@
+{
+  "PHBK": {
+    "icao": "PHBK",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "marketArea": "Kekaha, Kauai (Barking Sands)",
+    "excludedReason": "Navy range facility: civilian use only by prior permission. NASR ownership code MN and use code PR make this a military field.",
+    "notes": "Pacific Missile Range Facility Barking Sands is a Navy range with a 6,002 ft runway 16/34 and a tower, with NASR ownership code MN. It has no civilian airline service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Pacific_Missile_Range_Facility"
+    ]
+  },
+  "PHDH": {
+    "icao": "PHDH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "marketArea": "Mokuleia, North Shore of Oahu",
+    "notes": "Army-owned joint-use airfield (NASR ownership MR, joint-use flag Y) with a 9,007 ft runway 08/26 and a UNICOM, used for general aviation, gliding and skydiving. Because it is a joint-use military field, it cannot be a starting airport and has no scheduled airline service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Dillingham_Airfield"
+    ]
+  },
+  "PHHI": {
+    "icao": "PHHI",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "startingAirportEligible": false,
+    "marketArea": "Wahiawa, Oahu",
+    "excludedReason": "Army airfield: civilian use only by prior permission. NASR ownership code MR and use code PR make this a military field.",
+    "notes": "Wheeler Army Airfield has a 5,608 ft runway 06/24 and a tower, with NASR ownership code MR. It is an active Army airfield with no civilian airline service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Wheeler_Army_Airfield"
+    ]
+  },
+  "PHHN": {
+    "icao": "PHHN",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "island",
+    "remoteness": "isolated",
+    "startingAirportEligible": false,
+    "marketArea": "Hana, East Maui",
+    "notes": "State-owned public-use airport with a 3,606 ft runway 08/26 and no tower. Wikipedia says Mokulele Airlines runs scheduled passenger service to Kahului, so it is not a starting airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Hana_Airport"
+    ]
+  },
+  "PHJH": {
+    "icao": "PHJH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "private",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "island",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "marketArea": "West Maui (Kapalua and Lahaina)",
+    "notes": "State-run airport with a 3,000 ft runway 02/20 and no tower. NASR's facility-use code is PR (private), though the state runs it and Wikipedia says Mokulele flies scheduled service to Honolulu; I followed the FAA code, so it is not a starting airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Kapalua_Airport"
+    ]
+  },
+  "PHJR": {
+    "icao": "PHJR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "startingAirportEligible": false,
+    "marketArea": "Kapolei and Ewa, Oahu",
+    "notes": "Public-use airport with an 8,365 ft runway 11/29 and a tower. Wikipedia says Mokulele's scheduled service ended in 2016 and the field has transient and locally based military aircraft, so it is treated as joint use and not a starting airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Kalaeloa_Airport"
+    ]
+  },
+  "PHKO": {
+    "icao": "PHKO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "island",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "marketArea": "Kailua-Kona and the Kona coast",
+    "notes": "State-owned public airport with an 11,000 ft runway 17/35 and a tower. Wikipedia lists domestic carriers and seasonal Air Canada service from Vancouver, and it is a small-hub airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Kona_International_Airport"
+    ]
+  },
+  "PHLI": {
+    "icao": "PHLI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "island",
+    "remoteness": "small_city",
+    "startingAirportEligible": false,
+    "marketArea": "Lihue and Kauai",
+    "notes": "State-owned public airport with a 6,500 ft runway 03/21 and a tower. Wikipedia lists several domestic airlines and calls it a small-hub airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Līhuʻe_Airport"
+    ]
+  },
+  "PHLU": {
+    "icao": "PHLU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "tiny",
+    "terrainContext": "island",
+    "remoteness": "isolated",
+    "startingAirportEligible": false,
+    "marketArea": "Kalaupapa peninsula, Molokai",
+    "notes": "State-owned public-use airstrip with a 2,700 ft runway 05/23 and no tower. Mokulele connects it to Honolulu and Molokai, and the runway is under 3,000 ft, so it cannot be a starting airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Kalaupapa_Airport"
+    ]
+  },
+  "PHMK": {
+    "icao": "PHMK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "island",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "marketArea": "Molokai (Hoolehua and Kaunakakai)",
+    "notes": "State-owned public-use airport with a 4,494 ft runway 05/23 and a tower. Wikipedia says Mokulele and Lanai Airlines serve Honolulu and Kahului, and it is a non-hub primary commercial service airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Molokai_Airport"
+    ]
+  },
+  "PHMU": {
+    "icao": "PHMU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "startingAirportEligible": false,
+    "marketArea": "Waimea and North Kohala",
+    "notes": "State-owned public-use airport with a 5,197 ft runway 04/22 and no tower. Wikipedia says Mokulele flies a thin scheduled commuter service with Cessna Caravans to Kahului, so it is not a starting airport.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Waimea–Kohala_Airport"
+    ]
+  },
+  "PHNG": {
+    "icao": "PHNG",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "startingAirportEligible": false,
+    "marketArea": "Kaneohe, Oahu",
+    "excludedReason": "Marine Corps air station: civilian use only by prior permission. NASR ownership code MN and use code PR make this a military field.",
+    "notes": "Marine Corps Base Hawaii's air station has a 7,771 ft runway 04/22 and a tower, with NASR ownership code MN. It is a Marine Corps base with no civilian airline service.",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Marine_Corps_Air_Station_Kaneohe_Bay"
+    ]
+  }
+}
