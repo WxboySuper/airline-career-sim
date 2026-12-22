@@ -8,7 +8,14 @@ import { homedir } from "node:os";
 import { dirname, join } from "node:path";
 
 import { validateCuratedAirportExport } from "../../packages/game-data/src/airportPipeline.ts";
-import { checkBatchResults, chunkFiles, planPullRequests, readJson, reviewTable } from "./lib.mjs";
+import {
+  buildPr,
+  checkBatchResults,
+  chunkFiles,
+  planPullRequests,
+  readJson,
+  reviewTable
+} from "./lib.mjs";
 
 const flags = process.argv.slice(2);
 const dryRun = flags.includes("--dry-run");
@@ -47,33 +54,7 @@ for (const plan of plans) {
   const first = plan.airports[0].icao;
   const last = plan.airports[plan.airports.length - 1].icao;
   const branch = `data/airports-${first}-${last}`.toLowerCase();
-  const title = `data(airports): ${plan.airports.length} airports, ${plan.states.join(", ")}`;
-  const counts = {};
-  for (const airport of plan.airports) {
-    const status = results[airport.icao].curationStatus;
-    counts[status] = (counts[status] ?? 0) + 1;
-  }
-  const body = `## 🎯 Scope
-
-**Covers:** researched gameplay data for ${plan.airports.length} US airports (${plan.states.join(", ")}), as JSON under \`data/curated/reviewed/\`. ${Object.entries(
-    counts
-  )
-    .map(([k, v]) => `${v} ${k}`)
-    .join(", ")}.
-
-**Does not cover:** game code, the pipeline, or other airports. The tooling is in #254.
-
-## 👀 For review
-
-Skim the table. Excluded, deferred and needs-research airports are flagged in the last column. "Start" means the airport can be a starting airport.
-
-${reviewTable(plan, results)}
-
-Every airport lists its sources in \`researchUrls\`. AirNav was down during research, so many records rest on Wikipedia, OurAirports, FAA data and airport sites; notes say when a fact has one source. The files pass the batch checker (all fields, a source for every airport, only public community or regional airports as starters).
-
-Researched by claude-haiku-5-5, batched and published by claude-sonnet-5-5.
-
-Authored by: claude-sonnet-5-5 via Claude Code`;
+  const { title, body } = buildPr(plan, results);
   console.log(`${branch}: ${title}`);
   if (dryRun) continue;
   git("checkout", "-q", "-B", branch, "origin/main");

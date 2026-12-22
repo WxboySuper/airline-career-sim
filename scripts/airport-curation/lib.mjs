@@ -234,3 +234,35 @@ export function reviewTable(plan, results) {
     ...rows
   ].join("\n");
 }
+
+/** Title and description for one review pull request. */
+export function buildPr(plan, results) {
+  const counts = {};
+  for (const airport of plan.airports) {
+    const status = results[airport.icao].curationStatus;
+    counts[status] = (counts[status] ?? 0) + 1;
+  }
+  const summary = Object.entries(counts)
+    .map(([k, v]) => `${v} ${k}`)
+    .join(", ");
+  return {
+    title: `data(airports): ${plan.airports.length} airports, ${plan.states.join(", ")}`,
+    body: `## 🎯 Scope
+
+**Covers:** researched gameplay data for ${plan.airports.length} US airports (${plan.states.join(", ")}), as JSON under \`data/curated/reviewed/\`. ${summary}.
+
+**Does not cover:** game code, the pipeline, or other airports. The tooling is in #254.
+
+## 👀 For review
+
+Skim the table. Excluded, deferred and needs-research airports are flagged in the last column. "Start" means the airport can be a starting airport.
+
+${reviewTable(plan, results)}
+
+Every airport lists its sources in \`researchUrls\`. AirNav was down during research, so many records rest on Wikipedia, OurAirports, FAA data and airport sites; notes say when a fact has one source. The files pass the batch checker (all fields, a source for every airport, only public community or regional airports as starters).
+
+Researched by claude-haiku-5-5, batched and published by claude-sonnet-5-5.
+
+Authored by: claude-sonnet-5-5 via Claude Code`
+  };
+}
