@@ -1,0 +1,22 @@
+packages/game-data/src/reviewedAirportCatalog.test.ts
+  s_2f93a50c1d2c4f::t_29ee2afd2aa760 120-131,188-190
+  s_2f93a50c1d2c4f::t_1b7cf1d4bd787b 191
+packages/game-data/src/reviewedAirportCatalog.ts
+  s_2f93a50c1d2c4f::t_29ee2afd2aa760 7,89,94-95,98-127,190,209,215-218,221,225-226,228,233,239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e9eb998b7fa4d2384f85078a9db0d414d93a5298",
+  "prompts": {},
+  "sessions": {
+    "s_2f93a50c1d2c4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e62b42d-6346-4295-a80d-31332d225a0b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
