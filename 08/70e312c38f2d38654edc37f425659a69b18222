@@ -1,0 +1,21 @@
+data/curated/reviewed/alabama/KMOB-KTOI.json
+  s_c20deba34c2e01::t_8e219f83fc04f1 1-206
+data/curated/reviewed/arkansas/KAGO-KFYV.json
+  s_c20deba34c2e01::t_3d4681011bee72 1-322
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0870e312c38f2d38654edc37f425659a69b18222",
+  "prompts": {},
+  "sessions": {
+    "s_c20deba34c2e01": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73b0ebb7-56c0-4c09-9f30-c912d3d2cc99",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
