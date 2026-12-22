@@ -1,0 +1,19 @@
+data/curated/reviewed/minnesota-1.json
+  s_90e43fb6701204::t_7fb9a628dd661e 1-502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c0f5875659885b161e25f33f78739c292cd715c1",
+  "prompts": {},
+  "sessions": {
+    "s_90e43fb6701204": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "764ae809-da6c-4916-951e-b6c2ebc84000",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
