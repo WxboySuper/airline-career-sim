@@ -61,7 +61,7 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Hot Springs, Arkansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records show a city-owned public-use field with a 6,595 ft asphalt runway and a Part 139 class II scheduled-service certificate. Wikipedia lists Southern Airways Express under Essential Air Service with single-engine Cessna 208 Caravan flights to Dallas/Fort Worth and Memphis, a thin commuter service, but the current schedule was not checked with the airline."
   },
   "KHRO": {
@@ -83,7 +83,7 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Harrison, Arkansas (Boone County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records show a county-owned public-use field with a 6,161 ft asphalt runway and no tower. Wikipedia lists Southern Airways Express under Essential Air Service, and the state aviation page calls it a commercial service airport, so it is a thin commuter field; the current schedule is not confirmed by an airline source."
   },
   "KJBR": {
@@ -105,7 +105,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Jonesboro, Arkansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records show a city-owned public-use field with a 6,200 ft asphalt runway. Wikipedia names Southern Airways Express under Essential Air Service, so it is very thin commuter service; the destinations and frequency were not confirmed with an airline source."
   },
   "KLIT": {
@@ -328,7 +328,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Texarkana, Arkansas",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA records show a public-use field with a control tower, a 6,602 ft asphalt runway and a Part 139 class I scheduled-service certificate. Wikipedia says American Eagle flies to Dallas/Fort Worth, and it lists no international service."
   },
   "KXNA": {

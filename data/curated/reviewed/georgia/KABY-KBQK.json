@@ -17,7 +17,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Albany, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned public airport with a 6,601 ft asphalt runway 05/23 and a 5,200 ft second runway. Delta Connection flies to Atlanta, and UPS Airlines runs scheduled cargo; the Wikipedia airline section is marked unreferenced (dated 2022), so the carrier list is not fully current. AirNav was down, so runway data comes from OurAirports."
   },
   "KAGS": {
@@ -38,7 +38,7 @@
     "terrainContext": "flat",
     "remoteness": "urban",
     "marketArea": "Augusta, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City-owned public airport with an 8,001 ft asphalt runway 17/35. American Eagle flies to Charlotte and Dallas/Fort Worth and Delta Connection flies to Atlanta, per Wikipedia. Fort Gordon drives a military share of operations (16% in the year ending July 2022) and periodic military charters, but the field is not a joint-use military base."
   },
   "KAHN": {
@@ -142,7 +142,7 @@
     "terrainContext": "coastal",
     "remoteness": "small_city",
     "marketArea": "Brunswick, Georgia (Golden Isles)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "County-owned public airport with an 8,001 ft runway 07/25. Wikipedia says it is served by one commercial airline, Delta, with regional jet service to Atlanta. Aggregator airline lists conflict and look unreliable, so the carrier list is not confirmed against an airline schedule. AirNav was down."
   }
 }

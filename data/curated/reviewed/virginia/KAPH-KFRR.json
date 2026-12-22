@@ -83,7 +83,7 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Charlottesville, Virginia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Owned by the Charlottesville-Albemarle Airport Authority, with one 6,801 ft asphalt runway (3/21) per Wikipedia and OurAirports. Served by three airlines' regional subsidiaries and 720,856 passengers in FY2025 (Wikipedia). It has no international or scheduled cargo service, and it is eligible under the literal rule even with regional service."
   },
   "KDAA": {

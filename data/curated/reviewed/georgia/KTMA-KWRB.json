@@ -123,7 +123,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Valdosta, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport with a 5,598 ft asphalt runway 04/22; runway 13/31 is closed. Wikipedia says Delta flies to Atlanta, and a 2026 aggregator shows a single Atlanta nonstop operated by a Delta partner. The operating airline is not confirmed against a live schedule."
   },
   "KWDR": {

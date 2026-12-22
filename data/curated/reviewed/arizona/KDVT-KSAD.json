@@ -98,7 +98,7 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Flagstaff",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City of Flagstaff-owned public airport with one asphalt runway, 3/21 at 8,800 by 150 ft, at 7,014 ft elevation. The article says American Eagle serves it with scheduled passenger flights. Those flights are the only evidence used, and the caveat is that the current route list was not confirmed on a live schedule."
   },
   "KGCN": {
@@ -450,7 +450,7 @@
     "terrainContext": "desert",
     "remoteness": "remote",
     "marketArea": "Page / Lake Powell",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "City of Page-owned public airport. Its longest paved runway is 15/33 at 5,950 by 150 ft asphalt, so it is medium; 07/25 is 2,201 ft. Wikipedia says Contour Airlines flies scheduled regional jets on passenger service, and OurAirports also flags airline service. A tourism and Glen Canyon town of about 7,500 gives it real demand."
   },
   "KPHX": {
@@ -491,7 +491,7 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Prescott",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Municipal airport at 5,045 ft with three asphalt runways. The longest, 3R/21L, is 7,619 by 150 ft, so it is large. Wikipedia describes scheduled United Express service to Denver and Los Angeles, with Great Lakes flying earlier. The current 2026 schedule was not confirmed on a live source."
   },
   "KSAD": {

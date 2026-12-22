@@ -18,7 +18,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Columbus, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport with a 6,997 ft asphalt runway 06/24 and a 3,997 ft runway 13/31. Delta Connection is the sole scheduled carrier, with two to three daily flights to Atlanta. The 2026 sources are mixed, and Wikipedia's airline list is undated. Fort Benning is nearby, but this field is civil and not joint-use."
   },
   "KDBN": {
@@ -251,7 +251,7 @@
     "terrainContext": "flat",
     "remoteness": "small_city",
     "marketArea": "Macon, Georgia",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Macon-Bibb County public airport with a 7,101 ft runway 05/23 (threshold displaced 600 ft) and a 5,000 ft runway 14/32. Contour Airlines flies 30-seat regional jets to Baltimore and Fort Lauderdale in 2026, per the county release. The Fort Lauderdale route is credited to Spirit in some sources, so the carrier attribution is not fully reconciled."
   },
   "KMGE": {

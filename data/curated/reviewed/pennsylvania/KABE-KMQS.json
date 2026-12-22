@@ -76,7 +76,7 @@
     "terrainContext": "mountain",
     "remoteness": "small_city",
     "marketArea": "Altoona, Pennsylvania",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport owned by Blair County Airport Authority, 14 miles south of Altoona. Runways 3/21 (5,465 ft) and 12/30 (3,668 ft) are both asphalt. Only scheduled service is Contour Airlines to Charlotte under Essential Air Service, plus seasonal Myrtle Beach. Source: Wikipedia; AirNav was unavailable (503)."
   },
   "KAVP": {
@@ -116,7 +116,7 @@
     "terrainContext": "mountain",
     "remoteness": "rural",
     "marketArea": "Bradford, Pennsylvania",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public Essential Air Service airport in Lafayette Township, 11 miles south of Bradford PA. Runways 14/32 (6,307 ft) and 5/23 (4,499 ft) are both asphalt. Southern Airways Express (Pittsburgh, Dulles) runs to Jan 31 2027, and United Express (Dulles) starts Feb 1 2027. A National Guard armory is on the field, which the article does not describe as joint-use, so isMilitary is false. Source: Wikipedia; AirNav was unavailable (503)."
   },
   "KBTP": {
@@ -196,7 +196,7 @@
     "terrainContext": "mountain",
     "remoteness": "rural",
     "marketArea": "DuBois, Pennsylvania",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public Essential Air Service airport in Washington Township, 8 miles NW of DuBois PA, run by the Clearfield-Jefferson Counties Regional Airport Authority. Runway 7/25 is 5,503 ft asphalt. Southern Airways Express (Pittsburgh, Dulles) runs to Jan 31 2027, and Contour's new Atlanta and Chicago routes begin Feb 1 2027, so only Southern operates today. Source: Wikipedia (truncated; figures from the verbatim part); AirNav was unavailable (503)."
   },
   "KDYL": {
@@ -339,7 +339,7 @@
     "terrainContext": "mixed",
     "remoteness": "small_city",
     "marketArea": "Williamsport, Pennsylvania",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "FAA NASR: public-use field with a 6,825 x 150 ft runway (09/27), a tower and ARFF index A. Southern Airways Express stopped in August 2026 and Contour announced daily Embraer 135 service to Charlotte from October 19, 2026. The launch is not confirmed by a report from after that date, so this is a judgment call."
   },
   "KJST": {

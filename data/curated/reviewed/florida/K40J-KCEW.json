@@ -56,7 +56,7 @@
     "terrainContext": "coastal",
     "remoteness": "suburban",
     "marketArea": "Naples, Florida (Collier County)",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "notes": "Public airport run by the Naples Airport Authority with a 6,600 ft asphalt runway. Wikipedia lists JSX and American Eagle passenger service as current, so it is regional. It is about 2 nmi NE of downtown Naples."
   },
   "KAVO": {

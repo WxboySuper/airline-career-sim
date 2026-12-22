@@ -164,7 +164,7 @@
     "hasCommercialService": true,
     "terrainContext": "coastal",
     "remoteness": "suburban",
-    "startingAirportEligible": true,
+    "startingAirportEligible": false,
     "airportScale": "regional",
     "airportUseType": "public",
     "runwayClass": "small",
