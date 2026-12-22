@@ -1,0 +1,19 @@
+data/curated/reviewed/alaska-4.json
+  s_481e9ce7f656cf::t_5320168ff78dc9 1-780
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6fdae76652ee89dc3a1a2c514a297d406692a228",
+  "prompts": {},
+  "sessions": {
+    "s_481e9ce7f656cf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47e4cbe5-1ebb-475f-a372-6612445ef50a",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
