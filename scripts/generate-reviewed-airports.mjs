@@ -4,6 +4,8 @@ import { readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { format, resolveConfig } from "prettier";
+
 const repositoryRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const exportPath = resolve(repositoryRoot, "data/curated/airports.us.reviewed.json");
 const rawAirportPath = resolve(repositoryRoot, "data/airports.json");
@@ -64,5 +66,9 @@ ${block("generatedReviewedRawAirports", "RawAirportEntry", rawEntries)}
 /** Final reviewed curated records, keyed by ICAO. Matches data/curated/airports.us.reviewed.json. */
 ${block("generatedReviewedCuratedAirports", "CuratedAirportExportRecord", Object.entries(exported))}`;
 
-await writeFile(outputPath, source, "utf8");
+// Format like the rest of the repository, so regenerating leaves no lint diff.
+const prettierConfig = await resolveConfig(outputPath);
+const formatted = await format(source, { ...prettierConfig, filepath: outputPath });
+
+await writeFile(outputPath, formatted, "utf8");
 console.log(`${rawEntries.length} reviewed airports -> ${outputPath}`);
