@@ -17,6 +17,7 @@ import {
   resumeSimulation,
   runOperationsCatchUp,
   updateObjectiveProgressFromDailyReport,
+  type CatchUpReport,
   type CatchUpStopReason,
   type DailyOperationsReport,
   type GameplayResult
@@ -69,6 +70,7 @@ export type LiveTickResult =
       changed: boolean;
       daysSimulated: number;
       reports: DailyOperationsReport[];
+      catchUpReport: CatchUpReport | null;
       stoppedEarly: boolean;
       stopReason: CatchUpStopReason | null;
       completedObjectiveIds: ObjectiveId[];
@@ -431,6 +433,7 @@ export function advanceOperationsTick(
         changed: false,
         daysSimulated: 0,
         reports: [],
+        catchUpReport: null,
         stoppedEarly: false,
         stopReason: null,
         completedObjectiveIds: [],
@@ -478,9 +481,12 @@ export function advanceOperationsTick(
     }
   }
 
+  const catchUpReport =
+    result.value.daysSimulated > 0
+      ? buildCatchUpReport({ saveBefore: save, result: result.value })
+      : null;
   if (result.value.stoppedEarly) {
-    const catchUpReport = buildCatchUpReport({ saveBefore: save, result: result.value });
-    if (catchUpReport.stop) {
+    if (catchUpReport?.stop) {
       if (result.value.stopReason !== "catch-up-cap-reached") {
         current = pauseSimulation(current);
       }
@@ -494,6 +500,7 @@ export function advanceOperationsTick(
     changed: current !== save,
     daysSimulated: result.value.daysSimulated,
     reports: result.value.reports,
+    catchUpReport,
     stoppedEarly: result.value.stoppedEarly,
     stopReason: result.value.stopReason,
     completedObjectiveIds: completed.completedObjectiveIds,

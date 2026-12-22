@@ -308,6 +308,11 @@ describe("pause, resume, and live operations ticks", () => {
     expect(tick.daysSimulated).toBe(1);
     expect(tick.reports).toHaveLength(1);
     expect(tick.reports[0]?.date).toBe("2026-05-04");
+    expect(tick.catchUpReport).toMatchObject({
+      daysSimulated: 1,
+      period: { startDate: "2026-05-04", endDate: "2026-05-04" },
+      stop: null
+    });
     expect(tick.changed).toBe(true);
     expect(tick.completedObjectiveIds).toEqual([OBJECTIVE_RUN]);
     expect(tick.save.simulationConfig.paused).toBe(true);
@@ -348,11 +353,23 @@ describe("pause, resume, and live operations ticks", () => {
   it("does nothing when paused or before one game day has elapsed", () => {
     const save = createSave();
     const pausedTick = advanceOperationsTick(save, "2026-05-05T08:00:00.000Z", 7);
-    expect(pausedTick).toMatchObject({ ok: true, changed: false, daysSimulated: 0, reports: [] });
+    expect(pausedTick).toMatchObject({
+      ok: true,
+      changed: false,
+      daysSimulated: 0,
+      reports: [],
+      catchUpReport: null
+    });
 
     const running = { ...save, simulationConfig: { ...save.simulationConfig, paused: false } };
     const tooSoon = advanceOperationsTick(running, "2026-05-04T08:01:00.000Z", 7);
-    expect(tooSoon).toMatchObject({ ok: true, changed: false, daysSimulated: 0, reports: [] });
+    expect(tooSoon).toMatchObject({
+      ok: true,
+      changed: false,
+      daysSimulated: 0,
+      reports: [],
+      catchUpReport: null
+    });
   });
 
   it("fails for manual paces and invalid clocks", () => {
@@ -395,6 +412,10 @@ describe("pause, resume, and live operations ticks", () => {
     if (!tick.ok) return;
     expect(tick.stoppedEarly).toBe(true);
     expect(tick.stopReason).toBe("aircraft-grounded");
+    expect(tick.catchUpReport?.stop).toMatchObject({
+      reason: "aircraft-grounded",
+      stoppedOnDate: "2026-05-04"
+    });
     expect(tick.save.simulationConfig.paused).toBe(true);
     expect(tick.messages).toEqual(
       expect.arrayContaining([expect.stringContaining("catch-up stopped")])

@@ -1,4 +1,6 @@
-import { isFeatureUnlocked } from "@airline-career-sim/game-core";
+import { useState } from "react";
+
+import { isFeatureUnlocked, type CatchUpReport } from "@airline-career-sim/game-core";
 import type { SaveGame } from "@airline-career-sim/shared";
 
 import {
@@ -187,12 +189,217 @@ export function FinancePanel({ save }: WorkspacePanelProps) {
 }
 
 /**
- * Operations reports workspace built from persisted daily reports.
+ * Formats a catch-up run's operating period for display, including runs with no closed dates.
+ *
+ * @param period - First and last operating dates of the catch-up run.
+ * @returns Readable date or date range, or an empty-period label.
+ */
+function formatCatchUpPeriod(period: CatchUpReport["period"]): string {
+  if (!period.startDate) return "No operating day simulated";
+  if (!period.endDate || period.startDate === period.endDate) {
+    return formatOperatingDate(period.startDate);
+  }
+  return `${formatOperatingDate(period.startDate)} – ${formatOperatingDate(period.endDate)}`;
+}
+
+/**
+ * Resolves a persisted aircraft ID to its registration for report condition changes.
+ *
+ * @param save - Current save supplying the aircraft records.
+ * @param aircraftId - Aircraft instance identifier referenced by a report.
+ * @returns Registration when found, otherwise the original identifier.
+ */
+function aircraftRegistration(save: SaveGame, aircraftId: string): string {
+  const aircraft = save.aircraft.find((candidate) => candidate.id === aircraftId);
+  return aircraft?.registration ?? aircraftId;
+}
+
+interface CatchUpReportEntryProps {
+  save: SaveGame;
+  report: CatchUpReport;
+}
+
+/**
+ * Displays one aggregated catch-up report: run period, flight outcomes, cash totals, aircraft
+ * wear, notable events, and the early-stop explanation when the run was cut short.
+ *
+ * @param props - Current save for aircraft labels and the catch-up report to display.
+ * @returns Catch-up report entry.
+ */
+function CatchUpReportEntry({ save, report }: CatchUpReportEntryProps) {
+  const onTimeLabel =
+    report.flights.onTimeRate === null ? "—" : formatPercent(report.flights.onTimeRate * 100);
+  return (
+    <article
+      className="report-entry"
+      aria-label={`Catch-up report ${formatCatchUpPeriod(report.period)}`}
+    >
+      <header className="report-entry__header">
+        <div>
+          <p className="eyebrow">Catch-up report</p>
+          <h3>{formatCatchUpPeriod(report.period)}</h3>
+          <p className="report-entry__id">
+            {report.daysSimulated} simulated {report.daysSimulated === 1 ? "day" : "days"}
+          </p>
+        </div>
+        <span className={`tag ${report.stop ? "tag--danger" : "tag--ok"}`}>
+          {report.stop ? "Stopped early" : "Completed"}
+        </span>
+      </header>
+
+      {report.stop ? (
+        <div className="report-stop" role="status">
+          <strong>Why catch-up stopped</strong>
+          <p>{report.stop.message}</p>
+          <p className="report-entry__created">
+            Stopped on {formatOperatingDate(report.stop.stoppedOnDate)} · reason:{" "}
+            {report.stop.reason}
+          </p>
+        </div>
+      ) : (
+        <p className="report-entry__created">
+          Catch-up completed all converted operating days without an early stop.
+        </p>
+      )}
+
+      <div className="stat-strip stat-strip--compact">
+        <div className="stat">
+          <span className="strip-label">Days simulated</span>
+          <strong>{report.daysSimulated}</strong>
+        </div>
+        <div className="stat">
+          <span className="strip-label">Flights operated</span>
+          <strong>{report.flights.operated}</strong>
+        </div>
+        <div className="stat">
+          <span className="strip-label">Revenue</span>
+          <strong className="stat--positive">{formatMoney(report.totals.revenue)}</strong>
+        </div>
+        <div className="stat">
+          <span className="strip-label">Costs</span>
+          <strong className="stat--negative">{formatMoney(report.totals.costs)}</strong>
+        </div>
+        <div className="stat">
+          <span className="strip-label">Net profit / loss</span>
+          <strong>{formatSignedMoney(report.totals.net)}</strong>
+        </div>
+        <div className="stat">
+          <span className="strip-label">On-time rate</span>
+          <strong>{onTimeLabel}</strong>
+        </div>
+      </div>
+
+      <div className="report-entry__details">
+        <div>
+          <h4>Flight outcomes</h4>
+          <ul className="plain-list">
+            <li>
+              <span>Scheduled</span>
+              <span>{report.flights.scheduled}</span>
+            </li>
+            <li>
+              <span>Operated</span>
+              <span>{report.flights.operated}</span>
+            </li>
+            <li>
+              <span>Delayed</span>
+              <span>{report.flights.delayed}</span>
+            </li>
+            <li>
+              <span>Cancelled</span>
+              <span>{report.flights.cancelled}</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cost breakdown</h4>
+          <ul className="plain-list">
+            <li>
+              <span>Operating costs</span>
+              <span>{formatMoney(report.totals.operatingCost)}</span>
+            </li>
+            <li>
+              <span>Maintenance costs</span>
+              <span>{formatMoney(report.totals.maintenanceCost)}</span>
+            </li>
+            <li>
+              <span>Total costs</span>
+              <span>{formatMoney(report.totals.costs)}</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4>Aircraft condition changes</h4>
+          {report.aircraftConditionChanges.length === 0 ? (
+            <p className="empty-copy">No condition changes recorded.</p>
+          ) : (
+            <ul className="plain-list">
+              {report.aircraftConditionChanges.map((change) => (
+                <li key={change.aircraftInstanceId}>
+                  <span>{aircraftRegistration(save, change.aircraftInstanceId)}</span>
+                  <span>
+                    {change.conditionBefore} → {change.conditionAfter}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+        <div>
+          <h4>Notable events</h4>
+          {report.notableEvents.length === 0 ? (
+            <p className="empty-copy">No notable events recorded.</p>
+          ) : (
+            <ul className="plain-list">
+              {report.notableEvents.map((event, index) => (
+                <li key={`catch-up-event-${index}`}>{event}</li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}
+
+/**
+ * Operations reports workspace built from persisted daily reports and the latest session
+ * catch-up report summaries, with explicit locked, empty, pending, and error states.
  *
  * @param props - Current save and store API.
  * @returns Reports panel.
  */
 export function ReportsPanel({ save, store }: WorkspacePanelProps) {
+  const [reviewError, setReviewError] = useState<string | null>(null);
+  const [reviewingReportId, setReviewingReportId] = useState<string | null>(null);
+
+  const handleReviewReport = async (reportId: string): Promise<void> => {
+    setReviewError(null);
+    setReviewingReportId(reportId);
+    try {
+      const reviewed = await store.reviewReport(reportId);
+      if (!reviewed) {
+        setReviewError(
+          store.getState().error ??
+            "The operations report could not be marked reviewed. Check the save status and try again."
+        );
+      }
+    } catch (error) {
+      setReviewError(
+        error instanceof Error
+          ? `The operations report could not be marked reviewed: ${error.message}`
+          : "The operations report could not be marked reviewed. Try again."
+      );
+    } finally {
+      setReviewingReportId((current) => (current === reportId ? null : current));
+    }
+  };
+
+  const dismissReviewError = (): void => {
+    setReviewError(null);
+    store.clearError();
+  };
+
   if (!isFeatureUnlocked(save, FEATURE_UNLOCK_IDS.reports)) {
     return (
       <section className="workspace-panel" aria-label="Operations reports locked">
@@ -207,111 +414,150 @@ export function ReportsPanel({ save, store }: WorkspacePanelProps) {
     );
   }
   const reports = getReportsNewestFirst(save);
-  const aircraftRegistration = (aircraftId: string): string => {
-    const aircraft = save.aircraft.find((candidate) => candidate.id === aircraftId);
-    return aircraft?.registration ?? aircraftId;
-  };
+  const catchUpReports = store.getState().catchUpReports;
 
   return (
     <section className="workspace-panel" aria-label="Operations reports">
       <div className="workspace-panel__header">
         <div>
           <p className="eyebrow">Operations workspace</p>
-          <h2>Daily Operations Reports</h2>
+          <h2>Operations Reports</h2>
         </div>
         <span className="status-label">{reports.length} stored</span>
       </div>
 
-      {reports.length === 0 ? (
-        <p className="empty-copy">
-          No operations reports stored yet. Resume the clock with an active schedule; each completed
-          operating day writes a report from real transactions and aircraft wear.
-        </p>
-      ) : (
-        <div className="report-list">
-          {reports.map((report) => (
-            <article key={report.id} className="report-entry" aria-label={`Report ${report.id}`}>
-              <header className="report-entry__header">
-                <div>
-                  <p className="eyebrow">{report.reportType}</p>
-                  <h3>{formatOperatingDate(report.simulatedTimeRange.startsAt.slice(0, 10))}</h3>
-                  <p className="report-entry__id">{report.id}</p>
-                </div>
-                <button
-                  className="secondary-button"
-                  type="button"
-                  onClick={() => void store.reviewReport(report.id)}
-                >
-                  Mark report reviewed
-                </button>
-              </header>
-
-              <div className="stat-strip stat-strip--compact">
-                <div className="stat">
-                  <span className="strip-label">Flights operated</span>
-                  <strong>{report.flightsOperated}</strong>
-                </div>
-                <div className="stat">
-                  <span className="strip-label">Passengers</span>
-                  <strong>{report.passengersCarried}</strong>
-                </div>
-                <div className="stat">
-                  <span className="strip-label">Revenue</span>
-                  <strong className="stat--positive">{formatMoney(report.revenue)}</strong>
-                </div>
-                <div className="stat">
-                  <span className="strip-label">Costs</span>
-                  <strong className="stat--negative">{formatMoney(report.costs)}</strong>
-                </div>
-                <div className="stat">
-                  <span className="strip-label">Profit / loss</span>
-                  <strong>{formatSignedMoney(report.profitLoss)}</strong>
-                </div>
-                <div className="stat">
-                  <span className="strip-label">Reliability</span>
-                  <strong>{formatPercent(report.reliability)}</strong>
-                </div>
-              </div>
-
-              <div className="report-entry__details">
-                <div>
-                  <h4>Aircraft condition changes</h4>
-                  {report.aircraftConditionChanges.length === 0 ? (
-                    <p className="empty-copy">No condition changes recorded.</p>
-                  ) : (
-                    <ul className="plain-list">
-                      {report.aircraftConditionChanges.map((change) => (
-                        <li key={change.aircraftId}>
-                          <span>{aircraftRegistration(change.aircraftId)}</span>
-                          <span>
-                            {change.conditionBefore} → {change.conditionAfter}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-                <div>
-                  <h4>Notable events</h4>
-                  {report.warnings.length === 0 ? (
-                    <p className="empty-copy">No warnings recorded.</p>
-                  ) : (
-                    <ul className="plain-list">
-                      {report.warnings.map((warning, index) => (
-                        <li key={`${report.id}-warning-${index}`}>{warning}</li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-              </div>
-              <p className="report-entry__created">
-                Generated {formatDate(report.createdAt)} ·{" "}
-                {formatDate(report.simulatedTimeRange.startsAt)}
-              </p>
-            </article>
-          ))}
+      {reviewError ? (
+        <div className="report-error" role="alert">
+          <div>
+            <strong>Report review failed</strong>
+            <p>{reviewError}</p>
+          </div>
+          <button className="ghost-button" type="button" onClick={dismissReviewError}>
+            Dismiss
+          </button>
         </div>
-      )}
+      ) : null}
+
+      <section className="report-section" aria-label="Catch-up reports">
+        <div className="report-section__header">
+          <h3>Catch-up reports</h3>
+          <span className="status-label">{catchUpReports.length} recorded</span>
+        </div>
+        {catchUpReports.length === 0 ? (
+          <p className="empty-copy">
+            No catch-up reports yet. When catch-up runs operations while the clock advances, a
+            summary of the run appears here.
+          </p>
+        ) : (
+          <div className="report-list">
+            {catchUpReports.map((report, index) => (
+              <CatchUpReportEntry
+                key={`catch-up-${index}-${report.period.startDate ?? "none"}-${report.period.endDate ?? "none"}`}
+                save={save}
+                report={report}
+              />
+            ))}
+          </div>
+        )}
+      </section>
+
+      <section className="report-section" aria-label="Daily operations reports">
+        <div className="report-section__header">
+          <h3>Daily Operations Reports</h3>
+          <span className="status-label">{reports.length} stored</span>
+        </div>
+        {reports.length === 0 ? (
+          <p className="empty-copy">
+            No operations reports stored yet. Resume the clock with an active schedule; each
+            completed operating day writes a report from real transactions and aircraft wear.
+          </p>
+        ) : (
+          <div className="report-list">
+            {reports.map((report) => (
+              <article key={report.id} className="report-entry" aria-label={`Report ${report.id}`}>
+                <header className="report-entry__header">
+                  <div>
+                    <p className="eyebrow">{report.reportType}</p>
+                    <h3>{formatOperatingDate(report.simulatedTimeRange.startsAt.slice(0, 10))}</h3>
+                    <p className="report-entry__id">{report.id}</p>
+                  </div>
+                  <button
+                    className="secondary-button"
+                    type="button"
+                    disabled={reviewingReportId === report.id}
+                    onClick={() => void handleReviewReport(report.id)}
+                  >
+                    {reviewingReportId === report.id ? "Saving review…" : "Mark report reviewed"}
+                  </button>
+                </header>
+
+                <div className="stat-strip stat-strip--compact">
+                  <div className="stat">
+                    <span className="strip-label">Flights operated</span>
+                    <strong>{report.flightsOperated}</strong>
+                  </div>
+                  <div className="stat">
+                    <span className="strip-label">Passengers</span>
+                    <strong>{report.passengersCarried}</strong>
+                  </div>
+                  <div className="stat">
+                    <span className="strip-label">Revenue</span>
+                    <strong className="stat--positive">{formatMoney(report.revenue)}</strong>
+                  </div>
+                  <div className="stat">
+                    <span className="strip-label">Costs</span>
+                    <strong className="stat--negative">{formatMoney(report.costs)}</strong>
+                  </div>
+                  <div className="stat">
+                    <span className="strip-label">Profit / loss</span>
+                    <strong>{formatSignedMoney(report.profitLoss)}</strong>
+                  </div>
+                  <div className="stat">
+                    <span className="strip-label">Reliability</span>
+                    <strong>{formatPercent(report.reliability)}</strong>
+                  </div>
+                </div>
+
+                <div className="report-entry__details">
+                  <div>
+                    <h4>Aircraft condition changes</h4>
+                    {report.aircraftConditionChanges.length === 0 ? (
+                      <p className="empty-copy">No condition changes recorded.</p>
+                    ) : (
+                      <ul className="plain-list">
+                        {report.aircraftConditionChanges.map((change) => (
+                          <li key={change.aircraftId}>
+                            <span>{aircraftRegistration(save, change.aircraftId)}</span>
+                            <span>
+                              {change.conditionBefore} → {change.conditionAfter}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                  <div>
+                    <h4>Notable events</h4>
+                    {report.warnings.length === 0 ? (
+                      <p className="empty-copy">No warnings recorded.</p>
+                    ) : (
+                      <ul className="plain-list">
+                        {report.warnings.map((warning, index) => (
+                          <li key={`${report.id}-warning-${index}`}>{warning}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                </div>
+                <p className="report-entry__created">
+                  Generated {formatDate(report.createdAt)} ·{" "}
+                  {formatDate(report.simulatedTimeRange.startsAt)}
+                </p>
+              </article>
+            ))}
+          </div>
+        )}
+      </section>
     </section>
   );
 }

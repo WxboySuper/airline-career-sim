@@ -802,6 +802,8 @@ Reports should summarize:
 
 Reports should be readable and actionable.
 
+The Reports workspace shows persisted daily operations reports together with catch-up summaries from the current session. A catch-up report presents the run's operating period, simulated days, flight outcomes, revenue and cost totals, net profit or loss, aircraft condition changes, notable events, and an explicit explanation when catch-up stopped early. Empty catch-up and daily report states explain how reports are produced, and a failed report review stays visible in the workspace with a dismiss action instead of only failing in the background. Catch-up summaries are kept for the current session and clear when returning to the title screen.
+
 ## Alerts and Notifications
 
 Alerts should be separate from story messages.
