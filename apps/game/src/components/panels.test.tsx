@@ -114,6 +114,10 @@ describe("contextual drawer and workspace rendering", () => {
     expect(locked).toContain("Aircraft Condition and Maintenance View");
     expect(locked).toContain("Watch the Numbers");
     expect(locked).not.toContain("Airframe condition");
+    expect(locked).not.toContain("Cabin condition");
+    expect(locked).toContain("Range");
+    expect(locked).toContain("Capacity");
+    expect(locked).toContain("Monthly payment");
 
     const maintenanceSave = unlockFeature(save, "objective:watch-the-numbers" as ObjectiveId);
     const markup = renderToStaticMarkup(

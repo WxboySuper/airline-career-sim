@@ -456,67 +456,54 @@ function AircraftDetails({ save, aircraftId }: AircraftDetailsProps) {
               Aircraft type record is missing; readiness cannot be evaluated.
             </p>
           )}
-
-          <DataGrid
-            rows={[
-              { label: "Registration", value: aircraft.registration },
-              { label: "Aircraft type", value: aircraftType?.name ?? aircraft.aircraftTypeId },
-              { label: "Manufacturer", value: manufacturer?.name ?? "—" },
-              { label: "Category", value: aircraftType?.category ?? "—" },
-              { label: "Capacity", value: aircraftType ? `${aircraftType.capacity} seats` : "—" },
-              { label: "Range", value: aircraftType ? `${aircraftType.rangeNm} nm` : "—" },
-              {
-                label: "Cruise speed",
-                value: aircraftType ? `${aircraftType.cruiseSpeedKtas} ktas` : "—"
-              },
-              { label: "Condition", value: `${aircraft.condition} / 100` },
-              { label: "Cabin condition", value: `${aircraft.cabinCondition} / 100` },
-              { label: "Age", value: `${aircraft.ageYears} years` },
-              { label: "Flight hours", value: aircraft.flightHours.toFixed(1) },
-              { label: "Cycles", value: String(aircraft.cycles) },
-              { label: "Monthly payment", value: formatMoney(aircraft.monthlyPayment) },
-              { label: "Residual value", value: formatMoney(aircraft.residualValue) },
-              {
-                label: "Ownership",
-                value: `${aircraft.ownership.acquisitionType} · ${aircraft.ownership.legalOwner}`
-              },
-              {
-                label: "Assigned base",
-                value: base ? `${base.iata || base.icao} · ${base.name}` : aircraft.assignedBase
-              },
-              {
-                label: "Assigned schedule",
-                value: schedule
-                  ? `${schedule.id} · ${schedule.status} · ${schedule.flights.length} flights`
-                  : "Unassigned"
-              }
-            ]}
-          />
-          <p className="drawer-note">
-            Maintenance actions and fleet market trading are not available in this shell. Opening
-            this drawer records aircraft condition review against active objectives.
-          </p>
         </>
       ) : (
-        <>
-          <DataGrid
-            rows={[
-              { label: "Registration", value: aircraft.registration },
-              { label: "Aircraft type", value: aircraftType?.name ?? aircraft.aircraftTypeId },
-              { label: "Manufacturer", value: manufacturer?.name ?? "—" },
-              {
-                label: "Ownership",
-                value: `${aircraft.ownership.acquisitionType} · ${aircraft.ownership.legalOwner}`
-              },
-              {
-                label: "Assigned base",
-                value: base ? `${base.iata || base.icao} · ${base.name}` : aircraft.assignedBase
-              }
-            ]}
-          />
-          <LockedFeatureNotice save={save} unlockId={FEATURE_UNLOCK_IDS.maintenance} />
-        </>
+        <LockedFeatureNotice save={save} unlockId={FEATURE_UNLOCK_IDS.maintenance} />
       )}
+
+      <DataGrid
+        rows={[
+          { label: "Registration", value: aircraft.registration },
+          { label: "Aircraft type", value: aircraftType?.name ?? aircraft.aircraftTypeId },
+          { label: "Manufacturer", value: manufacturer?.name ?? "—" },
+          { label: "Category", value: aircraftType?.category ?? "—" },
+          { label: "Capacity", value: aircraftType ? `${aircraftType.capacity} seats` : "—" },
+          { label: "Range", value: aircraftType ? `${aircraftType.rangeNm} nm` : "—" },
+          {
+            label: "Cruise speed",
+            value: aircraftType ? `${aircraftType.cruiseSpeedKtas} ktas` : "—"
+          },
+          ...(maintenanceUnlocked
+            ? [
+                { label: "Condition", value: `${aircraft.condition} / 100` },
+                { label: "Cabin condition", value: `${aircraft.cabinCondition} / 100` }
+              ]
+            : []),
+          { label: "Age", value: `${aircraft.ageYears} years` },
+          { label: "Flight hours", value: aircraft.flightHours.toFixed(1) },
+          { label: "Cycles", value: String(aircraft.cycles) },
+          { label: "Monthly payment", value: formatMoney(aircraft.monthlyPayment) },
+          { label: "Residual value", value: formatMoney(aircraft.residualValue) },
+          {
+            label: "Ownership",
+            value: `${aircraft.ownership.acquisitionType} · ${aircraft.ownership.legalOwner}`
+          },
+          {
+            label: "Assigned base",
+            value: base ? `${base.iata || base.icao} · ${base.name}` : aircraft.assignedBase
+          },
+          {
+            label: "Assigned schedule",
+            value: schedule
+              ? `${schedule.id} · ${schedule.status} · ${schedule.flights.length} flights`
+              : "Unassigned"
+          }
+        ]}
+      />
+      <p className="drawer-note">
+        Maintenance actions and fleet market trading are not available in this shell. Opening this
+        drawer records aircraft condition review against active objectives.
+      </p>
     </div>
   );
 }
