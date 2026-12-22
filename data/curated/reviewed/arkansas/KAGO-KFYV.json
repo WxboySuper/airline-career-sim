@@ -1,0 +1,322 @@
+{
+  "KAGO": {
+    "icao": "KAGO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KAGO"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Magnolia, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records name it Ralph C Weiser Field, not Magnolia Municipal, and show a city-owned public-use field with one 5,007 ft asphalt runway and no tower. AirNav lists 100LL and Jet-A fuel and no airline service."
+  },
+  "KARG": {
+    "icao": "KARG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KARG",
+      "https://en.wikipedia.org/wiki/Walnut_Ridge_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Walnut Ridge, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a 6,001 ft asphalt runway and two concrete runways, no tower and fuel on site. No airline service is listed, and the town is small, so demand is thin."
+  },
+  "KASG": {
+    "icao": "KASG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KASG"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "suburban",
+    "marketArea": "Springdale, Arkansas (Northwest Arkansas)",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a control tower, a 5,302 ft asphalt runway and self-serve fuel. No airline service is listed, and XNA serves the same metro market nearby."
+  },
+  "KAWM": {
+    "icao": "KAWM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KAWM"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "West Memphis, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a 6,003 ft concrete runway, no tower and self-serve 100LL. No airline service is listed."
+  },
+  "KBPK": {
+    "icao": "KBPK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KBPK"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "small_city",
+    "marketArea": "Mountain Home, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records name it Baxter County Airport, not Ozark Regional, and show a county-owned public-use field with a 5,000 ft asphalt runway. AirNav states its airline service as 'NO SERVICE AVBL UFN'."
+  },
+  "KBVX": {
+    "icao": "KBVX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KBVX"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Batesville, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a 6,002 ft asphalt runway, a 2,804 ft secondary runway, no tower and fuel on site. No airline service is listed, and the field sits on the Ozark foothill edge."
+  },
+  "KBYH": {
+    "icao": "KBYH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KBYH",
+      "https://en.wikipedia.org/wiki/Arkansas_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Blytheville, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records show a public-use field run by the Gosnell Regional Airport Authority with an 11,602 ft concrete runway, the longest civil runway in this batch. No airline service is listed, and Wikipedia's history of the field mentions only past service."
+  },
+  "KCDH": {
+    "icao": "KCDH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KCDH"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Camden, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a 6,502 ft asphalt runway, self-serve 100LL and Jet-A, and no tower. No airline service is listed."
+  },
+  "KCRT": {
+    "icao": "KCRT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KCRT"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Crossett, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a 5,010 ft asphalt runway, self-serve fuel and no tower. No airline service is listed."
+  },
+  "KCVK": {
+    "icao": "KCVK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KCVK"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Ash Flat, Arkansas (Sharp County)",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a public-use field run by the Sharp County Regional Airport Authority with a 5,158 ft asphalt runway and self-serve fuel. No airline service is listed, and the county is small and in the Ozarks."
+  },
+  "KELD": {
+    "icao": "KELD",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KELD",
+      "https://en.wikipedia.org/wiki/South_Arkansas_Regional_Airport_at_Goodwin_Field"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "El Dorado, Arkansas",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a 6,601 ft asphalt runway and a 5,100 ft secondary runway. Wikipedia says Contour Airlines began its first scheduled flight there on March 16-17, 2026, under Essential Air Service, as the first scheduled jet service, so it is a regional field."
+  },
+  "KFCY": {
+    "icao": "KFCY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KFCY"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Forrest City, Arkansas",
+    "startingAirportEligible": false,
+    "notes": "FAA records name it Hutfly, not Forrest City Municipal, and list it as privately owned by Hutfly, LLC with public use. It has a 3,014 ft asphalt runway in fair condition and 100LL fuel only, so it is a private-style airstrip with no airline service."
+  },
+  "KFLP": {
+    "icao": "KFLP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KFLP"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Flippin, Arkansas (Marion County)",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a county-owned public-use field with a 5,001 ft asphalt runway and 24-hour self-serve fuel. No airline service is listed, and the town is small, so the market leans on the county."
+  },
+  "KFSM": {
+    "icao": "KFSM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KFSM",
+      "https://en.wikipedia.org/wiki/Fort_Smith_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Fort Smith, Arkansas",
+    "startingAirportEligible": false,
+    "notes": "FAA records show a public-use field, owned by the Fort Smith Airport Commission, with a 9,318 ft asphalt runway, a control tower and a Part 139 scheduled-service certificate. Wikipedia says American Eagle serves Dallas/Fort Worth and that the Arkansas Air National Guard 188th Wing is based there, so it is a joint civil-military field and cannot be a starting airport."
+  },
+  "KFYV": {
+    "icao": "KFYV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip",
+      "https://www.airnav.com/airport/KFYV",
+      "https://en.wikipedia.org/wiki/Drake_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "suburban",
+    "marketArea": "Fayetteville, Arkansas (Northwest Arkansas)",
+    "startingAirportEligible": true,
+    "notes": "FAA records and AirNav show a city-owned public-use field with a control tower and a 6,005 ft asphalt runway. Airline operations need 24-hour prior permission, and FAA Part 139 lists only unscheduled service, so scheduled airline service ended when XNA opened (Wikipedia)."
+  }
+}
