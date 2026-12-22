@@ -1,0 +1,19 @@
+data/curated/reviewed/new-hampshire.json
+  s_d97867797b2c9f::t_50b189dbacea00 1-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f5beaa3755f45e67024d6b2f16a5b075ffd4cb06",
+  "prompts": {},
+  "sessions": {
+    "s_d97867797b2c9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "306d1afe-13c0-4417-a9da-2c102b65d6dc",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
