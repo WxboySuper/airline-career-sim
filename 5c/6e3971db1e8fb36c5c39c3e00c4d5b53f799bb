@@ -1,0 +1,19 @@
+data/curated/reviewed/nevada.json
+  s_d97867797b2c9f::t_46868533a9ea6f 1-532
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5c6e3971db1e8fb36c5c39c3e00c4d5b53f799bb",
+  "prompts": {},
+  "sessions": {
+    "s_d97867797b2c9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "306d1afe-13c0-4417-a9da-2c102b65d6dc",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
