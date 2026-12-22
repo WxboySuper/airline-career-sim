@@ -1,0 +1,191 @@
+{
+  "KABI": {
+    "icao": "KABI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Abilene_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Abilene, Texas",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR lists a public field with 7,208 ft and 7,198 ft asphalt runways and military landing rights only (not joint use). Wikipedia says American Eagle serves DFW and PHX; its text says United Express ended in Oct 2021 but its carrier table still lists Denver and Houston, so the United entries are treated as stale."
+  },
+  "KACT": {
+    "icao": "KACT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Waco_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Waco, Texas",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR: public, 7,107 ft asphalt longest runway, military landing rights only. Wikipedia: Envoy Air (American Eagle) and SkyWest run scheduled service to DFW."
+  },
+  "KADS": {
+    "icao": "KADS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Addison_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Dallas (Addison), Texas",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public, one 7,203 ft runway (listed asphalt; Wikipedia says concrete, FAA taken as the authority). No passenger airline; Wikipedia lists scheduled freight flights from AirNet Express, Flight Express and Flight Development."
+  },
+  "KAFW": {
+    "icao": "KAFW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Fort_Worth_Alliance_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "cargo",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Fort Worth, Texas",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR: public, 11,000 ft-plus concrete runways. Wikipedia: southern regional hub for FedEx Express and focus city for Amazon Air, with no passenger airline. Scale is set to metro for cargo volume, not passengers."
+  },
+  "KALI": {
+    "icao": "KALI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Alice_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Alice, Texas",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use, city-operated field with a 5,997 x 100 ft asphalt runway (13/31), no tower and no ARFF. Wikipedia reports 75% military operations, but no unit or joint-use agreement is confirmed (NASR E115 is N), so isMilitary is false. No scheduled airline was found."
+  },
+  "KAMA": {
+    "icao": "KAMA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Rick_Husband_Amarillo_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Amarillo, Texas",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR: public, 13,502 ft concrete runway, military landing rights only. Wikipedia: American (seasonal DFW), American Eagle (DFW), Southwest (Austin, Dallas Love, Las Vegas; seasonal Houston Hobby) and United Express (Denver, Houston IAH). No scheduled cargo carrier was read."
+  },
+  "KARM": {
+    "icao": "KARM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Wharton_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Wharton, Texas",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public-use, city-owned field with a 5,004 x 75 ft asphalt runway (14/32), no tower and no ARFF. It has a military landing-rights agreement but no joint use, so isMilitary is false. No scheduled service is listed."
+  },
+  "KASL": {
+    "icao": "KASL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Harrison_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Marshall, Texas",
+    "startingAirportEligible": true,
+    "notes": "FAA NASR: public, 5,002 ft asphalt longest runway (15/33), military landing rights only. Wikipedia article is short and names no airline service."
+  },
+  "KAUS": {
+    "icao": "KAUS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://en.wikipedia.org/wiki/Austin�Bergstrom_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Austin, Texas",
+    "startingAirportEligible": false,
+    "notes": "FAA NASR: public, 12,250 ft concrete longest runway. Wikipedia: Southwest operating base, Delta focus city, Aerom�xico and Air Canada international flights. Wikipedia reports 276M lb of cargo; carrier detail not read, so the cargo flag rests on that volume."
+  }
+}
