@@ -1,0 +1,28 @@
+data/curated/reviewed/arkansas.json
+  s_01684458627230::t_2712a8d15b1a80 252
+  s_01684458627230::t_82178f573cacda 505
+  s_01684458627230::t_f92e3d69bdea26 577
+  s_01684458627230::t_43d891a0da25b7 415
+  s_01684458627230::t_7aff44113c4732 469
+  s_01684458627230::t_95a3d2bbf67a9e 1-53,55-251,253-323,325-359,361-414,416-432,434-468,470-504,506-576,578-579
+  s_01684458627230::t_c16e2ccc68ef58 433
+  s_01684458627230::t_5d3605f1cb50a8 324
+  s_01684458627230::t_37d440d7697c37 360
+  s_01684458627230::t_cfabc66a9e5fa8 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e6f7b7fb48fcbb828c68bd1ddd4411d83b62f817",
+  "prompts": {},
+  "sessions": {
+    "s_01684458627230": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "33fd41df-6b3a-4bc8-b298-8afbfa0d76d1",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
