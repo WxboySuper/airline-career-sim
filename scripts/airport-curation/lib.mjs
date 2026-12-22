@@ -168,31 +168,28 @@ export const DIVISIONS = {
   Alaska: ["Alaska"]
 };
 
+const STATE_ORDER = Object.values(DIVISIONS).flat();
+
 /**
- * Plans pull requests of at most `max` airports each, in region and state order.
- * Each region is cut into even chunks, so no pull request is left tiny.
+ * Cuts finished airports into pull requests of 15 to 25 airports, in division and state order.
+ * Fewer than `min` airports wait for more, unless `flush` is set.
  *
- * @param airports - Researched airports as `{ icao, state }`.
- * @param max - Largest pull request allowed.
+ * @param airports - Finished airports as `{ icao, state }`.
+ * @param options - `min` and `max` pull request size, and `flush` to emit a smaller last one.
  * @returns Pull requests as lists of airports, each with the states it covers.
  */
-export function planPullRequests(airports, max = 25) {
-  const plans = [];
-  for (const states of Object.values(DIVISIONS)) {
-    const inRegion = airports
-      .filter((airport) => states.includes(airport.state))
-      .sort(
-        (a, b) => states.indexOf(a.state) - states.indexOf(b.state) || a.icao.localeCompare(b.icao)
-      );
-    if (inRegion.length === 0) continue;
-    const parts = Math.ceil(inRegion.length / max);
-    const size = Math.ceil(inRegion.length / parts);
-    for (let part = 0; part < parts; part += 1) {
-      const list = inRegion.slice(part * size, (part + 1) * size);
-      plans.push({ airports: list, states: [...new Set(list.map((a) => a.state))] });
-    }
-  }
-  return plans;
+export function planPullRequests(airports, { min = 15, max = 25, flush = false } = {}) {
+  const sorted = [...airports].sort(
+    (a, b) =>
+      STATE_ORDER.indexOf(a.state) - STATE_ORDER.indexOf(b.state) || a.icao.localeCompare(b.icao)
+  );
+  if (sorted.length === 0 || (sorted.length < min && !flush)) return [];
+  const parts = Math.ceil(sorted.length / max);
+  const size = Math.ceil(sorted.length / parts);
+  return Array.from({ length: parts }, (_, part) => {
+    const list = sorted.slice(part * size, (part + 1) * size);
+    return { airports: list, states: [...new Set(list.map((airport) => airport.state))] };
+  });
 }
 
 /** Checks finished records without needing the batch they came from. */
