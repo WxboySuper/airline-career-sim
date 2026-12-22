@@ -1,0 +1,505 @@
+{
+  "KCLW": {
+    "icao": "KCLW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Clearwater_Executive_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "urban",
+    "marketArea": "Clearwater, Florida (Tampa Bay)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the City of Clearwater with a 4,108 ft asphalt runway (16/34), about 50,590 operations and general aviation only. The batch name 'Clearwater Air Park' is the older name; Wikipedia uses Clearwater Executive. The airport has been run by FlyUSA since March 2023."
+  },
+  "KCOF": {
+    "icao": "KCOF",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Patrick_Space_Force_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Cocoa Beach, Florida (Space Coast)",
+    "startingAirportEligible": false,
+    "notes": "US Space Force base hosting Space Launch Delta 45, with a 9,003 ft runway (03/21) per the Wikipedia infobox. Wikipedia lists the base as a military installation with no scheduled airline service, so it is excluded.",
+    "excludedReason": "US Space Force base: Civilian use only by prior permission. AirNav's 'public use' label does not override this."
+  },
+  "KCOI": {
+    "icao": "KCOI",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Merritt_Island_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Merritt Island, Florida (Brevard County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Titusville-Cocoa Airport Authority with an asphalt runway of 3,601 ft (11/29). It is general aviation only with no scheduled service, and it sits northwest of Patrick Space Force Base."
+  },
+  "KCRG": {
+    "icao": "KCRG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Jacksonville_Executive_at_Craig_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Jacksonville, Florida",
+    "startingAirportEligible": true,
+    "notes": "Public airport run by the Jacksonville Aviation Authority with 4,004 and 4,008 ft asphalt runways and about 158,769 operations. It is a general aviation reliever with no scheduled airline service, so it is community scale."
+  },
+  "KCTY": {
+    "icao": "KCTY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Cross_City_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Cross City, Florida (Dixie County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by Dixie County with 5,005 and 5,001 ft asphalt runways. Cross City is the county seat, which gives it some demand. no scheduled airline service is listed in Wikipedia, and its military history is WWII Army use plus a 1950s Air Force radar site."
+  },
+  "KDAB": {
+    "icao": "KDAB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Daytona_Beach_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "suburban",
+    "marketArea": "Daytona Beach, Florida (Volusia County)",
+    "startingAirportEligible": true,
+    "notes": "County-owned airport with a 10,500 ft runway and about 332,000 operations. Wikipedia lists Avelo (seasonal), Breeze and American Eagle as scheduled passenger carriers. It has no scheduled international service listed, despite an international terminal."
+  },
+  "KDTS": {
+    "icao": "KDTS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Destin_Executive_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Destin, Florida (Okaloosa County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by Okaloosa County with a 5,001 ft asphalt runway (14/32). Wikipedia lists JSX as seasonal scheduled service from Dallas Love Field, which makes it thin commuter service. The batch name 'Destin Fort Walton Beach' is wrong: that is VPS on Eglin, a different airport. KDTS is Destin Executive (DSI)."
+  },
+  "KECP": {
+    "icao": "KECP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Northwest_Florida_Beaches_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Panama City Beach, Florida (Bay County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Panama City-Bay County Airport and Industrial District with a 10,000 ft concrete runway (16/34) and about 98,556 operations. Wikipedia lists scheduled passenger service and says there are currently no scheduled international flights."
+  },
+  "KEGI": {
+    "icao": "KEGI",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Duke_Field"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Crestview, Florida (Eglin AFB)",
+    "startingAirportEligible": false,
+    "notes": "Air Force auxiliary field of Eglin AFB (Eglin Auxiliary Field 3) with an 8,025 ft asphalt runway (18/36) per the Wikipedia infobox and a 3,500 ft assault strip. It has no civil airline service, so it is excluded.",
+    "excludedReason": "US Air Force base: Civilian use only by prior permission. AirNav's 'public use' label does not override this."
+  },
+  "KEYW": {
+    "icao": "KEYW",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Key_West_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "island",
+    "remoteness": "small_city",
+    "marketArea": "Key West, Florida (Monroe County)",
+    "startingAirportEligible": true,
+    "notes": "Municipal airport with a 5,076 ft asphalt runway (09/27) that limits aircraft size. Wikipedia lists scheduled passenger service from Allegiant and Breeze. No scheduled international service appears in the sources read."
+  },
+  "KFHB": {
+    "icao": "KFHB",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Fernandina_Beach_Municipal_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Fernandina Beach, Florida (Nassau County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport with a 5,301 ft asphalt runway (4/22). It is a general aviation reliever for Jacksonville International, with no scheduled airline service listed in the source read; its Navy history is WWII-era."
+  },
+  "KFLL": {
+    "icao": "KFLL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Fort_Lauderdale-Hollywood_International_Airport"
+    ],
+    "airportScale": "major",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "marketArea": "Fort Lauderdale, Florida (Broward County)",
+    "startingAirportEligible": false,
+    "notes": "Large public airport with 9,000 and 8,000 ft runways and 32.2 million passengers. Wikipedia lists about 135 domestic and international destinations and a JetBlue focus city, with Allegiant as a base. Its 105,064 tons of freight and mail make cargo relevant. It is a large hub, so not a starter."
+  },
+  "KFMY": {
+    "icao": "KFMY",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Page_Field"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Fort Myers, Florida (Lee County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Lee County Port Authority with 6,406 and 4,910 ft asphalt runways and about 114,863 operations. Commercial traffic moved to Southwest Florida International in 1983, so it has no scheduled service now."
+  },
+  "KFPR": {
+    "icao": "KFPR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Treasure_Coast_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Fort Pierce, Florida (St. Lucie County)",
+    "startingAirportEligible": true,
+    "notes": "County-owned public airport with a 6,492 ft asphalt runway (10R/28L). It has a federal inspection station for arrivals from the Bahamas but no scheduled international or airline service listed, so international service is false."
+  },
+  "KFXE": {
+    "icao": "KFXE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Fort_Lauderdale_Executive_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "urban",
+    "remoteness": "urban",
+    "marketArea": "Fort Lauderdale, Florida (Broward County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned general aviation airport with a 6,002 ft asphalt runway (9/27) and over 150,000 operations a year. It is a reliever for Fort Lauderdale-Hollywood International with no scheduled airline service."
+  },
+  "KGIF": {
+    "icao": "KGIF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Winter_Haven's_Gilbert_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Winter Haven, Florida (Polk County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport with a 5,005 ft asphalt runway (5/23) and about 78,000 operations. Wikipedia says no major airlines fly here, and the closest major airport is Orlando International."
+  },
+  "KGNV": {
+    "icao": "KGNV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Gainesville_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Gainesville, Florida (Alachua County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned airport with a 7,504 ft asphalt runway (11/29) and a 4,158 ft crosswind runway. Wikipedia lists American Eagle and Delta passenger service, and Silver Airways stopped in 2024. Wikipedia reports about 558,000 passengers in 2019."
+  },
+  "KHST": {
+    "icao": "KHST",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Homestead_Air_Reserve_Base"
+    ],
+    "airportScale": "airstrip",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Homestead, Florida (Miami-Dade County)",
+    "startingAirportEligible": false,
+    "notes": "Air Force Reserve base hosting the 482nd Fighter Wing, with an 11,201 ft concrete runway (06/24) per the Wikipedia infobox. It has no civil airline service, so it is excluded.",
+    "excludedReason": "US Air Force Reserve base: Civilian use only by prior permission. AirNav's 'public use' label does not override this."
+  },
+  "KHWO": {
+    "icao": "KHWO",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/North_Perry_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "small",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Hollywood, Florida (Broward County)",
+    "startingAirportEligible": false,
+    "notes": "Broward County airport with 3,241 and 3,255 ft asphalt runways. Wikipedia describes it as a joint civil-military airport with a US Army Reserve Aviation Support Facility, so it is military and not a starter. It has no scheduled airline service."
+  },
+  "KIMM": {
+    "icao": "KIMM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Immokalee_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Immokalee, Florida (Collier County)",
+    "startingAirportEligible": true,
+    "notes": "Public airport owned by the Collier County Airport Authority with 5,000 and 4,550 ft asphalt runways and about 37,850 operations. no scheduled airline service is listed in Wikipedia, and its WWII training history has no current role."
+  },
+  "KISM": {
+    "icao": "KISM",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Kissimmee_Gateway_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Kissimmee, Florida (Greater Orlando)",
+    "startingAirportEligible": true,
+    "notes": "Public airport with 6,001 and 5,001 ft asphalt runways and about 150,000 operations. Wikipedia says it does not offer scheduled passenger service and is a general aviation reliever for Orlando International. The batch lists the city as Orlando; the airport is in Kissimmee."
+  },
+  "KJAX": {
+    "icao": "KJAX",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Jacksonville_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": true,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Jacksonville, Florida",
+    "startingAirportEligible": false,
+    "notes": "Joint-use public and military airport with 10,000 and 7,701 ft concrete runways. Wikipedia lists scheduled service from Delta, United, Allegiant and others, plus seasonal Air Canada to Toronto. Its passenger traffic of roughly 6 to 7 million a year makes it metro scale, and it is not a starter because it is joint-use."
+  },
+  "KLAL": {
+    "icao": "KLAL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lakeland_Linder_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": true,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Lakeland, Florida (Polk County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned airport with 8,500 and 5,000 ft asphalt runways. Wikipedia lists Avelo as the operating base with scheduled passenger service, and Amazon Air's southeast regional cargo hub makes cargo relevant. No scheduled international service is listed."
+  },
+  "KLCQ": {
+    "icao": "KLCQ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Lake_City_Gateway_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Lake City, Florida (Columbia County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport with an 8,003 ft asphalt runway (10/28) and about 28,700 operations. It has no scheduled airline service in the source read; a USDA air tanker base is the notable government tenant."
+  },
+  "KLEE": {
+    "icao": "KLEE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://en.wikipedia.org/wiki/Leesburg_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Leesburg, Florida (Lake County)",
+    "startingAirportEligible": true,
+    "notes": "City-owned public airport with a 6,300 ft asphalt runway (13/31) and about 82,300 operations. It has CBP service as a port of entry but no scheduled airline service listed, so the 'International' name does not mean scheduled flights."
+  }
+}
