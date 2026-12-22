@@ -1,0 +1,23 @@
+packages/game-core/src/progression/unlocks.test.ts
+  s_c6106a28b4ea29::t_849242b1bd3332 1-2,6-12,27-47,50,76,92,96-97,100-128,130-138,140,142,155-178
+packages/game-core/src/progression/unlocks.ts
+  s_c6106a28b4ea29::t_0eaa9a15673247 3-9,11-35,40-45,47,55,63-69,73-95,99
+packages/game-core/src/index.ts
+  s_c6106a28b4ea29::t_853083baa3cbfb 92,96-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fd0523b1e3c0c82a99cf13da4fb15691f5114afc",
+  "prompts": {},
+  "sessions": {
+    "s_c6106a28b4ea29": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "07f735fd-531d-4236-b74c-91764a14e7dc",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
