@@ -21,15 +21,17 @@ import {
   type DailyOperationsReport,
   type GameplayResult
 } from "@airline-career-sim/game-core";
-import type {
-  AircraftTypeId,
-  AirportId,
-  Difficulty,
-  ObjectiveId,
-  RouteId,
-  SaveGame,
-  SimulationPace,
-  UserId
+import {
+  DEFAULT_AIRLINE_LIVERY,
+  type AircraftTypeId,
+  type AirlineLivery,
+  type AirportId,
+  type Difficulty,
+  type ObjectiveId,
+  type RouteId,
+  type SaveGame,
+  type SimulationPace,
+  type UserId
 } from "@airline-career-sim/shared";
 
 /** Input collected on the new career start screen. */
@@ -40,6 +42,8 @@ export interface NewCareerInput {
   starterAircraftTypeId: AircraftTypeId;
   simulationPaceId: SimulationPace["id"];
   difficulty: Difficulty;
+  /** Optional livery; defaults to the standard cobalt north-star identity. */
+  livery?: AirlineLivery;
 }
 
 /** Result of creating a fresh career save. */
@@ -122,6 +126,7 @@ export function createCareerSave(input: NewCareerInput, nowIso: string): CreateC
       starterAircraftTypeId: input.starterAircraftTypeId,
       simulationPaceId: input.simulationPaceId,
       difficulty: input.difficulty,
+      livery: input.livery ?? DEFAULT_AIRLINE_LIVERY,
       createdAt: nowIso,
       currentGameTime: nowIso,
       paused: true

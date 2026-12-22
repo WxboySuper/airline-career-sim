@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useState, type CSSProperties, type FormEvent } from "react";
 
 import {
   aircraftTypes,
@@ -14,11 +14,17 @@ import {
   type AircraftTypeId,
   type AirportId,
   type Difficulty,
-  type SimulationPace
+  type LiveryColorId,
+  type SimulationPace,
+  type TailEmblemId
 } from "@airline-career-sim/shared";
 
+import { AircraftArt } from "../art/AircraftArt";
+import { TailEmblem } from "../art/TailEmblem";
+import { deriveAirlineCode } from "../game/actions";
 import { formatDate, formatMoney } from "../game/format";
 import type { GameStore, GameStoreState } from "../game/store";
+import { LIVERY_COLOR_PRESETS, TAIL_EMBLEM_PRESETS, resolveLivery } from "../identity/livery";
 
 /** Props for the start screen. */
 export interface StartScreenProps {
@@ -56,7 +62,7 @@ const DEFAULT_AIRCRAFT_TYPE_ID = findDefaultAircraftId();
 const DEFAULT_PACE_ID = findDefaultPaceId();
 
 /**
- * Start screen with new-career setup and the saved-career list.
+ * Start screen with new-career setup, livery selection, and the saved-career list.
  *
  * @param props - Store API and current snapshot.
  * @returns Full-screen start screen.
@@ -69,8 +75,20 @@ export function StartScreen({ store, state }: StartScreenProps) {
     useState<AircraftTypeId>(DEFAULT_AIRCRAFT_TYPE_ID);
   const [simulationPaceId, setSimulationPaceId] = useState<SimulationPace["id"]>(DEFAULT_PACE_ID);
   const [difficulty, setDifficulty] = useState<Difficulty>("standard");
+  const [liveryColorId, setLiveryColorId] = useState<LiveryColorId>("cobalt");
+  const [tailEmblemId, setTailEmblemId] = useState<TailEmblemId>("north-star");
   const [creating, setCreating] = useState(false);
   const [continuingId, setContinuingId] = useState<string | null>(null);
+
+  const livery = { colorId: liveryColorId, emblemId: tailEmblemId };
+  const resolvedLivery = resolveLivery(livery);
+  const previewAircraft =
+    STARTER_AIRCRAFT_OPTIONS.find((option) => option.id === starterAircraftTypeId) ??
+    STARTER_AIRCRAFT_OPTIONS[0];
+  const screenStyle = {
+    "--airline": resolvedLivery.color,
+    "--airline-ink": resolvedLivery.ink
+  } as CSSProperties;
 
   const handleCreate = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -82,7 +100,8 @@ export function StartScreen({ store, state }: StartScreenProps) {
         starterAirportId,
         starterAircraftTypeId,
         simulationPaceId,
-        difficulty
+        difficulty,
+        livery
       });
     } finally {
       setCreating(false);
@@ -99,9 +118,17 @@ export function StartScreen({ store, state }: StartScreenProps) {
   };
 
   return (
-    <main className="start-screen">
+    <main className="start-screen" style={screenStyle}>
       <header className="start-screen__header">
-        <h1>Airline Career Simulator</h1>
+        <span
+          className="start-screen__mark"
+          style={{ backgroundColor: resolvedLivery.color, color: resolvedLivery.ink }}
+        >
+          <TailEmblem emblemId={resolvedLivery.emblemId} size={26} />
+        </span>
+        <div>
+          <h1>Airline Career Simulator</h1>
+        </div>
       </header>
       <div className="start-layout">
         <section className="start-panel" aria-labelledby="new-career-heading">
@@ -155,6 +182,7 @@ export function StartScreen({ store, state }: StartScreenProps) {
                   <AircraftChoice
                     key={aircraftType.id}
                     aircraftType={aircraftType}
+                    livery={livery}
                     checked={starterAircraftTypeId === aircraftType.id}
                     onSelect={() =>
                       setStarterAircraftTypeId(aircraftTypeIdSchema.parse(aircraftType.id))
@@ -163,6 +191,60 @@ export function StartScreen({ store, state }: StartScreenProps) {
                 ))}
               </div>
             </fieldset>
+
+            <div className="identity-grid">
+              <fieldset className="option-group">
+                <legend className="field__label">Livery color</legend>
+                <div className="swatch-grid">
+                  {LIVERY_COLOR_PRESETS.map((preset) => (
+                    <label
+                      key={preset.id}
+                      className={`swatch-option${liveryColorId === preset.id ? " swatch-option--selected" : ""}`}
+                      title={preset.description}
+                    >
+                      <input
+                        className="sr-only"
+                        type="radio"
+                        name="liveryColorId"
+                        value={preset.id}
+                        checked={liveryColorId === preset.id}
+                        onChange={() => setLiveryColorId(preset.id)}
+                      />
+                      <span
+                        className="swatch-option__chip"
+                        style={{ backgroundColor: preset.color }}
+                        aria-hidden="true"
+                      />
+                      <span className="swatch-option__name">{preset.name}</span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+
+              <fieldset className="option-group">
+                <legend className="field__label">Tail emblem</legend>
+                <div className="emblem-grid">
+                  {TAIL_EMBLEM_PRESETS.map((preset) => (
+                    <label
+                      key={preset.id}
+                      className={`emblem-option${tailEmblemId === preset.id ? " emblem-option--selected" : ""}`}
+                      title={preset.description}
+                    >
+                      <input
+                        className="sr-only"
+                        type="radio"
+                        name="tailEmblemId"
+                        value={preset.id}
+                        checked={tailEmblemId === preset.id}
+                        onChange={() => setTailEmblemId(preset.id)}
+                      />
+                      <TailEmblem emblemId={preset.id} size={20} />
+                      <span className="emblem-option__name">{preset.name}</span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            </div>
 
             <div className="form-grid">
               <label className="field">
@@ -206,33 +288,65 @@ export function StartScreen({ store, state }: StartScreenProps) {
           </form>
         </section>
 
-        <section className="saves-panel" aria-labelledby="continue-career-heading">
-          <h2 id="continue-career-heading">Continue Career</h2>
-          {state.saves.length === 0 ? (
-            <p className="empty-copy">No saved careers.</p>
-          ) : (
-            <ul className="saves-list">
-              {state.saves.map((save) => (
-                <li key={save.id} className="saves-list__item">
-                  <div>
-                    <p className="saves-list__name">{save.name}</p>
-                    <p className="saves-list__meta">
-                      Founded {formatDate(save.createdAt)} · Revision {save.revision}
-                    </p>
-                  </div>
-                  <button
-                    className="secondary-button"
-                    type="button"
-                    onClick={() => void handleContinue(save.id)}
-                    disabled={continuingId !== null}
-                  >
-                    {continuingId === save.id ? "Loading…" : "Continue"}
-                  </button>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
+        <aside className="start-side">
+          <section className="start-preview" aria-label="Airline identity preview">
+            <div
+              className="start-preview__brand"
+              style={{ backgroundColor: resolvedLivery.color, color: resolvedLivery.ink }}
+            >
+              <TailEmblem emblemId={resolvedLivery.emblemId} size={28} />
+              <div className="start-preview__brand-copy">
+                <span className="start-preview__code">
+                  {deriveAirlineCode(airlineName || "Your airline")}
+                </span>
+                <span className="start-preview__name">{airlineName.trim() || "Your airline"}</span>
+              </div>
+            </div>
+            <div className="start-preview__art">
+              {previewAircraft ? (
+                <AircraftArt
+                  aircraftTypeId={previewAircraft.id}
+                  variant="side"
+                  livery={livery}
+                  className="start-preview__aircraft"
+                  title={`${previewAircraft.name} side profile`}
+                />
+              ) : null}
+            </div>
+            <p className="start-preview__caption">
+              {previewAircraft?.name ?? "Starter aircraft"} · {resolvedLivery.colorName} livery ·{" "}
+              {resolvedLivery.emblemName} tail mark
+            </p>
+          </section>
+
+          <section className="saves-panel" aria-labelledby="continue-career-heading">
+            <h2 id="continue-career-heading">Continue Career</h2>
+            {state.saves.length === 0 ? (
+              <p className="empty-copy">No saved careers.</p>
+            ) : (
+              <ul className="saves-list">
+                {state.saves.map((save) => (
+                  <li key={save.id} className="saves-list__item">
+                    <div>
+                      <p className="saves-list__name">{save.name}</p>
+                      <p className="saves-list__meta">
+                        Founded {formatDate(save.createdAt)} · Revision {save.revision}
+                      </p>
+                    </div>
+                    <button
+                      className="secondary-button"
+                      type="button"
+                      onClick={() => void handleContinue(save.id)}
+                      disabled={continuingId !== null}
+                    >
+                      {continuingId === save.id ? "Loading…" : "Continue"}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        </aside>
       </div>
     </main>
   );
@@ -240,6 +354,7 @@ export function StartScreen({ store, state }: StartScreenProps) {
 
 interface AircraftChoiceProps {
   aircraftType: AircraftType;
+  livery: { colorId: LiveryColorId; emblemId: TailEmblemId };
   checked: boolean;
   onSelect: () => void;
 }
@@ -247,10 +362,10 @@ interface AircraftChoiceProps {
 /**
  * Selectable starter aircraft summary inside the new-career form.
  *
- * @param props - Aircraft type and selection state.
- * @returns Radio-style aircraft option.
+ * @param props - Aircraft type, current livery, and selection state.
+ * @returns Radio-style aircraft option with tinted side profile art.
  */
-function AircraftChoice({ aircraftType, checked, onSelect }: AircraftChoiceProps) {
+function AircraftChoice({ aircraftType, livery, checked, onSelect }: AircraftChoiceProps) {
   return (
     <label className={`choice-row${checked ? " choice-row--selected" : ""}`}>
       <input
@@ -260,6 +375,14 @@ function AircraftChoice({ aircraftType, checked, onSelect }: AircraftChoiceProps
         checked={checked}
         onChange={onSelect}
       />
+      <span className="choice-row__art" aria-hidden="true">
+        <AircraftArt
+          aircraftTypeId={aircraftType.id}
+          variant="side"
+          livery={livery}
+          className="choice-row__aircraft"
+        />
+      </span>
       <span className="choice-row__body">
         <span className="choice-row__title">{aircraftType.name}</span>
         <span className="choice-row__specs">

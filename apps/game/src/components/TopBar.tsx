@@ -1,5 +1,7 @@
 import { actOneMetadata } from "@airline-career-sim/game-data";
 
+import { TailEmblem } from "../art/TailEmblem";
+import { resolveLivery } from "../identity/livery";
 import { formatDateTime, formatMoney, formatPercent } from "../game/format";
 import type { GameStore, GameStoreState } from "../game/store";
 
@@ -22,6 +24,7 @@ export function TopBar({ state, store }: TopBarProps) {
     save.storyState.currentAct === actOneMetadata.id
       ? `Act I · ${actOneMetadata.displayName}`
       : save.storyState.currentAct;
+  const livery = resolveLivery(save.airline.livery);
   const homeCode =
     save.airports.find((airport) => airport.id === save.airline.homeAirportId)?.icao ??
     save.airline.homeAirportId;
@@ -29,6 +32,16 @@ export function TopBar({ state, store }: TopBarProps) {
   return (
     <header className="top-bar" aria-label="Airline status">
       <div className="top-bar__brand">
+        <span
+          className="top-bar__mark"
+          style={{ backgroundColor: livery.color, color: livery.ink }}
+        >
+          <TailEmblem
+            emblemId={livery.emblemId}
+            size={22}
+            title={`${save.airline.name} emblem: ${livery.emblemName}`}
+          />
+        </span>
         <span className="top-bar__code">{save.airline.code}</span>
         <div>
           <p className="top-bar__name">{save.airline.name}</p>

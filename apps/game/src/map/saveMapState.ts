@@ -1,12 +1,15 @@
-import type { CuratedAirport, SaveGame } from "@airline-career-sim/shared";
+import type { AirlineLivery, CuratedAirport, SaveGame } from "@airline-career-sim/shared";
 
-import type { MapAirport, MapRoute } from "./types";
+import { deriveMapAircraftFleet } from "./aircraftState";
+import type { MapAircraft, MapAirport, MapRoute } from "./types";
 
 /** Map props derived from live save state. */
 export interface SaveMapState {
   airports: MapAirport[];
   routes: MapRoute[];
   homeAirportId: SaveGame["airline"]["homeAirportId"];
+  aircraft: MapAircraft[];
+  livery?: AirlineLivery;
 }
 
 const optionalText = (value: string | undefined): string | undefined =>
@@ -49,6 +52,8 @@ export function mapStateFromSave(save: SaveGame): SaveMapState {
       originAirportId: route.originAirportId,
       destinationAirportId: route.destinationAirportId
     })),
-    homeAirportId: save.airline.homeAirportId
+    homeAirportId: save.airline.homeAirportId,
+    aircraft: deriveMapAircraftFleet(save),
+    livery: save.airline.livery
   };
 }

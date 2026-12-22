@@ -102,6 +102,10 @@ describe("contextual drawer and workspace rendering", () => {
     expect(markup).toContain("Airframe condition");
     expect(markup).toContain("Effective reliability");
     expect(markup).toContain("Registration");
+    expect(markup).toContain("aircraft-portrait__art");
+    expect(markup).toContain('viewBox="0 0 240 96"');
+    expect(markup).toContain("Cedar Valley Air Aster A-8 Courier side profile");
+    expect(markup).toContain("#3D6BFF");
 
     const missing = renderToStaticMarkup(
       <ContextDrawer
