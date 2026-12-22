@@ -1,0 +1,19 @@
+data/curated/reviewed/new-york.json
+  s_b089832bffe90e::t_ae57c572726442 1-841
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6194ce2ae40ecedb016b3478a0c5b7f7fe33c582",
+  "prompts": {},
+  "sessions": {
+    "s_b089832bffe90e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bffb6287-9b66-49a1-a34f-03488e1ad2e4",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
