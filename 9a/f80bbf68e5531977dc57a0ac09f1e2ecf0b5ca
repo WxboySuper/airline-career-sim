@@ -1,0 +1,19 @@
+packages/game-data/src/actTwoContent.test.ts
+  s_24dfd0c92fd365::t_7e09224728c3e5 60-62,81,84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9af80bbf68e5531977dc57a0ac09f1e2ecf0b5ca",
+  "prompts": {},
+  "sessions": {
+    "s_24dfd0c92fd365": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a34f4b1c-efd0-47df-b810-505069099175",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
