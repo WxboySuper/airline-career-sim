@@ -1,0 +1,19 @@
+data/curated/reviewed/wyoming.json
+  s_d450d2d7be4067::t_0efe730a8e84b9 1-569
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "966548c10d0e81c555cf1b89a14361f463bea915",
+  "prompts": {},
+  "sessions": {
+    "s_d450d2d7be4067": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7eb0d395-753e-4c5e-871b-8061b2ddc63a",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
