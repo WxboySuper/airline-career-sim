@@ -1,0 +1,155 @@
+{
+  "KBTV": {
+    "icao": "KBTV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Patrick_Leahy_Burlington_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Burlington, Vermont",
+    "startingAirportEligible": false,
+    "notes": "Joint-use field: Wikipedia calls Burlington International a joint-use civil-military airport with Vermont Air National Guard tenants. Wikipedia lists American, Breeze, Delta Connection, and United scheduled flights, a small-hub profile, and no international destinations, so it is regional and not a starting airport."
+  },
+  "KCDA": {
+    "icao": "KCDA",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Caledonia_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Lyndonville, Vermont",
+    "startingAirportEligible": true,
+    "notes": "State-owned public-use airport (Wikipedia) with a 3,302 ft asphalt runway three nautical miles north of Lyndonville. No scheduled airline service appears in the FAA or OurAirports records or in Wikipedia, and the runway clears the 3,000 ft minimum."
+  },
+  "KEFK": {
+    "icao": "KEFK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Newport_State_Airport_(Vermont)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Newport, Vermont",
+    "startingAirportEligible": true,
+    "notes": "Public-use Northeast Kingdom airport (FAA PU/PU) with a 5,301 ft asphalt runway. Wikipedia says Northeast Airlines and Air Vermont flew here only in past decades, and no current scheduled service appears in the FAA or OurAirports records."
+  },
+  "KMPV": {
+    "icao": "KMPV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Edward_F._Knapp_State_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Barre-Montpelier, Vermont",
+    "startingAirportEligible": true,
+    "notes": "Public-use state airport (FAA PU/PU) with a 5,000 ft asphalt runway that serves the Barre and Montpelier region. Wikipedia says it has no scheduled airline service today, though airlines served it in the 1930s and later."
+  },
+  "KMVL": {
+    "icao": "KMVL",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Morrisville, Vermont",
+    "startingAirportEligible": true,
+    "notes": "Public-use state-named airport (FAA PU/PU) with a 4,200 ft asphalt runway serving Morrisville and the Stowe area. No scheduled service appears in the FAA or OurAirports records."
+  },
+  "KRUT": {
+    "icao": "KRUT",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Rutland%E2%80%93Southern_Vermont_Regional_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Rutland, Vermont",
+    "startingAirportEligible": false,
+    "notes": "Public Rutland-Southern Vermont Regional Airport (FAA PU/PU) with a 5,304 ft asphalt runway. Wikipedia lists Cape Air scheduled flights to Boston, so it has commercial service."
+  },
+  "KVSF": {
+    "icao": "KVSF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/28DaySubscription_Effective_2026-11-26.zip",
+      "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "https://en.wikipedia.org/wiki/Hartness_State_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mixed",
+    "remoteness": "small_city",
+    "marketArea": "Springfield, Vermont",
+    "startingAirportEligible": true,
+    "notes": "Public-use state airport (FAA PU/PU) with a 5,501 ft asphalt runway serving Springfield. No scheduled service appears in the FAA or OurAirports records."
+  }
+}
