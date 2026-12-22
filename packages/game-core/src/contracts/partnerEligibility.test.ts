@@ -56,7 +56,9 @@ const partnerContract = (overrides: Partial<Contract> = {}): Contract =>
       id: PARTNER_CONTRACT_ID,
       type: "partner",
       status: "active",
-      requirements: [{ type: "operate-route", description: "Fly the partner route.", targetValue: 2 }]
+      requirements: [
+        { type: "operate-route", description: "Fly the partner route.", targetValue: 2 }
+      ]
     }),
     partnerTerms: TERMS,
     ...overrides
@@ -123,10 +125,7 @@ const starterAircraft = (save: SaveGame) => {
  * @param changes - Fields to replace on the aircraft instance.
  * @returns A copy of the save with the changed aircraft.
  */
-const withAircraft = (
-  save: SaveGame,
-  changes: Partial<SaveGame["aircraft"][number]>
-): SaveGame => {
+const withAircraft = (save: SaveGame, changes: Partial<SaveGame["aircraft"][number]>): SaveGame => {
   const aircraft = starterAircraft(save);
   return { ...save, aircraft: [{ ...aircraft, ...changes }] };
 };
