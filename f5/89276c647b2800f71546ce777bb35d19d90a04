@@ -1,0 +1,21 @@
+data/curated/reviewed/mississippi/KBIX-KBIX.json
+  s_12f9c1f5d36da8::t_2c157f8a8e407c 1-24
+data/curated/reviewed/tennessee/KBNA-KUOS.json
+  s_12f9c1f5d36da8::t_66386554cd19ea 1-540
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f589276c647b2800f71546ce777bb35d19d90a04",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
