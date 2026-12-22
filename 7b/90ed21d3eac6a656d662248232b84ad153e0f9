@@ -1,0 +1,21 @@
+apps/server/src/app.test.ts
+  s_2f93a50c1d2c4f::t_80b599892b562a 3,76,212,280,309-313,347-351
+apps/server/src/app.ts
+  s_2f93a50c1d2c4f::t_8ab060bc2a4636 187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7b90ed21d3eac6a656d662248232b84ad153e0f9",
+  "prompts": {},
+  "sessions": {
+    "s_2f93a50c1d2c4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e62b42d-6346-4295-a80d-31332d225a0b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
