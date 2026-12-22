@@ -1,0 +1,110 @@
+packages/game-core/src/bootstrap.test.ts
+  s_2f93a50c1d2c4f::t_a763641ea25f01 111-112
+  s_2f93a50c1d2c4f::t_b9592c70fc2cfd 182-184,221-223
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 3,54,149
+  s_2f93a50c1d2c4f::t_f1989c348d9da9 4,17
+packages/game-data/src/index.test.ts
+  s_2f93a50c1d2c4f::t_d65071d3070234 50
+  s_2f93a50c1d2c4f::t_3a7381b0405de1 14,45-46,74-75,78,81,180-186
+packages/game-core/src/contracts/state.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 5,29
+packages/game-core/src/catchup/duration.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 48
+packages/game-core/src/simulation/flightOutcomes.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 13
+packages/game-core/src/contracts/progress.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 3,45,58-59,71
+packages/game-data/src/mapStarterData.test.ts
+  s_2f93a50c1d2c4f::t_1e8c05b755476d 13,59-65,67-68
+packages/game-core/src/index.test.ts
+  s_2f93a50c1d2c4f::t_a763641ea25f01 101
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 571,600,626,649,675,687,726,766,777,784,799,819,836,847-848,854,861,869,872,906,922,944,959,981,984,1012,1034,1050,1060,1092,1143,1215,1278,1298,1337,1375,1411,1447-1448,1461,1471,1495,1516,1545,1548,1569,1611,1756,1785,1807,1827
+packages/game-core/src/progression/objectiveEvents.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 3,31
+packages/game-core/src/catchup/report.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 36
+packages/game-core/src/index.ts
+  s_2f93a50c1d2c4f::t_4a2d812721c510 47
+  s_2f93a50c1d2c4f::t_dd29d3c9cb531c 75-77,2332,2533,2535-2540,2542-2547,2757,2818-2820
+packages/game-data/src/reviewedAirportCatalog.ts
+  s_2f93a50c1d2c4f::t_3a7381b0405de1 254-255,258-261
+  s_2f93a50c1d2c4f::t_b4a3197e209147 2-222,224-253,256-257,262-269
+  s_2f93a50c1d2c4f::t_67868b7e299849 1,223
+packages/game-data/src/index.ts
+  s_2f93a50c1d2c4f::t_3a7381b0405de1 7,848
+  s_2f93a50c1d2c4f::t_776a766f430748 1,847,850-851
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 539,549,586,592,659,825,827,849,862-863
+  s_2f93a50c1d2c4f::t_a763641ea25f01 547,589-590,658,665,842
+packages/game-core/src/routes/authority.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 6,28
+packages/game-core/src/catchup/stopRules.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 39
+packages/game-core/src/aircraft/starterAircraftInstance.test.ts
+  s_2f93a50c1d2c4f::t_a763641ea25f01 25,54,96,206
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 27,75,208,216,233
+packages/game-data/src/generated/reviewedAirports.ts
+  s_2f93a50c1d2c4f::t_d37ff8c10e33d8 1-3220
+packages/game-core/src/catchup/eligibility.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 32
+packages/game-data/package.json
+  s_2f93a50c1d2c4f::t_28a29a09581983 19
+packages/game-core/src/simulation/operatingDayPerformance.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 42
+packages/game-core/src/simulation/dailyReport.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 19
+packages/game-core/src/progression/unlocks.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 2,12
+packages/game-core/src/routes/eligibility.ts
+  s_2f93a50c1d2c4f::t_b9592c70fc2cfd 84-88
+packages/game-core/src/simulation/operatingDay.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 17
+packages/game-data/src/reviewedAirportCatalog.test.ts
+  s_2f93a50c1d2c4f::t_443e9a39515281 1-7,12-32,36-183
+  s_2f93a50c1d2c4f::t_b9592c70fc2cfd 8-11,33-35
+packages/game-core/src/progression/objectiveProgress.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 3,35
+packages/game-core/src/routes/eligibility.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 16,201,206,212,252,257
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 2,30,46
+packages/game-core/src/contracts/acceptance.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 5,35
+packages/game-core/src/catchup/resume.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 26
+packages/game-core/src/startingAirports.test.ts
+  s_2f93a50c1d2c4f::t_6b9096debb268e 1-19,21-41,45-104
+  s_2f93a50c1d2c4f::t_b9592c70fc2cfd 20,42-44
+packages/game-core/src/simulation/operationsReportRecord.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 22
+packages/game-data/src/mapStarterData.ts
+  s_2f93a50c1d2c4f::t_67868b7e299849 4
+  s_2f93a50c1d2c4f::t_8da4a04a69016b 15,17-18,20-22
+packages/game-core/src/progression/commuterCertification.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 3,31
+packages/game-core/src/progression/objectives.test.ts
+  s_2f93a50c1d2c4f::t_6611317fbfcec7 3,28
+packages/game-core/src/scheduling/activation.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 20,27
+scripts/generate-reviewed-airports.mjs
+  s_2f93a50c1d2c4f::t_d37ff8c10e33d8 1-9,11-68
+  s_2f93a50c1d2c4f::t_b9592c70fc2cfd 10
+packages/game-core/src/catchup/run.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 36
+packages/game-core/src/simulation/revenueAndWear.test.ts
+  s_2f93a50c1d2c4f::t_cc7b94094cb99a 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "853b91989cbcd3da5a2fce069d79dddf1ec6f7b0",
+  "prompts": {},
+  "sessions": {
+    "s_2f93a50c1d2c4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e62b42d-6346-4295-a80d-31332d225a0b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
