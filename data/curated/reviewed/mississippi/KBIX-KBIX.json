@@ -1,0 +1,24 @@
+{
+  "KBIX": {
+    "icao": "KBIX",
+    "curationStatus": "excluded",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_CSV.zip",
+      "https://en.wikipedia.org/wiki/Keesler_Air_Force_Base"
+    ],
+    "airportScale": "community",
+    "airportUseType": "military",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "coastal",
+    "remoteness": "small_city",
+    "marketArea": "Biloxi, Mississippi",
+    "startingAirportEligible": false,
+    "notes": "Keesler is an Air Force base; the FAA record shows military ownership (MA) and private use (PR), so it is closed to civil use except by prior permission. AirNav was unavailable (503).",
+    "excludedReason": "Military base: civilian use only by prior permission. AirNav's 'open to the public' label does not override this."
+  }
+}
