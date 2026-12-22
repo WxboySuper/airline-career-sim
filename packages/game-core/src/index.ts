@@ -1007,6 +1007,21 @@ export type {
   PartnerTermsCheck,
   PartnerTermsError
 } from "./contracts/partnerTerms";
+export {
+  checkPartnerRouteEligibility,
+  checkPartnerScheduleEligibility,
+  listUnsetAircraftTerms
+} from "./contracts/partnerEligibility";
+export type {
+  AircraftMissingError,
+  AircraftOwnershipNotAllowedError,
+  PartnerRouteEligibilityResult,
+  PartnerRouteError,
+  PartnerScheduleEligibilityResult,
+  PartnerScheduleError,
+  PartnerScheduleGap,
+  PartnerScheduleInput
+} from "./contracts/partnerEligibility";
 export type { ContractDeadlineLapse } from "./contracts/deadlines";
 export type { ContractSettlementError, ContractSettlementResult } from "./contracts/settlement";
 export { updateContractProgressFromOperations } from "./contracts/progress";
