@@ -1,0 +1,19 @@
+data/curated/reviewed/maryland.json
+  s_f3969baacd4edf::t_c30ce2aa32e14f 1-357
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1e69d4b0b110e63566e879fa5fc058dc5b6705f1",
+  "prompts": {},
+  "sessions": {
+    "s_f3969baacd4edf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eaa4fd5a-fd2a-48c8-9e96-ee5ed4030df0",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
