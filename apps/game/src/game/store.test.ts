@@ -120,6 +120,8 @@ describe("game store", () => {
     );
     expect(await store.claimObjective()).toBe(true);
 
+    await store.setMode("schedule");
+    expect(store.getState().mode).toBe("schedule");
     await store.setMode("finance");
     expect(store.getState().mode).toBe("finance");
     await store.setMode("reports");

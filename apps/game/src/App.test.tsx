@@ -175,6 +175,18 @@ describe("game app", () => {
     expect(markup).not.toContain("Cash &amp; Operating Ledger");
   });
 
+  it("renders the schedule board workspace from the shell mode", async () => {
+    const store = await readyStore();
+    const state = { ...store.getState(), mode: "schedule" as const };
+    const markup = renderToStaticMarkup(<GameScreen state={state} store={store} nowIso={NOW} />);
+
+    expect(markup).toContain("Schedule Board");
+    expect(markup).toContain("No flights scheduled");
+    expect(markup).toContain("Expand board");
+    expect(markup).toContain("Schedule</button>");
+    expect(markup).not.toContain("Fleet Ledger");
+  });
+
   it("shows unsaved save failure state and retry action instead of hiding it", async () => {
     const base = createInMemorySaveRepository();
     const failing: SaveRepository = {

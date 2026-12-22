@@ -8,7 +8,8 @@ import {
 export const FEATURE_UNLOCK_IDS = {
   finance: featureUnlockIdSchema.parse("unlock:business-finance-view"),
   reports: featureUnlockIdSchema.parse("unlock:operations-report"),
-  maintenance: featureUnlockIdSchema.parse("unlock:maintenance-view")
+  maintenance: featureUnlockIdSchema.parse("unlock:maintenance-view"),
+  scheduleBoard: featureUnlockIdSchema.parse("unlock:simplified-schedule-board")
 } as const;
 
 /** Props for the locked-feature notice shown in place of gated panel content. */

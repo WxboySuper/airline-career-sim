@@ -84,6 +84,32 @@ export function ReportsIcon({ size = 18, className }: IconProps) {
 }
 
 /**
+ * Renders a calendar icon for the Schedule command.
+ *
+ * @param props - Pixel size and optional class name.
+ * @returns SVG icon.
+ */
+export function ScheduleIcon({ size = 18, className }: IconProps) {
+  return (
+    <svg
+      className={className}
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect x="3" y="5" width="18" height="15" rx="2" />
+      <path d="M3 10h18M8 3v4M16 3v4M7 14h4M13 14h4M7 17h7" />
+    </svg>
+  );
+}
+
+/**
  * Renders a top-down aircraft icon for the Aircraft command.
  *
  * @param props - Pixel size and optional class name.
