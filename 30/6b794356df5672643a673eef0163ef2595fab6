@@ -1,0 +1,21 @@
+data/curated/reviewed/arizona/K1G4-KDUG.json
+  s_0c0f9d3b891062::t_67275db41e6fb6 1-165
+data/curated/reviewed/arkansas/KHEE-KXNA.json
+  s_0c0f9d3b891062::t_70c2d74aa8ec03 1-355
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "306b794356df5672643a673eef0163ef2595fab6",
+  "prompts": {},
+  "sessions": {
+    "s_0c0f9d3b891062": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0fdd5d14-a2cf-4a39-8179-eb6fdc36d106",
+        "model": "unknown"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
