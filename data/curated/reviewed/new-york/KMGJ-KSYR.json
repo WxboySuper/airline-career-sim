@@ -1,0 +1,317 @@
+{
+  "KMGJ": {
+    "icao": "KMGJ",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KMGJ/",
+      "https://en.wikipedia.org/wiki/Orange_County_Airport_(New_York)"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Montgomery / Orange County, NY",
+    "startingAirportEligible": true,
+    "notes": "Orange County-owned general aviation airport with self-serve fuel and no scheduled service. The FAA data shows a 4/22 asphalt runway at 5,006 ft and an 8/26 runway at 3,664 ft."
+  },
+  "KMSS": {
+    "icao": "KMSS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KMSS/",
+      "https://en.wikipedia.org/wiki/Massena_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Massena, NY",
+    "startingAirportEligible": false,
+    "notes": "Richards Field, a public-use airport in St. Lawrence County served by a single Essential Air Service carrier, Boutique Air, to Boston per Wikipedia. Its longest runway is 05/23 at 5,601 ft asphalt, and the field is a port of entry."
+  },
+  "KMSV": {
+    "icao": "KMSV",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KMSV/",
+      "https://en.wikipedia.org/wiki/Sullivan_County_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Monticello / Sullivan County, NY",
+    "startingAirportEligible": true,
+    "notes": "Sullivan County-owned public-use airport with general aviation and no scheduled service in the sources read. Its longest runway is 15/33 at 6,298 ft asphalt, and it sits in the Catskill hill country."
+  },
+  "KMTP": {
+    "icao": "KMTP",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KMTP/",
+      "https://en.wikipedia.org/wiki/Montauk_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "coastal",
+    "remoteness": "remote",
+    "marketArea": "Montauk, NY",
+    "startingAirportEligible": true,
+    "notes": "Privately owned public-use airport at the eastern tip of Long Island with general aviation and seasonal helicopter traffic, and no scheduled airline service per Wikipedia. Its only runway is 06/24 at 3,246 ft asphalt."
+  },
+  "KOGS": {
+    "icao": "KOGS",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KOGS/",
+      "https://en.wikipedia.org/wiki/Ogdensburg_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Ogdensburg, NY",
+    "startingAirportEligible": false,
+    "notes": "Ogdensburg Bridge & Port Authority airport with one Essential Air Service carrier, Breeze Airways, per Wikipedia. Its longest runway is 09/27 at 6,400 ft asphalt, and it has no international scheduled service."
+  },
+  "KOIC": {
+    "icao": "KOIC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KOIC/",
+      "https://en.wikipedia.org/wiki/Lt._Warren_Eaton_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Norwich, NY",
+    "startingAirportEligible": true,
+    "notes": "Chenango County-owned public-use airport with no scheduled commercial operations, per Wikipedia. Its only runway is 01/19 at 4,727 ft asphalt, and Wikipedia notes mountains piercing the conical surface around the field."
+  },
+  "KOLE": {
+    "icao": "KOLE",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KOLE/",
+      "https://en.wikipedia.org/wiki/Cattaraugus_County-Olean_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "small",
+    "terrainContext": "mixed",
+    "remoteness": "rural",
+    "marketArea": "Olean, NY",
+    "startingAirportEligible": true,
+    "notes": "Cattaraugus County-owned airport with general aviation and no current scheduled service; Wikipedia only mentions historical Mohawk service. Its longest runway is 04/22 at 4,800 ft asphalt, and there is a 16/34 turf runway that is closed in winter."
+  },
+  "KPBG": {
+    "icao": "KPBG",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KPBG/",
+      "https://en.wikipedia.org/wiki/Plattsburgh_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "small_city",
+    "marketArea": "Plattsburgh, NY",
+    "startingAirportEligible": false,
+    "notes": "Clinton County airport and the only commercial airport in Plattsburgh, classified by Wikipedia as a primary commercial service airport. Its longest runway is 17/35 at 11,759 ft asphalt, and it runs an Essential Air Service route to Washington."
+  },
+  "KPOU": {
+    "icao": "KPOU",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KPOU/",
+      "https://en.wikipedia.org/wiki/Hudson_Valley_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Poughkeepsie / Wappinger, NY",
+    "startingAirportEligible": true,
+    "notes": "Dutchess County-owned public-use airport with no scheduled airline service today; Wikipedia's scheduled-service history ends around the 1991 move of service to Stewart. Its longest runway is 06/24 at 5,001 ft asphalt."
+  },
+  "KRME": {
+    "icao": "KRME",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KRME/",
+      "https://en.wikipedia.org/wiki/Griffiss_International_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "rural",
+    "marketArea": "Rome / Oneida County, NY",
+    "startingAirportEligible": true,
+    "notes": "Publicly owned, county-run former Griffiss AFB field with no passenger airline service, per Wikipedia; it hosts maintenance and storage for regional airlines. Its runway 15/33 is 11,820 ft asphalt, and FAA remarks require PPR for large aircraft."
+  },
+  "KROC": {
+    "icao": "KROC",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KROC/",
+      "https://en.wikipedia.org/wiki/Greater_Rochester_International_Airport"
+    ],
+    "airportScale": "metro",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "urban",
+    "marketArea": "Rochester, NY",
+    "startingAirportEligible": false,
+    "notes": "Monroe County-owned airport serving Rochester, with Allegiant, American, Avelo, Breeze, Delta, JetBlue and United service per Wikipedia. It hosts the 642nd Aviation Support Battalion of the NY Army National Guard, which makes it a joint-use field. Its longest runway is 10/28 at 6,402 ft asphalt (04/22 at 8,001 ft)."
+  },
+  "KSCH": {
+    "icao": "KSCH",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KSCH/",
+      "https://en.wikipedia.org/wiki/Schenectady_County_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "mixed",
+    "hasCommercialService": false,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "medium",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Schenectady, NY",
+    "startingAirportEligible": false,
+    "notes": "Schenectady County airport with general aviation and no scheduled airline service; it hosts the New York Air National Guard 109th Airlift Wing at Stratton ANG Base, which makes it a joint-use field. Its longest runway is 04/22 at 7,001 ft asphalt."
+  },
+  "KSLK": {
+    "icao": "KSLK",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KSLK/",
+      "https://en.wikipedia.org/wiki/Adirondack_Regional_Airport"
+    ],
+    "airportScale": "community",
+    "airportUseType": "public",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": false,
+    "runwayClass": "medium",
+    "terrainContext": "mountain",
+    "remoteness": "rural",
+    "marketArea": "Saranac Lake, NY",
+    "startingAirportEligible": false,
+    "notes": "Town of Harrietstown-owned airport with one commercial airline subsidized by the Essential Air Service program per Wikipedia. Its longest runway is 05/23 at 6,573 ft asphalt, and it sits in the Adirondacks."
+  },
+  "KSWF": {
+    "icao": "KSWF",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KSWF/",
+      "https://en.wikipedia.org/wiki/Stewart_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "heavy",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Newburgh / Orange County, NY",
+    "startingAirportEligible": false,
+    "notes": "New York Stewart International Airport is a public/military airport that hosts the NY Air National Guard and serves Allegiant and Breeze per Wikipedia. Its longest runway is 09/27 at 11,817 ft asphalt."
+  },
+  "KSYR": {
+    "icao": "KSYR",
+    "curationStatus": "reviewed",
+    "lastReviewedAt": "2026-12-21",
+    "researchUrls": [
+      "https://www.airport-data.com/airport/KSYR/",
+      "https://en.wikipedia.org/wiki/Syracuse_Hancock_International_Airport"
+    ],
+    "airportScale": "regional",
+    "airportUseType": "mixed",
+    "hasCommercialService": true,
+    "hasInternationalService": false,
+    "isCargoRelevant": false,
+    "isMilitary": true,
+    "runwayClass": "large",
+    "terrainContext": "flat",
+    "remoteness": "suburban",
+    "marketArea": "Syracuse, NY",
+    "startingAirportEligible": false,
+    "notes": "Syracuse Regional Airport Authority airport, a joint civil-military field that also hosts the NY Air National Guard 174th Attack Wing; it serves Allegiant, Breeze and Delta per Wikipedia. Its longest runway is 10/28 at 9,013 ft asphalt."
+  }
+}
