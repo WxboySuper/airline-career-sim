@@ -1,0 +1,19 @@
+data/curated/reviewed/utah.json
+  s_95e5168b962e76::t_8a302d54c5d522 1-527
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "69e320f9cd92282fef82b5c2f2330772825ebd7d",
+  "prompts": {},
+  "sessions": {
+    "s_95e5168b962e76": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "14349ac1-ab85-42cf-a68d-10c00265095b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
