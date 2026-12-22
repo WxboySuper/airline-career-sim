@@ -1,0 +1,19 @@
+scripts/generate-reviewed-airports.mjs
+  s_2f93a50c1d2c4f::t_0b85cbec9d5ba3 7-8,69-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e224a083921e96116a2a5dc58a7cead304ae2c11",
+  "prompts": {},
+  "sessions": {
+    "s_2f93a50c1d2c4f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0e62b42d-6346-4295-a80d-31332d225a0b",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
