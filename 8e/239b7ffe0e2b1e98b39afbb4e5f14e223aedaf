@@ -1,0 +1,54 @@
+apps/server/README.md
+  s_12f9c1f5d36da8::t_da59e20ddd9f9c 5-12,20-22
+apps/server/src/prisma/contract.json
+  s_12f9c1f5d36da8::t_c0959cac032ba6 1-224,226-227,229-249,251-283,285-346
+  s_12f9c1f5d36da8::t_609f87134a3d44 225,228,250,284
+apps/server/migrations/app/20261230T0157_init/migration.json
+  s_12f9c1f5d36da8::t_609f87134a3d44 1-8
+apps/server/migrations/snapshots/593b920875daa690c02deabf2bfd7f6daa0c996e8963bd8335ae4c8f5744ecfa/contract.json
+  s_12f9c1f5d36da8::t_609f87134a3d44 1
+apps/server/src/prismaSchema.test.ts
+  s_12f9c1f5d36da8::t_609f87134a3d44 1,4,6-28,32-34,37-59,61-62
+.deepsource.toml
+  s_12f9c1f5d36da8::t_da59e20ddd9f9c 18-21
+apps/server/src/prisma/contract.prisma
+  s_12f9c1f5d36da8::t_c0959cac032ba6 4
+  s_12f9c1f5d36da8::t_609f87134a3d44 23,25
+  s_12f9c1f5d36da8::t_1f08aa3e47fc57 6,8-22,24,26-27
+  s_12f9c1f5d36da8::t_b3f57a297abacd 1,3,5
+apps/server/migrations/app/20261230T0157_init/ops.json
+  s_12f9c1f5d36da8::t_609f87134a3d44 1-218
+apps/server/migrations/app/20261230T0157_init/migration.ts
+  s_12f9c1f5d36da8::t_609f87134a3d44 1-74
+.prettierignore
+  s_12f9c1f5d36da8::t_da59e20ddd9f9c 5-7
+apps/server/src/prisma/contract.d.ts
+  s_12f9c1f5d36da8::t_c0959cac032ba6 1-20,22-425,427-625
+  s_12f9c1f5d36da8::t_609f87134a3d44 21,426
+apps/server/package.json
+  s_12f9c1f5d36da8::t_1f08aa3e47fc57 13-15,20-24,26-27,32
+apps/server/migrations/snapshots/593b920875daa690c02deabf2bfd7f6daa0c996e8963bd8335ae4c8f5744ecfa/contract.d.ts
+  s_12f9c1f5d36da8::t_609f87134a3d44 1
+apps/server/prisma.config.ts
+  s_12f9c1f5d36da8::t_1f08aa3e47fc57 3-4,6-15
+eslint.config.js
+  s_12f9c1f5d36da8::t_609f87134a3d44 11-13
+pnpm-lock.yaml
+  s_12f9c1f5d36da8::t_34f50cecc2cf0c 163-177,181-186,194-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e239b7ffe0e2b1e98b39afbb4e5f14e223aedaf",
+  "prompts": {},
+  "sessions": {
+    "s_12f9c1f5d36da8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c59c54ab-02d1-4ca0-b6d5-6d5e0214b697",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "WeatherboySuper <SuperPlays1020@gmail.com>"
+    }
+  }
+}
