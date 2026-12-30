@@ -4,11 +4,11 @@ The server stores each validated save game as a PostgreSQL JSONB snapshot. The o
 
 The database uses Prisma 8 and needs PostgreSQL 15 or later.
 
-| Path | What it is |
-| --- | --- |
-| `src/prisma/contract.prisma` | The schema you edit |
+| Path                                        | What it is                                           |
+| ------------------------------------------- | ---------------------------------------------------- |
+| `src/prisma/contract.prisma`                | The schema you edit                                  |
 | `src/prisma/contract.json`, `contract.d.ts` | Generated from the schema and committed; do not edit |
-| `migrations/` | Migration history |
+| `migrations/`                               | Migration history                                    |
 
 For local development, create a PostgreSQL database named `airline_career_sim`, copy `.env.example` to `.env`, and set `DATABASE_URL` if your local credentials differ. Then run:
 

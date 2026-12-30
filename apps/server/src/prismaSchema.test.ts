@@ -29,10 +29,7 @@ async function readMigrationSql(): Promise<string> {
 
 describe("Prisma save schema", () => {
   it("stores saves as versioned JSONB snapshots owned by external auth users", async () => {
-    const [contract, sql] = await Promise.all([
-      readFile(contractUrl, "utf8"),
-      readMigrationSql()
-    ]);
+    const [contract, sql] = await Promise.all([readFile(contractUrl, "utf8"), readMigrationSql()]);
 
     expect(contract).toContain("model User {");
     expect(contract).toMatch(/externalAuthId\s+String\s+@id @map\("external_auth_id"\)/);
