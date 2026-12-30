@@ -2,3 +2,6 @@ dist
 coverage
 node_modules
 pnpm-lock.yaml
+apps/server/migrations
+apps/server/src/prisma/contract.json
+apps/server/src/prisma/contract.d.ts

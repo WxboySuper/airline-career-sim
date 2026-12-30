@@ -8,7 +8,9 @@ export default tseslint.config(
       "**/coverage/**",
       "node_modules/**",
       "apps/desktop/src-tauri/target/**",
-      "apps/desktop/src-tauri/gen/**"
+      "apps/desktop/src-tauri/gen/**",
+      "apps/server/migrations/**",
+      "apps/server/src/prisma/*.d.ts"
     ]
   },
   js.configs.recommended,

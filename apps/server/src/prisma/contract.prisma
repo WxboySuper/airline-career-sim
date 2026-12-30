@@ -1,0 +1,27 @@
+// use prisma-8
+
+capabilities {
+  +postgres15
+  +postgresDriver
+}
+
+model User {
+  externalAuthId String @id @map("external_auth_id")
+  saves          Save[]
+
+  @@map("users")
+}
+
+model Save {
+  id          String               @id
+  ownerAuthId String               @map("owner_auth_id")
+  name        String
+  version     Int                  @default(1)
+  data        Json(storage: jsonb)
+  createdAt   DateTime             @default(now()) @map("created_at")
+  updatedAt   temporal.UpdatedAt   @map("updated_at")
+  owner       User                 @relation(fields: [ownerAuthId], references: [externalAuthId], onDelete: Cascade, onUpdate: Cascade)
+
+  @@index([ownerAuthId], map: "saves_owner_auth_id_idx")
+  @@map("saves")
+}

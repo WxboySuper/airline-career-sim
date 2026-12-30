@@ -15,7 +15,10 @@ exclude_patterns = [
   "coverage/**",
   "**/coverage/**",
   "**/*.tsbuildinfo",
-  "data/airports.json"
+  "data/airports.json",
+  "apps/server/migrations/**",
+  "apps/server/src/prisma/contract.d.ts",
+  "apps/server/src/prisma/contract.json"
 ]
 
 [[analyzers]]
