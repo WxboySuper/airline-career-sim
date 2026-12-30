@@ -1,43 +1,64 @@
-import { readFile } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 
 import { describe, expect, it } from "vitest";
+import { z } from "zod";
 
-const schemaUrl = new URL("../prisma/schema.prisma", import.meta.url);
-const migrationUrl = new URL(
-  "../prisma/migrations/20261218000000_init/migration.sql",
-  import.meta.url
-);
+const contractUrl = new URL("./prisma/contract.prisma", import.meta.url);
+const migrationsUrl = new URL("../migrations/app/", import.meta.url);
+
+const operationsSchema = z.array(z.object({ execute: z.array(z.object({ sql: z.string() })) }));
+
+/** Reads the SQL every committed migration runs, in migration order. */
+async function readMigrationSql(): Promise<string> {
+  const directories = (await readdir(migrationsUrl, { withFileTypes: true }))
+    .filter((entry) => entry.isDirectory() && /^\d{8}T\d{4}_/.test(entry.name))
+    .map((entry) => entry.name)
+    .sort();
+  const migrations = await Promise.all(
+    directories.map(async (directory) => {
+      const file = new URL(`${directory}/ops.json`, migrationsUrl);
+      return operationsSchema.parse(JSON.parse(await readFile(file, "utf8")));
+    })
+  );
+
+  return migrations
+    .flat()
+    .flatMap((operation) => operation.execute.map((step) => step.sql))
+    .join("\n");
+}
 
 describe("Prisma save schema", () => {
   it("stores saves as versioned JSONB snapshots owned by external auth users", async () => {
-    const [schema, migration] = await Promise.all([
-      readFile(schemaUrl, "utf8"),
-      readFile(migrationUrl, "utf8")
+    const [contract, sql] = await Promise.all([
+      readFile(contractUrl, "utf8"),
+      readMigrationSql()
     ]);
 
-    expect(schema).toContain("model User {");
-    expect(schema).toMatch(/externalAuthId\s+String\s+@id @map\("external_auth_id"\)/);
-    expect(schema).toContain("model Save {");
-    expect(schema).toMatch(/id\s+String\s+@id/);
-    expect(schema).toMatch(/ownerAuthId\s+String\s+@map\("owner_auth_id"\)/);
-    expect(schema).toMatch(/name\s+String/);
-    expect(schema).toMatch(/version\s+Int\s+@default\(1\)/);
-    expect(schema).toMatch(/data\s+Json\s+@db\.JsonB/);
-    expect(schema).toMatch(/createdAt\s+DateTime\s+@default\(now\(\)\)/);
-    expect(schema).toMatch(/updatedAt\s+DateTime\s+@updatedAt/);
-    expect(schema).toMatch(/owner\s+User\s+@relation/);
+    expect(contract).toContain("model User {");
+    expect(contract).toMatch(/externalAuthId\s+String\s+@id @map\("external_auth_id"\)/);
+    expect(contract).toContain("model Save {");
+    expect(contract).toMatch(/id\s+String\s+@id/);
+    expect(contract).toMatch(/ownerAuthId\s+String\s+@map\("owner_auth_id"\)/);
+    expect(contract).toMatch(/name\s+String/);
+    expect(contract).toMatch(/version\s+Int\s+@default\(1\)/);
+    expect(contract).toMatch(/data\s+Json\(storage: jsonb\)/);
+    expect(contract).toMatch(/createdAt\s+DateTime\s+@default\(now\(\)\)/);
+    expect(contract).toMatch(/updatedAt\s+temporal\.UpdatedAt/);
+    expect(contract).toMatch(/owner\s+User\s+@relation/);
 
-    expect(migration).toContain('CREATE TABLE "users"');
-    expect(migration).toContain('"external_auth_id" TEXT NOT NULL');
-    expect(migration).toContain('CREATE TABLE "saves"');
-    expect(migration).toContain('"data" JSONB NOT NULL');
-    expect(migration).toContain('"version" INTEGER NOT NULL DEFAULT 1');
-    expect(migration).toContain('"name" TEXT NOT NULL');
-    expect(migration).toContain('"created_at" TIMESTAMPTZ(3) NOT NULL DEFAULT CURRENT_TIMESTAMP');
-    expect(migration).toContain('"updated_at" TIMESTAMPTZ(3) NOT NULL');
-    expect(migration).toContain(
-      'FOREIGN KEY ("owner_auth_id") REFERENCES "users"("external_auth_id")'
+    expect(sql).toContain('CREATE TABLE "public"."users"');
+    expect(sql).toContain('"external_auth_id" text NOT NULL');
+    expect(sql).toContain('CREATE TABLE "public"."saves"');
+    expect(sql).toContain('"data" jsonb NOT NULL');
+    expect(sql).toContain('"version" int4 DEFAULT 1 NOT NULL');
+    expect(sql).toContain('"name" text NOT NULL');
+    expect(sql).toContain('"created_at" timestamptz(3) DEFAULT (now()) NOT NULL');
+    expect(sql).toContain('"updated_at" timestamptz(3) NOT NULL');
+    expect(sql).toContain('CREATE INDEX "saves_owner_auth_id_idx"');
+    expect(sql).toMatch(
+      /FOREIGN KEY \("owner_auth_id"\)\s+REFERENCES "public"\."users" \("external_auth_id"\)/
     );
-    expect(migration).toContain("ON DELETE CASCADE");
+    expect(sql).toContain("ON DELETE CASCADE");
+    expect(sql).toContain("ON UPDATE CASCADE");
   });
 });
